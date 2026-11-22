@@ -88,7 +88,7 @@
           var d = REINTENTOS[intento++];
           return new Promise(function (ok) { setTimeout(ok, d); }).then(uno);
         }
-        if (!/Acción desconocida/.test(msg)) avisar(e);
+        if (!/Acción desconocida/.test(msg) && msg !== "sin_conectar") avisar(e);   // sin conectar ya lo dice su propio aviso
         throw e;
       });
     }
