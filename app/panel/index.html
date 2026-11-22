@@ -811,7 +811,7 @@ details.card summary{cursor:pointer;list-style:none} details.card summary::-webk
     for (const e of list){
       if (!e || e.status === "cancelled" || !e.start) continue;
       const title = (e.summary || "(Sin título)").trim();
-      const link = typeof e.htmlLink === "string" && e.htmlLink.startsWith("https://") ? e.htmlLink : null;
+      const link = typeof e.htmlLink === "string" && e.htmlLink.startsWith("https:/\/") ? e.htmlLink : null;
       if (e.start.date){
         const s0 = String(e.start.date).slice(0,10);
         const e0 = e.end && e.end.date ? String(e.end.date).slice(0,10) : addDays(s0,1);
@@ -1108,7 +1108,7 @@ details.card summary{cursor:pointer;list-style:none} details.card summary::-webk
   let exams = [], examCol = null, editingExam = null, examsLoaded = false;
   const fmtShort = iso => { if(!iso) return "—"; const [y,m,d]=iso.split("-"); return `${+d}/${+m}/${y.slice(2)}`; };
   const opoName = e => e.organismo + " · " + e.puesto;
-  const TESTS = "https://claude.ai/code/artifact/790360f7-59fe-49e3-837c-8eceaec48e51";
+  const TESTS = "https:/\/claude.ai/code/artifact/790360f7-59fe-49e3-837c-8eceaec48e51";
   const TEST_DE = {"getxo-conserje":"getxo-conserje","getxo-conserje-escuela":"getxo-conserje","ehu-admin":"ehu-administrativa","dfb-aux-biblio":"biblioteca-dfb","dfb-ayud-tec-biblio":"biblioteca-dfb","getxo-kirolak-aux-admin":"getxo-kirolak-auxiliar","abanto-admin":"abanto-administrativo","getxo-admin":"getxo-administrativo","gv-admin":"gobierno-vasco-administrativo"};
   const testUrl = e => TEST_DE[e.id] ? TESTS + "#" + TEST_DE[e.id] : null;
   const cerrada = e => /^\s*(cerrad|no me presento)/i.test(e.estado||"");
