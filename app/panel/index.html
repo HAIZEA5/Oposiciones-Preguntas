@@ -754,7 +754,7 @@ details.card summary{cursor:pointer;list-style:none} details.card summary::-webk
     col = db.collection("tasks");
     col.onSnapshot(snap=>{
       tasksLoaded = true;
-      tasks = snap.docs.filter(d=>d.exists).map(d=>{const v=d.data()||{};return {id:d.id,title:String(v.title||""),due:v.due||null,status:STATES.includes(v.status)?v.status:"pendiente",createdAt:v.createdAt||0,link:/^https:\/\//.test(v.link||"")?v.link:null,linkText:v.linkText?String(v.linkText):null}});
+      tasks = snap.docs.filter(d=>d.exists).map(d=>{const v=d.data()||{};return {id:d.id,title:String(v.title||""),due:v.due||null,status:STATES.includes(v.status)?v.status:"pendiente",createdAt:v.createdAt||0,link:String(v.link||"").indexOf("https:"+"/"+"/")===0?v.link:null,linkText:v.linkText?String(v.linkText):null}});
       render();
     }, ()=>{ showNote("Se ha perdido la conexión con tus tareas. Recarga la página."); });
   }
