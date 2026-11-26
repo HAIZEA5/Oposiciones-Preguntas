@@ -157,3 +157,339 @@ Q ¿Qué número sigue en la serie? 7, 14, 28, 56, …
 - 70
 E Cada número es el doble del anterior.
 R Series numéricas
+
+Q ¿Qué número sigue en la serie? 3, 6, 11, 18, 27, …
+= 38
+- 36
+- 37
+- 39
+E Se suma 3, 5, 7, 9 y luego 11.
+R Series numéricas
+
+Q ¿Qué número sigue en la serie? 100, 95, 85, 70, 50, …
+= 25
+- 30
+- 20
+- 35
+E Se resta 5, 10, 15, 20 y luego 25.
+R Series numéricas
+
+Q ¿Qué número sigue en la serie? 2, 6, 18, 54, …
+= 162
+- 108
+- 72
+- 150
+E Cada número se multiplica por 3.
+R Series numéricas
+
+Q ¿Qué número sigue en la serie? 1, 2, 6, 24, 120, …
+= 720
+- 240
+- 600
+- 144
+E Se multiplica por 2, 3, 4, 5 y luego por 6.
+R Series numéricas
+
+Q ¿Qué número sigue en la serie? 10, 8, 16, 14, 28, 26, …
+= 52
+- 24
+- 50
+- 54
+E Se alterna: restar 2 y multiplicar por 2.
+R Series numéricas
+
+Q ¿Qué número sigue en la serie? 1, 3, 7, 15, 31, …
+= 63
+- 62
+- 47
+- 61
+E Cada número es el doble del anterior más 1.
+R Series numéricas
+
+Q ¿Qué número sigue en la serie? 12, 15, 13, 16, 14, …
+= 17
+- 12
+- 15
+- 18
+E Se alterna: sumar 3 y restar 2.
+R Series numéricas
+
+Q ¿Qué número sigue en la serie? 2, 5, 11, 23, …
+= 47
+- 46
+- 35
+- 44
+E Cada número es el doble del anterior más 1.
+R Series numéricas
+
+Q ¿Qué número sigue en la serie? 1, 8, 27, 64, …
+= 125
+- 100
+- 81
+- 128
+E Son los cubos: 1³, 2³, 3³, 4³ y 5³.
+R Series numéricas
+
+Q ¿Qué número sigue en la serie? 20, 18, 21, 17, 22, …
+= 16
+- 23
+- 15
+- 18
+E Se resta 2, se suma 3, se resta 4, se suma 5 y luego se resta 6.
+R Series numéricas
+
+Q ¿Qué letra sigue en la serie? B, E, H, K, …
+= N
+- M
+- L
+- O
+E Se avanza de tres en tres letras.
+R Series de letras
+
+Q ¿Qué letra sigue en la serie? A, B, D, G, …
+= K
+- J
+- H
+- L
+E Se avanza 1, 2, 3 y luego 4 letras.
+R Series de letras
+
+Q ¿Qué letra sigue en la serie? M, K, I, G, …
+= E
+- F
+- D
+- C
+E Se retrocede de dos en dos letras.
+R Series de letras
+
+Q ¿Qué letra sigue en la serie? A, Z, B, Y, C, …
+= X
+- D
+- W
+- V
+E Se alternan las letras desde el principio y desde el final del abecedario.
+R Series de letras
+
+Q Señale el sinónimo de «exhaustivo»:
+= Minucioso
+- Breve
+- Ligero
+- Incompleto
+E Exhaustivo es lo que trata algo de forma completa y detallada.
+R Sinónimos
+
+Q Señale el antónimo de «escaso»:
+= Abundante
+- Poco
+- Raro
+- Limitado
+E Las otras opciones tienen un significado parecido a «escaso».
+R Antónimos
+
+Q Señale el sinónimo de «diligente»:
+= Aplicado
+- Perezoso
+- Lento
+- Distraído
+E Diligente es quien hace las cosas con cuidado y rapidez.
+R Sinónimos
+
+Q Señale el antónimo de «ratificar»:
+= Revocar
+- Confirmar
+- Aprobar
+- Validar
+E Ratificar es confirmar algo que ya se había dicho o hecho.
+R Antónimos
+
+Q Señale el sinónimo de «subsanar»:
+= Corregir
+- Empeorar
+- Archivar
+- Notificar
+E Subsanar un defecto es repararlo o remediarlo.
+R Sinónimos
+
+Q «Libro» es a «biblioteca» como «cuadro» es a:
+= Museo
+- Pintor
+- Marco
+- Lienzo
+E Relación: objeto y lugar donde se guarda y expone.
+R Analogías verbales
+
+Q «Agua» es a «sed» como «comida» es a:
+= Hambre
+- Plato
+- Cocina
+- Sal
+E Relación: lo que satisface una necesidad y esa necesidad.
+R Analogías verbales
+
+Q ¿Qué ciudad no pertenece al grupo? Bilbao, Vitoria-Gasteiz, Donostia-San Sebastián, Pamplona
+= Pamplona
+- Bilbao
+- Vitoria-Gasteiz
+- Donostia-San Sebastián
+E Las otras tres son capitales de los territorios de la Comunidad Autónoma del País Vasco.
+R Clasificación
+
+Q ¿Qué palabra no pertenece al grupo? Triángulo, cuadrado, círculo, cubo
+= Cubo
+- Triángulo
+- Cuadrado
+- Círculo
+E Las demás son figuras planas; el cubo es un cuerpo en tres dimensiones.
+R Clasificación
+
+Q ¿Cuál de estas palabras está bien escrita?
+= Exhibir
+- Exibir
+- Exhivir
+- Ecshibir
+E Se escribe con «h» intercalada y con «b».
+R Ortografía
+
+Q ¿Cuál de estas palabras está bien escrita?
+= Absorber
+- Absorver
+- Avsorber
+- Abzorber
+E «Absorber» se escribe con «b» y con «s».
+R Ortografía
+
+Q ¿Qué frase está bien acentuada?
+= Él no sabía qué hacer.
+- El no sabía que hacer.
+- Él no sabia qué hacer.
+- Él nó sabía qué hacer.
+E «Él» es pronombre y «qué» es interrogativo indirecto; «sabía» lleva tilde en la «í».
+R Ortografía, tildes
+
+Q ¿Qué frase es correcta?
+= Hubo muchos problemas.
+- Hubieron muchos problemas.
+- Habían muchos problemas en la oficina.
+- Hubieran muchos problemas ayer.
+E Cuando «haber» indica existencia es impersonal y va siempre en singular.
+R Gramática
+
+Q ¿Cuánto es el 15 % de 240?
+= 36
+- 24
+- 32
+- 40
+E 240 × 0,15 = 36.
+R Cálculo, porcentajes
+
+Q Un producto cuesta 50 € y sube un 20 %. ¿Cuál es el nuevo precio?
+= 60 €
+- 70 €
+- 55 €
+- 52 €
+E El 20 % de 50 son 10; 50 + 10 = 60.
+R Cálculo, porcentajes
+
+Q ¿Cuánto son las tres cuartas partes de 120?
+= 90
+- 80
+- 60
+- 100
+E 120 ÷ 4 = 30; 30 × 3 = 90.
+R Cálculo, fracciones
+
+Q ¿Cuánto es el 4 % de 1.250?
+= 50
+- 40
+- 45
+- 52
+E 1.250 × 0,04 = 50.
+R Cálculo, porcentajes
+
+Q ¿Cuál es la media de 6, 8, 10 y 12?
+= 9
+- 8
+- 10
+- 36
+E (6 + 8 + 10 + 12) ÷ 4 = 36 ÷ 4 = 9.
+R Cálculo
+
+Q Una persona tarda 6 horas en archivar un fondo. ¿Cuánto tardarán dos personas trabajando juntas al mismo ritmo?
+= 3 horas
+- 12 horas
+- 4 horas
+- 2 horas
+E Con el doble de personas se tarda la mitad.
+R Problemas, proporcionalidad inversa
+
+Q Si 5 cajas pesan 40 kg, ¿cuánto pesarán 8 cajas iguales?
+= 64 kg
+- 56 kg
+- 72 kg
+- 48 kg
+E Cada caja pesa 8 kg; 8 × 8 = 64.
+R Problemas, regla de tres
+
+Q Un precio de 100 € se rebaja un 10 % y después otro 10 % sobre el nuevo precio. ¿Cuál es el precio final?
+= 81 €
+- 80 €
+- 90 €
+- 82 €
+E 100 − 10 = 90; 90 − 9 = 81.
+R Cálculo, porcentajes
+
+Q Una reunión empieza a las 10:30 y dura 2 horas y 45 minutos. ¿A qué hora termina?
+= 13:15
+- 12:75
+- 13:05
+- 12:45
+E 10:30 + 2 h = 12:30; + 45 min = 13:15.
+R Problemas, tiempo
+
+Q Ningún expediente de la carpeta A está firmado. Este expediente está firmado. Por tanto:
+= Este expediente no es de la carpeta A
+- Este expediente es de la carpeta A
+- Todos los expedientes firmados son de la carpeta A
+- No se puede saber nada
+E Si fuera de la carpeta A, no estaría firmado.
+R Razonamiento lógico
+
+Q Luis es más alto que Ana, y Ana es más alta que Pedro. ¿Quién es el más bajo?
+= Pedro
+- Ana
+- Luis
+- No se puede saber
+E Orden: Luis > Ana > Pedro.
+R Razonamiento lógico
+
+Q Si ayer fue viernes, ¿qué día será pasado mañana?
+= Lunes
+- Domingo
+- Martes
+- Sábado
+E Hoy es sábado; mañana, domingo; pasado mañana, lunes.
+R Razonamiento, calendario
+
+Q Si CASA se codifica como DBTB, ¿cómo se codifica MESA?
+= NFTB
+- NFSB
+- LDRZ
+- NETB
+E Cada letra se sustituye por la siguiente del abecedario.
+R Codificación
+
+Q Al ordenar alfabéticamente por apellidos, ¿cuál va primero?
+= Gil Zubiri
+- Gómez Abad
+- Gómez Alonso
+- Gómez Arana
+E «Gil» va antes que «Gómez» porque la «i» va antes que la «o».
+R Ordenación alfabética
+
+Q Un plazo de 10 días naturales empieza a contar el día siguiente al 25 de marzo. ¿Qué día termina?
+= El 4 de abril
+- El 5 de abril
+- El 3 de abril
+- El 4 de marzo
+E Del 26 al 31 de marzo son 6 días; del 1 al 4 de abril, otros 4.
+R Problemas, fechas

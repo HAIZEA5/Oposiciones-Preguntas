@@ -77,3 +77,163 @@ Q En una hoja de Excel 365, la última columna es la:
 - XFD, y hay 65.536 filas
 E IV y 65.536 eran los límites de las versiones anteriores a 2007.
 R Excel 365, límites
+
+Q En Excel, la función que suma solo las celdas que cumplen un criterio es:
+= SUMAR.SI
+- SUMA
+- CONTAR.SI
+- SUMAPRODUCTO
+E SUMAR.SI.CONJUNTO permite varios criterios.
+R Excel 365, funciones
+
+Q La fórmula =PROMEDIO(A1:A4), si A1=2, A2=4, A3=6 y A4 está vacía, devuelve:
+= 4
+- 3
+- 12
+- 0
+E PROMEDIO ignora las celdas vacías: (2 + 4 + 6) / 3 = 4.
+R Excel 365, funciones
+
+Q ¿Qué devuelve =MAX(3;8;5)?
+= 8
+- 3
+- 16
+- 5
+E MIN devolvería 3.
+R Excel 365, funciones
+
+Q Para unir el texto de A1 y B1 con un espacio en medio se puede usar:
+= =A1&" "&B1
+- =A1+" "+B1
+- =SUMA(A1;B1)
+- =A1*B1
+E También sirven CONCAT y UNIRCADENAS.
+R Excel 365, texto
+
+Q El atajo Ctrl + ; en Excel:
+= Inserta la fecha actual en la celda
+- Inserta la hora actual
+- Abre el cuadro Formato de celdas
+- Selecciona toda la hoja
+E Es una fecha fija: no cambia al día siguiente. La función HOY() da una fecha que sí se actualiza.
+R Excel 365, atajos
+
+Q El atajo Ctrl + 1 en Excel abre:
+= El cuadro de diálogo Formato de celdas
+- Una hoja nueva
+- La vista previa de impresión
+- El primer libro abierto
+E Desde ahí se cambia el formato de número, la alineación, la fuente, los bordes y el relleno.
+R Excel 365, atajos
+
+Q Al copiar hacia abajo la fórmula =A1*$B$1 desde C1 a C2, la fórmula en C2 queda:
+= =A2*$B$1
+- =A2*$B$2
+- =A1*$B$1
+- =B2*$B$1
+E La referencia relativa A1 cambia a A2; la absoluta $B$1 se mantiene.
+R Excel 365, referencias
+
+Q Una referencia a la celda A1 de la hoja «Enero» desde otra hoja se escribe:
+= =Enero!A1
+- =Enero.A1
+- =A1(Enero)
+- =[Enero]A1
+E Si el nombre de la hoja tiene espacios, va entre comillas simples: ='Enero 2026'!A1.
+R Excel 365, referencias
+
+Q El error #N/D aparece normalmente cuando:
+= Una función de búsqueda como BUSCARV no encuentra el valor buscado
+- Se divide entre cero
+- El número es demasiado grande para la columna
+- Se ha borrado una hoja
+E Se puede controlar con SI.ND o SI.ERROR.
+R Excel 365, errores
+
+Q Cuando una celda muestra ##### lo más probable es que:
+= La columna sea demasiado estrecha para mostrar el número o la fecha
+- La fórmula tenga un error
+- La celda esté protegida
+- El dato sea texto
+E Basta con ensanchar la columna.
+R Excel 365
+
+Q ¿Qué hace el Autofiltro?
+= Muestra solo las filas que cumplen los criterios elegidos y oculta temporalmente el resto
+- Borra las filas que no cumplen el criterio
+- Ordena la hoja alfabéticamente sin opción de deshacer
+- Elimina los duplicados
+E Se activa en Datos > Filtro o con Ctrl + Mayús + L.
+R Excel 365, gestión de datos
+
+Q La herramienta que impide introducir en una celda valores que no cumplan unas condiciones (por ejemplo, una lista desplegable) es:
+= Validación de datos
+- Formato condicional
+- Proteger hoja
+- Buscar objetivo
+E Está en la pestaña Datos.
+R Excel 365, gestión de datos
+
+Q Para que una fila de títulos se imprima en todas las páginas se configura:
+= Imprimir títulos, en Disposición de página
+- Inmovilizar paneles
+- Encabezado y pie de página
+- Área de impresión
+E Inmovilizar paneles solo afecta a la vista en pantalla.
+R Excel 365, impresión
+
+Q El tipo de gráfico más adecuado para mostrar el porcentaje que representa cada parte sobre un total es:
+= Circular
+- De líneas
+- De dispersión
+- De áreas apiladas en el tiempo
+E El de líneas muestra la evolución en el tiempo.
+R Excel 365, gráficos
+
+Q La función =HOY() devuelve:
+= La fecha actual, que se actualiza cada vez que se recalcula el libro
+- La fecha y la hora fijas del momento en que se escribe
+- El día de la semana en texto
+- El número de días del mes
+E =AHORA() devuelve la fecha y la hora actuales.
+R Excel 365, funciones de fecha
+
+Q La función =REDONDEAR(3,456;2) devuelve:
+= 3,46
+- 3,45
+- 3,5
+- 3
+E El segundo argumento es el número de decimales.
+R Excel 365, funciones
+
+Q =Y(A1>5;B1<10) devuelve VERDADERO cuando:
+= Se cumplen las dos condiciones
+- Se cumple al menos una de las condiciones
+- No se cumple ninguna
+- A1 y B1 son iguales
+E O() devuelve VERDADERO si se cumple al menos una.
+R Excel 365, funciones lógicas
+
+Q Para quitar las filas repetidas de una tabla de datos se usa:
+= Datos > Quitar duplicados
+- Inicio > Borrar formatos
+- Revisar > Comparar
+- Vista > Ocultar
+E Conviene hacer antes una copia, porque elimina las filas.
+R Excel 365, gestión de datos
+
+Q En Excel, Ctrl + Inicio lleva a:
+= La celda A1
+- La última celda con datos
+- La primera hoja del libro
+- El principio de la fila actual
+E Ctrl + Fin lleva a la última celda usada de la hoja.
+R Excel 365, atajos
+
+Q La función CONTAR.SI(A1:A10;">5") cuenta:
+= Las celdas del rango cuyo valor es mayor que 5
+- Las celdas que contienen el texto «>5»
+- Las 5 primeras celdas
+- La suma de los valores mayores que 5
+E El criterio va entre comillas cuando lleva operador.
+R Excel 365, funciones

@@ -69,3 +69,123 @@ Q Un acceso directo en el escritorio:
 - No se puede crear en Windows 11
 E Su icono lleva una pequeña flecha.
 R Entorno gráfico de Windows
+
+Q En Windows 11, el menú Inicio aparece por defecto:
+= Centrado en la barra de tareas
+- En la esquina superior derecha
+- Oculto, solo se abre con un atajo
+- En el lado izquierdo de la pantalla, en vertical
+E Se puede alinear a la izquierda desde la configuración de la barra de tareas.
+R Windows 11, menú Inicio
+
+Q La barra de tareas de Windows muestra:
+= El botón de Inicio, los programas anclados y abiertos, y el área de notificación con la hora
+- Solo los archivos recientes
+- Los menús del programa activo
+- El contenido de la Papelera
+E El área de notificación está a la derecha.
+R Windows 11, escritorio
+
+Q Para anclar un programa a la barra de tareas:
+= Se hace clic derecho sobre él y se elige «Anclar a la barra de tareas»
+- Se arrastra a la Papelera
+- Se cambia su nombre
+- Se copia al escritorio
+E También puede anclarse al menú Inicio.
+R Windows 11
+
+Q La combinación Windows + flecha izquierda:
+= Ajusta la ventana activa a la mitad izquierda de la pantalla
+- Minimiza todas las ventanas
+- Cambia de escritorio virtual
+- Abre el menú Inicio
+E Windows + flecha arriba la maximiza.
+R Windows 11, atajos
+
+Q Para minimizar todas las ventanas a la vez también se puede usar:
+= Windows + M
+- Windows + Tab
+- Alt + F4
+- Ctrl + W
+E Windows + D muestra y oculta el escritorio.
+R Windows 11, atajos
+
+Q Windows + Tab abre:
+= La vista de tareas, con las ventanas abiertas y los escritorios virtuales
+- El Explorador de archivos
+- El Administrador de tareas
+- La configuración de red
+E Alt + Tab cambia rápidamente entre ventanas.
+R Windows 11, atajos
+
+Q Los botones situados en la esquina superior derecha de una ventana sirven para:
+= Minimizar, maximizar o restaurar, y cerrar la ventana
+- Guardar, imprimir y compartir
+- Copiar, cortar y pegar
+- Abrir la ayuda, buscar y salir
+E La barra de título permite además mover la ventana arrastrándola.
+R Entorno gráfico de Windows
+
+Q Windows + I abre:
+= La aplicación Configuración
+- El Explorador de archivos
+- Internet
+- El panel de Inicio
+E Desde Configuración se gestionan el sistema, la red, las cuentas, la actualización, etc.
+R Windows 11, atajos
+
+Q Windows + E abre:
+= El Explorador de archivos
+- El correo electrónico
+- Microsoft Edge
+- El escritorio
+E Windows + R abre el cuadro Ejecutar.
+R Windows 11, atajos
+
+Q La Papelera de reciclaje:
+= Guarda temporalmente los archivos eliminados de los discos del equipo para poder restaurarlos
+- Guarda también los archivos borrados de una memoria USB
+- Borra automáticamente todo cada día
+- Es una carpeta de OneDrive
+E Lo que se borra de una unidad extraíble o con Mayús + Supr no pasa por ella.
+R Windows 11, escritorio
+
+Q Los escritorios virtuales de Windows permiten:
+= Organizar las ventanas en varios escritorios distintos y pasar de uno a otro
+- Usar dos ordenadores a la vez
+- Conectarse al escritorio de otro equipo por internet
+- Cambiar el fondo de pantalla
+E Se crean desde la vista de tareas (Windows + Tab) o con Windows + Ctrl + D.
+R Windows 11
+
+Q Para cambiar de usuario o cerrar la sesión en Windows 11 se usa:
+= El menú Inicio, haciendo clic en el nombre de usuario
+- El Panel de vista previa
+- La Papelera de reciclaje
+- El Bloc de notas
+E El botón de inicio/apagado ofrece Suspender, Apagar y Reiniciar.
+R Windows 11, menú Inicio
+
+Q Al hacer doble clic sobre la barra de título de una ventana:
+= Se maximiza o se restaura
+- Se cierra
+- Se minimiza a la barra de tareas
+- Cambia de nombre
+E Es un atajo con el ratón muy usado.
+R Entorno gráfico de Windows
+
+Q En un cuadro de diálogo, el botón «Aplicar» se diferencia de «Aceptar» en que:
+= Aplica los cambios sin cerrar el cuadro
+- Cancela los cambios
+- Cierra el cuadro sin guardar
+- Restablece los valores por defecto
+E «Aceptar» aplica y cierra; «Cancelar» cierra sin aplicar.
+R Entorno gráfico de Windows
+
+Q Copilot en Windows 11 es:
+= Un asistente de inteligencia artificial integrado en el sistema
+- Un antivirus
+- El nuevo nombre del Panel de control
+- Un navegador web
+E Puede responder preguntas, resumir textos o ayudar con la configuración.
+R Windows 11, Copilot

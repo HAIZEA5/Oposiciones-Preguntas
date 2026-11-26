@@ -69,3 +69,123 @@ Q Una extensión de archivo «.zip» indica que se trata de:
 - Un programa ejecutable
 E Windows permite comprimir y extraer archivos .zip desde el menú contextual.
 R Archivos y extensiones
+
+Q En el Explorador de archivos, Ctrl + Mayús + N sirve para:
+= Crear una carpeta nueva
+- Abrir una ventana nueva del Explorador
+- Renombrar varios archivos
+- Mostrar los archivos ocultos
+E Ctrl + N abre una ventana nueva del Explorador.
+R Explorador de archivos, atajos
+
+Q Para ver las extensiones de los archivos (.docx, .pdf…) en el Explorador de Windows 11 se activa:
+= Ver > Mostrar > Extensiones de nombre de archivo
+- Inicio > Propiedades
+- Compartir > Avanzado
+- Archivo > Opciones de impresión
+E Del mismo modo se pueden mostrar los elementos ocultos.
+R Explorador de archivos
+
+Q Si en el Explorador copias un archivo con Ctrl + C y lo pegas con Ctrl + V en la misma carpeta:
+= Windows crea una copia con el sufijo «- copia» en el nombre
+- Da un error porque ya existe
+- Sustituye el archivo original
+- No hace nada
+E En otra carpeta lo pegaría con el mismo nombre.
+R Explorador de archivos
+
+Q Para mover un archivo con el teclado se usan:
+= Ctrl + X para cortar y Ctrl + V para pegar en el destino
+- Ctrl + C y Ctrl + V
+- Ctrl + Z y Ctrl + Y
+- Alt + M
+E Ctrl + C y Ctrl + V copian.
+R Explorador de archivos, atajos
+
+Q Si se borra por error un archivo con la tecla Supr, se puede recuperar:
+= Restaurándolo desde la Papelera de reciclaje o con Ctrl + Z justo después
+- Solo con un programa especial de recuperación
+- No se puede recuperar
+- Reiniciando el equipo
+E Si se borró con Mayús + Supr, no pasa por la Papelera.
+R Explorador de archivos
+
+Q La vista del Explorador que muestra nombre, fecha de modificación, tipo y tamaño en columnas es:
+= Detalles
+- Iconos grandes
+- Mosaicos
+- Contenido
+E En Detalles se puede ordenar haciendo clic en el título de cada columna.
+R Explorador de archivos, vistas
+
+Q Para buscar en una carpeta todos los archivos de Excel se puede escribir en el cuadro de búsqueda:
+= *.xlsx
+- ?.xlsx
+- excel:*
+- #xlsx
+E El asterisco representa cualquier nombre.
+R Explorador de archivos, búsquedas
+
+Q Al seleccionar un archivo y pulsar Alt + Intro:
+= Se abren sus Propiedades
+- Se abre con el programa predeterminado
+- Se borra
+- Se cambia el nombre
+E En Propiedades se ven el tamaño, la ubicación, las fechas y los atributos.
+R Explorador de archivos, atajos
+
+Q El atributo «Solo lectura» de un archivo:
+= Impide guardar cambios sobre él sin quitar antes ese atributo o guardarlo con otro nombre
+- Lo oculta en el Explorador
+- Lo cifra
+- Lo comprime
+E El atributo «Oculto» es el que lo esconde.
+R Explorador de archivos, propiedades
+
+Q Para seleccionar todos los archivos de una carpeta se pulsa:
+= Ctrl + E
+- Ctrl + A
+- Ctrl + T
+- Ctrl + S
+E En Windows en español, Ctrl + E selecciona todo (en inglés es Ctrl + A).
+R Explorador de archivos, atajos
+
+Q El Panel de vista previa del Explorador permite:
+= Ver el contenido de un archivo seleccionado sin abrirlo con su programa
+- Editar el archivo directamente
+- Ver las carpetas en árbol
+- Comprimir el archivo
+E Se activa en Ver > Mostrar > Panel de vista previa (o Alt + P).
+R Explorador de archivos
+
+Q «Este equipo» muestra, por ejemplo, la unidad C:, que normalmente es:
+= El disco donde está instalado Windows
+- Una memoria USB
+- La unidad de red del trabajo
+- La Papelera de reciclaje
+E Las unidades extraíbles y de red aparecen con otras letras.
+R Explorador de archivos
+
+Q La herramienta de Windows que permite ver y controlar los programas que se inician al encender el equipo es:
+= El Administrador de tareas, en la pestaña Aplicaciones de arranque
+- El Bloc de notas
+- El Liberador de espacio
+- El Explorador de archivos
+E Desactivar programas innecesarios acelera el arranque.
+R Herramientas del sistema
+
+Q Para restaurar el sistema a un estado anterior sin perder los documentos se usa:
+= Restaurar sistema, con un punto de restauración
+- Formatear el disco
+- La Papelera de reciclaje
+- Compactar la base de datos
+E Afecta a programas, controladores y configuración, no a los archivos personales.
+R Herramientas del sistema
+
+Q La aplicación de Windows para hacer capturas de pantalla y recortes es:
+= Recortes
+- Paint 3D exclusivamente
+- WordPad
+- Reloj
+E Se abre también con Windows + Mayús + S.
+R Accesorios de Windows

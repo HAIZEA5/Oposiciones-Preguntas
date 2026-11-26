@@ -77,3 +77,163 @@ Q En la vista Diseño de una tabla de Access se puede:
 - Crear gráficos
 E En la vista Hoja de datos se ven y se introducen los registros.
 R Access 365, vistas
+
+Q Cada fila de una tabla de Access se llama:
+= Registro
+- Campo
+- Consulta
+- Clave
+E Cada columna es un campo.
+R Access 365, tablas
+
+Q Una consulta de selección:
+= Muestra los datos de una o varias tablas que cumplen unos criterios, sin modificarlos
+- Borra los registros que cumplen un criterio
+- Crea una tabla nueva
+- Añade registros a otra tabla
+E Es el tipo de consulta más habitual.
+R Access 365, consultas
+
+Q Una consulta de parámetros:
+= Pide al usuario un valor cada vez que se ejecuta, para usarlo como criterio
+- Calcula totales por grupos
+- Muestra los datos en forma de tabla cruzada
+- Elimina registros
+E Se escribe el texto del aviso entre corchetes en la fila Criterios, por ejemplo [Introduce la provincia].
+R Access 365, consultas
+
+Q En la cuadrícula de diseño de una consulta, para buscar los registros cuyo apellido empieza por «Gar» se escribe en Criterios:
+= Como "Gar*"
+- = "Gar"
+- Entre "Gar"
+- "*Gar"
+E El asterisco sustituye a cualquier número de caracteres.
+R Access 365, consultas
+
+Q El criterio Entre 1/1/2026 Y 31/1/2026 en un campo de fecha devuelve:
+= Los registros con fechas de enero de 2026, ambas incluidas
+- Solo los de 1 y 31 de enero
+- Los anteriores al 1 de enero
+- Ningún registro, porque es incorrecto
+E Access suele mostrar las fechas entre almohadillas: #1/1/2026#.
+R Access 365, consultas
+
+Q Una consulta de referencias cruzadas sirve para:
+= Resumir datos en filas y columnas, como una tabla de doble entrada
+- Relacionar dos tablas
+- Borrar registros duplicados
+- Pedir datos al usuario
+E Es parecida a una tabla dinámica de Excel.
+R Access 365, consultas
+
+Q Una consulta de datos anexados:
+= Añade registros de una tabla o consulta al final de otra tabla existente
+- Crea una tabla nueva a partir de los datos
+- Modifica valores de registros existentes
+- Elimina una tabla
+E Es una consulta de acción.
+R Access 365, consultas
+
+Q Para establecer relaciones entre tablas en Access se usa:
+= La ventana Relaciones, en la pestaña Herramientas de base de datos
+- La vista Hoja de datos
+- El Asistente para informes
+- La pestaña Correspondencia
+E Se arrastra el campo de una tabla sobre el campo relacionado de la otra.
+R Access 365, relaciones
+
+Q En una relación uno a varios, la clave principal de la tabla del lado «uno» se relaciona con un campo de la otra tabla que se llama:
+= Clave externa (o foránea)
+- Clave secundaria
+- Clave compuesta
+- Campo calculado
+E Por ejemplo, el campo IdCliente en la tabla Pedidos.
+R Access 365, relaciones
+
+Q El tipo de datos «Sí/No» de Access almacena:
+= Valores lógicos con solo dos opciones, como verdadero o falso
+- Textos de hasta 255 caracteres
+- Fechas y horas
+- Importes con símbolo de moneda
+E Suele mostrarse como una casilla de verificación.
+R Access 365, tipos de datos
+
+Q Para guardar en un campo un texto de más de 255 caracteres, como unas observaciones, se usa el tipo:
+= Texto largo
+- Texto corto
+- Número
+- Hipervínculo
+E Antes se llamaba Memo.
+R Access 365, tipos de datos
+
+Q La propiedad de campo que obliga a que no se quede vacío es:
+= Requerido
+- Indexado
+- Formato
+- Título
+E Indexado acelera las búsquedas y puede impedir duplicados.
+R Access 365, propiedades de campo
+
+Q La propiedad «Regla de validación» de un campo sirve para:
+= Limitar los valores que se pueden introducir en él
+- Dar formato a la presentación del dato
+- Poner un valor por defecto
+- Ordenar la tabla
+E El «Texto de validación» es el mensaje que aparece si no se cumple la regla.
+R Access 365, propiedades de campo
+
+Q La «Máscara de entrada» de un campo:
+= Define un patrón para introducir los datos, como el de un teléfono o un código postal
+- Oculta el campo a otros usuarios
+- Cifra los datos
+- Calcula el valor a partir de otros campos
+E Por ejemplo, 00000 obliga a introducir cinco dígitos.
+R Access 365, propiedades de campo
+
+Q En un informe de Access, la sección que se imprime una sola vez al principio del informe es:
+= El encabezado del informe
+- El encabezado de página
+- El detalle
+- El pie de página
+E El encabezado de página se repite en cada página y el detalle muestra cada registro.
+R Access 365, informes
+
+Q Para agrupar los registros de un informe por un campo (por ejemplo, por provincia) se usa:
+= Agrupar y ordenar
+- Un filtro por selección
+- Una consulta de eliminación
+- La vista Hoja de datos
+E Permite además calcular subtotales por grupo.
+R Access 365, informes
+
+Q Un subformulario es:
+= Un formulario insertado dentro de otro, normalmente para mostrar los registros relacionados
+- Un formulario sin datos
+- Una copia de seguridad del formulario
+- Un informe impreso
+E Por ejemplo, los pedidos de cada cliente dentro del formulario de clientes.
+R Access 365, formularios
+
+Q La herramienta «Compactar y reparar base de datos» sirve para:
+= Reducir el tamaño del archivo y corregir posibles daños
+- Cifrar la base de datos con contraseña
+- Convertirla a Excel
+- Borrar todas las tablas vacías
+E Está en Archivo > Información o en Herramientas de base de datos.
+R Access 365, mantenimiento
+
+Q En una consulta con totales, para calcular cuántos registros hay por grupo se usa la función:
+= Cuenta
+- Suma
+- Promedio
+- Último
+E Se activa con el botón Totales de la pestaña Diseño de consulta.
+R Access 365, consultas
+
+Q El objeto de Access que automatiza tareas sin necesidad de programar en VBA es:
+= La macro
+- El módulo
+- El informe
+- La tabla
+E Los módulos contienen código VBA.
+R Access 365, objetos

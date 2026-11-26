@@ -69,3 +69,163 @@ Q Desde el calendario de Outlook, una reunión se diferencia de una cita en que:
 - La cita se envía a todos los contactos
 E La cita es solo para el propio calendario.
 R Outlook 365, calendario
+
+Q En Outlook, «Responder a todos»:
+= Envía la respuesta al remitente y a todos los destinatarios visibles (Para y CC) del mensaje
+- Envía la respuesta también a los de CCO
+- Reenvía el mensaje con los adjuntos
+- Responde solo al remitente
+E Los de CCO no son visibles, así que no reciben la respuesta.
+R Outlook, correo
+
+Q Al reenviar un mensaje en Outlook:
+= Se envía el mensaje, con sus archivos adjuntos, a destinatarios nuevos
+- Se quitan siempre los adjuntos
+- Solo se puede enviar al remitente original
+- Se borra el mensaje original
+E Al responder, en cambio, los adjuntos no se incluyen.
+R Outlook, correo
+
+Q Los destinatarios en CC (con copia):
+= Reciben el mensaje y su dirección es visible para el resto
+- Reciben el mensaje de forma oculta
+- No reciben el mensaje
+- Solo reciben los adjuntos
+E La copia oculta es CCO.
+R Outlook, correo
+
+Q En Outlook, la carpeta «Elementos enviados» guarda:
+= Los mensajes que ya se han enviado
+- Los mensajes que aún no se han enviado
+- Los borradores
+- El correo no deseado
+E Los que están pendientes de salir van a «Bandeja de salida».
+R Outlook, carpetas
+
+Q Un mensaje que se ha empezado a escribir y se ha guardado sin enviar queda en:
+= Borradores
+- Bandeja de entrada
+- Elementos eliminados
+- Archivo
+E Se puede abrir y terminar más tarde.
+R Outlook, carpetas
+
+Q Marcar un mensaje con la bandera de seguimiento sirve para:
+= Recordar que hay que hacer algo con él y que aparezca como tarea pendiente
+- Bloquear al remitente
+- Enviarlo a la papelera
+- Cifrar el mensaje
+E Se le puede poner fecha de vencimiento.
+R Outlook, correo
+
+Q La importancia alta de un mensaje en Outlook:
+= Muestra un indicador para que el destinatario sepa que es urgente
+- Hace que se envíe más rápido
+- Impide que se borre
+- Lo cifra
+E Se marca en Mensaje > Etiquetas > Importancia alta.
+R Outlook, opciones
+
+Q La confirmación de lectura de Outlook:
+= Pide al destinatario que avise cuando abra el mensaje, aunque puede negarse
+- Garantiza siempre que el mensaje se ha leído
+- Es obligatoria en todos los mensajes
+- Solo existe en Teams
+E La de entrega indica que ha llegado al servidor de destino.
+R Outlook, opciones
+
+Q Para programar que un mensaje se envíe más tarde en Outlook se usa:
+= Retrasar la entrega (u «Programar envío»)
+- Reglas de respuesta automática
+- La bandera de seguimiento
+- Archivar
+E El mensaje espera en la Bandeja de salida hasta la hora indicada.
+R Outlook, opciones
+
+Q Una lista de distribución (grupo de contactos) sirve para:
+= Enviar un mensaje a varias personas escribiendo un solo nombre
+- Bloquear a varios remitentes a la vez
+- Crear varias cuentas de correo
+- Compartir el calendario
+E Se crea desde Contactos/Personas.
+R Outlook, contactos
+
+Q En el calendario de Outlook, un evento «de todo el día»:
+= No tiene hora de inicio ni de fin y ocupa la jornada entera
+- Dura exactamente ocho horas
+- Siempre se repite cada día
+- Solo puede verlo el organizador
+E Se usa, por ejemplo, para vacaciones o cumpleaños.
+R Outlook, calendario
+
+Q Compartir el calendario de Outlook con un compañero permite:
+= Que vea tu disponibilidad o tus citas según los permisos concedidos
+- Que lea tu correo
+- Que use tu cuenta para enviar mensajes
+- Que borre tus contactos
+E Se pueden dar permisos de solo disponibilidad, detalles o edición.
+R Outlook, calendario
+
+Q En Microsoft Teams, mencionar a alguien con @ en una conversación:
+= Le envía una notificación para llamar su atención
+- Le envía un correo cifrado
+- Lo expulsa del canal
+- Lo añade como propietario
+E Funciona en chats y en publicaciones de canales.
+R Teams
+
+Q En Teams, un canal privado:
+= Solo es visible y accesible para los miembros que se añaden a él
+- Lo ve cualquier persona de la organización
+- Solo lo ve el administrador
+- No permite compartir archivos
+E Los canales estándar los ven todos los miembros del equipo.
+R Teams
+
+Q En Teams se puede compartir la pantalla durante:
+= Una reunión o una llamada
+- Solo en el chat por escrito
+- Solo en el calendario
+- No es posible
+E Puede compartirse una ventana concreta o la pantalla entera.
+R Teams, reuniones
+
+Q En OneDrive, compartir un archivo con un vínculo «solo ver»:
+= Permite abrirlo pero no modificarlo
+- Permite editarlo
+- Lo borra de tu OneDrive
+- Lo envía como adjunto
+E Al crear el vínculo se puede elegir si se permite editar.
+R OneDrive
+
+Q La coautoría en Microsoft 365 permite:
+= Que varias personas editen el mismo documento a la vez
+- Firmar digitalmente un documento
+- Convertir un Word en PDF
+- Imprimir en dos impresoras
+E El archivo debe estar guardado en OneDrive o SharePoint.
+R OneDrive, colaboración
+
+Q Si borras un archivo de OneDrive por error:
+= Puedes recuperarlo desde la Papelera de reciclaje de OneDrive durante un tiempo
+- Se pierde al momento sin remedio
+- Solo puede recuperarlo Microsoft por carta
+- Aparece en la Bandeja de entrada de Outlook
+E OneDrive guarda además el historial de versiones.
+R OneDrive
+
+Q Al hacer clic en un vínculo de un correo de un remitente desconocido que pide tus claves:
+= No debes hacerlo: es probable que sea phishing; hay que avisar a soporte o marcarlo como sospechoso
+- Debes introducir las claves rápido para no perder la cuenta
+- Debes reenviarlo a todos los compañeros
+- Debes responder con tus datos
+E Las organizaciones nunca piden contraseñas por correo.
+R Outlook, seguridad
+
+Q La firma de correo de Outlook:
+= Es un texto que se añade automáticamente al final de los mensajes
+- Es una firma electrónica con certificado digital
+- Cifra el mensaje
+- Es obligatoria para enviar
+E Se configura en Configuración/Opciones > Firmas.
+R Outlook, opciones

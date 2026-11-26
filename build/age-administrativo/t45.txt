@@ -61,3 +61,123 @@ Q Para guardar una página web en favoritos en la mayoría de navegadores se pul
 - Ctrl + P
 E Ctrl + F busca texto en la página, Ctrl + S la guarda en el equipo y Ctrl + P la imprime.
 R Navegadores web
+
+Q Una dirección IP es:
+= Un número que identifica a un dispositivo en una red
+- El nombre de una página web
+- Una contraseña de la wifi
+- Un tipo de navegador
+E Los nombres de dominio se traducen a direcciones IP mediante DNS.
+R Redes e internet
+
+Q Un navegador web es:
+= Un programa para ver páginas web, como Edge, Chrome o Firefox
+- Un buscador como Google
+- Un proveedor de internet
+- Un servidor de correo
+E Un buscador es una página web que localiza otras páginas.
+R Internet, navegadores
+
+Q Las cookies son:
+= Pequeños archivos que guardan las webs en el navegador con datos de la visita
+- Virus que roban contraseñas
+- Ventanas emergentes de publicidad
+- Archivos de vídeo
+E Las webs deben pedir consentimiento para las no necesarias.
+R Internet, navegadores
+
+Q Para recargar una página web se pulsa:
+= F5
+- F1
+- F11
+- F2
+E F11 pone el navegador a pantalla completa.
+R Internet, atajos
+
+Q Ctrl + T en la mayoría de navegadores:
+= Abre una pestaña nueva
+- Cierra la pestaña actual
+- Abre el historial
+- Busca en la página
+E Ctrl + W cierra la pestaña.
+R Internet, atajos
+
+Q El historial del navegador guarda:
+= Las páginas visitadas
+- Las contraseñas del correo
+- Los archivos descargados en la Papelera
+- La configuración de la impresora
+E Se abre con Ctrl + H.
+R Internet, navegadores
+
+Q Una URL es:
+= La dirección de un recurso en internet
+- Un tipo de virus
+- Un protocolo de correo
+- Un programa antivirus
+E Ejemplo: https://www.boe.es
+R Internet
+
+Q El protocolo que se usa para enviar correo electrónico es:
+= SMTP
+- HTTP
+- FTP
+- DNS
+E IMAP y POP3 sirven para recibirlo.
+R Internet, correo
+
+Q La intranet de una organización es:
+= Una red interna que usa la tecnología de internet pero solo es accesible para su personal
+- La página pública de la organización
+- Una red social
+- Un tipo de correo electrónico
+E La extranet abre parte de ella a usuarios externos autorizados.
+R Internet
+
+Q El sistema Cl@ve permite:
+= Identificarse ante las Administraciones públicas por internet
+- Pagar impuestos solo en efectivo
+- Navegar sin conexión
+- Cifrar el correo
+E Admite, por ejemplo, Cl@ve PIN y Cl@ve permanente.
+R Administración electrónica
+
+Q Una «alucinación» de un asistente de inteligencia artificial es:
+= Una respuesta que suena convincente pero es falsa o inventada
+- Un fallo de conexión a internet
+- Un virus que afecta a la IA
+- Un modo de ahorro de energía
+E Por eso hay que revisar siempre lo que genera.
+R Inteligencia artificial
+
+Q La IA generativa es la que:
+= Crea contenido nuevo, como textos o imágenes, a partir de instrucciones
+- Solo clasifica correos como spam
+- Solo hace cálculos matemáticos
+- Funciona sin datos
+E Las instrucciones que se le dan se llaman «prompts».
+R Inteligencia artificial
+
+Q Para buscar un texto dentro de la página web que estás viendo se pulsa normalmente:
+= Ctrl + F (o Ctrl + B en algunos programas en español)
+- Ctrl + P
+- Ctrl + D
+- Ctrl + J
+E Ctrl + P imprime y Ctrl + J abre las descargas.
+R Internet, atajos
+
+Q La velocidad de una conexión a internet se mide en:
+= Megabits por segundo (Mbps)
+- Megabytes totales
+- Hercios
+- Píxeles
+E Un byte son ocho bits.
+R Redes e internet
+
+Q La red wifi pública de una cafetería:
+= Puede ser insegura, por lo que no conviene hacer gestiones con datos sensibles en ella
+- Es siempre más segura que la de casa
+- Cifra todo automáticamente
+- Está prohibida por ley
+E Una VPN añade seguridad en estas redes.
+R Redes e internet, seguridad

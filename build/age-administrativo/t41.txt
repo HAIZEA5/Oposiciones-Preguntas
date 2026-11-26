@@ -77,3 +77,163 @@ Q En Word, guardar un documento como PDF se hace desde:
 - Vista > Modo de lectura
 E El PDF conserva el formato y es el habitual para documentos que no deben editarse.
 R Word 365, Archivo
+
+Q En Word 365 en español, Ctrl + K aplica:
+= Cursiva
+- Negrita
+- Subrayado
+- Un hipervínculo
+E En español: Ctrl + N negrita, Ctrl + K cursiva, Ctrl + S subrayado.
+R Word, atajos
+
+Q En Word 365 en español, Ctrl + S aplica:
+= Subrayado
+- Guardar
+- Seleccionar todo
+- Superíndice
+E Guardar es Ctrl + G.
+R Word, atajos
+
+Q En Word 365 en español, Ctrl + G sirve para:
+= Guardar el documento
+- Ir a una página
+- Insertar un gráfico
+- Agrupar objetos
+E Ctrl + B es Buscar.
+R Word, atajos
+
+Q En Word 365 en español, Ctrl + L sirve para:
+= Abrir Buscar y reemplazar (Reemplazar)
+- Alinear a la izquierda
+- Insertar un vínculo
+- Cerrar el documento
+E Ctrl + B abre el panel de búsqueda.
+R Word, atajos
+
+Q Para centrar un párrafo en Word en español se pulsa:
+= Ctrl + T
+- Ctrl + E
+- Ctrl + C
+- Ctrl + Q
+E Ctrl + E selecciona todo en la versión en español.
+R Word, atajos
+
+Q Para seleccionar todo el documento en Word en español se pulsa:
+= Ctrl + E
+- Ctrl + T
+- Ctrl + A
+- Ctrl + S
+E Ctrl + A abre un documento.
+R Word, atajos
+
+Q Para deshacer la última acción se pulsa:
+= Ctrl + Z
+- Ctrl + Y
+- Ctrl + X
+- Ctrl + D
+E Ctrl + Y rehace.
+R Word, atajos
+
+Q Los encabezados y pies de página se insertan desde la pestaña:
+= Insertar
+- Diseño
+- Referencias
+- Revisar
+E Lo que se escribe en ellos se repite en cada página de la sección.
+R Word, encabezados
+
+Q Las notas al pie se insertan desde la pestaña:
+= Referencias
+- Insertar
+- Correspondencia
+- Vista
+E También desde Referencias se insertan citas, bibliografía e índices.
+R Word, referencias
+
+Q Los márgenes y la orientación de la página se cambian en la pestaña:
+= Disposición
+- Inicio
+- Insertar
+- Revisar
+E En algunas versiones se llama «Diseño de página».
+R Word, página
+
+Q La herramienta «Copiar formato» (la brocha) sirve para:
+= Aplicar el formato de un texto a otro texto
+- Copiar el texto sin formato
+- Pegar una imagen
+- Borrar todo el formato
+E Con doble clic sobre la brocha se puede aplicar varias veces.
+R Word, formato
+
+Q Para aplicar el mismo aspecto a todos los títulos y poder generar después un índice se usan:
+= Los estilos de título
+- Las tabulaciones
+- Las viñetas
+- Los cuadros de texto
+E La tabla de contenido se genera a partir de los estilos Título 1, Título 2, etc.
+R Word, estilos
+
+Q La revisión ortográfica y gramatical se ejecuta con la tecla:
+= F7
+- F5
+- F12
+- F1
+E F12 abre «Guardar como».
+R Word, atajos
+
+Q En una tabla de Word, al pulsar Tab en la última celda:
+= Se crea una fila nueva
+- Se borra la tabla
+- Se sale de la tabla
+- Se combina la celda
+E Tab pasa a la celda siguiente.
+R Word, tablas
+
+Q Para que un texto quede dividido en dos columnas como en un periódico se usa:
+= Disposición > Columnas
+- Insertar > Tabla
+- Inicio > Viñetas
+- Revisar > Comparar
+E Puede aplicarse solo a una parte del documento con saltos de sección.
+R Word, columnas
+
+Q La función «Comparar» de la pestaña Revisar sirve para:
+= Ver las diferencias entre dos versiones de un documento
+- Contar las palabras
+- Traducir el texto
+- Comprobar la ortografía
+E El resultado se muestra como control de cambios.
+R Word, revisar
+
+Q La extensión de un documento de Word con macros es:
+= .docm
+- .docx
+- .dotx
+- .xlsm
+E .docx es el documento normal y .dotx la plantilla.
+R Word, formatos
+
+Q Para insertar un espacio de no separación (que impide que dos palabras queden en líneas distintas) se pulsa:
+= Ctrl + Mayús + Espacio
+- Alt + Espacio
+- Mayús + Intro
+- Ctrl + Intro
+E Ctrl + Intro inserta un salto de página.
+R Word, atajos
+
+Q Mayús + Intro en Word inserta:
+= Un salto de línea sin empezar un párrafo nuevo
+- Un salto de página
+- Un salto de sección
+- Una fila de tabla
+E Intro solo empieza un párrafo nuevo.
+R Word, atajos
+
+Q El interlineado de un párrafo se modifica desde:
+= Inicio > grupo Párrafo
+- Insertar > Formas
+- Referencias > Citas
+- Vista > Zoom
+E Puede ser sencillo, 1,5, doble, etc.
+R Word, párrafo

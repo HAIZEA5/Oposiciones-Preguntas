@@ -69,3 +69,131 @@ Q ¿Cuál de estos es un sistema operativo?
 - Adobe Acrobat
 E Windows, macOS, Linux, Android e iOS son sistemas operativos.
 R Software
+
+Q Un kilobyte (KB) equivale, en sentido estricto informático (KiB), a:
+= 1.024 bytes
+- 1.000 bits
+- 100 bytes
+- 1.024 bits
+E 1 MB son 1.024 KB y 1 GB son 1.024 MB (en el sistema binario).
+R Informática básica, unidades
+
+Q ¿Qué unidad es mayor?
+= Terabyte
+- Gigabyte
+- Megabyte
+- Kilobyte
+E Orden: byte < KB < MB < GB < TB.
+R Informática básica, unidades
+
+Q La CPU o procesador es:
+= El componente que ejecuta las instrucciones de los programas
+- La memoria donde se guardan los archivos de forma permanente
+- La tarjeta que conecta a internet
+- El monitor
+E Es el «cerebro» del ordenador.
+R Informática básica, hardware
+
+Q La memoria ROM se caracteriza por ser:
+= De solo lectura y no volátil
+- Volátil y de lectura y escritura
+- Un tipo de disco externo
+- La memoria de la tarjeta gráfica
+E Contiene, por ejemplo, el firmware de arranque.
+R Informática básica, hardware
+
+Q ¿Cuál de estos es un periférico de salida?
+= La impresora
+- El teclado
+- El escáner
+- El ratón
+E El teclado, el escáner y el ratón son de entrada.
+R Informática básica, periféricos
+
+Q Una pantalla táctil es un periférico:
+= De entrada y salida
+- Solo de entrada
+- Solo de salida
+- De almacenamiento
+E Muestra información y también recibe órdenes al tocarla.
+R Informática básica, periféricos
+
+Q El software se distingue del hardware en que:
+= El software son los programas y el hardware los componentes físicos
+- El software es solo el sistema operativo
+- El hardware son las aplicaciones de ofimática
+- No hay diferencia
+E Ejemplos de hardware: disco, RAM, teclado.
+R Informática básica
+
+Q Una red LAN es:
+= Una red de área local, como la de una oficina o un edificio
+- Una red que cubre todo un país
+- Internet
+- Una conexión Bluetooth entre dos dispositivos
+E WAN es una red de área extensa.
+R Informática básica, redes
+
+Q El puerto USB sirve para:
+= Conectar periféricos y dispositivos de almacenamiento al ordenador
+- Conectar solo el monitor
+- Conectar el ordenador a la corriente
+- Ampliar la memoria RAM
+E Es el puerto más habitual para ratones, teclados, memorias, etc.
+R Informática básica, hardware
+
+Q Una copia de seguridad (backup) sirve para:
+= Poder recuperar la información si se pierde o se daña
+- Acelerar el ordenador
+- Eliminar virus
+- Liberar espacio en el disco
+E Conviene guardarla en un soporte distinto del original.
+R Informática básica, seguridad
+
+Q Un cortafuegos (firewall):
+= Controla el tráfico de red que entra y sale del equipo según unas reglas
+- Elimina los virus de los archivos
+- Hace copias de seguridad
+- Cifra el disco duro
+E El antivirus es el que detecta y elimina programas maliciosos.
+R Informática básica, seguridad
+
+Q Una contraseña segura debe:
+= Ser larga y combinar mayúsculas, minúsculas, números y símbolos
+- Ser la fecha de nacimiento para no olvidarla
+- Ser la misma en todos los servicios
+- Apuntarse en un pósit junto a la pantalla
+E Tampoco debe compartirse.
+R Informática básica, seguridad
+
+Q Un troyano es:
+= Un programa malicioso que se presenta como software legítimo
+- Un antivirus gratuito
+- Un tipo de cable de red
+- Un fallo del sistema operativo
+E Una vez instalado, puede abrir el equipo a un atacante.
+R Informática básica, seguridad
+
+Q El organismo español de referencia en ciberseguridad del sector público es:
+= El Centro Criptológico Nacional (CCN-CERT)
+- La Agencia Tributaria
+- El Instituto Nacional de Estadística
+- El Boletín Oficial del Estado
+E El INCIBE atiende principalmente a ciudadanos y empresas.
+R Informática básica, seguridad
+
+Q Un sistema operativo de código abierto es:
+= Linux
+- Windows 11
+- macOS
+- iOS
+E Su código fuente puede consultarse y modificarse libremente.
+R Informática básica, sistemas operativos
+
+Q La nube (cloud) consiste en:
+= Guardar datos o usar programas en servidores accesibles por internet
+- Guardar los archivos solo en el disco local
+- Un tipo de memoria RAM
+- Un modo de ahorro de energía
+E Ejemplo: OneDrive.
+R Informática básica
