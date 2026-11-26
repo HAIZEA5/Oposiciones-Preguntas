@@ -1,0 +1,79 @@
+Q ¿Cuál de estos NO es un objeto de una base de datos de Access?
+= Diapositiva
+- Tabla
+- Consulta
+- Informe
+E Los objetos son tablas, consultas, formularios, informes, macros y módulos.
+R Access 365, objetos
+
+Q En Access, el objeto en el que se almacenan realmente los datos es:
+= La tabla
+- El formulario
+- El informe
+- La macro
+E Las consultas, formularios e informes trabajan sobre los datos de las tablas.
+R Access 365
+
+Q La clave principal de una tabla:
+= Identifica de forma única cada registro y no admite valores repetidos ni vacíos
+- Es el primer campo de la tabla, sea cual sea
+- Puede repetirse en varios registros
+- Sirve para ordenar alfabéticamente
+E Suele usarse un campo Autonumeración.
+R Access 365, tablas
+
+Q La integridad referencial en una relación garantiza que:
+= No haya registros en la tabla relacionada que apunten a un registro inexistente de la tabla principal
+- Todas las tablas tengan los mismos campos
+- Los datos se ordenen automáticamente
+- Nadie pueda modificar las tablas
+E Se activa al crear la relación en la ventana Relaciones.
+R Access 365, relaciones
+
+Q La relación más habitual entre dos tablas, por ejemplo un cliente con sus pedidos, es:
+= De uno a varios
+- De uno a uno
+- De varios a varios directa
+- Sin relación
+E Una relación de varios a varios necesita una tabla intermedia.
+R Access 365, relaciones
+
+Q Una consulta que modifica los datos de muchos registros a la vez, por ejemplo subir un 2 % todos los precios, es una consulta de:
+= Actualización
+- Selección
+- Referencias cruzadas
+- Parámetros
+E Las consultas de acción son de creación de tabla, datos anexados, actualización y eliminación.
+R Access 365, consultas
+
+Q El objeto de Access pensado para presentar e imprimir los datos con un formato determinado es:
+= El informe
+- El formulario
+- La tabla
+- La consulta
+E El formulario se usa sobre todo para introducir, consultar y modificar datos en pantalla.
+R Access 365, informes
+
+Q El tipo de datos de Access que genera automáticamente un número único para cada registro nuevo es:
+= Autonumeración
+- Número
+- Moneda
+- Texto corto
+E El Texto corto admite hasta 255 caracteres.
+R Access 365, tipos de datos
+
+Q La extensión de una base de datos de Access 365 es:
+= .accdb
+- .mdb
+- .xlsx
+- .dbf
+E .mdb era el formato de las versiones anteriores a 2007.
+R Access 365, formatos
+
+Q En la vista Diseño de una tabla de Access se puede:
+= Definir los campos, su tipo de datos y sus propiedades
+- Solo introducir registros
+- Imprimir la tabla con formato
+- Crear gráficos
+E En la vista Hoja de datos se ven y se introducen los registros.
+R Access 365, vistas

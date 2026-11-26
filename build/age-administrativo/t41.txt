@@ -1,0 +1,79 @@
+Q En Word 365 en español, el atajo para poner un texto en negrita es:
+= Ctrl + N
+- Ctrl + B
+- Ctrl + K
+- Ctrl + G
+E Ctrl + K pone cursiva y Ctrl + S subraya. Ctrl + G guarda.
+R Word 365, atajos
+
+Q En Word 365 en español, Ctrl + B sirve para:
+= Buscar texto en el documento
+- Poner negrita
+- Borrar el párrafo
+- Guardar como
+E Ctrl + L abre Reemplazar.
+R Word 365, atajos
+
+Q Para insertar un salto de página manual en Word se pulsa:
+= Ctrl + Intro
+- Mayús + Intro
+- Alt + Intro
+- Intro dos veces
+E Mayús + Intro inserta un salto de línea dentro del mismo párrafo.
+R Word 365
+
+Q El control de cambios, que marca las modificaciones hechas en un documento, está en la pestaña:
+= Revisar
+- Inicio
+- Diseño
+- Referencias
+E En Revisar también están la ortografía y gramática y los comentarios.
+R Word 365, cinta de opciones
+
+Q La tabla de contenido automática de Word se crea desde la pestaña:
+= Referencias, y se basa en los estilos de título aplicados
+- Insertar, y se escribe a mano
+- Vista, en el panel de navegación
+- Correspondencia
+E Si se cambian los títulos, basta con actualizar la tabla.
+R Word 365
+
+Q La combinación de correspondencia sirve para:
+= Crear cartas, sobres o etiquetas personalizadas a partir de una lista de destinatarios
+- Unir dos documentos en uno
+- Enviar el documento por correo como adjunto
+- Comparar dos versiones de un documento
+E Se hace desde la pestaña Correspondencia.
+R Word 365
+
+Q La extensión de una plantilla de Word es:
+= .dotx
+- .docx
+- .xlsx
+- .pdf
+E .docx es el documento normal y .docm, un documento con macros.
+R Word 365, formatos
+
+Q Para tener una parte del documento en horizontal y el resto en vertical hay que usar:
+= Saltos de sección
+- Saltos de página
+- Columnas
+- Tabulaciones
+E Cada sección puede tener su propia orientación, márgenes y encabezados.
+R Word 365, Disposición
+
+Q Mayús + F3 en Word sirve para:
+= Cambiar entre mayúsculas, minúsculas y tipo oración el texto seleccionado
+- Abrir el corrector ortográfico
+- Insertar un hipervínculo
+- Duplicar la línea
+E F7 inicia la revisión de ortografía y gramática.
+R Word 365, atajos
+
+Q En Word, guardar un documento como PDF se hace desde:
+= Archivo > Guardar como (o Exportar), eligiendo el tipo PDF
+- Insertar > Objeto
+- Revisar > Proteger
+- Vista > Modo de lectura
+E El PDF conserva el formato y es el habitual para documentos que no deben editarse.
+R Word 365, Archivo

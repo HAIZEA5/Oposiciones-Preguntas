@@ -1,0 +1,71 @@
+Q El Consejo General del Poder Judicial está integrado por:
+= El Presidente del Tribunal Supremo, que lo preside, y veinte miembros nombrados por el Rey por cinco años
+- Doce vocales elegidos por los jueces por cuatro años
+- Veinte vocales elegidos por el Congreso por nueve años
+- El Ministro de Justicia y quince vocales
+E De los veinte, doce son jueces y magistrados; cuatro los propone el Congreso y cuatro el Senado, por tres quintos, entre juristas con más de quince años de ejercicio.
+R CE art. 122.3
+
+Q El Tribunal Supremo es:
+= El órgano jurisdiccional superior en todos los órdenes, salvo en materia de garantías constitucionales
+- El órgano superior en todos los órdenes, incluidas las garantías constitucionales
+- Un órgano del Consejo General del Poder Judicial
+- El tribunal de apelación de la Audiencia Nacional únicamente
+E Tiene jurisdicción en toda España. Las garantías constitucionales corresponden al Tribunal Constitucional.
+R CE art. 123.1
+
+Q El Presidente del Tribunal Supremo es nombrado por el Rey:
+= A propuesta del Consejo General del Poder Judicial
+- A propuesta del Gobierno
+- A propuesta del Congreso, por mayoría absoluta
+- A propuesta del Ministro de Justicia, oído el CGPJ
+E La ley determina la forma en que el CGPJ lo propone.
+R CE art. 123.2
+
+Q El Fiscal General del Estado es nombrado por el Rey:
+= A propuesta del Gobierno, oído el Consejo General del Poder Judicial
+- A propuesta del Consejo General del Poder Judicial
+- A propuesta de las Cortes Generales
+- A propuesta del Presidente del Tribunal Supremo
+E El Ministerio Fiscal actúa por los principios de unidad de actuación y dependencia jerárquica, con sujeción a la legalidad e imparcialidad.
+R CE art. 124.2 y 124.4
+
+Q ¿Cuántas Salas tiene el Tribunal Supremo?
+= Cinco: Civil, Penal, Contencioso-administrativo, Social y Militar
+- Cuatro: Civil, Penal, Contencioso-administrativo y Social
+- Tres: Civil, Penal y Contencioso-administrativo
+- Seis, incluida la Sala de lo Constitucional
+E Son las Salas Primera a Quinta.
+R LOPJ art. 55
+
+Q En la organización judicial, el órgano que culmina la organización judicial en el ámbito de cada Comunidad Autónoma es:
+= El Tribunal Superior de Justicia
+- La Audiencia Provincial
+- La Audiencia Nacional
+- El Juzgado Decano
+E Sin perjuicio de la jurisdicción del Tribunal Supremo.
+R CE art. 152.1; LOPJ art. 70
+
+Q La Audiencia Nacional tiene su sede en:
+= Madrid y jurisdicción en toda España
+- Cada capital de Comunidad Autónoma
+- Madrid, con jurisdicción solo en la Comunidad de Madrid
+- Barcelona y Madrid
+E Igual que el Tribunal Supremo.
+R LOPJ art. 62
+
+Q En los municipios donde no haya Juzgado de Primera Instancia e Instrucción existe:
+= Un Juzgado de Paz
+- Un Juzgado de lo Social
+- Una Audiencia Provincial
+- Un Juzgado de lo Contencioso-administrativo
+E El partido judicial agrupa municipios limítrofes con un Juzgado de Primera Instancia e Instrucción.
+R LOPJ art. 99
+
+Q Según el art. 117 CE, la justicia emana:
+= Del pueblo y se administra en nombre del Rey por jueces y magistrados
+- Del Rey y se administra por el Consejo General del Poder Judicial
+- De las Cortes Generales
+- Del Tribunal Supremo y se administra en nombre del Estado
+E Los jueces y magistrados son independientes, inamovibles, responsables y sometidos únicamente al imperio de la ley.
+R CE art. 117.1

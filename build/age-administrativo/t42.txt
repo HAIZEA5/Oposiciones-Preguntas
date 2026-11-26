@@ -1,0 +1,79 @@
+Q En Excel, la referencia $A$1 es:
+= Absoluta: no cambia al copiar la fórmula
+- Relativa: cambia al copiar
+- Mixta con la columna fija
+- Una referencia a otra hoja
+E A$1 y $A1 son mixtas. La tecla F4 alterna entre los tipos de referencia.
+R Excel 365, referencias
+
+Q La función CONTARA cuenta:
+= Las celdas que no están vacías
+- Solo las celdas con números
+- Las celdas vacías
+- Las celdas que cumplen una condición
+E CONTAR solo cuenta números, CONTAR.BLANCO las vacías y CONTAR.SI las que cumplen un criterio.
+R Excel 365, funciones
+
+Q El error #¡DIV/0! aparece cuando:
+= Una fórmula intenta dividir entre cero o entre una celda vacía
+- Se borra una celda a la que apunta la fórmula
+- El nombre de la función está mal escrito
+- No se encuentra el valor buscado
+E #¡REF! es una referencia no válida, #¿NOMBRE? un nombre no reconocido y #N/D un valor no disponible.
+R Excel 365, errores
+
+Q Para buscar un valor en la primera columna de una tabla y devolver el dato de otra columna de la misma fila se usa:
+= BUSCARV (o BUSCARX)
+- SUMAR.SI
+- CONCAT
+- PROMEDIO
+E BUSCARX es la función moderna, más flexible, disponible en Excel 365.
+R Excel 365, funciones
+
+Q La fórmula =SI(B2>=5;"Aprobado";"Suspenso") devuelve «Aprobado» cuando:
+= B2 es mayor o igual que 5
+- B2 es menor que 5
+- B2 está vacía
+- B2 contiene texto
+E SI evalúa una condición y devuelve un valor si es verdadera y otro si es falsa.
+R Excel 365, funciones
+
+Q Para que la fila de encabezados quede siempre visible al desplazarse por la hoja se usa:
+= Inmovilizar paneles, en la pestaña Vista
+- Ocultar filas
+- Combinar y centrar
+- Filtro avanzado
+E También se puede inmovilizar la primera columna.
+R Excel 365
+
+Q Las tablas dinámicas sirven para:
+= Resumir, agrupar y analizar grandes cantidades de datos de forma interactiva
+- Dibujar gráficos de líneas
+- Proteger la hoja con contraseña
+- Corregir la ortografía
+E Se insertan desde la pestaña Insertar.
+R Excel 365
+
+Q El formato condicional permite:
+= Cambiar automáticamente el aspecto de las celdas según su valor
+- Ordenar alfabéticamente
+- Bloquear celdas
+- Convertir una tabla en gráfico
+E Por ejemplo, poner en rojo los importes negativos.
+R Excel 365
+
+Q La extensión de un libro de Excel con macros es:
+= .xlsm
+- .xlsx
+- .csv
+- .docm
+E .xlsx es el libro normal y .csv un archivo de texto con valores separados.
+R Excel 365, formatos
+
+Q En una hoja de Excel 365, la última columna es la:
+= XFD, y hay 1.048.576 filas
+- IV, y hay 65.536 filas
+- ZZ, y hay 100.000 filas
+- XFD, y hay 65.536 filas
+E IV y 65.536 eran los límites de las versiones anteriores a 2007.
+R Excel 365, límites

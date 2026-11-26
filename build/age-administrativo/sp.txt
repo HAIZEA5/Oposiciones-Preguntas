@@ -1,0 +1,111 @@
+Q Supuesto 1. Trabajas en la Subdelegación del Gobierno en Bizkaia. Una ciudadana presenta el lunes 2 de marzo una solicitud a la que le falta un documento obligatorio. ¿Qué plazo hay que darle para subsanar?
+= Diez días hábiles, advirtiéndole de que, si no lo hace, se la tendrá por desistida
+- Quince días naturales
+- Cinco días hábiles, sin advertencia
+- Un mes
+E Lo dispone el art. 68.1 de la Ley 39/2015. El plazo puede ampliarse hasta cinco días más, salvo en procedimientos selectivos o de concurrencia competitiva.
+R Ley 39/2015 art. 68.1
+
+Q Supuesto 1 (sigue). La resolución se notifica por vía electrónica y la ciudadana no accede a ella. ¿Cuándo se entiende rechazada la notificación?
+= Al pasar diez días naturales desde su puesta a disposición sin acceder a su contenido
+- Al pasar diez días hábiles
+- Al mes
+- Nunca: hay que notificar en papel
+E Lo dice el art. 43.2 de la Ley 39/2015.
+R Ley 39/2015 art. 43.2
+
+Q Supuesto 1 (sigue). La resolución deniega lo pedido y pone fin a la vía administrativa. ¿Qué recurso administrativo puede presentar la ciudadana y en qué plazo?
+= Recurso potestativo de reposición, en el plazo de un mes
+- Recurso de alzada, en el plazo de un mes
+- Recurso de reposición, en el plazo de tres meses
+- Recurso extraordinario de revisión, en el plazo de dos meses
+E También puede ir directamente al contencioso-administrativo en dos meses.
+R Ley 39/2015 arts. 123 y 124
+
+Q Supuesto 1 (sigue). Si la resolución NO pusiera fin a la vía administrativa, el recurso procedente sería:
+= El recurso de alzada ante el órgano superior jerárquico, en el plazo de un mes
+- El recurso de reposición ante el mismo órgano
+- El recurso de casación
+- La reclamación ante el Consejo de Transparencia
+E Si la alzada no se resuelve en tres meses, se entiende desestimada.
+R Ley 39/2015 arts. 121 y 122
+
+Q Supuesto 2. Un funcionario del Subgrupo C1 de tu unidad quiere dejar el servicio dos años para trabajar en una empresa privada. Lleva cuatro años de servicios efectivos. ¿Puede pedir la excedencia voluntaria por interés particular?
+= No, porque necesita cinco años de servicios efectivos inmediatamente anteriores
+- Sí, porque basta con un año de servicios
+- Sí, sin requisito de tiempo
+- Solo si se lo autoriza el Consejo de Ministros
+E Lo exige el art. 89.2 del EBEP.
+R EBEP art. 89.2
+
+Q Supuesto 2 (sigue). Otra compañera tiene un hijo recién nacido y pide la excedencia por cuidado de hijo. ¿Qué efectos tiene sobre su puesto los dos primeros años?
+= Tiene derecho a la reserva del puesto que desempeñaba
+- Pierde el puesto, pero conserva el nivel
+- No se le reserva nada
+- Se le reserva el puesto solo seis meses
+E Pasados los dos años, la reserva es a un puesto en la misma localidad y de igual retribución.
+R EBEP art. 89.4
+
+Q Supuesto 2 (sigue). Un funcionario llega tarde varios días sin justificar y su jefe le abre expediente. Si se le sanciona por falta grave, ¿cuándo prescribe la sanción?
+= A los dos años
+- A los seis meses
+- Al año
+- A los tres años
+E Las sanciones por faltas muy graves prescriben a los tres años, las graves a los dos y las leves al año.
+R EBEP art. 97
+
+Q Supuesto 2 (sigue). En la nómina de un funcionario, ¿cuál de estos conceptos es una retribución complementaria?
+= El complemento de destino
+- El sueldo
+- Los trienios
+- La parte de sueldo y trienios de la paga extraordinaria
+E Las retribuciones básicas son el sueldo, los trienios y su parte de las pagas extra.
+R EBEP arts. 23 y 24
+
+Q Supuesto 3. Tu unidad quiere contratar un servicio de mantenimiento de 12.000 euros (IVA excluido) por un año. ¿Qué tipo de contrato puede usar?
+= Un contrato menor, porque el valor estimado es inferior a 15.000 euros
+- Un procedimiento abierto obligatoriamente
+- Un contrato de obras
+- Un procedimiento negociado sin publicidad en todo caso
+E Los contratos menores de servicios y suministros son los de valor estimado inferior a 15.000 euros (40.000 en obras) y no pueden durar más de un año ni prorrogarse.
+R Ley 9/2017 arts. 29.8 y 118
+
+Q Supuesto 3 (sigue). Una vez prestado el servicio, la empresa presenta la factura y el responsable da su conformidad. ¿Qué fase de ejecución del gasto se produce?
+= El reconocimiento de la obligación (O)
+- La aprobación del gasto (A)
+- El compromiso del gasto (D)
+- La ordenación del pago
+E La aprobación y el compromiso se dieron antes, al tramitar y adjudicar el contrato menor.
+R Ley 47/2003 art. 73
+
+Q Supuesto 3 (sigue). Para pagar pequeños gastos periódicos de la unidad, como el material no inventariable, el sistema más adecuado es:
+= El anticipo de caja fija
+- El pago a justificar
+- El crédito extraordinario
+- La generación de crédito
+E El pago a justificar se usa cuando no se pueden aportar los justificantes antes de la propuesta de pago.
+R Ley 47/2003 arts. 78 y 79
+
+Q Supuesto 3 (sigue). A mitad de año la unidad necesita un gasto urgente para el que no hay crédito en el presupuesto. ¿Qué modificación presupuestaria procede?
+= Un crédito extraordinario
+- Un suplemento de crédito
+- Una incorporación de crédito
+- Una ampliación de crédito
+E El suplemento procede cuando el crédito existe pero es insuficiente y no ampliable.
+R Ley 47/2003 art. 55
+
+Q Supuesto 4. Un ciudadano escribe a tu unidad pidiendo copia de un informe que no forma parte de ningún expediente suyo y que tiene la Administración. ¿Qué norma regula su petición?
+= La Ley 19/2013 de transparencia, como derecho de acceso a la información pública
+- La Ley 39/2015, como interesado en un procedimiento
+- La LO 4/2001 del derecho de petición
+- El RD 951/2005 de quejas
+E No tiene que motivar su solicitud. El plazo para resolver es de un mes.
+R Ley 19/2013 arts. 12, 17 y 20
+
+Q Supuesto 4 (sigue). El mismo ciudadano quiere quejarse del trato recibido en la oficina. ¿Qué carácter tiene su queja?
+= No es un recurso administrativo y no interrumpe los plazos de ningún procedimiento
+- Es un recurso de alzada
+- Suspende el procedimiento hasta que se conteste
+- Debe presentarse ante el Tribunal de Cuentas
+E Se tramita conforme al RD 951/2005 y debe contestarse en veinte días hábiles.
+R RD 951/2005 arts. 15 y 16

@@ -1,0 +1,47 @@
+Q El texto refundido del Estatuto Básico del Empleado Público vigente se aprobó por:
+= El Real Decreto Legislativo 5/2015, de 30 de octubre
+- La Ley 7/2007, de 12 de abril
+- La Ley 30/1984, de 2 de agosto
+- El Real Decreto Legislativo 2/2015, de 23 de octubre
+E La Ley 7/2007 fue el primer EBEP. El RDLeg 2/2015 es el Estatuto de los Trabajadores.
+R RDLeg 5/2015
+
+Q Según el art. 8 del EBEP, los empleados públicos se clasifican en:
+= Funcionarios de carrera, funcionarios interinos, personal laboral y personal eventual
+- Funcionarios, laborales y altos cargos
+- Funcionarios de carrera, contratados administrativos y eventuales
+- Personal estatutario, laboral y directivo
+E El personal directivo profesional se regula aparte, en el art. 13.
+R EBEP art. 8.2
+
+Q El Registro Central de Personal:
+= Inscribe al personal al servicio de la Administración General del Estado y los actos que afectan a su vida administrativa
+- Inscribe a todos los empleados públicos de España, incluidos los de las CCAA
+- Solo inscribe al personal laboral
+- Depende del Consejo General del Poder Judicial
+E Ningún nombramiento o contrato puede dar lugar a pagos si no está inscrito.
+R RD 2073/1999; Ley 30/1984 art. 13
+
+Q En la AGE, la aprobación de la Oferta de Empleo Público corresponde a:
+= El Gobierno, mediante real decreto aprobado en Consejo de Ministros
+- Cada Ministro para su departamento
+- Las Cortes Generales
+- El Instituto Nacional de Administración Pública
+E El INAP se encarga de la gestión de muchos de los procesos selectivos, como los de los cuerpos generales.
+R EBEP art. 70; normativa de función pública de la AGE
+
+Q El personal eventual es el que:
+= En virtud de nombramiento y con carácter no permanente, solo realiza funciones de confianza o asesoramiento especial
+- Cubre una vacante mientras no haya funcionario de carrera
+- Tiene un contrato laboral temporal
+- Ocupa puestos directivos profesionales
+E Su cese se produce, en todo caso, cuando cesa la autoridad a la que presta su función.
+R EBEP art. 12
+
+Q La normativa sobre función pública de la AGE que sigue vigente en lo que no contradiga al EBEP es, entre otras:
+= La Ley 30/1984, de medidas para la reforma de la función pública, en los preceptos no derogados
+- La Ley 7/1985 de Bases del Régimen Local
+- La Ley 11/2022 de Empleo Público Vasco
+- El Estatuto de los Trabajadores en su totalidad
+E El EBEP derogó buena parte de la Ley 30/1984, pero algunos artículos siguen aplicándose en la AGE hasta que haya ley de desarrollo.
+R EBEP, disposición derogatoria y final 4.ª

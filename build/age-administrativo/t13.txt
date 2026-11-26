@@ -1,0 +1,47 @@
+Q Según el art. 16 de la Ley 39/2015, cada Administración dispondrá de:
+= Un Registro Electrónico General en el que se hará el asiento de todo documento que se presente o se reciba
+- Un registro en papel por cada órgano administrativo
+- Un registro único para todas las Administraciones del Estado
+- Un registro solo para documentos de salida
+E Los organismos públicos pueden tener su propio registro electrónico, interoperable con el general.
+R Ley 39/2015 art. 16.1
+
+Q ¿Dónde pueden presentar los interesados los documentos dirigidos a la Administración, según el art. 16.4 de la Ley 39/2015?
+= En el registro electrónico de la Administración u organismo, en las oficinas de Correos, en las representaciones diplomáticas u oficinas consulares, en las oficinas de asistencia en materia de registros y en cualquier otro que establezcan las disposiciones vigentes
+- Solo en el registro del órgano al que se dirigen
+- Solo en las oficinas de asistencia de la misma Administración
+- En cualquier oficina bancaria
+E El registro electrónico de una Administración vale para presentar escritos dirigidos a cualquier otra.
+R Ley 39/2015 art. 16.4
+
+Q Las oficinas que ayudan a las personas a presentar documentos en el registro electrónico y a identificarse o firmar se llaman:
+= Oficinas de asistencia en materia de registros (OAMR)
+- Oficinas de Información y Turismo
+- Ventanillas Únicas Empresariales
+- Oficinas de Atención Ciudadana del Defensor del Pueblo
+E Sustituyen a las antiguas oficinas de registro presencial.
+R Ley 39/2015 arts. 12 y 16
+
+Q El archivo central de un ministerio recibe la documentación:
+= Del archivo de oficina o de gestión, una vez terminada la tramitación y pasado su uso frecuente
+- Directamente del ciudadano
+- Solo cuando tiene valor histórico
+- Del Archivo General de la Administración
+E El ciclo vital es: archivo de oficina, central, intermedio e histórico.
+R Ciclo vital de los documentos
+
+Q El Archivo General de la Administración (AGA), con sede en Alcalá de Henares, cumple la función de:
+= Archivo intermedio de la Administración General del Estado
+- Archivo de oficina de los ministerios
+- Archivo histórico de la Corona de Aragón
+- Registro General del Estado
+E Recibe la documentación de los archivos centrales de los ministerios.
+R RD 1708/2011
+
+Q Ordenar los expedientes por la fecha en que se producen es un criterio de ordenación:
+= Cronológico
+- Alfabético
+- Numérico
+- Geográfico
+E Otros criterios son el alfabético, el numérico, el alfanumérico, el geográfico y el temático o por materias.
+R Ordenación de documentos

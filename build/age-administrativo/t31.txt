@@ -1,0 +1,55 @@
+Q El personal laboral de la Administración está encuadrado, a efectos de Seguridad Social, en:
+= El Régimen General de la Seguridad Social
+- Clases Pasivas
+- MUFACE
+- El Régimen Especial de Funcionarios
+E Cotizan empresa y trabajador a la Tesorería General de la Seguridad Social.
+R LGSS (RDLeg 8/2015) art. 136
+
+Q La norma básica de Seguridad Social es:
+= El texto refundido de la Ley General de la Seguridad Social, aprobado por RDLeg 8/2015
+- La Ley 53/1984
+- El RDLeg 670/1987
+- El RD 84/1996 exclusivamente
+E El RD 84/1996 es el reglamento de inscripción de empresas y afiliación, altas y bajas.
+R RDLeg 8/2015
+
+Q En la incapacidad temporal por enfermedad común, el subsidio se paga, con carácter general:
+= Desde el cuarto día de la baja
+- Desde el primer día
+- Desde el día 16
+- Desde el día 91
+E En accidente de trabajo o enfermedad profesional se paga desde el día siguiente al de la baja.
+R LGSS art. 173
+
+Q La duración máxima de la incapacidad temporal es, con carácter general, de:
+= 365 días, prorrogables 180 días más
+- 180 días improrrogables
+- 18 meses improrrogables
+- Dos años
+E Después se valora si hay incapacidad permanente.
+R LGSS art. 169
+
+Q ¿Cuál de estos es un grado de incapacidad permanente?
+= Incapacidad permanente total para la profesión habitual
+- Incapacidad temporal prorrogada
+- Incapacidad parcial transitoria
+- Incapacidad laboral provisional
+E Los grados son parcial, total, absoluta y gran invalidez.
+R LGSS art. 194
+
+Q La gestión y el pago de las pensiones contributivas del Régimen General corresponde a:
+= El Instituto Nacional de la Seguridad Social (INSS)
+- La Tesorería General de la Seguridad Social
+- El Servicio Público de Empleo Estatal
+- MUFACE
+E La TGSS recauda las cotizaciones y el SEPE gestiona el desempleo.
+R LGSS art. 66
+
+Q La prestación por desempleo de nivel contributivo la gestiona:
+= El Servicio Público de Empleo Estatal (SEPE)
+- El INSS
+- La TGSS
+- Las mutuas colaboradoras
+E En el País Vasco, la gestión del empleo la tiene Lanbide, pero la prestación contributiva la paga el SEPE.
+R LGSS, desempleo

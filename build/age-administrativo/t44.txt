@@ -1,0 +1,71 @@
+Q En Outlook, los destinatarios que se ponen en CCO:
+= Reciben el mensaje, pero los demás destinatarios no ven sus direcciones
+- Solo reciben una copia si responden
+- Son visibles para todos
+- No reciben los archivos adjuntos
+E Es útil para envíos a muchas personas que no deben ver los correos de las demás.
+R Outlook 365
+
+Q Al responder a un mensaje en Outlook:
+= No se incluyen los archivos adjuntos del mensaje original
+- Se incluyen siempre los adjuntos
+- Se envía a todos los destinatarios originales
+- Se borra el mensaje original
+E Al reenviar sí se incluyen los adjuntos. «Responder a todos» contesta al remitente y a todos los destinatarios.
+R Outlook 365
+
+Q Las reglas de Outlook sirven para:
+= Hacer acciones automáticas con los mensajes, como moverlos a una carpeta según el remitente o el asunto
+- Corregir la ortografía de los correos
+- Cifrar los mensajes
+- Programar reuniones
+E Se configuran en Archivo > Administrar reglas y alertas, o desde el propio mensaje.
+R Outlook 365, reglas
+
+Q Para avisar automáticamente a quien te escriba de que estás de vacaciones se usan:
+= Las respuestas automáticas (fuera de la oficina)
+- Las reglas de reenvío
+- La libreta de direcciones
+- Las categorías
+E Se activan desde Archivo > Respuestas automáticas.
+R Outlook 365
+
+Q La libreta de direcciones de Outlook permite:
+= Buscar y seleccionar contactos y listas de distribución para enviar mensajes
+- Guardar los archivos adjuntos
+- Crear tareas
+- Programar el envío de mensajes
+E En una organización suele incluir la lista global de direcciones.
+R Outlook 365
+
+Q En Microsoft Teams, los equipos se organizan en:
+= Canales, donde se publican conversaciones y se comparten archivos sobre un tema
+- Carpetas de correo
+- Diapositivas
+- Hojas de cálculo
+E Además de los canales, Teams tiene chats privados, reuniones y calendario.
+R Microsoft Teams
+
+Q Los archivos compartidos en un canal de Teams se guardan en:
+= SharePoint
+- El disco duro del usuario
+- La papelera de Outlook
+- El correo del administrador
+E Los archivos compartidos en chats privados se guardan en el OneDrive de quien los comparte.
+R Microsoft Teams y OneDrive
+
+Q OneDrive es:
+= El servicio de almacenamiento en la nube de Microsoft, que permite guardar, sincronizar y compartir archivos
+- Un antivirus
+- Un programa de presentaciones
+- Un navegador web
+E Se puede compartir un archivo con un vínculo y decidir si los demás pueden verlo o editarlo.
+R OneDrive
+
+Q Desde el calendario de Outlook, una reunión se diferencia de una cita en que:
+= La reunión incluye invitados a los que se envía una convocatoria
+- La cita siempre dura todo el día
+- La reunión no puede repetirse
+- La cita se envía a todos los contactos
+E La cita es solo para el propio calendario.
+R Outlook 365, calendario

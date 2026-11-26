@@ -1,0 +1,71 @@
+Q ¿Cuántos bits tiene un byte?
+= 8
+- 16
+- 4
+- 1024
+E Un kilobyte son 1024 bytes en el sistema binario tradicional.
+R Informática básica
+
+Q La memoria RAM se caracteriza por ser:
+= Volátil: pierde su contenido al apagar el equipo
+- De solo lectura
+- Un almacenamiento permanente como el disco duro
+- Un periférico de salida
+E La ROM es de solo lectura y no se borra al apagar.
+R Informática básica
+
+Q Un disco SSD, frente a un disco duro tradicional (HDD):
+= No tiene partes móviles y es más rápido
+- Usa platos magnéticos que giran
+- Es siempre de menor capacidad que un CD
+- Solo sirve para copias de seguridad
+E Por eso los equipos con SSD arrancan y abren programas antes.
+R Almacenamiento
+
+Q ¿Cuál de estos es un periférico de entrada?
+= El escáner
+- La impresora
+- El monitor sin pantalla táctil
+- Los altavoces
+E Un monitor táctil o una impresora multifunción pueden ser de entrada y salida.
+R Hardware
+
+Q El programa malicioso que cifra los archivos y pide un rescate para recuperarlos es:
+= Un ransomware
+- Un gusano
+- Un spyware
+- Un adware
+E El gusano se replica solo por la red y el spyware espía la actividad.
+R Seguridad de la información
+
+Q El phishing es:
+= Un engaño, normalmente por correo o SMS, para que la víctima facilite contraseñas o datos haciéndose pasar por una entidad de confianza
+- Un virus que borra el disco duro
+- Una copia de seguridad en la nube
+- Un sistema de firma electrónica
+E Ante la duda, no se pincha en el enlace y se contrasta por otro canal.
+R Seguridad de la información
+
+Q La autenticación en dos pasos (doble factor) consiste en:
+= Combinar dos elementos distintos, por ejemplo una contraseña y un código en el móvil, para identificarse
+- Escribir la contraseña dos veces
+- Tener dos contraseñas diferentes para el mismo servicio
+- Cambiar la contraseña cada dos meses
+E Reduce mucho el riesgo de que alguien entre con una contraseña robada.
+R Seguridad de la información
+
+Q La norma que regula la seguridad de los sistemas de información del sector público en España es:
+= El Esquema Nacional de Seguridad (RD 311/2022)
+- El Esquema Nacional de Interoperabilidad (RD 4/2010)
+- El Reglamento General de Protección de Datos
+- La Ley 19/2013
+E El Esquema Nacional de Interoperabilidad regula cómo se comunican los sistemas de las Administraciones.
+R RD 311/2022
+
+Q ¿Cuál de estos es un sistema operativo?
+= Linux
+- Excel
+- Google Chrome
+- Adobe Acrobat
+E Windows, macOS, Linux, Android e iOS son sistemas operativos.
+R Software

@@ -1,0 +1,63 @@
+Q La actividad administrativa de limitación, también llamada de policía, consiste en:
+= Restringir o condicionar la libertad o los derechos de los particulares para proteger el interés general
+- Prestar directamente servicios a la ciudadanía
+- Estimular a los particulares con ayudas para que hagan algo de interés público
+- Resolver conflictos entre particulares
+E Sus técnicas típicas son las autorizaciones, licencias, inspecciones, órdenes y sanciones.
+R Formas de la actividad administrativa
+
+Q Conceder una subvención a una asociación para que organice actividades culturales es un ejemplo de actividad de:
+= Fomento
+- Limitación
+- Servicio público
+- Arbitraje
+E El fomento estimula, sin obligar, actividades privadas de interés general: subvenciones, premios, beneficios fiscales o créditos.
+R Formas de la actividad administrativa
+
+Q En la actividad arbitral, la Administración:
+= Resuelve controversias entre particulares, como en las juntas arbitrales de consumo o de transporte
+- Sanciona las infracciones de los ciudadanos
+- Presta un servicio en régimen de monopolio
+- Contrata obras con empresas privadas
+E La Administración actúa como un tercero imparcial.
+R Formas de la actividad administrativa
+
+Q La gestión directa de un servicio público puede hacerse mediante:
+= La propia Administración, un organismo autónomo, una entidad pública empresarial o una sociedad mercantil de capital íntegramente público
+- Un contrato de concesión de servicios
+- Una sociedad de economía mixta con capital privado mayoritario
+- Un concierto con una empresa privada
+E En el ámbito local lo recoge el art. 85 de la LBRL.
+R LBRL art. 85.2.A
+
+Q Con la Ley 9/2017, la gestión indirecta de un servicio público mediante un empresario que asume el riesgo operacional se instrumenta a través del contrato de:
+= Concesión de servicios
+- Gestión de servicios públicos
+- Suministro
+- Servicios
+E La Ley 9/2017 suprimió el antiguo contrato de gestión de servicios públicos.
+R Ley 9/2017 art. 15
+
+Q En el contrato de concesión de servicios, la contraprestación del concesionario consiste:
+= En el derecho a explotar los servicios, o en ese derecho acompañado de un precio
+- Siempre en un precio fijo pagado por la Administración
+- En una subvención anual
+- En una participación en los tributos del Estado
+E La clave es la transferencia del riesgo operacional al concesionario.
+R Ley 9/2017 art. 15.1
+
+Q Según el art. 4 de la Ley 40/2015, cuando las Administraciones exijan requisitos para desarrollar una actividad, deberán:
+= Aplicar el principio de proporcionalidad, elegir la medida menos restrictiva y motivar su necesidad
+- Exigir siempre una autorización previa
+- Cobrar una tasa por cada requisito
+- Limitar la actividad a empresas nacionales
+E Además deben evitar diferencias de trato discriminatorias.
+R Ley 40/2015 art. 4.1
+
+Q La declaración responsable y la comunicación previa permiten, con carácter general:
+= Iniciar una actividad desde el día de su presentación, sin perjuicio de las facultades de comprobación de la Administración
+- Iniciar la actividad solo cuando la Administración responda
+- Evitar cualquier control posterior
+- Sustituir el pago de los tributos
+E Son técnicas de limitación menos restrictivas que la autorización.
+R Ley 39/2015 art. 69

@@ -1,0 +1,63 @@
+Q El Punto de Acceso General (PAG) de la Administración General del Estado está en:
+= administracion.gob.es
+- boe.es
+- sede.gob.es/ciudadano
+- 060.es exclusivamente
+E Facilita el acceso a los servicios, procedimientos e informaciones de la AGE. Sustituyó al antiguo portal 060.
+R RD 203/2021 art. 7
+
+Q La Carpeta Ciudadana del Punto de Acceso General permite:
+= Consultar en un solo sitio los expedientes, notificaciones, registros y datos que las Administraciones tienen de la persona
+- Presentar la declaración de la renta únicamente
+- Pedir cita en el médico de familia
+- Votar en las elecciones generales
+E Se accede con Cl@ve o certificado electrónico.
+R RD 203/2021 art. 8
+
+Q Cl@ve es:
+= El sistema de identificación y firma electrónica común del sector público estatal basado en claves concertadas
+- Un certificado electrónico emitido por la FNMT en tarjeta
+- La red de comunicaciones de las Administraciones
+- El registro electrónico del Estado
+E Tiene modalidades como Cl@ve PIN y Cl@ve permanente, y Cl@ve firma para firmar en la nube.
+R Sistema Cl@ve
+
+Q La Red SARA es:
+= La red de comunicaciones que interconecta a las Administraciones públicas españolas y a las instituciones europeas
+- El sistema de citas previas de la AGE
+- El servicio de notificaciones electrónicas
+- El Registro Central de Personal
+E Permite el intercambio seguro de información entre Administraciones.
+R Red SARA
+
+Q Las notificaciones electrónicas de la AGE se ponen a disposición de los interesados en:
+= La Dirección Electrónica Habilitada única (DEHú) y en la sede electrónica del órgano
+- El correo electrónico personal del interesado
+- El BOE
+- El tablón de edictos de los ayuntamientos
+E El interesado puede recibir un aviso en su correo o móvil, pero la notificación se practica en la sede o en la DEHú.
+R Ley 39/2015 art. 43; RD 203/2021
+
+Q La notificación electrónica se entiende rechazada cuando:
+= Han pasado diez días naturales desde su puesta a disposición sin que se acceda a su contenido
+- Han pasado cinco días hábiles
+- Han pasado quince días hábiles
+- El interesado no responde al aviso por correo electrónico
+E Se da por efectuado el trámite y sigue el procedimiento.
+R Ley 39/2015 art. 43.2
+
+Q La Ventanilla Única Empresarial (VUE) es:
+= Un espacio de asistencia para crear empresas y tramitar en un solo punto los trámites de distintas Administraciones
+- El registro mercantil electrónico
+- La oficina de quejas de las empresas
+- El portal de contratación del Estado
+E Funciona con las Cámaras de Comercio y las Administraciones.
+R VUE
+
+Q Están obligadas a relacionarse electrónicamente con las Administraciones, entre otras:
+= Las personas jurídicas
+- Todas las personas físicas mayores de edad
+- Los pensionistas
+- Solo las empresas de más de 50 trabajadores
+E También las entidades sin personalidad jurídica, los profesionales colegiados en su actividad y los empleados públicos en los trámites por su condición.
+R Ley 39/2015 art. 14.2

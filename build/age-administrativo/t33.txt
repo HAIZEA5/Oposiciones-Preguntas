@@ -1,0 +1,71 @@
+Q La clasificación de los créditos que responde a la pregunta «¿quién gasta?» es la:
+= Orgánica
+- Funcional o por programas
+- Económica
+- Territorial
+E La de programas responde a «para qué» y la económica, a «en qué».
+R Ley 47/2003 art. 40
+
+Q En la clasificación económica del presupuesto de gastos, el capítulo 6 corresponde a:
+= Inversiones reales
+- Transferencias de capital
+- Gastos corrientes en bienes y servicios
+- Activos financieros
+E 1 personal, 2 bienes corrientes y servicios, 3 financieros, 4 transferencias corrientes, 5 fondo de contingencia, 6 inversiones reales, 7 transferencias de capital, 8 activos y 9 pasivos financieros.
+R Clasificación económica
+
+Q El crédito extraordinario procede cuando hay que hacer un gasto que no puede demorarse y:
+= No existe crédito en el presupuesto
+- El crédito existente es insuficiente y no ampliable
+- Hay remanentes del ejercicio anterior
+- Se han recibido ingresos no previstos
+E Si el crédito existe pero es insuficiente y no ampliable, procede un suplemento de crédito.
+R Ley 47/2003 art. 55
+
+Q La generación de crédito se produce como consecuencia de:
+= Ingresos no previstos, como aportaciones de otras entidades, ventas de bienes o prestación de servicios
+- El traspaso de crédito de una aplicación a otra
+- Los remanentes del ejercicio anterior
+- Una ley de crédito extraordinario
+E Las incorporaciones son las que llevan al ejercicio siguiente remanentes de crédito.
+R Ley 47/2003 art. 53
+
+Q Las transferencias de crédito son:
+= Traspasos de dotaciones entre créditos, con las limitaciones que establece la ley
+- Pagos que una Administración hace a otra
+- Subvenciones a familias
+- Ingresos por venta de inversiones
+E No pueden afectar a créditos ampliables ni a los extraordinarios concedidos durante el ejercicio, entre otras limitaciones.
+R Ley 47/2003 art. 52
+
+Q Los créditos ampliables son:
+= Los que la Ley de Presupuestos declara así, y que se pueden incrementar en la cuantía que haga falta para cumplir obligaciones
+- Todos los del capítulo 1
+- Los que se financian con el fondo de contingencia
+- Los que proceden de remanentes
+E Un ejemplo típico son los créditos para pensiones o para la deuda pública.
+R Ley 47/2003 art. 54
+
+Q Los anticipos de tesorería pueden concederse cuando, iniciada la tramitación de un crédito extraordinario o suplemento:
+= Haya que hacer un gasto urgente, con un límite del 1 % de los créditos autorizados por la Ley de Presupuestos
+- Lo pida cualquier ministerio sin justificar
+- Se agote el fondo de contingencia, sin límite
+- Lo apruebe el Banco de España
+E Si las Cortes no aprueban luego el crédito, el anticipo se cancela con cargo al fondo de contingencia.
+R Ley 47/2003 art. 60
+
+Q Los gastos plurianuales son los que:
+= Extienden sus efectos a ejercicios posteriores a aquel en que se autorizan
+- Se pagan en varias veces dentro del mismo año
+- Superan el 10 % del presupuesto
+- Financia la Unión Europea
+E Con carácter general, no pueden superar cuatro ejercicios y están limitados por porcentajes.
+R Ley 47/2003 art. 47
+
+Q El fondo de contingencia se destina a:
+= Necesidades de carácter no discrecional y no previstas en el presupuesto inicialmente aprobado
+- Pagar las nóminas de diciembre
+- Las inversiones de los ayuntamientos
+- Amortizar deuda
+E Se dota en el capítulo 5 del presupuesto de gastos.
+R Ley 47/2003 art. 50; LO 2/2012 art. 31

@@ -1,0 +1,71 @@
+Q Las fases del procedimiento de ejecución del gasto son, por este orden:
+= Aprobación del gasto (A), compromiso del gasto (D), reconocimiento de la obligación (O) y propuesta de pago (P)
+- Compromiso, aprobación, pago y obligación
+- Reserva, adjudicación, factura y transferencia
+- Obligación, compromiso, aprobación y pago
+E Varias fases pueden acumularse en un solo acto, por ejemplo en un documento ADO.
+R Ley 47/2003 art. 73
+
+Q La fase del gasto que consiste en reservar crédito para un gasto determinado y que no tiene relevancia jurídica frente a terceros es:
+= La aprobación o autorización del gasto (A)
+- El compromiso del gasto (D)
+- El reconocimiento de la obligación (O)
+- La ordenación del pago
+E El compromiso (D) sí vincula frente a terceros, por ejemplo al adjudicar un contrato.
+R Ley 47/2003 art. 73
+
+Q El reconocimiento de la obligación (fase O) es el acto por el que:
+= Se declara la existencia de un crédito exigible contra la Hacienda Pública derivado de un gasto aprobado y comprometido
+- Se reserva crédito para un expediente
+- Se adjudica el contrato
+- Se transfiere el dinero al acreedor
+E Exige acreditar la realización de la prestación, por ejemplo con la factura conformada.
+R Ley 47/2003 art. 73.4
+
+Q En la AGE, la ordenación general de pagos corresponde a:
+= La Dirección General del Tesoro y Política Financiera, por delegación del Ministro de Hacienda
+- El Subsecretario de cada ministerio
+- El Tribunal de Cuentas
+- La Intervención General de la Administración del Estado
+E La competencia de ordenar los pagos es del Ministro de Hacienda, que la ejerce a través del Ordenador general de pagos.
+R Ley 47/2003 art. 75
+
+Q El control interno de la gestión económico-financiera del sector público estatal lo ejerce:
+= La Intervención General de la Administración del Estado (IGAE)
+- El Tribunal de Cuentas
+- El Tribunal Constitucional
+- El Consejo de Estado
+E La IGAE lo hace mediante la función interventora, el control financiero permanente y la auditoría pública.
+R Ley 47/2003, Título VI
+
+Q La función interventora tiene por objeto:
+= Controlar, antes de que sean aprobados, los actos que den lugar al reconocimiento de derechos o a la realización de gastos, para asegurar que se ajustan a la legalidad
+- Auditar las cuentas una vez cerrado el ejercicio
+- Enjuiciar la responsabilidad contable
+- Elaborar los presupuestos
+E Es el control de legalidad previo.
+R Ley 47/2003 art. 148
+
+Q El Tribunal de Cuentas:
+= Es el supremo órgano fiscalizador de las cuentas y de la gestión económica del Estado y del sector público, y depende directamente de las Cortes Generales
+- Depende del Ministerio de Hacienda
+- Forma parte del Poder Judicial
+- Es un órgano de la IGAE
+E Sus miembros tienen la misma independencia e inamovilidad que los jueces.
+R CE art. 136
+
+Q El Tribunal de Cuentas está compuesto por:
+= Doce Consejeros de Cuentas, designados por las Cortes Generales (seis por el Congreso y seis por el Senado) por nueve años
+- Nueve consejeros nombrados por el Gobierno
+- El Presidente del Tribunal Supremo y diez vocales
+- Veinte consejeros elegidos por los funcionarios de Hacienda
+E Tiene dos funciones: la fiscalizadora y la de enjuiciamiento de la responsabilidad contable.
+R LO 2/1982 arts. 2 y 30
+
+Q Los compromisos de gasto para ejercicios posteriores:
+= Solo pueden adquirirse dentro de los límites de los gastos plurianuales del art. 47 de la Ley General Presupuestaria
+- Están prohibidos en todo caso
+- Necesitan siempre una ley específica
+- Solo los puede adquirir el Consejo de Ministros
+E El Gobierno puede modificar los porcentajes y el número de anualidades en casos especiales.
+R Ley 47/2003 art. 47

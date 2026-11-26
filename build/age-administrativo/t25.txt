@@ -1,0 +1,47 @@
+Q Son funcionarios de carrera quienes:
+= En virtud de nombramiento legal, están vinculados a una Administración por una relación estatutaria de Derecho administrativo para desempeñar servicios profesionales retribuidos con carácter permanente
+- Tienen un contrato laboral indefinido con la Administración
+- Han superado un proceso selectivo, aunque no hayan tomado posesión
+- Ocupan un puesto de confianza
+E Es la definición del art. 9.1 del EBEP.
+R EBEP art. 9.1
+
+Q El nombramiento de funcionario interino por vacante tiene una duración máxima, con carácter general, de:
+= Tres años, salvo que el puesto esté incluido en un proceso selectivo
+- Un año
+- Cinco años
+- Sin límite mientras exista la vacante
+E Lo introdujo la reforma de la Ley 20/2021 para reducir la temporalidad.
+R EBEP art. 10.4
+
+Q El nombramiento de interino por exceso o acumulación de tareas no puede superar:
+= Nueve meses dentro de un período de dieciocho meses
+- Seis meses dentro de un período de doce meses
+- Tres años
+- Doce meses dentro de un período de veinticuatro meses
+E Para programas de carácter temporal, el máximo es de tres años ampliable doce meses más.
+R EBEP art. 10.1.d
+
+Q La selección de los funcionarios interinos debe hacerse:
+= Mediante procedimientos ágiles que respeten los principios de igualdad, mérito, capacidad, publicidad y celeridad
+- Por libre designación del jefe de la unidad
+- Mediante sorteo entre los inscritos en el SEPE
+- Por entrevista sin publicidad
+E Con frecuencia se usan las listas de los procesos selectivos ordinarios.
+R EBEP art. 10.2
+
+Q Para acceder al Subgrupo C1 se exige el título de:
+= Bachiller o Técnico
+- Graduado en ESO
+- Grado universitario
+- Técnico Superior exclusivamente
+E Para el C2 se exige el título de Graduado en ESO.
+R EBEP art. 76
+
+Q El cese de los funcionarios interinos se produce, entre otras causas:
+= Por la cobertura reglada del puesto por funcionario de carrera
+- Al cumplir un año de servicio
+- Cuando lo decida el Subdelegado del Gobierno
+- Al aprobar una oposición de otro cuerpo
+E También por razones organizativas que supongan la supresión o amortización de la plaza, o al finalizar la causa que dio lugar al nombramiento.
+R EBEP art. 10.3

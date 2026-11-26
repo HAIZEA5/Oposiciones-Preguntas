@@ -1,0 +1,95 @@
+Q Según el art. 98 CE, el Gobierno se compone de:
+= El Presidente, los Vicepresidentes en su caso, los Ministros y los demás miembros que establezca la ley
+- El Presidente, los Ministros y los Secretarios de Estado
+- El Presidente y el Consejo de Ministros, presidido por el Rey
+- El Presidente, los Ministros y los Delegados del Gobierno
+E El Presidente dirige la acción del Gobierno y coordina las funciones de los demás miembros.
+R CE art. 98
+
+Q En la sesión de investidura, si el candidato no obtiene la mayoría absoluta en la primera votación:
+= Se vota de nuevo 48 horas después y basta la mayoría simple
+- Se vota a las 24 horas y basta la mayoría simple
+- El Rey propone a otro candidato inmediatamente
+- Se disuelven las Cortes
+E Si en dos meses desde la primera votación ningún candidato obtiene la confianza, el Rey disuelve ambas Cámaras y convoca elecciones.
+R CE art. 99.3 y 99.5
+
+Q El Gobierno cesa:
+= Tras la celebración de elecciones generales, por pérdida de la confianza parlamentaria y por dimisión o fallecimiento de su Presidente
+- Cuando lo decide el Rey
+- Cada cuatro años, aunque no haya elecciones
+- Cuando dimite la mitad de los ministros
+E El Gobierno cesante continúa en funciones hasta la toma de posesión del nuevo Gobierno.
+R CE art. 101
+
+Q La responsabilidad criminal del Presidente y de los demás miembros del Gobierno es exigible:
+= Ante la Sala de lo Penal del Tribunal Supremo
+- Ante la Audiencia Nacional
+- Ante el Tribunal Constitucional
+- Ante el Tribunal Superior de Justicia de Madrid
+E Si la acusación es por traición o delito contra la seguridad del Estado, solo puede plantearla una cuarta parte del Congreso y aprobarla su mayoría absoluta.
+R CE art. 102
+
+Q La moción de censura debe proponerla al menos:
+= La décima parte de los diputados e incluir un candidato a la Presidencia del Gobierno
+- La cuarta parte de los diputados, sin candidato
+- Un grupo parlamentario
+- La mayoría absoluta del Senado
+E Se aprueba por mayoría absoluta del Congreso y no puede votarse hasta pasados cinco días desde su presentación.
+R CE art. 113
+
+Q La cuestión de confianza se entiende otorgada cuando vota a favor:
+= La mayoría simple de los diputados
+- La mayoría absoluta del Congreso
+- Tres quintos del Congreso
+- La mayoría simple de ambas Cámaras
+E La plantea el Presidente, previa deliberación del Consejo de Ministros, sobre su programa o sobre una declaración de política general.
+R CE art. 112
+
+Q El Presidente del Gobierno NO puede proponer la disolución de las Cámaras:
+= Cuando esté en trámite una moción de censura
+- Durante el primer año de legislatura en ningún caso
+- Si lo desaconseja el Consejo de Estado
+- En los meses de julio y agosto
+E Tampoco cabe una nueva disolución antes de un año desde la anterior, salvo el caso del art. 99.5.
+R CE art. 115.2 y 115.3
+
+Q ¿Quién ejerce las funciones de Secretario del Consejo de Ministros?
+= El Ministro de la Presidencia
+- El Subsecretario de Presidencia
+- El Vicepresidente primero
+- El Secretario de Estado de Relaciones con las Cortes
+E Lo establece la Ley 50/1997, del Gobierno.
+R Ley 50/1997 art. 5.3
+
+Q El Gobierno en funciones NO puede:
+= Aprobar el proyecto de Ley de Presupuestos Generales del Estado ni presentar proyectos de ley
+- Despachar asuntos públicos ordinarios
+- Adoptar medidas urgentes debidamente acreditadas
+- Facilitar el traspaso de poderes al nuevo Gobierno
+E Se limita a la gestión ordinaria. Su Presidente tampoco puede proponer la disolución ni plantear la cuestión de confianza.
+R Ley 50/1997 art. 21
+
+Q Los órganos colegiados del Gobierno formados por ministros para tratar asuntos que afectan a varios departamentos son:
+= Las Comisiones Delegadas del Gobierno
+- La Comisión General de Secretarios de Estado y Subsecretarios
+- Las Conferencias Sectoriales
+- Los Consejos Consultivos
+E La Comisión General de Secretarios de Estado y Subsecretarios prepara las sesiones del Consejo de Ministros, pero no es Gobierno.
+R Ley 50/1997 arts. 6 y 8
+
+Q Para ser miembro del Gobierno se requiere:
+= Ser español, mayor de edad, disfrutar de los derechos de sufragio activo y pasivo y no estar inhabilitado para cargo público
+- Ser diputado o senador
+- Ser funcionario de carrera del Subgrupo A1
+- Ser español de nacimiento y mayor de 35 años
+E No hace falta ser diputado ni senador, tampoco para ser Presidente.
+R Ley 50/1997 art. 11
+
+Q El Gobierno dirige la política interior y exterior, la Administración civil y militar y la defensa del Estado, y ejerce:
+= La función ejecutiva y la potestad reglamentaria de acuerdo con la Constitución y las leyes
+- La potestad legislativa ordinaria
+- La función jurisdiccional en vía administrativa
+- La potestad de aprobar los Presupuestos
+E Es la definición del art. 97 CE.
+R CE art. 97

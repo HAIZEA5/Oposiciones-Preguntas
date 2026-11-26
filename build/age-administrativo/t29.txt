@@ -1,0 +1,63 @@
+Q El régimen especial de Seguridad Social de los funcionarios civiles del Estado tradicionalmente comprende dos mecanismos:
+= El Régimen de Clases Pasivas del Estado y el mutualismo administrativo de MUFACE
+- El Régimen General y el Régimen de Autónomos
+- MUFACE e ISFAS
+- El INSS y el SEPE
+E Clases Pasivas cubre las pensiones y MUFACE, la asistencia sanitaria y otras prestaciones.
+R RDLeg 4/2000; RDLeg 670/1987
+
+Q Los funcionarios de la AGE que ingresan desde el 1 de enero de 2011 quedan incluidos, a efectos de pensiones:
+= En el Régimen General de la Seguridad Social, aunque siguen en el mutualismo administrativo (MUFACE)
+- En Clases Pasivas, como siempre
+- En el Régimen Especial de Trabajadores Autónomos
+- En un plan de pensiones privado obligatorio
+E Lo estableció el RDL 13/2010. Mantienen MUFACE para la asistencia sanitaria y otras prestaciones.
+R RDL 13/2010 art. 20
+
+Q MUFACE es:
+= Un organismo público con naturaleza de organismo autónomo, adscrito al ministerio competente en función pública
+- Una mutua privada de afiliación voluntaria
+- Un servicio del Instituto Nacional de la Seguridad Social
+- Una entidad dependiente del Ministerio de Defensa
+E El organismo de las Fuerzas Armadas es ISFAS y el de la Administración de Justicia, MUGEJU.
+R RDLeg 4/2000 (MUFACE)
+
+Q ¿Cómo pueden recibir la asistencia sanitaria los mutualistas de MUFACE?
+= Eligiendo entre la sanidad pública (a través de convenios) o una entidad de seguro concertada
+- Solo a través de compañías privadas
+- Solo en hospitales militares
+- Solo en la sanidad pública de su comunidad
+E La elección se puede cambiar en los períodos ordinarios que se abren cada año.
+R RDLeg 4/2000; conciertos de MUFACE
+
+Q En la incapacidad temporal de un funcionario mutualista de MUFACE, el subsidio de MUFACE empieza a pagarse:
+= A partir del día 91 de la baja
+- Desde el primer día
+- A partir del día 4
+- A partir del día 366
+E Los tres primeros meses los paga el órgano de personal, que mantiene las retribuciones.
+R RDLeg 4/2000 (MUFACE)
+
+Q La cotización a MUFACE la hacen:
+= El mutualista, con una cuota, y el Estado, con una aportación
+- Solo el Estado
+- Solo el mutualista
+- La Tesorería General de la Seguridad Social
+E La cuota del mutualista se descuenta en nómina.
+R RDLeg 4/2000 (MUFACE)
+
+Q ¿Cuál de estas prestaciones NO es propia del mutualismo administrativo de MUFACE?
+= La pensión de jubilación
+- La asistencia sanitaria
+- El subsidio por incapacidad temporal desde el día 91
+- Las prestaciones por gran invalidez
+E Las pensiones las da Clases Pasivas o, para los que ingresaron desde 2011, el Régimen General.
+R RDLeg 4/2000 (MUFACE)
+
+Q Las pensiones del Régimen de Clases Pasivas se regulan en:
+= El texto refundido de Ley de Clases Pasivas del Estado (RDLeg 670/1987)
+- La Ley General de la Seguridad Social (RDLeg 8/2015)
+- El EBEP
+- La Ley 53/1984
+E Clases Pasivas comprende pensiones de jubilación o retiro y de familiares (viudedad, orfandad, a favor de padres).
+R RDLeg 670/1987

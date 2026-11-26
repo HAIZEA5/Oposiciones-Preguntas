@@ -1,0 +1,79 @@
+Q Según el EBEP, las retribuciones básicas de los funcionarios son:
+= El sueldo, los trienios y los componentes de sueldo y trienios de las pagas extraordinarias
+- El sueldo y el complemento de destino
+- El complemento específico y la productividad
+- El sueldo y las gratificaciones extraordinarias
+E Se fijan en la Ley de Presupuestos Generales del Estado.
+R EBEP art. 23
+
+Q El complemento de destino corresponde:
+= Al nivel del puesto de trabajo que se desempeña
+- Al grupo o subgrupo de pertenencia
+- A la antigüedad del funcionario
+- A las horas extraordinarias realizadas
+E En la AGE los puestos se clasifican en 30 niveles.
+R Ley 30/1984 art. 23.3.a
+
+Q El complemento específico retribuye:
+= Las condiciones particulares de algunos puestos por su especial dificultad técnica, dedicación, responsabilidad, incompatibilidad, peligrosidad o penosidad
+- La antigüedad en el cuerpo
+- El especial rendimiento y la iniciativa
+- Los servicios fuera de la jornada normal
+E Solo puede asignarse un complemento específico a cada puesto.
+R Ley 30/1984 art. 23.3.b
+
+Q Las gratificaciones por servicios extraordinarios:
+= Retribuyen servicios prestados fuera de la jornada normal, no pueden ser fijas en su cuantía ni periódicas en su devengo
+- Se cobran todos los meses
+- Forman parte de las retribuciones básicas
+- Solo las cobra el personal laboral
+E El complemento de productividad retribuye el especial rendimiento, la actividad extraordinaria y el interés o iniciativa.
+R Ley 30/1984 art. 23.3.d
+
+Q En la AGE, el intervalo de niveles de los puestos del Subgrupo C1 es, con carácter general:
+= Del 11 al 22
+- Del 9 al 18
+- Del 15 al 26
+- Del 1 al 30
+E El C2 va del 9 al 18 y el A2 del 16 al 26.
+R RD 364/1995 art. 71
+
+Q Las pagas extraordinarias de los funcionarios son:
+= Dos al año, que se devengan en junio y diciembre
+- Tres al año: marzo, junio y diciembre
+- Una al año, en diciembre
+- Doce, prorrateadas en cada nómina
+E Cada una incluye una mensualidad de sueldo y trienios y el complemento de destino mensual, según la Ley de Presupuestos.
+R EBEP art. 22.4
+
+Q Las indemnizaciones por razón del servicio en la AGE (dietas, gastos de viaje y traslado) se regulan en:
+= El Real Decreto 462/2002
+- El EBEP, art. 25
+- La Ley 53/1984
+- La Ley 47/2003
+E Las dietas compensan los gastos de manutención y alojamiento en comisiones de servicio.
+R RD 462/2002
+
+Q Con carácter general, las retribuciones de los funcionarios se devengan:
+= Por mensualidades completas y de acuerdo con la situación y derechos del funcionario el primer día hábil del mes
+- Por días efectivamente trabajados
+- Por trimestres
+- Al final del ejercicio
+E Hay excepciones, como el mes de ingreso, de reingreso o de cese, en los que se liquida por días.
+R Ley de Presupuestos Generales del Estado (normas de devengo)
+
+Q En la nómina, el apartado de deducciones recoge, entre otras:
+= Las retenciones del IRPF y las cotizaciones a la Seguridad Social o a MUFACE y derechos pasivos
+- El complemento de destino
+- Los trienios
+- Las dietas
+E Los devengos son las retribuciones e indemnizaciones; las deducciones, lo que se descuenta.
+R Estructura de la nómina
+
+Q El alta en nómina de un funcionario de nuevo ingreso se justifica con:
+= El nombramiento y la toma de posesión, inscritos en el Registro Central de Personal
+- Solo la solicitud del interesado
+- El certificado de empadronamiento
+- La declaración de la renta del año anterior
+E Las bajas se justifican, por ejemplo, con el cese, la jubilación o el pase a excedencia.
+R Gestión de nóminas; RCP

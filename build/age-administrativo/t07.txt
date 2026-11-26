@@ -1,0 +1,47 @@
+Q La Ley 19/2013 se estructura en tres grandes bloques:
+= Publicidad activa, derecho de acceso a la información pública y buen gobierno
+- Transparencia, protección de datos y archivos
+- Publicidad activa, quejas y sugerencias y sanciones
+- Acceso a la información, participación ciudadana y reutilización
+E El Título I regula la transparencia (publicidad activa y acceso) y el Título II, el buen gobierno.
+R Ley 19/2013, estructura
+
+Q ¿Qué órgano vela por el cumplimiento de la Ley 19/2013 en el ámbito estatal y resuelve las reclamaciones de acceso?
+= El Consejo de Transparencia y Buen Gobierno
+- El Defensor del Pueblo
+- La Agencia Española de Protección de Datos
+- La Oficina de Conflictos de Intereses
+E Es una autoridad administrativa independiente.
+R Ley 19/2013 arts. 24 y 33
+
+Q La reclamación ante el Consejo de Transparencia contra una resolución de acceso:
+= Es potestativa, sustituye a los recursos administrativos y se presenta en el plazo de un mes
+- Es obligatoria antes de acudir a los tribunales y se presenta en tres meses
+- Solo cabe si el silencio ha sido positivo
+- Se presenta ante el propio órgano que denegó el acceso
+E Es previa a la vía contencioso-administrativa, pero potestativa.
+R Ley 19/2013 art. 24
+
+Q Si la Administración no resuelve en plazo una solicitud de acceso a la información, se entiende:
+= Desestimada
+- Estimada
+- Caducada
+- Remitida al Consejo de Transparencia
+E El silencio en el derecho de acceso es negativo.
+R Ley 19/2013 art. 20.4
+
+Q ¿Dónde se publica la información de publicidad activa de la Administración General del Estado?
+= En el Portal de la Transparencia
+- En el BOE exclusivamente
+- En la sede del Consejo de Estado
+- En el Punto de Acceso General, sección de quejas
+E El Portal depende del Ministerio competente en Función Pública.
+R Ley 19/2013 art. 10
+
+Q Las normas de buen gobierno del Título II se aplican a:
+= Los miembros del Gobierno, los Secretarios de Estado y el resto de altos cargos de la AGE y de las entidades del sector público estatal
+- Todos los empleados públicos, incluido el personal laboral
+- Solo a los funcionarios del Subgrupo A1
+- A los diputados y senadores
+E También a los cargos equivalentes de CCAA y entidades locales.
+R Ley 19/2013 art. 25

@@ -1,0 +1,55 @@
+Q Los anticipos de caja fija son:
+= Provisiones de fondos de carácter extrapresupuestario y permanente para atender gastos periódicos o repetitivos, como dietas, material no inventariable o conservación
+- Pagos que se hacen sin que haya crédito presupuestario
+- Adelantos de nómina al personal
+- Préstamos de la Administración a empresas
+E Luego se aplican al presupuesto cuando se reponen los fondos.
+R Ley 47/2003 art. 78
+
+Q El límite global de los anticipos de caja fija en la AGE es, con carácter general, del:
+= 7 % del total de créditos del capítulo 2 (gastos corrientes en bienes y servicios) del presupuesto vigente
+- 1 % de todo el presupuesto
+- 20 % del capítulo 1
+- 10 % del capítulo 6
+E Lo fija la Ley General Presupuestaria y su normativa de desarrollo.
+R Ley 47/2003 art. 78.2
+
+Q Los pagos «a justificar» se libran cuando:
+= Los documentos justificativos no se pueden aportar antes de formular la propuesta de pago
+- El acreedor no tiene cuenta bancaria
+- El gasto es inferior a 3.000 euros
+- No hay crédito presupuestario
+E Quienes reciben los fondos deben justificarlos después, en el plazo previsto.
+R Ley 47/2003 art. 79
+
+Q El plazo general para justificar los pagos a justificar es de:
+= Tres meses desde su percepción
+- Un mes
+- Seis meses en todo caso
+- Un año
+E Puede ampliarse hasta seis meses en determinados casos y hay plazos especiales para el extranjero.
+R Ley 47/2003 art. 79.4
+
+Q Comprar material de oficina no inventariable se imputa al capítulo:
+= 2, gastos corrientes en bienes y servicios
+- 6, inversiones reales
+- 4, transferencias corrientes
+- 1, gastos de personal
+E Un ordenador nuevo, que es inventariable, iría al capítulo 6.
+R Clasificación económica
+
+Q Una subvención a una empresa para que construya una planta industrial se imputa al capítulo:
+= 7, transferencias de capital
+- 4, transferencias corrientes
+- 6, inversiones reales
+- 8, activos financieros
+E Las transferencias de capital financian inversiones del perceptor; las corrientes, sus gastos de funcionamiento.
+R Clasificación económica
+
+Q Los pagos derivados de obligaciones presupuestarias:
+= Exigen un crédito, un gasto aprobado y comprometido, una obligación reconocida y la ordenación del pago
+- Se hacen directamente con la factura
+- No necesitan intervención
+- Se pagan siempre en metálico
+E El pago material lo hace el Tesoro, normalmente por transferencia bancaria.
+R Ley 47/2003 arts. 73 y 75

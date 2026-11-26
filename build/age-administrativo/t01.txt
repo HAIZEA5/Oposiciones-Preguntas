@@ -1,0 +1,95 @@
+Q La Constitución Española de 1978 se estructura en:
+= Un preámbulo, un título preliminar, diez títulos, cuatro disposiciones adicionales, nueve transitorias, una derogatoria y una final
+- Un preámbulo y doce títulos
+- Un título preliminar, once títulos y dos disposiciones finales
+- Diez títulos y ocho disposiciones transitorias
+E Tiene 169 artículos.
+R CE, estructura
+
+Q El Defensor del Pueblo es:
+= Alto comisionado de las Cortes Generales, designado por estas para la defensa de los derechos del Título I
+- Un órgano del Gobierno dependiente del Ministerio de Justicia
+- Un órgano del Consejo General del Poder Judicial
+- Un comisionado del Tribunal Constitucional
+E Supervisa la actividad de la Administración y da cuenta a las Cortes Generales.
+R CE art. 54; LO 3/1981
+
+Q El Defensor del Pueblo es elegido por un período de:
+= Cinco años
+- Cuatro años
+- Seis años
+- Nueve años
+E Lo eligen las Cortes por mayoría de tres quintos en cada Cámara.
+R LO 3/1981 arts. 2.1 y 2.4
+
+Q ¿Puede el Defensor del Pueblo interponer recurso de inconstitucionalidad?
+= Sí, y también recurso de amparo
+- No, solo recurso de amparo
+- Solo con autorización de las Cortes
+- No, solo puede emitir recomendaciones
+E Está legitimado por los arts. 162.1.a y b de la Constitución.
+R CE art. 162.1
+
+Q En los estados de excepción o de sitio NO puede suspenderse:
+= El derecho a la vida y a la integridad física
+- La libertad de circulación
+- La inviolabilidad del domicilio
+- El derecho de reunión
+E El art. 55.1 enumera los derechos que pueden suspenderse (arts. 17, 18.2, 18.3, 19, 20.1.a y d y 20.5, 21, 28.2 y 37.2). El 15 no está.
+R CE art. 55.1
+
+Q El estado de alarma lo declara:
+= El Gobierno mediante decreto acordado en Consejo de Ministros, por un plazo máximo de quince días
+- El Congreso por mayoría absoluta, a propuesta del Gobierno
+- El Gobierno, previa autorización del Congreso, por treinta días
+- El Rey a propuesta del Presidente del Gobierno
+E Para prorrogarlo hace falta autorización expresa del Congreso.
+R CE art. 116.2
+
+Q El estado de sitio lo declara:
+= El Congreso, por mayoría absoluta, a propuesta exclusiva del Gobierno
+- El Gobierno, dando cuenta al Congreso
+- El Senado, por mayoría absoluta
+- Las Cortes en sesión conjunta
+E El Congreso determina también su ámbito, duración y condiciones.
+R CE art. 116.4
+
+Q El Tribunal Constitucional se compone de:
+= 12 miembros nombrados por el Rey: 4 a propuesta del Congreso, 4 del Senado, 2 del Gobierno y 2 del CGPJ
+- 12 miembros: 6 a propuesta del Congreso y 6 del Senado
+- 9 miembros elegidos por las Cortes
+- 15 miembros, entre ellos el Presidente del Tribunal Supremo
+E El Congreso y el Senado proponen por mayoría de tres quintos. El mandato es de nueve años y se renueva por terceras partes cada tres.
+R CE art. 159
+
+Q ¿Cuál de estos NO está legitimado para interponer recurso de inconstitucionalidad?
+= El Fiscal General del Estado
+- 50 diputados
+- El Presidente del Gobierno
+- Los órganos colegiados ejecutivos de las Comunidades Autónomas
+E El Ministerio Fiscal sí está legitimado para el recurso de amparo, pero no para el de inconstitucionalidad.
+R CE art. 162.1
+
+Q La reforma ordinaria de la Constitución (art. 167) exige:
+= Mayoría de tres quintos de cada Cámara, y referéndum solo si lo solicita una décima parte de los miembros de cualquiera de ellas en 15 días
+- Mayoría de dos tercios de cada Cámara, disolución de las Cortes y referéndum obligatorio
+- Mayoría absoluta del Congreso y referéndum obligatorio
+- Mayoría de tres quintos del Congreso únicamente
+E Si no hay acuerdo, se crea una comisión paritaria. Si tampoco, basta la mayoría absoluta del Senado y dos tercios del Congreso.
+R CE art. 167
+
+Q Por el procedimiento agravado del art. 168 se debe reformar:
+= El Título Preliminar, la Sección 1.ª del Capítulo II del Título I o el Título II
+- Cualquier artículo del Título VIII
+- El Título III sobre las Cortes Generales
+- Solo la totalidad de la Constitución
+E Exige dos tercios de cada Cámara, disolución, ratificación por las nuevas Cámaras, aprobación por dos tercios y referéndum obligatorio.
+R CE art. 168
+
+Q No puede iniciarse la reforma constitucional:
+= En tiempo de guerra o de vigencia de alguno de los estados del art. 116
+- Durante el primer año de una legislatura
+- Mientras se tramitan los Presupuestos Generales del Estado
+- Si el Gobierno está en funciones
+E Lo prohíbe el art. 169.
+R CE art. 169

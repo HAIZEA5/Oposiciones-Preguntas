@@ -1,0 +1,71 @@
+Q En Windows 11, la combinación de teclas Windows + D sirve para:
+= Mostrar u ocultar el escritorio
+- Abrir el Explorador de archivos
+- Bloquear el equipo
+- Abrir la configuración
+E Windows + E abre el Explorador, Windows + L bloquea y Windows + I abre Configuración.
+R Atajos de Windows
+
+Q Para bloquear el equipo rápidamente cuando te levantas del puesto se pulsa:
+= Windows + L
+- Ctrl + Alt + Supr y luego Apagar
+- Alt + F4
+- Windows + D
+E Es una buena práctica de seguridad en la oficina.
+R Atajos de Windows
+
+Q La combinación Alt + Tab permite:
+= Cambiar entre las ventanas abiertas
+- Cerrar la ventana activa
+- Abrir el menú Inicio
+- Hacer una captura de pantalla
+E Alt + F4 cierra la ventana activa.
+R Atajos de Windows
+
+Q Para abrir directamente el Administrador de tareas se usa:
+= Ctrl + Mayús + Esc
+- Ctrl + Alt + T
+- Windows + T
+- Alt + Esc
+E Sirve para cerrar programas que no responden y ver el uso de recursos.
+R Atajos de Windows
+
+Q El historial del portapapeles de Windows, que permite pegar elementos copiados antes, se abre con:
+= Windows + V
+- Ctrl + V
+- Ctrl + Mayús + V
+- Windows + C
+E Ctrl + V pega solo el último elemento copiado.
+R Atajos de Windows
+
+Q Al pulsar con el botón derecho del ratón sobre un elemento aparece:
+= El menú contextual, con las acciones disponibles para ese elemento
+- El menú Inicio
+- Un cuadro de diálogo de confirmación
+- La barra de tareas
+E En Windows 11 se pueden ver más opciones con «Mostrar más opciones» o Mayús + F10.
+R Entorno gráfico de Windows
+
+Q Un cuadro de diálogo es:
+= Una ventana que pide información o confirmación al usuario antes de seguir
+- Un icono del escritorio
+- La barra donde se ven los programas abiertos
+- Un acceso directo a un programa
+E Suele tener botones como Aceptar, Cancelar o Aplicar.
+R Entorno gráfico de Windows
+
+Q Para hacer un recorte de una parte de la pantalla en Windows 11 se pulsa:
+= Windows + Mayús + S
+- Ctrl + Imp Pant
+- Alt + S
+- Windows + R
+E Abre la herramienta Recortes. Windows + R abre el cuadro Ejecutar.
+R Atajos de Windows
+
+Q Un acceso directo en el escritorio:
+= Es un enlace a un archivo, carpeta o programa; si se borra, el original no se elimina
+- Es una copia completa del archivo original
+- Es el propio programa instalado
+- No se puede crear en Windows 11
+E Su icono lleva una pequeña flecha.
+R Entorno gráfico de Windows

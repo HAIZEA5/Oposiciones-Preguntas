@@ -1,0 +1,63 @@
+Q El sistema que traduce los nombres de dominio (como boe.es) en direcciones IP es:
+= El DNS
+- El HTTP
+- El FTP
+- El SMTP
+E HTTP es el protocolo de la web, FTP el de transferencia de archivos y SMTP el de envío de correo.
+R Internet
+
+Q En la mayoría de navegadores, Ctrl + Mayús + T sirve para:
+= Volver a abrir la última pestaña cerrada
+- Abrir una pestaña nueva
+- Abrir una ventana de incógnito
+- Cerrar todas las pestañas
+E Ctrl + T abre una pestaña nueva y Ctrl + H, el historial.
+R Navegadores web
+
+Q La ventana InPrivate de Microsoft Edge:
+= No guarda en el equipo el historial, las cookies ni los datos de formularios de esa sesión
+- Hace que la navegación sea anónima ante el proveedor de internet y la empresa
+- Bloquea todos los virus
+- Acelera la conexión
+E Las descargas y los marcadores que se creen sí se conservan.
+R Navegadores web
+
+Q ¿Qué asistente de inteligencia artificial está integrado en las aplicaciones de Microsoft 365?
+= Copilot
+- Cortana
+- Siri
+- Clippy
+E Puede resumir documentos, redactar borradores o analizar datos.
+R Asistentes de IA
+
+Q Al usar un asistente de IA en el puesto de trabajo, lo correcto es:
+= No introducir datos personales ni información confidencial si la herramienta no está autorizada, y revisar siempre lo que genera
+- Copiar el resultado sin revisarlo, porque la IA no se equivoca
+- Introducir los expedientes completos para que los resuma
+- Usar cualquier aplicación gratuita de internet
+E Las IA pueden inventar datos (las llamadas «alucinaciones»).
+R Uso responsable de la IA
+
+Q La norma europea que regula los sistemas de inteligencia artificial según su nivel de riesgo es:
+= El Reglamento (UE) 2024/1689, de Inteligencia Artificial
+- El Reglamento General de Protección de Datos
+- La Directiva de Servicios Digitales
+- El Reglamento eIDAS
+E Clasifica los sistemas en riesgo inaceptable, alto, limitado y mínimo.
+R Reglamento (UE) 2024/1689
+
+Q Que una dirección web empiece por «https» significa que:
+= La comunicación entre el navegador y el sitio va cifrada
+- El sitio es oficial de la Administración
+- El sitio no tiene virus
+- La página es gratuita
+E Que vaya cifrada no garantiza que el sitio sea legítimo: hay que fijarse también en el dominio.
+R Navegación segura
+
+Q Para guardar una página web en favoritos en la mayoría de navegadores se pulsa:
+= Ctrl + D
+- Ctrl + F
+- Ctrl + S
+- Ctrl + P
+E Ctrl + F busca texto en la página, Ctrl + S la guarda en el equipo y Ctrl + P la imprime.
+R Navegadores web

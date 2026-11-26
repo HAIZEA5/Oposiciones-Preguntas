@@ -1,0 +1,71 @@
+Q El principio presupuestario de universalidad significa que:
+= El presupuesto debe recoger todos los ingresos y todos los gastos, sin compensaciones entre ellos
+- Hay un único presupuesto para todo el sector público
+- Los créditos solo pueden destinarse a la finalidad para la que se aprobaron
+- El presupuesto dura un año natural
+E El de unidad pide un solo documento; el de especialidad, respetar la finalidad, la cuantía y el tiempo de los créditos.
+R Principios presupuestarios
+
+Q El principio de especialidad cuantitativa supone que:
+= No se pueden adquirir compromisos de gasto por cuantía superior al importe de los créditos autorizados
+- Los créditos solo se gastan en el ejercicio
+- Cada gasto tiene que tener una finalidad concreta
+- Los ingresos se destinan a financiar todos los gastos
+E Los actos que la incumplan son nulos de pleno derecho.
+R Ley 47/2003 art. 46
+
+Q Las fases del ciclo presupuestario son:
+= Elaboración, aprobación, ejecución y control
+- Propuesta, debate, votación y publicación
+- Autorización, disposición, obligación y pago
+- Planificación, contratación, liquidación y archivo
+E Autorización, disposición, obligación y pago son las fases de la ejecución del gasto.
+R Ciclo presupuestario
+
+Q Según el art. 134 CE, el Gobierno debe presentar al Congreso los Presupuestos Generales del Estado:
+= Al menos tres meses antes de la expiración de los del año anterior
+- Antes del 1 de diciembre
+- Al menos un mes antes del inicio del ejercicio
+- En el primer período de sesiones del año
+E Las Cortes los examinan, enmiendan y aprueban.
+R CE art. 134.3
+
+Q Si la Ley de Presupuestos no se aprueba antes del primer día del ejercicio:
+= Se consideran automáticamente prorrogados los presupuestos del ejercicio anterior hasta la aprobación de los nuevos
+- La Administración no puede hacer ningún gasto
+- El Gobierno aprueba unos presupuestos provisionales por decreto-ley
+- Se aplica el 50 % de los créditos del año anterior
+E Lo dispone el art. 134.4 CE.
+R CE art. 134.4
+
+Q La Ley de Presupuestos:
+= No puede crear tributos, aunque puede modificarlos cuando una ley tributaria sustantiva así lo prevea
+- Puede crear cualquier tributo
+- Solo puede bajar impuestos
+- Se aprueba como ley orgánica
+E Lo prohíbe el art. 134.7 CE.
+R CE art. 134.7
+
+Q El presupuesto por programas se caracteriza por:
+= Asignar los recursos a programas con objetivos, actividades e indicadores para medir los resultados
+- Distribuir el gasto solo por ministerios
+- Fijar los ingresos sin detallar los gastos
+- Aprobarse cada cinco años
+E Responde a la pregunta «para qué» se gasta.
+R Presupuesto por programas
+
+Q La norma que regula el régimen presupuestario, económico-financiero, de contabilidad y de control del sector público estatal es:
+= La Ley 47/2003, General Presupuestaria
+- La Ley 58/2003, General Tributaria
+- La Ley 38/2003, General de Subvenciones
+- La Ley Orgánica 2/2012
+E La LO 2/2012 es la de Estabilidad Presupuestaria y Sostenibilidad Financiera.
+R Ley 47/2003
+
+Q El ejercicio presupuestario coincide con:
+= El año natural
+- El año académico
+- El período de sesiones de las Cortes
+- La legislatura
+E Es el principio de anualidad.
+R Ley 47/2003 art. 34; CE art. 134.2

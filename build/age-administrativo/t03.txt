@@ -1,0 +1,71 @@
+Q El Congreso de los Diputados se compone de:
+= Un mínimo de 300 y un máximo de 400 diputados
+- Exactamente 350 diputados, según la Constitución
+- Un mínimo de 250 y un máximo de 350 diputados
+- 400 diputados
+E La cifra de 350 la fija la LOREG, no la Constitución.
+R CE art. 68.1
+
+Q En el Senado, cada provincia peninsular elige:
+= Cuatro senadores
+- Tres senadores
+- Dos senadores
+- Un senador por cada 500.000 habitantes
+E Ceuta y Melilla eligen dos senadores cada una. Las islas mayores eligen tres y cada isla o agrupación menor, uno.
+R CE art. 69.2
+
+Q Las Comunidades Autónomas designan para el Senado:
+= Un senador y otro más por cada millón de habitantes de su territorio
+- Dos senadores cada una
+- Un senador por cada provincia que las integre
+- Ningún senador: todos son de elección directa
+E La designación corresponde a la Asamblea legislativa de cada comunidad.
+R CE art. 69.5
+
+Q Las Cámaras se reúnen anualmente en dos períodos ordinarios de sesiones:
+= De septiembre a diciembre y de febrero a junio
+- De enero a junio y de septiembre a diciembre
+- De octubre a diciembre y de febrero a julio
+- De septiembre a junio, sin interrupción
+E Fuera de ellos caben sesiones extraordinarias a petición del Gobierno, de la Diputación Permanente o de la mayoría absoluta de cualquiera de las Cámaras.
+R CE art. 73
+
+Q Los reglamentos del Congreso y del Senado se aprueban:
+= Por cada Cámara, con una votación final sobre su totalidad que requiere mayoría absoluta
+- Por ley orgánica de las Cortes
+- Por mayoría de tres quintos de cada Cámara
+- Por las Cortes en sesión conjunta y por mayoría simple
+E Las Cámaras también aprueban autónomamente sus presupuestos.
+R CE art. 72.1
+
+Q La Diputación Permanente de cada Cámara estará compuesta por:
+= Un mínimo de 21 miembros, que representan a los grupos parlamentarios en proporción a su importancia numérica
+- 21 miembros exactos
+- Los presidentes de las comisiones
+- La Mesa de la Cámara
+E La preside el Presidente de la Cámara respectiva.
+R CE art. 78
+
+Q Durante su mandato, los diputados y senadores:
+= Solo pueden ser detenidos en caso de flagrante delito y no pueden ser inculpados ni procesados sin autorización previa de su Cámara
+- No pueden ser detenidos en ningún caso
+- Pueden ser procesados sin autorización si el delito es leve
+- Son juzgados por la Audiencia Nacional
+E En las causas contra ellos es competente la Sala de lo Penal del Tribunal Supremo.
+R CE art. 71.2 y 71.3
+
+Q ¿A quién corresponde la iniciativa legislativa según la Constitución?
+= Al Gobierno, al Congreso y al Senado; también a las Asambleas de las CCAA y a la iniciativa popular
+- Solo al Gobierno y al Congreso
+- Al Gobierno, al Congreso, al Senado y al Consejo de Estado
+- Al Rey, a propuesta del Gobierno
+E La iniciativa popular exige al menos 500.000 firmas y no cabe en materias de ley orgánica, tributarias, internacionales ni en la prerrogativa de gracia.
+R CE art. 87
+
+Q Cuando el Senado veta un proyecto de ley, el Congreso puede levantar el veto:
+= Por mayoría absoluta, o por mayoría simple una vez transcurridos dos meses desde la interposición
+- Solo por mayoría de dos tercios
+- Por mayoría simple de inmediato
+- No puede: el texto decae
+E El Senado tiene dos meses para vetar o enmendar (veinte días naturales si el proyecto es urgente).
+R CE art. 90.2

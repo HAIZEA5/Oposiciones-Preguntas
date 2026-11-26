@@ -1,0 +1,79 @@
+Q La ley de incompatibilidades del personal al servicio de las Administraciones públicas es:
+= La Ley 53/1984, de 26 de diciembre
+- La Ley 30/1984, de 2 de agosto
+- La Ley 19/2013, de 9 de diciembre
+- La Ley 3/2015, de 30 de marzo
+E La Ley 3/2015 regula el ejercicio del alto cargo de la AGE.
+R Ley 53/1984
+
+Q El principio básico de la Ley 53/1984 es que el personal al servicio de las Administraciones:
+= No puede compatibilizar sus actividades con un segundo puesto en el sector público, salvo en los supuestos previstos en la ley
+- Puede tener dos puestos públicos si no coinciden los horarios
+- Puede ejercer cualquier actividad privada sin autorización
+- Solo tiene limitaciones si es funcionario del Subgrupo A1
+E Las excepciones, como ciertas actividades docentes, necesitan autorización expresa.
+R Ley 53/1984 art. 1
+
+Q Para ejercer una actividad privada fuera del horario, un funcionario de la AGE necesita:
+= El reconocimiento de compatibilidad, salvo en las actividades exceptuadas por la ley
+- Solo comunicarlo a su jefe
+- Nada, si es fuera del horario
+- Una autorización del Defensor del Pueblo
+E Hay actividades exceptuadas, como la administración del patrimonio personal o familiar, o la producción literaria, artística o científica.
+R Ley 53/1984 arts. 14 y 19
+
+Q Según el art. 95 del EBEP, las faltas disciplinarias se clasifican en:
+= Muy graves, graves y leves
+- Graves y leves
+- Penales y administrativas
+- De primer, segundo y tercer grado
+E Las muy graves están en el EBEP; las graves y leves las fijan las leyes de desarrollo y, en la AGE, el Reglamento de Régimen Disciplinario (RD 33/1986).
+R EBEP art. 95
+
+Q ¿Cuál de estas es una falta muy grave según el art. 95.2 del EBEP?
+= El abandono del servicio
+- La falta de puntualidad sin justificar
+- La incorrección con el público
+- El descuido en la conservación del material
+E También lo son el acoso laboral, la desobediencia abierta a órdenes de un superior salvo que sean manifiestamente ilegales o la violación de la imparcialidad.
+R EBEP art. 95.2.c
+
+Q ¿Qué sanción solo puede imponerse por falta muy grave?
+= La separación del servicio de los funcionarios
+- El apercibimiento
+- El traslado forzoso
+- El demérito
+E En el personal laboral, la equivalente es el despido disciplinario.
+R EBEP art. 96.1.a
+
+Q Si no lo fijan las leyes, las faltas muy graves prescriben a los:
+= Tres años; las graves a los dos años y las leves a los seis meses
+- Cinco años; las graves a los tres y las leves al año
+- Dos años; las graves al año y las leves a los tres meses
+- Cuatro años; las graves a los dos y las leves al año
+E Las sanciones prescriben a los tres años las muy graves, a los dos las graves y al año las leves.
+R EBEP art. 97
+
+Q La suspensión firme de funciones impuesta como sanción disciplinaria tiene una duración máxima de:
+= Seis años
+- Tres años
+- Un año
+- Dos años
+E La separación del servicio de los interinos se sustituye por la revocación del nombramiento.
+R EBEP art. 96.1.c
+
+Q En el procedimiento disciplinario, ¿cuándo puede imponerse una sanción por falta muy grave o grave?
+= Solo mediante el procedimiento previamente establecido, con separación entre la fase instructora y la sancionadora
+- De plano, si el superior presenció los hechos
+- Sin audiencia al interesado si es urgente
+- Siempre por el mismo órgano que instruye
+E La falta leve puede sancionarse por un procedimiento sumario con audiencia al interesado.
+R EBEP art. 98.1 y 98.2
+
+Q Los funcionarios que encubran las faltas consumadas muy graves o graves:
+= Incurren también en responsabilidad disciplinaria
+- No tienen responsabilidad alguna
+- Solo responden penalmente
+- Responden solo si son superiores jerárquicos
+E También incurren quienes induzcan a otros a cometer faltas.
+R EBEP art. 93.2 y 93.3

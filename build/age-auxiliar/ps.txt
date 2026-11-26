@@ -1,0 +1,159 @@
+Q ¿Qué número sigue en la serie? 2, 4, 8, 16, …
+= 32
+- 24
+- 20
+- 18
+E Cada número es el doble del anterior.
+R Series numéricas
+
+Q ¿Qué número sigue en la serie? 5, 7, 10, 14, 19, …
+= 25
+- 24
+- 23
+- 26
+E Se suma 2, 3, 4, 5 y luego 6.
+R Series numéricas
+
+Q ¿Qué número sigue en la serie? 1, 4, 9, 16, 25, …
+= 36
+- 30
+- 35
+- 49
+E Son los cuadrados de 1, 2, 3, 4, 5 y 6.
+R Series numéricas
+
+Q ¿Qué número sigue en la serie? 81, 27, 9, 3, …
+= 1
+- 0
+- 2
+- 1,5
+E Cada número es la tercera parte del anterior.
+R Series numéricas
+
+Q ¿Qué número sigue en la serie? 2, 3, 5, 8, 13, …
+= 21
+- 18
+- 20
+- 26
+E Cada número es la suma de los dos anteriores.
+R Series numéricas
+
+Q ¿Qué número sigue en la serie? 3, 5, 4, 6, 5, 7, …
+= 6
+- 8
+- 9
+- 4
+E Se alterna +2 y −1.
+R Series numéricas
+
+Q ¿Qué letra sigue en la serie? A, C, E, G, …
+= I
+- H
+- J
+- K
+E Se salta una letra cada vez.
+R Series de letras
+
+Q ¿Qué letra sigue en la serie? Z, X, V, T, …
+= R
+- S
+- Q
+- P
+E Se retrocede saltando una letra cada vez.
+R Series de letras
+
+Q Señale el sinónimo de «efímero»:
+= Pasajero
+- Eterno
+- Frágil
+- Escaso
+E Efímero es lo que dura poco. Eterno es su antónimo.
+R Razonamiento verbal
+
+Q Señale el antónimo de «prolijo»:
+= Conciso
+- Extenso
+- Detallado
+- Minucioso
+E Prolijo es largo o demasiado detallado; conciso es breve.
+R Razonamiento verbal
+
+Q «Médico» es a «hospital» como «maestro» es a:
+= Escuela
+- Alumno
+- Libro
+- Pizarra
+E Se relaciona la profesión con su lugar de trabajo.
+R Analogías verbales
+
+Q ¿Qué palabra no pertenece al grupo? Lunes, martes, enero, jueves
+= Enero
+- Lunes
+- Martes
+- Jueves
+E Enero es un mes; las demás son días de la semana.
+R Razonamiento verbal
+
+Q Si 3 auxiliares tramitan 60 expedientes en 4 horas, ¿cuántos expedientes tramitarán 6 auxiliares en 2 horas al mismo ritmo?
+= 60
+- 120
+- 30
+- 90
+E Cada auxiliar hace 5 por hora: 6 × 2 × 5 = 60.
+R Razonamiento numérico
+
+Q Un artículo cuesta 80 € y se rebaja un 15 %. ¿Cuál es el precio final?
+= 68 €
+- 65 €
+- 72 €
+- 70 €
+E El 15 % de 80 son 12; 80 − 12 = 68.
+R Cálculo con porcentajes
+
+Q ¿Cuánto es el 25 % de 360?
+= 90
+- 72
+- 80
+- 120
+E El 25 % es la cuarta parte: 360 / 4 = 90.
+R Cálculo con porcentajes
+
+Q Si hoy es miércoles, ¿qué día de la semana será dentro de 10 días?
+= Sábado
+- Viernes
+- Domingo
+- Jueves
+E 10 días son una semana y 3 días más: miércoles + 3 = sábado.
+R Razonamiento lógico
+
+Q Todos los funcionarios de la unidad hablan inglés. Ana es funcionaria de la unidad. Por tanto:
+= Ana habla inglés
+- Ana no habla inglés
+- Todos los que hablan inglés son funcionarios
+- No se puede saber si Ana habla inglés
+E Es un silogismo: si todos los de la unidad lo hablan y Ana es de la unidad, lo habla.
+R Razonamiento lógico
+
+Q ¿Cuál de estas palabras está bien escrita?
+= Exhaustivo
+- Exaustivo
+- Ezhaustivo
+- Exhaustibo
+E Se escribe con h intercalada y con v.
+R Ortografía
+
+Q Un expediente tiene 240 páginas. Si escaneas 30 páginas cada 5 minutos, ¿cuánto tardarás en escanearlo entero?
+= 40 minutos
+- 35 minutos
+- 45 minutos
+- 50 minutos
+E 240 / 30 = 8 tandas de 5 minutos = 40 minutos.
+R Razonamiento numérico
+
+Q ¿Qué número sigue en la serie? 7, 14, 28, 56, …
+= 112
+- 84
+- 98
+- 70
+E Cada número es el doble del anterior.
+R Series numéricas

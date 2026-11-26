@@ -1,0 +1,71 @@
+Q En el Explorador de archivos, para cambiar el nombre de un archivo seleccionado se pulsa:
+= F2
+- F5
+- F1
+- F12
+E F5 actualiza la vista y F1 abre la ayuda.
+R Explorador de archivos
+
+Q Si se elimina un archivo con Mayús + Supr:
+= Se borra definitivamente, sin pasar por la Papelera de reciclaje
+- Va a la Papelera de reciclaje
+- Se mueve al escritorio
+- Se comprime
+E Con Supr solo, va a la Papelera y se puede restaurar.
+R Explorador de archivos
+
+Q Al arrastrar un archivo con el ratón a otra carpeta de la misma unidad, por defecto:
+= Se mueve
+- Se copia
+- Se crea un acceso directo
+- Se borra
+E Si la carpeta de destino está en otra unidad, por defecto se copia. Con Ctrl se fuerza la copia.
+R Explorador de archivos
+
+Q Para seleccionar varios archivos que no están seguidos en el Explorador se mantiene pulsada:
+= La tecla Ctrl mientras se hace clic en cada uno
+- La tecla Mayús
+- La tecla Alt
+- La tecla Windows
+E Con Mayús se selecciona un rango seguido.
+R Explorador de archivos
+
+Q En la búsqueda de archivos, el carácter comodín * sustituye:
+= A cualquier número de caracteres
+- A un único carácter
+- Solo a números
+- Solo a la extensión
+E El comodín ? sustituye a un único carácter.
+R Búsquedas
+
+Q «Este equipo» en el Explorador muestra:
+= Las unidades de almacenamiento del ordenador y las carpetas principales del usuario
+- Solo los archivos borrados
+- Los programas instalados
+- La configuración de red
+E La vista de inicio o «Acceso rápido» muestra las carpetas ancladas y los archivos recientes.
+R Explorador de archivos
+
+Q ¿Cuál de estas aplicaciones es un accesorio de Windows?
+= El Bloc de notas
+- Microsoft Word
+- Microsoft Access
+- Adobe Reader
+E También son accesorios Paint, la Calculadora o la herramienta Recortes.
+R Accesorios de Windows
+
+Q La herramienta de Windows que elimina archivos temporales y otros archivos innecesarios para liberar espacio es:
+= El Liberador de espacio en disco (o el Sensor de almacenamiento)
+- El Monitor de recursos
+- El Desfragmentador
+- El Visor de eventos
+E «Desfragmentar y optimizar unidades» reorganiza los datos del disco.
+R Herramientas del sistema
+
+Q Una extensión de archivo «.zip» indica que se trata de:
+= Un archivo comprimido
+- Un documento de texto
+- Una imagen
+- Un programa ejecutable
+E Windows permite comprimir y extraer archivos .zip desde el menú contextual.
+R Archivos y extensiones
