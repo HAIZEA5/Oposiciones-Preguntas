@@ -1,0 +1,79 @@
+Q Una copia de seguridad completa seguida de copias incrementales implica que, para restaurar, se necesita:
+= La última completa y todas las incrementales posteriores, en orden
+- Solo la última incremental
+- La última completa y solo la última incremental
+- Solo la completa
+E Con copias diferenciales bastaría la completa y la última diferencial.
+R Políticas de backup
+
+Q La copia diferencial guarda:
+= Todo lo que ha cambiado desde la última copia completa
+- Solo lo cambiado desde la última copia de cualquier tipo
+- Todos los datos siempre
+- Solo los ficheros del sistema operativo
+E Crece cada día hasta la siguiente copia completa.
+R Políticas de backup
+
+Q La regla 3-2-1 de copias de seguridad recomienda:
+= Tres copias de los datos, en dos soportes distintos y una fuera de las instalaciones
+- Tres discos, dos servidores y un administrador
+- Copias cada 3 horas, 2 días y 1 mes
+- Tres contraseñas, dos usuarios y una clave
+E Protege frente a averías, errores y desastres en la sede.
+R Políticas de backup
+
+Q El RPO (Recovery Point Objective) indica:
+= La cantidad máxima de datos, medida en tiempo, que se puede perder tras un incidente
+- El tiempo máximo para recuperar el servicio
+- El número de copias de seguridad
+- El coste de la recuperación
+E El RTO es el tiempo máximo aceptable para recuperar el servicio.
+R Recuperación
+
+Q Un hipervisor de tipo 1 (bare metal) es el que:
+= Se instala directamente sobre el hardware, sin sistema operativo anfitrión
+- Se instala como una aplicación sobre un sistema operativo
+- Solo funciona en móviles
+- No permite máquinas virtuales
+E Ejemplos: VMware ESXi, Microsoft Hyper-V o KVM. VirtualBox es de tipo 2.
+R Virtualización de sistemas
+
+Q La virtualización del puesto de usuario (VDI) consiste en:
+= Ejecutar los escritorios de los usuarios como máquinas virtuales en el CPD y acceder a ellos en remoto
+- Instalar varios monitores en un puesto
+- Usar solo portátiles
+- Conectar el teclado por Bluetooth
+E Facilita la gestión centralizada y la seguridad.
+R Virtualización de puestos de usuario
+
+Q Una SAN es:
+= Una red dedicada que ofrece almacenamiento a nivel de bloque a los servidores
+- Un disco USB externo
+- Un servidor de correo
+- Una carpeta compartida de Windows
+E Suele usar Fibre Channel o iSCSI.
+R Sistemas de almacenamiento
+
+Q Entre las tareas de un administrador de bases de datos (DBA) está:
+= Gestionar copias de seguridad, permisos, rendimiento e integridad de las bases de datos
+- Diseñar los carteles de la oficina
+- Reparar impresoras
+- Atender el registro de entrada
+E También aplica parches y supervisa el espacio.
+R Administración de bases de datos
+
+Q Una instantánea (snapshot) de una máquina virtual permite:
+= Guardar su estado en un momento dado para poder volver a él
+- Hacer una captura de pantalla del escritorio
+- Comprimir el disco duro físico
+- Cambiar la dirección IP
+E No sustituye a una copia de seguridad completa.
+R Backup de sistemas virtuales
+
+Q La deduplicación en sistemas de copia de seguridad sirve para:
+= Ahorrar espacio guardando una sola vez los bloques de datos repetidos
+- Duplicar cada copia por seguridad
+- Cifrar los datos
+- Acelerar la red local
+E Es muy útil cuando se copian muchos equipos parecidos.
+R Sistemas de almacenamiento

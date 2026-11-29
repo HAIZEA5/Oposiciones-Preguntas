@@ -1,0 +1,79 @@
+Q ¿Qué tipo de impresora utiliza tóner y un tambor fotosensible?
+= La impresora láser
+- La impresora de inyección de tinta
+- La impresora matricial
+- La impresora térmica
+E La matricial imprime por impacto y la térmica usa papel sensible al calor.
+R Elementos de impresión
+
+Q La resolución de una impresora o un escáner se mide habitualmente en:
+= ppp (puntos por pulgada) o dpi
+- Hercios
+- Megabytes
+- Revoluciones por minuto
+E La NTI de digitalización exige al menos 200 ppp.
+R Elementos de impresión y digitalización
+
+Q Un sistema RAID 1 consiste en:
+= Duplicar (espejo) los datos en dos discos
+- Repartir los datos entre discos sin redundancia
+- Usar paridad distribuida entre al menos tres discos
+- Hacer copias de seguridad en cinta
+E RAID 0 reparte sin redundancia y RAID 5 usa paridad distribuida.
+R Elementos de almacenamiento
+
+Q ¿Cuál es el número mínimo de discos para montar un RAID 5?
+= 3
+- 2
+- 4
+- 1
+E Tolera el fallo de un disco gracias a la paridad.
+R Elementos de almacenamiento
+
+Q Un almacenamiento NAS es:
+= Un dispositivo de almacenamiento conectado a la red que comparte ficheros
+- Una red dedicada de almacenamiento por bloques con fibra
+- Un disco interno del servidor
+- Una memoria USB cifrada
+E La SAN es una red dedicada que ofrece almacenamiento a nivel de bloque.
+R Elementos de almacenamiento
+
+Q El reconocimiento óptico de caracteres (OCR) permite:
+= Convertir la imagen de un texto escaneado en texto editable
+- Cifrar documentos
+- Comprimir imágenes
+- Imprimir a doble cara
+E Se usa mucho al digitalizar documentos en papel.
+R Elementos de digitalización
+
+Q La resolución 1920 × 1080 píxeles se conoce como:
+= Full HD (1080p)
+- 4K
+- HD Ready (720p)
+- VGA
+E 4K UHD es 3840 × 2160.
+R Elementos de visualización
+
+Q ¿Qué interfaz permite transmitir vídeo y audio digital a un monitor?
+= HDMI
+- VGA
+- PS/2
+- RJ-11
+E VGA es analógica y solo transmite vídeo.
+R Conectividad de periféricos
+
+Q Un disco SSD NVMe se conecta normalmente mediante:
+= PCI Express (por ejemplo, en una ranura M.2)
+- IDE
+- El puerto paralelo
+- PS/2
+E NVMe aprovecha el bus PCIe y es mucho más rápido que SATA.
+R Elementos de almacenamiento
+
+Q En videoconferencia, el códec sirve para:
+= Comprimir y descomprimir el audio y el vídeo
+- Cifrar las contraseñas de los usuarios
+- Conectar el micrófono por USB
+- Asignar direcciones IP
+E Ejemplos de códecs de vídeo: H.264, H.265, VP9.
+R Elementos de videoconferencia

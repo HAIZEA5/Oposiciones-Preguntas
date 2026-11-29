@@ -1,0 +1,63 @@
+Q La sede electrónica es:
+= La dirección electrónica, disponible para los ciudadanos a través de redes de telecomunicaciones, cuya titularidad corresponde a una Administración Pública
+- Cualquier página web informativa de un ministerio
+- El registro de entrada en papel de un órgano
+- El correo electrónico oficial de un funcionario
+E Su titular es responsable de la integridad, veracidad y actualización de la información.
+R Ley 40/2015, art. 38
+
+Q El Punto de Acceso General electrónico de la Administración General del Estado es:
+= administracion.gob.es
+- boe.es
+- sede.agenciatributaria.gob.es
+- redsara.es
+E Integra la información y da acceso a la Carpeta Ciudadana.
+R Ley 39/2015, art. 13; RD 203/2021
+
+Q Cl@ve es:
+= Un sistema de identificación y firma electrónica basado en claves concertadas, común para el sector público estatal
+- El nombre del DNI electrónico
+- Un antivirus del CCN
+- El registro de funcionarios
+E Incluye modalidades como Cl@ve PIN y Cl@ve permanente.
+R Cl@ve
+
+Q La plataforma de la AGE que ofrece servicios de validación y firma electrónica a las aplicaciones es:
+= @firma
+- Notific@
+- FACe
+- ORVE
+E Notific@ gestiona notificaciones, FACe recibe facturas electrónicas y ORVE es la oficina de registro virtual.
+R Servicios comunes de administración electrónica
+
+Q La Dirección Electrónica Habilitada única (DEHú) sirve para:
+= Que los ciudadanos y empresas accedan en un único punto a las notificaciones y comunicaciones de las Administraciones
+- Pagar tasas con tarjeta
+- Presentar facturas a la Administración
+- Consultar el BOE
+E Se integra con la Carpeta Ciudadana.
+R Servicios comunes de administración electrónica
+
+Q El Sistema de Interconexión de Registros (SIR) permite:
+= Intercambiar asientos registrales electrónicos entre las oficinas de registro de distintas Administraciones
+- Firmar documentos con el DNI electrónico
+- Pagar las nóminas de los funcionarios
+- Publicar disposiciones en el BOE
+E Evita mover papel entre Administraciones.
+R Servicios comunes de administración electrónica
+
+Q La red que interconecta las redes de las Administraciones Públicas españolas y con las instituciones europeas es:
+= La Red SARA
+- La Red IRIS
+- La red Tor
+- Internet2
+E Por ella circulan servicios comunes como SIR o la verificación de datos.
+R Red SARA
+
+Q Según la Ley 39/2015, para identificarse electrónicamente ante la Administración se admiten, entre otros:
+= Sistemas basados en certificados cualificados de firma o sello y sistemas de clave concertada
+- Únicamente el DNI electrónico
+- Solo la firma manuscrita escaneada
+- Cualquier correo electrónico personal
+E Los sistemas de clave concertada (como Cl@ve) necesitan un registro previo.
+R Ley 39/2015, art. 9

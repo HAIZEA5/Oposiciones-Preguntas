@@ -1,0 +1,111 @@
+Q Supuesto (sistemas). Un usuario llama porque no puede navegar. Su equipo tiene la IP 169.254.10.20. ¿Qué indica?
+= Que el equipo no ha obtenido IP del servidor DHCP y se ha asignado una dirección APIPA
+- Que tiene una IP pública correcta
+- Que el DNS funciona perfectamente
+- Que la VPN está conectada
+E Las direcciones 169.254.x.x se autoasignan cuando falla el DHCP. Hay que revisar el cable, el puerto del switch o el servidor DHCP.
+R Supuesto práctico: gestión de incidencias
+
+Q Supuesto (sistemas). Un usuario puede hacer ping a 8.8.8.8 pero no abre ninguna web por su nombre. El problema más probable está en:
+= La resolución de nombres (DNS)
+- El cable de red
+- La tarjeta de red
+- El servidor DHCP, que no le ha dado IP
+E Si hay conectividad IP pero fallan los nombres, el sospechoso es el DNS.
+R Supuesto práctico: redes
+
+Q Supuesto (sistemas). Se necesita una red para 50 equipos con el menor desperdicio de direcciones. ¿Qué máscara es la adecuada?
+= /26 (255.255.255.192), que da 62 direcciones útiles
+- /24, que da 254 direcciones útiles
+- /27, que da 30 direcciones útiles
+- /30, que da 2 direcciones útiles
+E Con /26 hay 2⁶ − 2 = 62 hosts, suficiente para 50.
+R Supuesto práctico: direccionamiento IP
+
+Q Supuesto (sistemas). Una incidencia deja sin servicio el registro electrónico de todo un ministerio. Según su impacto y urgencia, su prioridad será:
+= Crítica o máxima
+- Baja, porque se puede usar el papel
+- Media, porque solo afecta a un servicio
+- Planificada, para el siguiente mantenimiento
+E Gran impacto (muchos usuarios y un servicio esencial) y gran urgencia.
+R Supuesto práctico: gestión de incidencias
+
+Q Supuesto (sistemas). Se hace copia completa el domingo e incremental de lunes a sábado. Si el jueves se pierden los datos, para restaurar hacen falta:
+= La completa del domingo y las incrementales del lunes, martes y miércoles
+- Solo la incremental del miércoles
+- La completa del domingo y la incremental del miércoles
+- Solo la completa del domingo
+E Las incrementales dependen unas de otras y se aplican en orden.
+R Supuesto práctico: backup
+
+Q Supuesto (sistemas). Un técnico debe conectarse al servidor Linux de la oficina desde casa de forma segura. Lo más adecuado es:
+= Conectarse a la VPN corporativa con autenticación multifactor y después usar SSH
+- Abrir el puerto 23 (Telnet) a Internet
+- Compartir la contraseña de root por correo
+- Desactivar el cortafuegos durante la conexión
+E Telnet viaja sin cifrar y nunca debe exponerse a Internet.
+R Supuesto práctico: acceso remoto seguro
+
+Q Supuesto (sistemas). Un usuario recibe un correo que suplanta al servicio informático y le pide su contraseña. Además de no contestar, lo correcto es:
+= Notificarlo como incidente de seguridad al CAU o al responsable de seguridad
+- Reenviarlo a todos los compañeros para avisarles
+- Responder con una contraseña falsa
+- Borrarlo sin decir nada
+E Permite bloquear el remitente y avisar al resto de forma controlada.
+R Supuesto práctico: seguridad
+
+Q Supuesto (desarrollo). Tablas CIUDADANO(dni, nombre) y SOLICITUD(id, dni, fecha). Para listar el nombre de cada ciudadano con sus solicitudes, la consulta correcta es:
+= SELECT c.nombre, s.id FROM CIUDADANO c INNER JOIN SOLICITUD s ON c.dni = s.dni
+- SELECT nombre, id FROM CIUDADANO, SOLICITUD
+- SELECT c.nombre FROM CIUDADANO c WHERE s.id = c.dni
+- SELECT * FROM SOLICITUD GROUP BY nombre
+E Sin condición de unión, el FROM con dos tablas haría un producto cartesiano.
+R Supuesto práctico: SQL
+
+Q Supuesto (desarrollo). Con las mismas tablas, para saber cuántas solicitudes tiene cada ciudadano y mostrar solo los que tienen más de 3:
+= SELECT dni, COUNT(*) FROM SOLICITUD GROUP BY dni HAVING COUNT(*) > 3
+- SELECT dni, COUNT(*) FROM SOLICITUD WHERE COUNT(*) > 3
+- SELECT dni FROM SOLICITUD ORDER BY 3
+- SELECT COUNT(dni > 3) FROM SOLICITUD
+E Las condiciones sobre funciones de agregado van en HAVING, no en WHERE.
+R Supuesto práctico: SQL
+
+Q Supuesto (desarrollo). En la tabla SOLICITUD, la columna dni debe referenciar a CIUDADANO. Para garantizarlo se define:
+= Una clave ajena (FOREIGN KEY) de SOLICITUD.dni a CIUDADANO.dni
+- Una clave primaria en SOLICITUD.dni
+- Un índice único en SOLICITUD.fecha
+- Un disparador que borre los ciudadanos
+E La integridad referencial impide solicitudes de ciudadanos inexistentes.
+R Supuesto práctico: modelo relacional
+
+Q Supuesto (desarrollo). Un formulario web construye la consulta concatenando lo que escribe el usuario: "SELECT * FROM usuarios WHERE nombre = '" + texto + "'". ¿Qué riesgo tiene?
+= Inyección SQL; debe usarse una consulta parametrizada
+- Ninguno, porque es una consulta de lectura
+- Solo problemas de rendimiento
+- Un ataque de denegación de servicio por red
+E Con un texto como ' OR '1'='1 se podrían obtener todos los registros.
+R Supuesto práctico: seguridad en el desarrollo
+
+Q Supuesto (desarrollo). El equipo trabaja con sprints de dos semanas y reuniones diarias de 15 minutos. Está aplicando:
+= Scrum
+- El modelo en cascada
+- El modelo en V
+- Métrica v3 en su forma clásica
+E La reunión diaria (daily) y los sprints son propios de Scrum.
+R Supuesto práctico: metodologías
+
+Q Supuesto (desarrollo). Cada vez que un desarrollador sube código, un sistema lo compila y ejecuta las pruebas automáticamente. Esto es:
+= Integración continua
+- Pruebas de aceptación manuales
+- Despliegue en cascada
+- Control de versiones centralizado
+E Detecta errores pronto, antes de que se acumulen.
+R Supuesto práctico: integración continua
+
+Q Supuesto (desarrollo). Una web de la Administración tiene imágenes sin texto alternativo y no se puede manejar con el teclado. Incumple sobre todo:
+= Los requisitos de accesibilidad del RD 1112/2018 (WCAG)
+- El Esquema Nacional de Interoperabilidad
+- La Ley de Contratos del Sector Público
+- El Reglamento de IA
+E Son fallos de los principios «perceptible» y «operable».
+R Supuesto práctico: accesibilidad

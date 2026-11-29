@@ -1,0 +1,79 @@
+Q En una topología en estrella:
+= Todos los equipos se conectan a un nodo central, como un switch
+- Los equipos forman un anillo cerrado
+- Todos se conectan a un único cable compartido
+- Cada equipo se conecta con todos los demás
+E Es la topología más habitual en las redes locales actuales.
+R Tipología de redes locales
+
+Q La topología en malla completa se caracteriza por:
+= Que cada nodo está conectado con todos los demás
+- Que todos dependen de un nodo central
+- Que los datos circulan en un solo sentido
+- Que hay un único cable troncal
+E Es muy robusta pero cara.
+R Tipología de redes locales
+
+Q El método de acceso al medio usado por Ethernet clásica es:
+= CSMA/CD
+- CSMA/CA
+- Paso de testigo
+- TDMA
+E Wi-Fi usa CSMA/CA (evitación de colisiones).
+R Métodos de acceso
+
+Q El método de paso de testigo (token passing) consiste en que:
+= Solo transmite el equipo que tiene el testigo, que va pasando de uno a otro
+- Todos transmiten a la vez
+- Se transmite al azar
+- Solo transmite el servidor
+E Lo usaban redes como Token Ring.
+R Métodos de acceso
+
+Q El estándar IEEE de las redes Ethernet es:
+= IEEE 802.3
+- IEEE 802.11
+- IEEE 802.5
+- IEEE 802.15
+E 802.5 era Token Ring y 802.11 es Wi-Fi.
+R Redes locales
+
+Q La longitud máxima recomendada de un segmento de cable de par trenzado Ethernet es:
+= 100 metros
+- 10 metros
+- 500 metros
+- 2 kilómetros
+E Para distancias mayores se usa fibra o equipos intermedios.
+R Técnicas de transmisión
+
+Q Un router o encaminador:
+= Interconecta redes distintas y decide la ruta de los paquetes según la dirección IP
+- Repite la señal a todos los puertos
+- Solo amplifica la señal eléctrica
+- Trabaja únicamente en la capa física
+E Opera en la capa 3 (red).
+R Dispositivos de interconexión
+
+Q Un repetidor trabaja en la capa:
+= Física (capa 1)
+- De enlace (capa 2)
+- De red (capa 3)
+- De aplicación (capa 7)
+E Regenera la señal para alcanzar más distancia.
+R Dispositivos de interconexión
+
+Q Un punto de acceso inalámbrico (AP) sirve para:
+= Conectar dispositivos Wi-Fi a la red cableada
+- Cifrar discos duros
+- Asignar nombres de dominio
+- Imprimir documentos
+E Varios AP permiten dar cobertura a un edificio entero.
+R Dispositivos de interconexión
+
+Q PoE (Power over Ethernet) permite:
+= Alimentar eléctricamente dispositivos, como teléfonos IP o puntos de acceso, por el propio cable de red
+- Duplicar la velocidad de la red
+- Cifrar el tráfico Ethernet
+- Conectar equipos sin cable
+E Evita instalar un enchufe junto a cada dispositivo.
+R Técnicas de transmisión

@@ -1,0 +1,79 @@
+Q La norma que regula la accesibilidad de los sitios web y aplicaciones móviles del sector público en España es:
+= El Real Decreto 1112/2018
+- El Real Decreto 311/2022
+- La Ley 19/2013
+- El Real Decreto 4/2010
+E Transpone la Directiva (UE) 2016/2102.
+R RD 1112/2018
+
+Q Las pautas WCAG se organizan en cuatro principios. ¿Cuál NO es uno de ellos?
+= Rentable
+- Perceptible
+- Operable
+- Robusto
+E Los cuatro principios son: perceptible, operable, comprensible y robusto.
+R WCAG
+
+Q El nivel de conformidad WCAG que se exige en general al sector público es:
+= AA
+- A
+- AAA
+- B
+E Se aplica a través de la norma europea EN 301 549.
+R Accesibilidad
+
+Q El texto alternativo (atributo alt) en una imagen sirve para:
+= Que los lectores de pantalla describan la imagen a personas con discapacidad visual
+- Comprimir la imagen
+- Cambiar el color de la imagen
+- Proteger la imagen contra copias
+E Es una pauta básica de accesibilidad.
+R Accesibilidad
+
+Q El diseño universal o «diseño para todos» busca:
+= Que productos y servicios puedan ser usados por el mayor número de personas sin necesidad de adaptaciones
+- Que todas las webs tengan el mismo diseño
+- Que solo existan versiones para móviles
+- Reducir el coste de los servidores
+E Va más allá de la accesibilidad para casos concretos.
+R Diseño universal
+
+Q La usabilidad mide:
+= La facilidad con la que los usuarios pueden usar un sistema de forma eficaz, eficiente y satisfactoria
+- La velocidad del procesador
+- El número de visitas de una web
+- La cantidad de líneas de código
+E La define, por ejemplo, la norma ISO 9241-11.
+R Usabilidad
+
+Q La inyección SQL es un ataque que aprovecha:
+= Que la aplicación construye consultas SQL con datos del usuario sin validarlos
+- Un fallo físico del disco
+- Una contraseña débil del Wi-Fi
+- El exceso de tráfico en la red
+E Se previene con consultas parametrizadas y validación de entradas.
+R Seguridad en el desarrollo
+
+Q El ataque XSS (cross-site scripting) consiste en:
+= Inyectar scripts maliciosos en páginas web que luego se ejecutan en el navegador de otros usuarios
+- Saturar un servidor con peticiones
+- Robar un portátil
+- Interceptar una llamada telefónica
+E Se previene escapando y validando los datos que se muestran.
+R Seguridad en el desarrollo
+
+Q La organización que publica la lista de los diez riesgos de seguridad más críticos en aplicaciones web es:
+= OWASP
+- ISO
+- IEEE
+- W3C
+E El W3C publica estándares web como HTML y las WCAG.
+R Seguridad en el desarrollo
+
+Q Bloquear la sesión del equipo al levantarse del puesto protege sobre todo:
+= La confidencialidad de la información
+- La velocidad del equipo
+- La disponibilidad de la red
+- La garantía del fabricante
+E Es una medida básica de seguridad en el puesto de usuario.
+R Confidencialidad en puestos de usuario

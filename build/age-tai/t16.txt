@@ -1,0 +1,79 @@
+Q En el modelo entidad-relación, una entidad es:
+= Un objeto del mundo real del que se quiere guardar información
+- Una columna de una tabla
+- Una consulta SQL
+- Un índice
+E Las propiedades de una entidad son sus atributos.
+R Modelo entidad-relación
+
+Q Una relación de cardinalidad N:M entre dos entidades, al pasar al modelo relacional:
+= Se transforma en una nueva tabla con las claves de ambas entidades
+- Se resuelve añadiendo una clave ajena en una de las tablas
+- Se elimina
+- Se convierte en un atributo multivaluado
+E Las relaciones 1:N se resuelven con una clave ajena en el lado N.
+R Paso a tablas
+
+Q Una tabla está en primera forma normal (1FN) cuando:
+= Todos sus atributos son atómicos (sin grupos repetitivos)
+- No tiene dependencias transitivas
+- Todos los atributos dependen de toda la clave
+- No tiene claves ajenas
+E Es la primera condición de la normalización.
+R Normalización
+
+Q Una tabla está en segunda forma normal (2FN) cuando está en 1FN y además:
+= Cada atributo no clave depende de toda la clave primaria y no de una parte
+- No hay dependencias transitivas
+- No tiene valores nulos
+- Tiene una sola columna
+E Solo afecta a tablas con clave compuesta.
+R Normalización
+
+Q La tercera forma normal (3FN) elimina:
+= Las dependencias transitivas entre atributos no clave
+- Los grupos repetitivos
+- Las dependencias parciales
+- Las claves primarias compuestas
+E Un atributo no clave no debe depender de otro atributo no clave.
+R Normalización
+
+Q El objetivo principal de la normalización es:
+= Reducir la redundancia y evitar anomalías al insertar, borrar o actualizar
+- Aumentar el número de tablas sin motivo
+- Acelerar siempre todas las consultas
+- Cifrar los datos
+E A veces se desnormaliza a propósito para ganar rendimiento.
+R Normalización
+
+Q Una entidad débil es la que:
+= Depende de otra entidad para existir o identificarse
+- No tiene atributos
+- Tiene muchas filas
+- Solo se relaciona consigo misma
+E Ejemplo clásico: las líneas de una factura.
+R Modelo entidad-relación
+
+Q El diseño lógico de una base de datos consiste en:
+= Transformar el esquema conceptual en un modelo concreto, como el relacional, independiente del SGBD
+- Elegir los discos y los índices físicos
+- Escribir los programas de la aplicación
+- Comprar el servidor
+E El diseño físico decide índices, almacenamiento y particiones en un SGBD concreto.
+R Diseño de bases de datos
+
+Q Un atributo derivado es el que:
+= Se puede calcular a partir de otros atributos (por ejemplo, la edad a partir de la fecha de nacimiento)
+- Forma parte de la clave primaria
+- Se repite en varias filas
+- Pertenece a una entidad débil
+E Normalmente no se almacena.
+R Modelo entidad-relación
+
+Q En una relación reflexiva:
+= Una entidad se relaciona consigo misma
+- Dos entidades se relacionan dos veces
+- No hay cardinalidad
+- Solo hay atributos derivados
+E Ejemplo: un empleado que es jefe de otros empleados.
+R Modelo entidad-relación

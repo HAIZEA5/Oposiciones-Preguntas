@@ -1,0 +1,63 @@
+Q El Esquema Nacional de Seguridad está regulado actualmente por:
+= El Real Decreto 311/2022, de 3 de mayo
+- El Real Decreto 4/2010, de 8 de enero
+- La Ley 39/2015
+- El Real Decreto 203/2021
+E El RD 4/2010 regula el Esquema Nacional de Interoperabilidad; el RD 203/2021 es el Reglamento de actuación por medios electrónicos.
+R RD 311/2022
+
+Q El Esquema Nacional de Interoperabilidad está regulado por:
+= El Real Decreto 4/2010
+- El Real Decreto 311/2022
+- La Ley Orgánica 3/2018
+- El Real Decreto 1720/2007
+E Se desarrolla mediante las Normas Técnicas de Interoperabilidad (documento electrónico, expediente, digitalización, copias, etc.).
+R RD 4/2010
+
+Q Según el ENS, los sistemas de información se clasifican en las categorías de seguridad:
+= Básica, media y alta
+- Pública, reservada y secreta
+- Baja, normal y crítica
+- Nivel 1, 2, 3 y 4
+E La categoría depende del impacto que tendría un incidente en las dimensiones de seguridad.
+R RD 311/2022, anexo I
+
+Q ¿Cuál de estas NO es una dimensión de seguridad del ENS?
+= Usabilidad
+- Confidencialidad
+- Trazabilidad
+- Disponibilidad
+E Las dimensiones son confidencialidad, integridad, trazabilidad, autenticidad y disponibilidad.
+R RD 311/2022, anexo I
+
+Q Las guías CCN-STIC de la serie 800 son:
+= Guías del Centro Criptológico Nacional para implantar el Esquema Nacional de Seguridad
+- Normas técnicas de interoperabilidad
+- Manuales de la Agencia Española de Protección de Datos
+- Reglamentos europeos de ciberseguridad
+E El CCN-CERT es además el equipo de respuesta a incidentes del sector público.
+R Guías CCN-STIC 800
+
+Q Según la Ley 39/2015, una notificación electrónica se entiende rechazada cuando:
+= Han pasado diez días naturales desde su puesta a disposición sin que se acceda a su contenido
+- Han pasado cinco días hábiles
+- Han pasado quince días hábiles
+- El interesado no la descarga en un mes
+E Se da por efectuado el trámite y se sigue el procedimiento.
+R Ley 39/2015, art. 43.2
+
+Q Si un documento se presenta en el registro electrónico en un día inhábil:
+= Se entiende presentado en la primera hora del primer día hábil siguiente
+- No se admite hasta el día hábil siguiente
+- Se considera presentado fuera de plazo
+- Cuenta como presentado ese mismo día a todos los efectos
+E Salvo que una norma permita expresamente la recepción en día inhábil.
+R Ley 39/2015, art. 31.2.b
+
+Q La Norma Técnica de Interoperabilidad que regula cómo convertir un documento en papel en un documento electrónico es la de:
+= Digitalización de documentos
+- Expediente electrónico
+- Política de firma
+- Requisitos de conexión a la Red SARA
+E Exige, entre otros, una resolución mínima de 200 píxeles por pulgada.
+R NTI de Digitalización de Documentos

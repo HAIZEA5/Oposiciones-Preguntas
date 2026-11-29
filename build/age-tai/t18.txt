@@ -1,0 +1,79 @@
+Q La sentencia SQL para recuperar datos de una tabla es:
+= SELECT
+- INSERT
+- UPDATE
+- GRANT
+E SELECT forma parte del DML (lenguaje de manipulación de datos).
+R ANSI SQL
+
+Q CREATE, ALTER y DROP forman parte del:
+= DDL (lenguaje de definición de datos)
+- DML (lenguaje de manipulación de datos)
+- DCL (lenguaje de control de datos)
+- TCL (control de transacciones)
+E GRANT y REVOKE son DCL; COMMIT y ROLLBACK, control de transacciones.
+R ANSI SQL
+
+Q La cláusula que filtra los grupos después de un GROUP BY es:
+= HAVING
+- WHERE
+- ORDER BY
+- DISTINCT
+E WHERE filtra filas antes de agrupar.
+R ANSI SQL
+
+Q Un INNER JOIN entre dos tablas devuelve:
+= Solo las filas que tienen coincidencia en ambas tablas
+- Todas las filas de la tabla izquierda aunque no coincidan
+- Todas las filas de ambas tablas
+- El producto cartesiano sin condición
+E LEFT JOIN conserva todas las filas de la tabla izquierda.
+R ANSI SQL
+
+Q ¿Qué devuelve «SELECT COUNT(*) FROM empleados»?
+= El número de filas de la tabla empleados
+- La suma de los sueldos
+- El primer empleado
+- El número de columnas
+E COUNT(columna) no cuenta los nulos de esa columna; COUNT(*) cuenta todas las filas.
+R ANSI SQL
+
+Q Para eliminar filas de una tabla se usa:
+= DELETE
+- DROP
+- REMOVE
+- ERASE
+E DROP TABLE elimina la tabla entera, estructura incluida.
+R ANSI SQL
+
+Q La sentencia que confirma de forma definitiva una transacción es:
+= COMMIT
+- ROLLBACK
+- SAVEPOINT
+- BEGIN
+E ROLLBACK deshace los cambios no confirmados.
+R Transacciones
+
+Q Un disparador (trigger) es:
+= Código que se ejecuta automáticamente ante un evento sobre una tabla (INSERT, UPDATE o DELETE)
+- Una consulta que se lanza a mano
+- Un tipo de índice
+- Una copia de seguridad programada
+E Se usa, por ejemplo, para auditorías o validaciones.
+R Disparadores
+
+Q Un procedimiento almacenado es:
+= Un conjunto de sentencias guardado en el servidor de base de datos que se ejecuta por su nombre
+- Una tabla temporal
+- Una vista materializada
+- Un fichero de log
+E Reduce el tráfico de red y centraliza la lógica.
+R Procedimientos almacenados
+
+Q En SQL, para comprobar si una columna no tiene valor se escribe:
+= columna IS NULL
+- columna = NULL
+- columna == ''
+- columna EMPTY
+E Cualquier comparación con NULL mediante = da resultado desconocido.
+R ANSI SQL

@@ -1,0 +1,79 @@
+Q El protocolo que se utiliza para enviar correo electrónico entre servidores es:
+= SMTP
+- IMAP
+- POP3
+- SNMP
+E SNMP sirve para gestionar dispositivos de red.
+R Servidores de correo
+
+Q La diferencia principal entre IMAP y POP3 es que:
+= IMAP mantiene los mensajes en el servidor y los sincroniza entre dispositivos
+- POP3 sincroniza las carpetas entre dispositivos
+- IMAP solo sirve para enviar correo
+- POP3 cifra siempre el correo
+E POP3 normalmente descarga los mensajes y los borra del servidor.
+R Protocolos de correo
+
+Q El puerto estándar de IMAP sobre SSL/TLS (IMAPS) es:
+= 993
+- 25
+- 110
+- 443
+E 25 es SMTP, 110 es POP3 y 443 es HTTPS.
+R Protocolos de correo
+
+Q SPF, DKIM y DMARC son mecanismos para:
+= Autenticar el correo y combatir la suplantación del remitente
+- Comprimir los adjuntos
+- Aumentar el tamaño de los buzones
+- Programar el envío de mensajes
+E Se configuran mediante registros DNS del dominio.
+R Servidores de correo
+
+Q En el modelo de nube IaaS, el proveedor ofrece:
+= Infraestructura (máquinas virtuales, almacenamiento y red) y el cliente gestiona el sistema operativo y las aplicaciones
+- Aplicaciones listas para usar, como el correo web
+- Solo una plataforma para desplegar código
+- Únicamente soporte telefónico
+E En PaaS el proveedor gestiona también el sistema operativo y el entorno; en SaaS, todo.
+R Cloud Computing
+
+Q Microsoft 365 o Gmail son ejemplos de:
+= SaaS (software como servicio)
+- IaaS
+- PaaS
+- On-premise
+E El usuario solo usa la aplicación.
+R Cloud Computing
+
+Q Una nube híbrida es:
+= La combinación de una nube privada (o recursos propios) con una nube pública
+- Una nube solo para una organización
+- Una nube abierta a cualquiera
+- Un CPD sin conexión a Internet
+E Permite, por ejemplo, mantener datos sensibles en casa y escalar en la pública.
+R Nubes privadas, públicas e híbridas
+
+Q Docker es una herramienta para:
+= Crear y ejecutar contenedores
+- Gestionar bases de datos relacionales
+- Escribir documentos
+- Monitorizar el tráfico de red
+E Un contenedor empaqueta una aplicación con sus dependencias.
+R Contenedores
+
+Q Kubernetes sirve para:
+= Orquestar contenedores: desplegarlos, escalarlos y gestionarlos en un clúster
+- Compilar código Java
+- Enviar correo electrónico
+- Hacer copias de seguridad en cinta
+E Es la plataforma de orquestación más extendida.
+R Contenedores y microservicios
+
+Q Frente a una máquina virtual, un contenedor:
+= Comparte el núcleo del sistema operativo del anfitrión y es más ligero
+- Incluye siempre un sistema operativo completo
+- Necesita su propio hardware físico
+- No puede ejecutarse en Linux
+E Por eso arranca en segundos.
+R Contenedores

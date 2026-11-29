@@ -1,0 +1,79 @@
+Q En criptografía simétrica:
+= Emisor y receptor usan la misma clave para cifrar y descifrar
+- Cada parte usa una clave pública y otra privada
+- No se usa ninguna clave
+- Solo se puede cifrar, no descifrar
+E Ejemplo: AES. En la asimétrica hay un par de claves (pública y privada), como en RSA.
+R Técnicas criptográficas
+
+Q En criptografía asimétrica, para enviar un mensaje confidencial a una persona se cifra con:
+= La clave pública del destinatario
+- La clave privada del emisor
+- La clave privada del destinatario
+- Una contraseña compartida por teléfono
+E Solo el destinatario, con su clave privada, puede descifrarlo.
+R Técnicas criptográficas
+
+Q La firma digital se genera usando:
+= El resumen (hash) del documento cifrado con la clave privada del firmante
+- La clave pública del destinatario
+- Una imagen de la firma manuscrita
+- Una contraseña de un solo uso
+E Cualquiera puede verificarla con la clave pública del firmante.
+R Mecanismos de firma digital
+
+Q Una función hash como SHA-256 se caracteriza por:
+= Producir un resumen de longitud fija del que no se puede obtener el texto original
+- Ser reversible con la clave adecuada
+- Producir salidas de longitud variable
+- Usarse solo para comprimir ficheros
+E Cualquier cambio en el documento cambia el resumen.
+R Técnicas criptográficas
+
+Q Un ataque de denegación de servicio (DoS) afecta principalmente a:
+= La disponibilidad
+- La confidencialidad
+- La integridad
+- La trazabilidad
+E El distribuido (DDoS) se lanza desde muchos equipos a la vez.
+R Amenazas y vulnerabilidades
+
+Q Un SAI (sistema de alimentación ininterrumpida) en un CPD sirve para:
+= Mantener la corriente eléctrica durante cortes y proteger frente a picos
+- Refrigerar los servidores
+- Detectar incendios
+- Cifrar la red
+E Es una medida de seguridad física.
+R Infraestructura física de un CPD
+
+Q En un CPD, la disposición de los racks en «pasillo frío y pasillo caliente» sirve para:
+= Optimizar la refrigeración de los equipos
+- Separar a los visitantes del personal
+- Reducir el ruido
+- Mejorar la cobertura Wi-Fi
+E Los equipos toman aire frío por delante y expulsan el caliente por detrás.
+R Infraestructura física de un CPD
+
+Q En ITIL, una incidencia es:
+= Una interrupción no planificada o una reducción de la calidad de un servicio
+- La causa raíz de varios problemas
+- Un cambio planificado en el sistema
+- Una petición de información
+E La gestión de problemas busca la causa raíz de incidencias repetidas.
+R Sistemas de gestión de incidencias
+
+Q En la gestión de incidencias, la prioridad se suele calcular combinando:
+= El impacto y la urgencia
+- El nombre del usuario y su departamento
+- La hora y el día de la semana
+- El coste del equipo y su antigüedad
+E Así se decide qué incidencia se atiende primero.
+R Sistemas de gestión de incidencias
+
+Q Antes de tomar el control remoto del puesto de un usuario, una buena práctica es:
+= Pedir y obtener su consentimiento e informarle de la conexión
+- Conectarse sin avisar para no molestar
+- Pedirle su contraseña por correo
+- Desactivar su antivirus
+E Así se protege la confidencialidad y se cumple la normativa.
+R Control remoto de puestos de usuario

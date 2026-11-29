@@ -1,0 +1,79 @@
+Q En Java EE / Jakarta EE, un servlet es:
+= Un componente que se ejecuta en el servidor y atiende peticiones HTTP
+- Una aplicación de escritorio
+- Un tipo de base de datos
+- Una librería de JavaScript
+E Se despliega en un contenedor web, como Tomcat.
+R Java EE / Jakarta EE
+
+Q La especificación de Java para la persistencia de objetos en bases de datos relacionales es:
+= JPA (Jakarta Persistence)
+- JSP
+- JMS
+- JSF
+E Hibernate es una implementación muy usada de JPA. JMS es mensajería; JSF y JSP son de presentación.
+R Java EE: persistencia
+
+Q En Java, el código fuente se compila a:
+= Bytecode, que ejecuta la máquina virtual de Java (JVM)
+- Código máquina nativo directamente
+- JavaScript
+- Código intermedio CIL de .NET
+E Por eso se dice «escribe una vez, ejecuta en cualquier sitio».
+R Java
+
+Q En .NET, el entorno que ejecuta el código intermedio es:
+= El CLR (Common Language Runtime)
+- La JVM
+- El IIS
+- El GAC
+E El código C# se compila a CIL, que el CLR ejecuta con compilación JIT.
+R Plataforma .NET
+
+Q El lenguaje principal de la plataforma .NET es:
+= C#
+- Java
+- PHP
+- Kotlin
+E También se usan VB.NET y F#.
+R Plataforma .NET
+
+Q El ORM propio de .NET para acceder a bases de datos es:
+= Entity Framework
+- Hibernate
+- JDBC
+- Spring Data
+E Hibernate y Spring Data son del mundo Java.
+R Plataforma .NET: persistencia
+
+Q En .NET, el framework para crear aplicaciones y API web es:
+= ASP.NET Core
+- Spring Boot
+- Django
+- Laravel
+E Spring Boot es Java, Django es Python y Laravel es PHP.
+R Plataforma .NET
+
+Q El servidor de aplicaciones de referencia de Jakarta EE de la Fundación Eclipse es:
+= GlassFish
+- IIS
+- Apache HTTP Server
+- Nginx
+E Otros servidores compatibles: WildFly o Payara.
+R Java EE / Jakarta EE
+
+Q JSF (Jakarta Faces) se usa para:
+= Construir interfaces de usuario web basadas en componentes
+- Mapear objetos a tablas
+- Enviar mensajes asíncronos
+- Compilar código C#
+E Es una tecnología de la capa de presentación.
+R Desarrollo de interfaces
+
+Q JDBC es:
+= El API estándar de Java para conectarse a bases de datos y ejecutar SQL
+- Un servidor de aplicaciones
+- Un framework de pruebas
+- Un formato de fichero
+E En .NET la tecnología equivalente es ADO.NET.
+R Java: persistencia

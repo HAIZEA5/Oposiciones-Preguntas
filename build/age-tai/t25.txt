@@ -1,0 +1,79 @@
+Q En Windows, la herramienta para ver los registros de errores y sucesos del sistema es:
+= El Visor de eventos
+- El Explorador de archivos
+- El Bloc de notas
+- El Panel de vista previa
+E En Linux, los registros suelen estar en /var/log o se consultan con journalctl.
+R Administración del sistema operativo
+
+Q El servicio de Microsoft para distribuir de forma centralizada las actualizaciones de Windows en una organización es:
+= WSUS (Windows Server Update Services)
+- DHCP
+- DNS
+- IIS
+E Permite aprobar y programar los parches antes de instalarlos en los equipos.
+R Actualización del sistema operativo
+
+Q En Windows, las directivas de grupo (GPO) sirven para:
+= Aplicar de forma centralizada configuraciones a usuarios y equipos de un dominio
+- Crear particiones del disco
+- Comprimir archivos
+- Ver los procesos activos
+E Se gestionan desde Active Directory.
+R Administración del sistema operativo
+
+Q En Linux, el comando para ver los procesos en ejecución en tiempo real es:
+= top
+- ls
+- mkdir
+- chmod
+E ps muestra una instantánea de los procesos.
+R Administración de Linux
+
+Q En distribuciones Debian y Ubuntu, el gestor de paquetes de línea de comandos es:
+= apt
+- yum
+- msiexec
+- brew
+E En Red Hat y derivadas se usa dnf o yum.
+R Software de base
+
+Q En Linux, systemctl se usa para:
+= Gestionar servicios (arrancar, parar, habilitar) con systemd
+- Editar ficheros de texto
+- Cambiar contraseñas
+- Ver el espacio en disco
+E Por ejemplo: systemctl restart apache2.
+R Administración de Linux
+
+Q La utilidad de Windows que comprueba y repara archivos del sistema dañados es:
+= sfc /scannow
+- ipconfig /all
+- ping
+- tracert
+E DISM permite además reparar la imagen del sistema.
+R Reparación del sistema operativo
+
+Q Arrancar Windows en «modo seguro» sirve para:
+= Iniciar el sistema con lo mínimo imprescindible y así diagnosticar problemas
+- Cifrar el disco duro
+- Instalar más rápido los programas
+- Conectarse a una VPN
+E Carga solo los controladores y servicios básicos.
+R Reparación del sistema operativo
+
+Q Un parche de seguridad es:
+= Una actualización que corrige una vulnerabilidad del software
+- Un programa antivirus
+- Un tipo de cable
+- Un componente de hardware
+E Mantener el sistema actualizado es una medida básica de seguridad.
+R Actualización y mantenimiento
+
+Q En Linux, el comando df -h muestra:
+= El espacio usado y libre de los sistemas de archivos en formato legible
+- Los usuarios conectados
+- La configuración de red
+- El historial de comandos
+E du muestra lo que ocupan los ficheros y directorios.
+R Administración de Linux

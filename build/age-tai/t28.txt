@@ -1,0 +1,79 @@
+Q El protocolo que asigna automáticamente direcciones IP a los equipos de una red es:
+= DHCP
+- DNS
+- ARP
+- SMTP
+E DNS traduce nombres a direcciones IP y ARP traduce IP a direcciones MAC.
+R Gestión de dispositivos
+
+Q Active Directory es:
+= El servicio de directorio de Microsoft para gestionar de forma centralizada usuarios, equipos y permisos
+- Un antivirus
+- Un tipo de cable de red
+- Un navegador web
+E Se basa en LDAP y Kerberos.
+R Gestión de usuarios
+
+Q El protocolo estándar de acceso a servicios de directorio es:
+= LDAP
+- FTP
+- SNMP
+- HTTP
+E Su puerto estándar es el 389 (636 en LDAPS).
+R Gestión de usuarios
+
+Q El protocolo que se usa para supervisar y gestionar dispositivos de red (routers, switches, impresoras) es:
+= SNMP
+- SMTP
+- POP3
+- Telnet
+E Los dispositivos envían avisos llamados «traps».
+R Monitorización y control de tráfico
+
+Q Una VLAN permite:
+= Dividir de forma lógica una red física en varias redes separadas
+- Aumentar la velocidad del cable
+- Conectarse por Wi-Fi
+- Cifrar el disco duro
+E Se configura en los switches gestionables.
+R Administración de redes de área local
+
+Q El principio de mínimo privilegio consiste en:
+= Dar a cada usuario solo los permisos imprescindibles para su trabajo
+- Dar permisos de administrador a todos para evitar incidencias
+- No dar ningún permiso a nadie
+- Compartir la misma cuenta entre varios usuarios
+E Reduce el impacto de errores y ataques.
+R Gestión de usuarios
+
+Q La herramienta que captura y analiza los paquetes que circulan por la red es:
+= Un analizador de protocolos, como Wireshark
+- Un procesador de textos
+- Un hipervisor
+- Un gestor de contraseñas
+E Muy útil para diagnosticar problemas de red.
+R Monitorización y control de tráfico
+
+Q La calidad de servicio (QoS) en una red sirve para:
+= Priorizar ciertos tipos de tráfico, como la voz o la videoconferencia
+- Bloquear todos los virus
+- Asignar direcciones IP
+- Cifrar las contraseñas
+E Garantiza el rendimiento del tráfico sensible a retardos.
+R Control de tráfico
+
+Q Un servidor proxy:
+= Hace de intermediario entre los usuarios e Internet y puede filtrar y almacenar en caché contenidos
+- Asigna direcciones MAC
+- Es un tipo de impresora
+- Sustituye al sistema operativo
+E También permite registrar la navegación.
+R Control de tráfico
+
+Q El comando de Windows para ver la configuración IP de un equipo es:
+= ipconfig
+- ifconfig
+- netstat -r únicamente
+- whoami
+E En Linux se usa ip addr (antes ifconfig).
+R Gestión de dispositivos

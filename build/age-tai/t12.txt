@@ -1,0 +1,79 @@
+Q Una pila (stack) es una estructura de datos de tipo:
+= LIFO: el último en entrar es el primero en salir
+- FIFO: el primero en entrar es el primero en salir
+- De acceso aleatorio por clave
+- Jerárquica con un nodo raíz
+E La cola (queue) es FIFO.
+R Estructuras de datos
+
+Q Una cola (queue) es una estructura de datos de tipo:
+= FIFO
+- LIFO
+- Árbol binario
+- Grafo
+E Se inserta por un extremo y se extrae por el otro.
+R Estructuras de datos
+
+Q La búsqueda binaria o dicotómica requiere que los datos:
+= Estén ordenados
+- Estén en una lista enlazada
+- Sean números enteros
+- Estén en un fichero secuencial sin ordenar
+E Su complejidad es O(log n).
+R Algoritmos
+
+Q La complejidad del algoritmo de ordenación por burbuja en el peor caso es:
+= O(n²)
+- O(log n)
+- O(n log n)
+- O(1)
+E Quicksort y mergesort tienen complejidad media O(n log n).
+R Algoritmos
+
+Q En un árbol binario, cada nodo puede tener como máximo:
+= Dos hijos
+- Un hijo
+- Tres hijos
+- Un número ilimitado de hijos
+E El nodo sin padre es la raíz y los nodos sin hijos son las hojas.
+R Estructuras de datos
+
+Q En una organización de fichero secuencial, para leer el registro número 100:
+= Hay que leer antes los 99 anteriores
+- Se accede directamente por su dirección
+- Se usa un índice por clave
+- Es imposible leerlo
+E En la organización directa se accede por dirección y en la indexada mediante un índice.
+R Organizaciones de ficheros
+
+Q Una tabla hash permite:
+= Acceder a un elemento a partir de su clave mediante una función de dispersión
+- Mantener los datos siempre ordenados
+- Recorrer los datos en orden de inserción obligatoriamente
+- Almacenar solo números
+E Si dos claves dan la misma posición se produce una colisión.
+R Estructuras de datos
+
+Q ¿Cuál de estos formatos de imagen usa compresión sin pérdida?
+= PNG
+- JPEG
+- MP3
+- MP4
+E JPEG comprime con pérdida; MP3 y MP4 son formatos de audio y vídeo.
+R Formatos de información
+
+Q El formato de documento recomendado para conservar documentos a largo plazo es:
+= PDF/A
+- DOCX
+- TXT con codificación ANSI
+- XLS
+E PDF/A es la variante de PDF pensada para el archivado.
+R Formatos de ficheros; NTI de catálogo de estándares
+
+Q JSON es:
+= Un formato de texto ligero para intercambiar datos, basado en pares clave-valor
+- Un lenguaje de programación compilado
+- Un sistema gestor de bases de datos
+- Un protocolo de red
+E Se usa mucho en servicios web REST.
+R Formatos de información

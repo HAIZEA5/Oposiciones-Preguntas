@@ -1,0 +1,79 @@
+Q En una arquitectura cliente/servidor:
+= El cliente solicita servicios y el servidor los presta
+- Todos los equipos tienen el mismo papel
+- No se usa la red
+- El servidor solo envía publicidad
+E En las redes P2P todos los nodos pueden actuar como cliente y servidor.
+R Arquitectura cliente/servidor
+
+Q En una arquitectura de tres capas, las capas habituales son:
+= Presentación, lógica de negocio y datos
+- Física, enlace y red
+- Cliente, proxy y cortafuegos
+- Entrada, proceso y salida
+E Cada capa puede ejecutarse en máquinas distintas.
+R Arquitectura multicapa
+
+Q Un «cliente ligero» es aquel que:
+= Delega la mayor parte del procesamiento en el servidor
+- Pesa menos de un kilo
+- Hace todo el procesamiento localmente
+- No necesita red
+E Un navegador web es un ejemplo típico de cliente ligero.
+R Arquitectura cliente/servidor
+
+Q REST es:
+= Un estilo de arquitectura para servicios web basado en recursos y en los métodos HTTP
+- Un protocolo que obliga a usar XML
+- Un lenguaje de programación
+- Un sistema operativo
+E Suele usar JSON y los métodos GET, POST, PUT y DELETE.
+R Servicios web
+
+Q SOAP es:
+= Un protocolo de intercambio de mensajes en XML para servicios web
+- Un formato de imagen
+- Un estilo que usa solo JSON
+- Un gestor de bases de datos
+E Los servicios SOAP se describen con WSDL.
+R Servicios web
+
+Q El lenguaje que describe la interfaz de un servicio web SOAP es:
+= WSDL
+- HTML
+- CSS
+- YAML
+E Para REST se usa habitualmente la especificación OpenAPI.
+R Servicios web
+
+Q En una API REST, el método HTTP que se usa normalmente para crear un recurso nuevo es:
+= POST
+- GET
+- DELETE
+- HEAD
+E GET lee, PUT reemplaza, PATCH modifica parcialmente y DELETE borra.
+R Servicios web REST
+
+Q El middleware es:
+= Software que hace de intermediario entre aplicaciones o entre aplicaciones y servicios
+- El hardware del servidor
+- El sistema operativo del cliente
+- Un tipo de cable de red
+E Ejemplos: servidores de aplicaciones o colas de mensajes.
+R Arquitectura multicapa
+
+Q Una arquitectura de microservicios se caracteriza por:
+= Dividir la aplicación en servicios pequeños e independientes que se comunican por la red
+- Tener toda la aplicación en un único bloque
+- No usar bases de datos
+- Ejecutarse solo en el cliente
+E Lo contrario es una aplicación monolítica.
+R Arquitecturas de servicios
+
+Q El código de estado HTTP 404 significa:
+= Recurso no encontrado
+- Petición correcta
+- Error interno del servidor
+- Acceso prohibido
+E 200 = OK, 403 = prohibido, 500 = error interno del servidor.
+R Protocolos asociados

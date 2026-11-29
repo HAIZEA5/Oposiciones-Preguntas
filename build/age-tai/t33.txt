@@ -1,0 +1,79 @@
+Q Un cortafuegos (firewall) sirve para:
+= Filtrar el tráfico entre redes según unas reglas de seguridad
+- Eliminar virus de los ficheros
+- Hacer copias de seguridad
+- Asignar direcciones IP
+E Es la base de la seguridad perimetral.
+R Seguridad perimetral
+
+Q Una DMZ (zona desmilitarizada) es:
+= Una subred intermedia donde se ubican los servidores accesibles desde Internet, separada de la red interna
+- Una red sin ninguna protección
+- Una red solo para invitados Wi-Fi
+- Un tipo de VPN
+E Por ejemplo, el servidor web público.
+R Seguridad perimetral
+
+Q Una VPN (red privada virtual) permite:
+= Crear un túnel cifrado sobre una red pública para acceder de forma segura a una red privada
+- Aumentar la velocidad de Internet
+- Evitar instalar antivirus
+- Navegar sin dirección IP
+E Muy usada para el teletrabajo.
+R Redes privadas virtuales
+
+Q IPsec es:
+= Un conjunto de protocolos para asegurar las comunicaciones IP, muy usado en VPN
+- Un antivirus
+- Un tipo de cable de red
+- Un sistema operativo
+E Otras tecnologías VPN usan TLS (SSL-VPN) o WireGuard.
+R Redes privadas virtuales
+
+Q Un IDS es:
+= Un sistema que detecta intrusiones o actividad sospechosa en la red y avisa
+- Un sistema que impide siempre cualquier ataque
+- Un tipo de disco duro
+- Un gestor de correo
+E Un IPS, además de detectar, bloquea el tráfico malicioso.
+R Seguridad en redes
+
+Q La autenticación multifactor (MFA) combina:
+= Al menos dos tipos de factores: algo que sabes, algo que tienes o algo que eres
+- Dos contraseñas iguales
+- El usuario y el nombre del equipo
+- Dos antivirus distintos
+E Es imprescindible en el acceso remoto.
+R Acceso remoto seguro
+
+Q El protocolo seguro para administrar remotamente servidores por línea de comandos es:
+= SSH
+- Telnet
+- FTP
+- HTTP
+E Telnet transmite todo en claro, incluidas las contraseñas.
+R Acceso remoto seguro
+
+Q El modelo de seguridad «Zero Trust» se basa en:
+= No confiar por defecto en nada ni nadie y verificar siempre cada acceso
+- Confiar en todo lo que está dentro de la red interna
+- Prescindir de las contraseñas
+- Desactivar los cortafuegos
+E Sustituye la idea de un perímetro de confianza.
+R Seguridad en redes
+
+Q Una solución EDR en el puesto de usuario sirve para:
+= Detectar y responder a amenazas en los equipos finales analizando su comportamiento
+- Hacer copias de seguridad
+- Conectar impresoras
+- Gestionar el correo
+E Va más allá del antivirus tradicional basado en firmas.
+R Seguridad en el puesto del usuario
+
+Q El NAT (traducción de direcciones de red) permite:
+= Que varios equipos con IP privadas salgan a Internet con una o pocas IP públicas
+- Cifrar el tráfico
+- Asignar nombres de dominio
+- Detectar virus
+E Además oculta la estructura de la red interna.
+R Seguridad perimetral

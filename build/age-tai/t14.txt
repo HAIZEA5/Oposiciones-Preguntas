@@ -1,0 +1,79 @@
+Q En el modelo relacional, la clave primaria:
+= Identifica de forma única cada fila de una tabla y no admite nulos
+- Relaciona una tabla con otra y puede repetirse
+- Es cualquier columna con índice
+- Es siempre un número autoincremental
+E La clave ajena (foránea) es la que referencia la clave primaria de otra tabla.
+R SGBD relacionales
+
+Q Las propiedades ACID de las transacciones son:
+= Atomicidad, consistencia, aislamiento y durabilidad
+- Acceso, control, integridad y disponibilidad
+- Autenticación, cifrado, integridad y datos
+- Agilidad, coherencia, indexación y distribución
+E Garantizan que las transacciones se ejecutan de forma fiable.
+R SGBD relacionales
+
+Q El componente del SGBD que guarda la información sobre la estructura de la base de datos (tablas, columnas, permisos) es:
+= El diccionario de datos o catálogo
+- El optimizador de consultas
+- El log de transacciones
+- El buffer de memoria
+E El log de transacciones permite recuperar la base de datos tras un fallo.
+R SGBD: componentes
+
+Q Según la arquitectura ANSI/SPARC, los tres niveles de una base de datos son:
+= Externo, conceptual e interno
+- Físico, lógico y de red
+- Cliente, servidor y almacenamiento
+- Datos, aplicación y presentación
+E Permite la independencia lógica y física de los datos.
+R Arquitectura ANSI/SPARC
+
+Q MongoDB es un ejemplo de base de datos:
+= NoSQL orientada a documentos
+- Relacional
+- Jerárquica
+- Orientada a grafos
+E Neo4j es orientada a grafos y Redis es clave-valor.
+R Bases de datos NoSQL
+
+Q Según el teorema CAP, un sistema distribuido no puede garantizar a la vez:
+= Consistencia, disponibilidad y tolerancia a particiones
+- Atomicidad, consistencia y durabilidad
+- Seguridad, rendimiento y coste
+- Integridad, confidencialidad y disponibilidad
+E Solo puede asegurar dos de las tres a la vez.
+R Bases de datos NoSQL
+
+Q ¿Cuál de estos es un sistema gestor de bases de datos relacional?
+= PostgreSQL
+- MongoDB
+- Cassandra
+- Neo4j
+E Otros relacionales: Oracle, MySQL, SQL Server.
+R SGBD relacionales
+
+Q Un índice en una tabla sirve principalmente para:
+= Acelerar las búsquedas y consultas
+- Cifrar los datos
+- Evitar copias de seguridad
+- Aumentar el tamaño de las filas
+E A cambio, ralentiza algo las inserciones y actualizaciones.
+R SGBD: componentes
+
+Q La integridad referencial garantiza que:
+= Un valor de clave ajena exista como clave primaria en la tabla referenciada (o sea nulo)
+- Ninguna columna tenga valores nulos
+- Todas las tablas tengan el mismo número de filas
+- Las contraseñas estén cifradas
+E Evita, por ejemplo, pedidos de clientes que no existen.
+R SGBD relacionales
+
+Q Las bases de datos orientadas a objetos se caracterizan por:
+= Almacenar objetos con sus atributos y métodos, admitiendo herencia
+- Guardar los datos solo en tablas planas
+- No permitir relaciones entre datos
+- Usar exclusivamente SQL estándar
+E Integran conceptos de la programación orientada a objetos.
+R Bases de datos orientadas a objetos

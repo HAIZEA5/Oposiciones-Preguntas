@@ -1,0 +1,79 @@
+Q El origen de Internet se sitúa en la red:
+= ARPANET, del Departamento de Defensa de EE. UU.
+- Ethernet
+- La red telefónica europea
+- La red de la Universidad de Oxford
+E Nació a finales de los años sesenta.
+R Origen y evolución de Internet
+
+Q La World Wide Web fue creada en el CERN por:
+= Tim Berners-Lee
+- Bill Gates
+- Vinton Cerf
+- Linus Torvalds
+E Vinton Cerf es uno de los padres del protocolo TCP/IP.
+R Origen y evolución de Internet
+
+Q El puerto por defecto de HTTP es:
+= 80
+- 443
+- 21
+- 22
+E HTTPS usa el 443, FTP el 21 y SSH el 22.
+R Protocolos HTTP y HTTPS
+
+Q HTTPS es:
+= HTTP protegido mediante cifrado TLS
+- Una versión de HTTP sin cabeceras
+- Un protocolo de correo
+- Un lenguaje de programación web
+E Garantiza la confidencialidad e integridad de la comunicación y autentica al servidor.
+R HTTPS y SSL/TLS
+
+Q El protocolo que ha sustituido a SSL, ya obsoleto, es:
+= TLS
+- SSH
+- FTP
+- SNMP
+E Se recomiendan las versiones TLS 1.2 y 1.3.
+R SSL/TLS
+
+Q El sistema que traduce nombres de dominio en direcciones IP es:
+= DNS
+- DHCP
+- NAT
+- ARP
+E Por ejemplo, traduce boe.es a la IP del servidor.
+R Principales servicios de Internet
+
+Q HTTP es un protocolo «sin estado», lo que significa que:
+= Cada petición es independiente y el servidor no recuerda las anteriores por sí mismo
+- No transmite datos
+- No usa TCP
+- Solo funciona en redes locales
+E Para mantener la sesión se usan, por ejemplo, cookies.
+R Protocolo HTTP
+
+Q En una conexión HTTPS, el certificado digital del servidor sirve para:
+= Acreditar la identidad del sitio web y permitir establecer el cifrado
+- Acelerar la descarga
+- Bloquear la publicidad
+- Comprimir las páginas
+E Lo emite una autoridad de certificación de confianza.
+R HTTPS y SSL/TLS
+
+Q El organismo que asigna los nombres de dominio .es es:
+= Red.es (dominios .es)
+- La ICANN directamente a cada usuario
+- La Agencia Tributaria
+- El W3C
+E La ICANN coordina el sistema de nombres a escala mundial.
+R Arquitectura de Internet
+
+Q La versión de HTTP que trabaja sobre el protocolo QUIC (UDP) es:
+= HTTP/3
+- HTTP/1.0
+- HTTP/1.1
+- HTTP/2
+E HTTP/2 introdujo la multiplexación sobre TCP.
+R Estado actual de Internet

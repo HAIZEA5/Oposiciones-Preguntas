@@ -1,0 +1,79 @@
+Q El aprendizaje automático (machine learning) en el que el modelo se entrena con datos etiquetados se llama:
+= Aprendizaje supervisado
+- Aprendizaje no supervisado
+- Aprendizaje por refuerzo
+- Sistema experto
+E El no supervisado busca patrones en datos sin etiquetar, como en el clustering.
+R Fundamentos de IA
+
+Q El aprendizaje por refuerzo se basa en:
+= Un agente que aprende mediante recompensas y penalizaciones
+- Datos etiquetados por personas
+- Agrupar datos parecidos
+- Reglas escritas a mano por expertos
+E Se usa, por ejemplo, en juegos y robótica.
+R Fundamentos de IA
+
+Q Los modelos de lenguaje de gran tamaño (LLM) se basan principalmente en la arquitectura:
+= Transformer
+- Árboles de decisión
+- Regresión lineal
+- Sistemas expertos basados en reglas
+E Es la base de los asistentes conversacionales actuales.
+R Tecnologías de IA
+
+Q Un riesgo propio de la IA generativa es:
+= Que genere información falsa con apariencia verosímil (alucinaciones)
+- Que no pueda procesar texto
+- Que no funcione sin conexión eléctrica
+- Que solo trabaje con números
+E También hay riesgos de sesgo y de fuga de datos confidenciales.
+R Uso responsable y riesgos
+
+Q OLTP se refiere a sistemas:
+= De procesamiento de transacciones en línea, con muchas operaciones cortas de lectura y escritura
+- De análisis multidimensional de grandes volúmenes históricos
+- De copia de seguridad
+- De gestión de redes
+E OLAP es el procesamiento analítico, típico de los almacenes de datos.
+R OLTP y OLAP
+
+Q Un cubo OLAP permite:
+= Analizar datos desde varias dimensiones (por ejemplo, tiempo, territorio y producto)
+- Registrar ventas en tiempo real
+- Cifrar bases de datos
+- Programar copias de seguridad
+E Operaciones típicas: drill-down, roll-up, slice y dice.
+R OLTP y OLAP
+
+Q Un data warehouse (almacén de datos) es:
+= Un repositorio integrado de datos históricos orientado al análisis y la toma de decisiones
+- La base de datos operativa de una aplicación
+- Un disco duro externo
+- Un servidor de correo
+E Se carga mediante procesos ETL (extracción, transformación y carga).
+R Inteligencia de negocio
+
+Q Un cuadro de mando (dashboard) sirve para:
+= Mostrar de forma visual los indicadores clave (KPI) de una organización
+- Programar en Java
+- Administrar usuarios del directorio
+- Configurar el cortafuegos
+E Es una herramienta típica de inteligencia de negocio.
+R Inteligencia de negocio y cuadros de mando
+
+Q El Reglamento europeo de IA clasifica los sistemas según:
+= Su nivel de riesgo
+- Su precio
+- El país de fabricación
+- El lenguaje de programación
+E Hay prácticas prohibidas, sistemas de alto riesgo, obligaciones de transparencia y riesgo mínimo.
+R Reglamento (UE) 2024/1689
+
+Q ETL significa:
+= Extracción, transformación y carga de datos
+- Envío, transmisión y lectura
+- Entrada, tratamiento y listado
+- Encriptación, transporte y limpieza
+E Es el proceso que alimenta el almacén de datos.
+R Inteligencia de negocio

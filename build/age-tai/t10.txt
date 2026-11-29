@@ -1,0 +1,79 @@
+Q En la arquitectura de Von Neumann, datos e instrucciones:
+= Se almacenan en la misma memoria
+- Se almacenan en memorias separadas con buses distintos
+- Solo se guardan en registros de la CPU
+- Se guardan siempre en el disco duro
+E La arquitectura Harvard es la que separa la memoria de instrucciones y la de datos.
+R Arquitectura de ordenadores
+
+Q La unidad de la CPU que realiza las operaciones aritméticas y lógicas es:
+= La ALU (unidad aritmético-lógica)
+- La unidad de control
+- La memoria caché
+- El bus de direcciones
+E La unidad de control interpreta las instrucciones y coordina al resto.
+R Arquitectura de ordenadores
+
+Q El registro que contiene la dirección de la siguiente instrucción a ejecutar es:
+= El contador de programa (PC)
+- El registro de instrucción (IR)
+- El acumulador
+- El registro de estado
+E El IR guarda la instrucción que se está ejecutando.
+R Arquitectura de ordenadores
+
+Q Ordenadas de más rápida a más lenta, las memorias son:
+= Registros, caché, RAM, disco
+- RAM, caché, registros, disco
+- Caché, registros, disco, RAM
+- Disco, RAM, caché, registros
+E Es la jerarquía de memoria: cuanto más rápida, más cara y de menor capacidad.
+R Jerarquía de memoria
+
+Q El número binario 1010 equivale en decimal a:
+= 10
+- 12
+- 8
+- 5
+E 1×8 + 0×4 + 1×2 + 0×1 = 10.
+R Representación de la información
+
+Q El número hexadecimal FF equivale en decimal a:
+= 255
+- 256
+- 160
+- 99
+E F = 15; 15×16 + 15 = 255.
+R Representación de la información
+
+Q El código de caracteres que puede representar prácticamente todos los alfabetos del mundo es:
+= Unicode (por ejemplo, en su codificación UTF-8)
+- ASCII de 7 bits
+- EBCDIC
+- BCD
+E El ASCII estándar solo tiene 128 caracteres.
+R Representación de la información
+
+Q El bus que indica la posición de memoria a la que se quiere acceder es:
+= El bus de direcciones
+- El bus de datos
+- El bus de control
+- El bus USB
+E Su anchura determina cuánta memoria se puede direccionar.
+R Arquitectura de ordenadores
+
+Q La BIOS o UEFI de un equipo:
+= Es el firmware que inicializa el hardware y arranca el sistema operativo
+- Es una parte del sistema operativo Windows
+- Es un tipo de memoria RAM
+- Es el procesador gráfico
+E UEFI sustituye a la BIOS clásica y admite, por ejemplo, el arranque seguro (Secure Boot).
+R Componentes internos
+
+Q Un sistema de información está formado por:
+= Personas, procedimientos, datos, hardware y software orientados a gestionar información
+- Solo los ordenadores de una organización
+- Solo la base de datos
+- Únicamente los programas instalados
+E No es solo tecnología: incluye a los usuarios y los procesos.
+R Sistemas de información

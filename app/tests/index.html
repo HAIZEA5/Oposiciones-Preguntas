@@ -223,6 +223,7 @@ details.otras{margin:-4px 0 16px}details.otras summary{cursor:pointer;color:var(
 <script src="data/gobierno-vasco-administrativo.js"></script>
 <script src="data/age-administrativo.js"></script>
 <script src="data/age-auxiliar.js"></script>
+<script src="data/age-tai.js"></script>
 <script src="data/getxo-conserje.js"></script>
 <script src="data/barakaldo-conserje-escolar.js"></script>
 <script>const RESUMENES = {};</script>
@@ -248,7 +249,7 @@ details.otras{margin:-4px 0 16px}details.otras summary{cursor:pointer;color:var(
     t.preguntas=extra.concat(t.preguntas);
   }));
 })();
-const CORTO={"getxo-administrativo":"Getxo","abanto-administrativo":"Abanto","getxo-kirolak-auxiliar":"Getxo Kirolak","biblioteca-dfb":"Biblioteca DFB","ehu-administrativa":"UPV/EHU","getxo-conserje":"Getxo Conserje","barakaldo-conserje-escolar":"Barakaldo Conserje","gobierno-vasco-administrativo":"Gobierno Vasco","age-administrativo":"Estado C1","age-auxiliar":"Estado C2"};
+const CORTO={"getxo-administrativo":"Getxo","abanto-administrativo":"Abanto","getxo-kirolak-auxiliar":"Getxo Kirolak","biblioteca-dfb":"Biblioteca DFB","ehu-administrativa":"UPV/EHU","getxo-conserje":"Getxo Conserje","barakaldo-conserje-escolar":"Barakaldo Conserje","gobierno-vasco-administrativo":"Gobierno Vasco","age-administrativo":"Estado C1","age-auxiliar":"Estado C2","age-tai":"Estado TAI"};
 const corto=o=>CORTO[o.id]||o.nombre;
 /* Cómo puntúa el examen real según las bases (para traducir el simulacro a puntos de verdad) */
 const REAL={
@@ -256,7 +257,7 @@ const REAL={
   "biblioteca-dfb":{preguntas:40,acierto:1,fallo:.33,bases:"Bases (parte teórica): 40 preguntas en 1 h 30 min, +1 por acierto, −0,33 por fallo. No indican nota mínima."},
   "ehu-administrativa":{preguntas:60,acierto:1,fallo:0,bases:"Bases: 60 preguntas en 80 minutos y los fallos no restan."}
 };
-const SIM_DEF={"biblioteca-dfb":{n:40,min:90,pena:"0.3333333333"},"age-administrativo":{n:90,min:100,pena:"0.3333333333"},"age-auxiliar":{n:110,min:110,pena:"0.3333333333"}};
+const SIM_DEF={"biblioteca-dfb":{n:40,min:90,pena:"0.3333333333"},"age-administrativo":{n:90,min:100,pena:"0.3333333333"},"age-auxiliar":{n:110,min:110,pena:"0.3333333333"},"age-tai":{n:100,min:120,pena:"0.3333333333"}};
 /* Puntos flojos detectados en exámenes reales: esos temas salen primero en la tanda del día */
 const FOCO={
   "biblioteca-dfb":{temas:["t01","t02","t08","t09","t10"],nombre:"Constitución, Estatuto, euskera, igualdad y protección de datos",txt:"En los dos exámenes de Getxo (27/10) acertaste solo 5 de 24 preguntas de Constitución y Estatuto: ahora esos temas salen primero en tu tanda diaria, con las preguntas reales de los dos exámenes."},

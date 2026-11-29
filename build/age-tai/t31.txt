@@ -1,0 +1,79 @@
+Q ¿Cuántas capas tiene el modelo de referencia OSI?
+= 7
+- 4
+- 5
+- 3
+E Física, enlace, red, transporte, sesión, presentación y aplicación.
+R Modelo OSI
+
+Q En el modelo OSI, el enrutamiento de paquetes entre redes corresponde a la capa:
+= De red (capa 3)
+- De enlace (capa 2)
+- De transporte (capa 4)
+- De aplicación (capa 7)
+E El protocolo IP trabaja en esta capa.
+R Modelo OSI
+
+Q La dirección MAC pertenece a la capa:
+= De enlace de datos (capa 2)
+- Física (capa 1)
+- De red (capa 3)
+- De sesión (capa 5)
+E Identifica la tarjeta de red y tiene 48 bits.
+R Modelo OSI
+
+Q TCP, frente a UDP:
+= Está orientado a conexión y garantiza la entrega ordenada de los datos
+- No garantiza la entrega
+- Es más rápido porque no confirma nada
+- Trabaja en la capa de red
+E UDP es no orientado a conexión y se usa, por ejemplo, en streaming o DNS.
+R Protocolos TCP/IP
+
+Q El establecimiento de una conexión TCP se realiza mediante:
+= El saludo en tres pasos (SYN, SYN-ACK, ACK)
+- Un único paquete SYN
+- Una petición HTTP
+- Un mensaje ARP
+E Se conoce en inglés como «three-way handshake».
+R Protocolos TCP/IP
+
+Q Una dirección IPv4 tiene:
+= 32 bits
+- 64 bits
+- 128 bits
+- 48 bits
+E IPv6 usa direcciones de 128 bits.
+R Protocolos TCP/IP
+
+Q La máscara 255.255.255.0 equivale en notación CIDR a:
+= /24
+- /16
+- /8
+- /32
+E 24 bits a 1 para la parte de red.
+R Direccionamiento IP
+
+Q ¿Cuál de estas direcciones IP es privada?
+= 192.168.1.10
+- 8.8.8.8
+- 80.58.61.250
+- 193.146.1.1
+E Rangos privados: 10.0.0.0/8, 172.16.0.0/12 y 192.168.0.0/16.
+R Direccionamiento IP
+
+Q El protocolo que obtiene la dirección MAC a partir de una dirección IP es:
+= ARP
+- DNS
+- DHCP
+- ICMP
+E ICMP lo usa, por ejemplo, el comando ping.
+R Protocolos TCP/IP
+
+Q El modelo TCP/IP tiene, en su versión más habitual:
+= 4 capas: acceso a red, Internet, transporte y aplicación
+- 7 capas como OSI
+- 2 capas
+- 10 capas
+E Las capas de sesión y presentación de OSI se integran en la de aplicación.
+R Modelo TCP/IP

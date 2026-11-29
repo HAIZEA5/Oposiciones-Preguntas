@@ -1,0 +1,79 @@
+Q La encapsulación en programación orientada a objetos consiste en:
+= Ocultar el estado interno de un objeto y permitir el acceso solo mediante sus métodos
+- Que una clase herede de otra
+- Que un método tenga varias versiones con distintos parámetros
+- Crear objetos a partir de una clase
+E Se consigue, por ejemplo, con atributos privados y métodos públicos.
+R Programación orientada a objetos
+
+Q La herencia permite:
+= Que una clase hija reutilice y amplíe los atributos y métodos de una clase padre
+- Que un objeto se copie a sí mismo
+- Que una clase no tenga métodos
+- Que dos clases compartan la misma instancia
+E Por ejemplo, «Coche» hereda de «Vehículo».
+R Herencia
+
+Q La sobrecarga de métodos consiste en:
+= Definir varios métodos con el mismo nombre y distintos parámetros en la misma clase
+- Redefinir en la clase hija un método heredado
+- Llamar a un método muchas veces
+- Tener un método sin parámetros
+E Redefinir un método heredado con la misma firma es la sobrescritura (override).
+R Sobrecarga
+
+Q El polimorfismo permite que:
+= Un mismo mensaje se comporte de forma distinta según la clase del objeto que lo recibe
+- Una clase tenga un solo objeto
+- Los atributos sean públicos
+- Un objeto no tenga clase
+E Por ejemplo, el método «dibujar()» de un círculo y de un cuadrado.
+R Polimorfismo
+
+Q Una clase abstracta es la que:
+= No se puede instanciar directamente y sirve de base para otras clases
+- No tiene atributos
+- Solo tiene métodos estáticos
+- Se crea en tiempo de ejecución
+E Puede declarar métodos sin implementar que deben completar las hijas.
+R Programación orientada a objetos
+
+Q El patrón de diseño que garantiza que una clase tenga una única instancia es:
+= Singleton
+- Observer
+- Factory
+- Adapter
+E Observer avisa a varios objetos de un cambio; Factory crea objetos; Adapter adapta interfaces.
+R Patrones de diseño
+
+Q El patrón Modelo-Vista-Controlador (MVC) separa:
+= Los datos, la presentación y la lógica que los coordina
+- El hardware, el software y la red
+- El cliente, el servidor y la base de datos física
+- Las pruebas, el código y la documentación
+E Es muy habitual en aplicaciones web.
+R Patrones de diseño
+
+Q En UML, el diagrama que muestra las clases, sus atributos, métodos y relaciones es:
+= El diagrama de clases
+- El diagrama de casos de uso
+- El diagrama de secuencia
+- El diagrama de despliegue
+E El de casos de uso muestra lo que hacen los actores con el sistema.
+R UML
+
+Q En UML, el diagrama que muestra el intercambio de mensajes entre objetos ordenado en el tiempo es:
+= El diagrama de secuencia
+- El diagrama de clases
+- El diagrama de componentes
+- El diagrama de objetos
+E Es un diagrama de interacción.
+R UML
+
+Q Una ventaja de la orientación a objetos es:
+= La reutilización del código y un mantenimiento más sencillo
+- Que no necesita compilación
+- Que siempre es más rápida que cualquier otro paradigma
+- Que no permite errores
+E Como inconveniente, puede añadir complejidad en programas pequeños.
+R Ventajas e inconvenientes

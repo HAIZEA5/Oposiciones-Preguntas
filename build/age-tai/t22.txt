@@ -1,0 +1,79 @@
+Q HTML es:
+= Un lenguaje de marcado para estructurar el contenido de las páginas web
+- Un lenguaje de programación compilado
+- Un protocolo de transferencia
+- Un sistema gestor de bases de datos
+E El aspecto visual se define con CSS y el comportamiento con JavaScript.
+R Lenguajes: HTML
+
+Q CSS se utiliza para:
+= Definir la presentación y el estilo de las páginas web
+- Guardar datos en el servidor
+- Cifrar las comunicaciones
+- Programar la lógica del servidor
+E Por ejemplo: colores, tipos de letra, márgenes o diseño adaptable.
+R Desarrollo front-end
+
+Q JavaScript se ejecuta tradicionalmente:
+= En el navegador del cliente, aunque también puede ejecutarse en el servidor con Node.js
+- Solo en el servidor de base de datos
+- Solo en el sistema operativo Windows
+- Solo dentro de documentos XML
+E Es el lenguaje de script del front-end.
+R Lenguajes de script
+
+Q El diseño web adaptable (responsive) consiste en:
+= Que la página se adapte al tamaño de la pantalla de cada dispositivo
+- Que la página responda más rápido
+- Que la web tenga versión en varios idiomas
+- Que el servidor responda a los correos
+E Se consigue, entre otras cosas, con media queries de CSS.
+R Desarrollo multidispositivo
+
+Q Un documento XML se considera «bien formado» cuando:
+= Cumple las reglas de sintaxis de XML (etiquetas cerradas y bien anidadas, un único elemento raíz…)
+- Es válido según un esquema XSD
+- Tiene estilos CSS
+- Pesa menos de 1 MB
+E «Válido» es un nivel más: además cumple un DTD o un esquema XSD.
+R Lenguajes: XML
+
+Q XSLT sirve para:
+= Transformar documentos XML en otros formatos (otro XML, HTML, texto…)
+- Validar documentos XML
+- Consultar bases de datos relacionales
+- Cifrar ficheros
+E La validación se hace con DTD o XSD.
+R Derivaciones de XML
+
+Q ¿Cuál de estos es un lenguaje que se ejecuta en el lado del servidor?
+= PHP
+- CSS
+- HTML
+- SVG
+E También: Java, C#, Python o JavaScript con Node.js.
+R Desarrollo en servidor
+
+Q El DOM (Document Object Model) es:
+= La representación en forma de árbol de un documento HTML que se puede manipular con JavaScript
+- Un servidor web
+- Un formato de imagen
+- Un tipo de base de datos
+E Permite cambiar el contenido de la página sin recargarla.
+R Navegadores y lenguajes web
+
+Q Una aplicación web progresiva (PWA) es:
+= Una web que puede instalarse y funcionar como una aplicación, incluso sin conexión
+- Una aplicación de escritorio clásica
+- Un servidor de correo
+- Un lenguaje de programación
+E Usa, entre otras cosas, un service worker.
+R Desarrollo multiplataforma
+
+Q AJAX permite:
+= Que la página intercambie datos con el servidor sin recargarse entera
+- Diseñar bases de datos
+- Comprimir imágenes
+- Proteger contra virus
+E Hoy se usa sobre todo con la API fetch.
+R Lenguajes de programación web

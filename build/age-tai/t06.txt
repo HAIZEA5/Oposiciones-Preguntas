@@ -1,0 +1,63 @@
+Q Según el Reglamento eIDAS, la firma electrónica que tiene un efecto jurídico equivalente al de una firma manuscrita es:
+= La firma electrónica cualificada
+- La firma electrónica simple
+- La firma electrónica avanzada no basada en certificado
+- Cualquier firma realizada desde una sede electrónica
+E La firma cualificada es una firma avanzada creada con un dispositivo cualificado y basada en un certificado cualificado.
+R Reglamento (UE) 910/2014 (eIDAS), art. 25.2
+
+Q El Reglamento europeo que regula la identificación electrónica y los servicios de confianza es:
+= El Reglamento (UE) 910/2014, conocido como eIDAS
+- El Reglamento (UE) 2016/679
+- La Directiva NIS2
+- El Reglamento (UE) 2024/1689
+E El RGPD es el 2016/679 y el Reglamento de IA es el 2024/1689. eIDAS fue modificado en 2024 (eIDAS2) para crear la Cartera Europea de Identidad Digital.
+R Reglamento eIDAS
+
+Q En España, la ley que regula determinados aspectos de los servicios electrónicos de confianza es:
+= La Ley 6/2020, de 11 de noviembre
+- La Ley 59/2003, de firma electrónica, todavía vigente
+- La Ley 34/2002 (LSSI) en exclusiva
+- La Ley 40/2015
+E La Ley 6/2020 derogó la antigua Ley 59/2003 de firma electrónica.
+R Ley 6/2020
+
+Q Un servicio de confianza que acredita que unos datos existían en un momento determinado es:
+= El sello de tiempo electrónico
+- El sello electrónico de órgano
+- La firma electrónica simple
+- El certificado de autenticación de sitio web
+E El sello electrónico identifica a una persona jurídica u órgano; el sello de tiempo vincula datos a una fecha y hora.
+R Reglamento eIDAS
+
+Q El DNI electrónico incorpora un chip con:
+= Certificados para autenticarse y para firmar electrónicamente
+- Solo la fotografía del titular
+- Solo la huella dactilar
+- Únicamente el número de la Seguridad Social
+E Las versiones actuales permiten además la lectura sin contacto (NFC) desde el móvil.
+R DNI electrónico
+
+Q El organismo que expide el DNI electrónico es:
+= La Dirección General de la Policía
+- La Fábrica Nacional de Moneda y Timbre en exclusiva
+- La Agencia Tributaria
+- El Ministerio de Justicia
+E La FNMT-RCM es un prestador de servicios de confianza que emite otros certificados.
+R DNI electrónico
+
+Q La sociedad de la información se caracteriza principalmente por:
+= El uso generalizado de las tecnologías de la información y comunicación en la vida social y económica
+- La desaparición de los documentos en papel por ley
+- El uso exclusivo de Internet por las Administraciones
+- La prohibición del comercio tradicional
+E La LSSI (Ley 34/2002) regula los servicios de la sociedad de la información y el comercio electrónico.
+R Sociedad de la información
+
+Q La firma electrónica avanzada, entre otros requisitos, debe:
+= Estar vinculada al firmante de manera única y permitir detectar cualquier modificación posterior de los datos firmados
+- Hacerse siempre con el DNI electrónico
+- Ir acompañada de una firma manuscrita escaneada
+- Ser emitida por un notario
+E Son los requisitos del art. 26 del Reglamento eIDAS.
+R Reglamento eIDAS, art. 26

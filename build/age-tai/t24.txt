@@ -1,0 +1,79 @@
+Q Git es:
+= Un sistema de control de versiones distribuido
+- Un sistema de control de versiones centralizado
+- Un servidor de aplicaciones
+- Un lenguaje de programación
+E Subversion (SVN) es un ejemplo de control de versiones centralizado.
+R Control de versiones
+
+Q En Git, el comando que sube los commits locales al repositorio remoto es:
+= git push
+- git pull
+- git clone
+- git init
+E git pull trae y fusiona los cambios del remoto; git clone copia un repositorio.
+R Control de versiones
+
+Q En Git, una rama (branch) permite:
+= Desarrollar cambios en una línea independiente sin afectar a la principal
+- Borrar el historial
+- Cifrar el código
+- Desplegar en producción automáticamente
+E Después se integra con un merge o una pull request.
+R Control de versiones
+
+Q En el modelo en cascada:
+= Las fases se realizan de forma secuencial y cada una empieza cuando termina la anterior
+- Se entregan versiones cada dos semanas
+- No hay fase de pruebas
+- El cliente participa a diario
+E Es el enfoque clásico frente a las metodologías ágiles.
+R Metodologías clásicas
+
+Q En Scrum, cada iteración de trabajo de duración fija se llama:
+= Sprint
+- Hito
+- Release
+- Kanban
+E Suele durar entre una y cuatro semanas.
+R Metodologías ágiles
+
+Q En Scrum, el responsable de gestionar y priorizar la pila del producto (product backlog) es:
+= El Product Owner
+- El Scrum Master
+- El equipo de desarrollo
+- El cliente final directamente
+E El Scrum Master facilita el proceso y elimina impedimentos.
+R Metodologías ágiles
+
+Q La integración continua consiste en:
+= Integrar los cambios de código con frecuencia y verificarlos automáticamente con compilación y pruebas
+- Hacer una única integración al final del proyecto
+- Trabajar sin control de versiones
+- Probar solo en producción
+E Herramientas típicas: Jenkins, GitLab CI o GitHub Actions.
+R Integración continua
+
+Q Las pruebas que verifican de forma aislada el funcionamiento de una función o clase son:
+= Pruebas unitarias
+- Pruebas de aceptación
+- Pruebas de carga
+- Pruebas de integración
+E Las de integración comprueban que varios módulos funcionan juntos.
+R Pruebas
+
+Q Las pruebas de caja negra:
+= Comprueban el comportamiento a partir de entradas y salidas, sin mirar el código interno
+- Revisan el código línea a línea
+- Solo se hacen en el hardware
+- Las hace siempre el propio programador
+E Las de caja blanca sí tienen en cuenta la estructura interna del código.
+R Pruebas
+
+Q GitHub y GitLab son ejemplos de:
+= Plataformas de desarrollo colaborativo basadas en Git
+- Sistemas operativos
+- Lenguajes de programación
+- Bases de datos NoSQL
+E Ofrecen repositorios, incidencias, revisiones de código y CI/CD.
+R Plataformas de desarrollo colaborativo

@@ -1,0 +1,79 @@
+Q Un lenguaje compilado se caracteriza por:
+= Traducir todo el código fuente a código máquina antes de ejecutarlo
+- Traducir y ejecutar el código línea a línea
+- No necesitar traducción
+- Ejecutarse solo en navegadores
+E Los interpretados traducen durante la ejecución.
+R Lenguajes de programación
+
+Q Una función recursiva es la que:
+= Se llama a sí misma
+- No devuelve ningún valor
+- Solo usa variables globales
+- Se ejecuta en paralelo
+E Necesita un caso base para terminar.
+R Bucles y recursividad
+
+Q Pasar un parámetro «por referencia» significa que:
+= La función recibe la dirección de la variable y puede modificar el original
+- La función recibe una copia y no altera el original
+- El parámetro es constante
+- El parámetro es opcional
+E Por valor se pasa una copia.
+R Procedimientos, funciones y parámetros
+
+Q ¿Cuántas veces se ejecuta el cuerpo de este bucle? «for i = 1 to 5»
+= 5
+- 4
+- 6
+- 1
+E i toma los valores 1, 2, 3, 4 y 5.
+R Bucles
+
+Q En la mayoría de lenguajes, el resultado de la expresión 7 % 3 (operador módulo) es:
+= 1
+- 2
+- 2,33
+- 0
+E El módulo devuelve el resto de la división entera: 7 = 2×3 + 1.
+R Operadores
+
+Q La expresión lógica (VERDADERO AND FALSO) OR VERDADERO vale:
+= VERDADERO
+- FALSO
+- Nulo
+- Error
+E (V AND F) = F; F OR V = V.
+R Operadores lógicos
+
+Q La diferencia principal entre un bucle «while» y uno «do-while» es que:
+= El do-while ejecuta el cuerpo al menos una vez
+- El while ejecuta el cuerpo al menos una vez
+- El do-while no puede terminar
+- No hay ninguna diferencia
+E El while comprueba la condición antes de entrar.
+R Bucles
+
+Q En la mayoría de lenguajes (C, Java, Python), el primer elemento de un vector o array tiene el índice:
+= 0
+- 1
+- -1
+- Depende del tamaño del array
+E En un array de 10 elementos, los índices van de 0 a 9.
+R Vectores
+
+Q Un registro (struct) en programación es:
+= Una estructura que agrupa campos de distinto tipo bajo un mismo nombre
+- Un array de elementos del mismo tipo
+- Una instrucción condicional
+- Un fichero de log
+E Por ejemplo: nombre (texto), edad (entero) y saldo (decimal).
+R Vectores y registros
+
+Q ¿Cuál de estos es un lenguaje interpretado de uso general?
+= Python
+- C
+- Ensamblador
+- Fortran compilado
+E Java se compila a bytecode que ejecuta la máquina virtual.
+R Lenguajes de programación

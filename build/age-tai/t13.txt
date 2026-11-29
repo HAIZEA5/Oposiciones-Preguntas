@@ -1,0 +1,79 @@
+Q El núcleo de un sistema operativo se denomina:
+= Kernel
+- Shell
+- BIOS
+- Driver
+E El shell es el intérprete de órdenes que usa el usuario.
+R Sistemas operativos
+
+Q En Linux, el comando que muestra el contenido de un directorio es:
+= ls
+- dir /w
+- cat
+- pwd
+E pwd muestra el directorio actual y cat el contenido de un fichero.
+R Unix y Linux
+
+Q En Linux, el comando chmod sirve para:
+= Cambiar los permisos de un fichero o directorio
+- Cambiar el propietario de un fichero
+- Cambiar de directorio
+- Mostrar los procesos activos
+E chown cambia el propietario; cd cambia de directorio; ps muestra procesos.
+R Unix y Linux
+
+Q En Linux, los permisos 755 sobre un fichero significan:
+= Propietario: lectura, escritura y ejecución; grupo y otros: lectura y ejecución
+- Todos: lectura, escritura y ejecución
+- Propietario: solo lectura; resto: nada
+- Propietario: lectura y escritura; resto: solo lectura
+E r = 4, w = 2, x = 1: 7 = rwx y 5 = r-x.
+R Unix y Linux
+
+Q El superusuario o administrador en sistemas Unix/Linux se llama:
+= root
+- admin
+- system
+- sudoer
+E Con sudo un usuario autorizado ejecuta órdenes con privilegios de root.
+R Unix y Linux
+
+Q El sistema de archivos nativo de las versiones actuales de Windows es:
+= NTFS
+- ext4
+- APFS
+- FAT12
+E ext4 es habitual en Linux y APFS en macOS.
+R Sistemas Windows
+
+Q La base de datos jerárquica de configuración de Windows es:
+= El Registro de Windows
+- El Active Directory
+- El Visor de eventos
+- El Administrador de dispositivos
+E Se edita con regedit.
+R Sistemas Windows
+
+Q El sistema operativo móvil de Google está basado en:
+= El núcleo Linux
+- El núcleo de Windows NT
+- macOS
+- MS-DOS
+E iOS, de Apple, deriva de Darwin, base de macOS.
+R Sistemas operativos móviles
+
+Q La técnica que permite usar parte del disco como si fuera memoria RAM es:
+= La memoria virtual (paginación/intercambio)
+- La memoria caché
+- El RAID
+- La desfragmentación
+E En Windows es el archivo de paginación; en Linux, la partición o fichero swap.
+R Gestión de memoria
+
+Q Un proceso en un sistema operativo es:
+= Un programa en ejecución con sus recursos asignados
+- Un fichero ejecutable guardado en disco
+- Un usuario conectado
+- Un controlador de dispositivo
+E Un proceso puede contener varios hilos (threads).
+R Sistemas operativos

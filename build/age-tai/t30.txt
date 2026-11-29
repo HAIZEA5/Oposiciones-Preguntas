@@ -1,0 +1,79 @@
+Q La fibra óptica transmite la información mediante:
+= Pulsos de luz
+- Impulsos eléctricos
+- Ondas de radio
+- Ondas sonoras
+E Es inmune a las interferencias electromagnéticas.
+R Medios de transmisión
+
+Q La fibra monomodo, frente a la multimodo:
+= Permite mayores distancias y anchos de banda
+- Solo sirve para distancias muy cortas
+- Usa cobre en el núcleo
+- Es más gruesa
+E Su núcleo es más fino y la luz viaja en un único modo.
+R Medios de transmisión
+
+Q Una comunicación full-dúplex es la que:
+= Permite transmitir en ambos sentidos a la vez
+- Solo transmite en un sentido
+- Transmite en ambos sentidos pero no a la vez
+- No necesita medio físico
+E Simplex: un solo sentido. Half-dúplex: ambos, pero alternando (como un walkie-talkie).
+R Modos de comunicación
+
+Q Un switch o conmutador:
+= Reenvía las tramas solo al puerto del destino según su dirección MAC
+- Repite la señal a todos los puertos
+- Enruta paquetes entre redes distintas por IP
+- Asigna direcciones IP
+E El hub repite a todos los puertos; el router enruta entre redes.
+R Equipos de interconexión
+
+Q Las redes de conmutación de paquetes:
+= Dividen la información en paquetes que pueden seguir rutas distintas
+- Reservan un circuito fijo durante toda la comunicación
+- Solo sirven para voz analógica
+- No usan direcciones
+E La red telefónica clásica usaba conmutación de circuitos.
+R Redes de conmutación
+
+Q En una red de difusión (broadcast):
+= Todos los equipos comparten el medio y reciben lo que se transmite
+- Cada par de equipos tiene un cable dedicado
+- Solo se comunican dos equipos
+- No hay medio compartido
+E Ejemplos: redes Wi-Fi o redes por satélite.
+R Redes de difusión
+
+Q La tecnología de comunicaciones móviles de quinta generación es:
+= 5G
+- LTE (4G)
+- UMTS (3G)
+- GSM (2G)
+E Ofrece más velocidad, menos latencia y más dispositivos conectados.
+R Comunicaciones móviles
+
+Q El estándar IEEE de las redes inalámbricas Wi-Fi es:
+= IEEE 802.11
+- IEEE 802.3
+- IEEE 802.15.1
+- IEEE 802.1Q
+E 802.3 es Ethernet, 802.15.1 es Bluetooth y 802.1Q define las VLAN.
+R Comunicaciones inalámbricas
+
+Q El protocolo de seguridad Wi-Fi más reciente y recomendado es:
+= WPA3
+- WEP
+- WPA
+- TKIP
+E WEP está totalmente roto y no debe usarse.
+R Comunicaciones inalámbricas
+
+Q El cable de par trenzado de categoría 6 se conecta habitualmente con el conector:
+= RJ-45
+- RJ-11
+- BNC
+- SC
+E RJ-11 es el de la línea telefónica; SC es un conector de fibra.
+R Medios de transmisión
