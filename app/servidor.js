@@ -28,7 +28,12 @@ function conectarWeb() {
   if (!k) { k = (Utilities.getUuid() + Utilities.getUuid()).replace(/-/g, ''); props.setProperty('clave_web', k); }
   var cfg = Utilities.base64EncodeWebSafe(JSON.stringify({ u: ScriptApp.getService().getUrl(), k: k }));
   var enlace = WEB + 'panel/#cfg=' + cfg;
-  var yo = Session.getEffectiveUser().getEmail();
+  /* Session.getEffectiveUser necesita un permiso que el cargador no pide: se saca el correo del dueño del Drive. */
+  var yo = '';
+  try { yo = Session.getEffectiveUser().getEmail(); } catch (e1) {}
+  if (!yo) { try { yo = DriveApp.getRootFolder().getOwner().getEmail(); } catch (e2) {} }
+  Logger.log('Enlace para conectar el panel (ábrelo en el móvil y en el ordenador): ' + enlace);
+  if (!yo) return 'No he podido mandar el correo: copia el enlace del registro de ejecución.';
   MailApp.sendEmail(yo, 'Conectar tu panel (abre este enlace en el móvil)',
     'Abre este enlace en el móvil (y en el ordenador si quieres). Solo hace falta una vez por navegador.\n\n' + enlace +
     '\n\nNo lo reenvíes: lleva la clave que protege tus datos. Si alguna vez se filtra, ejecuta «nuevaClave» en Apps Script y vuelve a ejecutar «conectarWeb».');
