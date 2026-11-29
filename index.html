@@ -791,8 +791,11 @@ function temas(oid,unica){
    const pend=t=>{const s=ap[opo.id+"/"+t.id]||{};return lecciones(t).some((_,i)=>!s[i])};
    const tSig=(ult&&conT.find(t=>t.id===ult&&pend(t)))||conT.find(pend)||conT[0];
    const n=reunir(opo.temas.map(t=>({o:opo,t}))).filter(it=>datos._q[it.p.k]!==undefined&&tocaHoy(it.p.k)).length;
-   h+=`<section class="ficha destaca"><h2>Practicar</h2>${n?`<p>${pl(n,"pregunta toca","preguntas tocan")} repasar hoy: las flashcards las sacan primero.</p>`:""}
-   <div class="acciones">${tSig?`<button class="btn" id="papr" data-apr="${tSig.id}">Aprender jugando · ${esc(tSig.sig||nombreTema(tSig))}</button>`:""}<button class="btn sec" id="pfc">Flashcards</button><button class="btn sec" id="psim">Simulacro</button></div></section>`;}
+   const tH=temaHoy(opo);
+   if(tH)h+=`<section class="ficha destaca hoy-grande"><span class="sig">20 minutos</span><h2>Estudiar hoy</h2><p>Toca: <strong>${esc(nombreTema(tH))}</strong>. Primero lo aprendes (resumen o vídeo), luego preguntas y un repaso rápido.</p>
+   <div class="acciones"><button class="btn" id="phoy">Empezar</button><button class="btn sec" data-vid="${tH.id}">Vídeo + preguntas</button></div></section>`;
+   h+=`<section class="ficha"><h2>Practicar</h2>${n?`<p>${pl(n,"pregunta toca","preguntas tocan")} repasar hoy: las flashcards las sacan primero.</p>`:""}
+   <div class="acciones">${tSig?`<button class="btn sec" id="papr" data-apr="${tSig.id}">Aprender jugando · ${esc(tSig.sig||nombreTema(tSig))}</button>`:""}<button class="btn sec" id="pfc">Flashcards</button><button class="btn sec" id="psim">Simulacro</button></div></section>`;}
   const dud=reunir(opo.temas.map(t=>({o:opo,t}))).filter(it=>esDudosa(it.p));
   if(dud.length&&hoyISO()<="2026-11-21")h+=`<section class="ficha"><span class="sig">Revisar</span><h2>Preguntas dudosas</h2><p>${pl(dud.length,"pregunta no tiene","preguntas no tienen")} respuesta oficial. Hazlas con el temario delante.</p>
   <div class="acciones"><button class="btn sec" id="pdud">Practicar las dudosas (${dud.length})</button></div></section>`;
@@ -827,6 +830,7 @@ function temas(oid,unica){
   h+=evolucion(opo.id);
   app.innerHTML=h;
   if(!unica)document.getElementById("vol").onclick=portada;
+  {const ph=document.getElementById("phoy"); if(ph)ph.onclick=()=>sesionHoy(opo.id);}
   document.getElementById("pfc").onclick=()=>{const empezar=()=>flashcards(elegir(reunir(opo.temas.map(t=>({o:opo,t}))),20),"Flashcards: 20 de todos los temas",empezar);empezar()};
   app.querySelectorAll("[data-fc]").forEach(b=>b.onclick=()=>{const t=opo.temas.find(x=>x.id===b.dataset.fc);const empezar=()=>flashcards(barajar(t.preguntas).map(p=>({p,o:opo,t})),(t.sig||"")+" · flashcards",empezar);empezar()});
   app.querySelectorAll("[data-fcf]").forEach(b=>b.onclick=()=>{const t=opo.temas.find(x=>x.id===b.dataset.fcf);const empezar=()=>{const s=estado(opo.id,t.id);const ps=t.preguntas.filter(p=>s.falladas.includes(fk(p)));if(!ps.length){temas(opo.id,OPOSICIONES.length===1);return}flashcards(barajar(ps).map(p=>({p,o:opo,t})),(t.sig||"")+" · falladas",empezar)};empezar()});
