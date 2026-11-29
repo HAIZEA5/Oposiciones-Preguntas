@@ -15,6 +15,8 @@ temas.txt: una línea por tema:  id | sig | título | subtítulo | incluye (opci
 """
 import json, os, re, sys
 
+# Prefijo propio para oposiciones cuyas tres primeras letras coinciden con otra (evita ids repetidos).
+PREFIJO = {"age-tai": "tai"}
 BASE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(BASE)
 
@@ -62,7 +64,7 @@ def build(opo, nombre, sub):
         tid, sig, titulo, subt = parts[:4]
         incl = [x.strip() for x in parts[4].split(",") if x.strip()] if len(parts) > 4 else []
         f = os.path.join(d, tid + ".txt")
-        ps = parse(f, f"{opo[:3]}{tid}") if os.path.exists(f) else []
+        ps = parse(f, f"{PREFIJO.get(opo, opo[:3])}{tid}") if os.path.exists(f) else []
         t = {"id": tid, "sig": sig, "titulo": titulo, "sub": subt, "preguntas": ps}
         if incl:
             t["incluye"] = incl
