@@ -51,7 +51,7 @@ button:focus-visible{outline:3px solid var(--brass);outline-offset:2px}
 .ficha h2{font-size:1.25rem;padding-right:64px}
 .ficha p{margin:6px 0 0;color:var(--soft);font-size:.95rem}
 .acciones{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
-.btn{border:0;border-radius:6px;padding:12px 18px;font-weight:700;background:var(--green);color:var(--card)}
+a.btn{text-decoration:none;display:inline-block;text-align:center}.btn{border:0;border-radius:6px;padding:12px 18px;font-weight:700;background:var(--green);color:var(--card)}
 .btn.sec{background:transparent;color:var(--green);border:1.5px solid var(--green)}
 .btn[disabled]{opacity:.4;cursor:default}
 .barra{display:flex;justify-content:space-between;align-items:baseline;font-size:.9rem;color:var(--soft);margin-bottom:8px}
@@ -440,7 +440,7 @@ function fusionar(a,b){
   const mez=k=>Object.assign({},vi[k]||{},nu[k]||{});
   Object.keys(vi).concat(Object.keys(nu)).forEach(k=>{
     if(k in o)return;
-    if(/^_(q|sr|conf|leido|secs|sup|apr|dias)$/.test(k))o[k]=mez(k);
+    if(/^_(q|sr|conf|leido|secs|sup|apr|dias|vid)$/.test(k))o[k]=mez(k);
     else if(k==="_hist"){o[k]={};Object.keys(Object.assign({},vi._hist,nu._hist)).forEach(d=>o[k][d]=Object.assign({},(vi._hist||{})[d],(nu._hist||{})[d]))}
     else if(k==="_sims"){const v=new Set(),L=[];(vi._sims||[]).concat(nu._sims||[]).forEach(x=>{const id=JSON.stringify(x);if(!v.has(id)){v.add(id);L.push(x)}});o[k]=L}
     else if(k==="_avisos"){o[k]=(vi._avisos||[]).concat((nu._avisos||[]).filter(x=>!(vi._avisos||[]).some(y=>y.k===x.k&&y.t===x.t)))}
@@ -640,7 +640,7 @@ function temas(oid,unica){
     const st=stats(t.preguntas), ap=Object.keys((datos._apr||{})[opo.id+"/"+t.id]||{}).length, nl=Math.ceil(n/POR_LECCION);
     const info=[pl(n,"pregunta","preguntas"), st.v?`<span class="pct ${clasePct(st.pct)}">${Math.round(st.pct*100)} %</span>`:"sin empezar", ap?`${ap}/${nl} lecciones`:""].filter(Boolean).join(" · ");
     h+=`<details class="tema"><summary><span class="ts">${esc(t.sig||"")}</span><span class="tt">${esc(nombreTema(t))}<small>${info}</small></span></summary>
-    <div class="acciones"><button class="btn" data-apr="${t.id}">Aprender jugando</button><button class="btn sec" data-fc="${t.id}">Flashcards</button><button class="btn sec" data-a="todo" data-t="${t.id}">Test</button><button class="btn sec" data-leer="${t.id}">Leer</button>${f?`<button class="btn sec" data-fcf="${t.id}">Flashcards de falladas (${f})</button>`:""}</div></details>`;
+    <div class="acciones"><button class="btn" data-vid="${t.id}">Vídeo + preguntas</button><button class="btn sec" data-apr="${t.id}">Aprender jugando</button><button class="btn sec" data-fc="${t.id}">Flashcards</button><button class="btn sec" data-a="todo" data-t="${t.id}">Test</button><button class="btn sec" data-leer="${t.id}">Leer</button>${f?`<button class="btn sec" data-fcf="${t.id}">Flashcards de falladas (${f})</button>`:""}</div></details>`;
   });
   h+='</div>';
   h+=evolucion(opo.id);
@@ -657,6 +657,7 @@ function temas(oid,unica){
   app.querySelectorAll("[data-a]").forEach(b=>b.onclick=()=>empezarTema(b.dataset.t,b.dataset.a));
   app.querySelectorAll("[data-leer]").forEach(b=>b.onclick=()=>leerTema(b.dataset.leer));
   app.querySelectorAll("[data-apr]").forEach(b=>b.onclick=()=>mapaAprender(b.dataset.apr));
+  app.querySelectorAll("[data-vid]").forEach(b=>b.onclick=()=>videoTema(b.dataset.vid));
   app.querySelectorAll("[data-sup]").forEach(b=>b.onclick=()=>listaSupuestos(b.dataset.sup));
   arriba();
 }
@@ -980,6 +981,34 @@ function empezarTema(tid,modo){
   ses={tipo:"tema",t,modo,items:barajar(ps).map(p=>({p,o:opo,t})),i:0,aciertos:0,fallos:[],
     repetir:()=>empezarTema(tid,"todo")};
   pregunta();
+}
+
+/* ---------- Vídeo + preguntas ---------- */
+/* Paso 1: ver un vídeo del tema (búsqueda en YouTube o el vídeo que hayas guardado). Paso 2: 15 preguntas del tema. */
+const YT="https:"+"/"+"/www.youtube.com/results?search_query=";
+const temaCorto=t=>(t.titulo||t.id).replace(/^.*?Tema\s+[\w.]+\s*[.:·-]\s*/i,"").split(/[.(]/)[0].trim();
+function videoTema(tid){
+  const t=opo.temas.find(x=>x.id===tid), key=opo.id+"/"+tid;
+  datos._vid=datos._vid||{};
+  const mio=datos._vid[key];
+  const q=encodeURIComponent((temaCorto(t)+" oposiciones explicación").slice(0,110));
+  let h=`<button class="volver" id="vol">← ${esc(corto(opo))}</button><p class="tag">${esc(t.sig||"")}</p><h1>Vídeo + preguntas</h1><p class="lead">${esc(nombreTema(t))}</p>
+  <section class="ficha destaca"><span class="sig">Paso 1</span><h2>Mira un vídeo del tema</h2>
+  <p>${mio?"Tienes guardado un vídeo para este tema.":"Busca un vídeo corto (10-20 minutos) que lo explique fácil. Cuando encuentres uno que te guste, pega aquí el enlace y la próxima vez te lo abro directamente."}</p>
+  <div class="acciones">${mio?`<a class="btn" href="${esc(mio)}" target="_blank" rel="noopener">Ver mi vídeo</a>`:""}<a class="btn${mio?" sec":""}" href="${YT+q}" target="_blank" rel="noopener">Buscar en YouTube</a></div>
+  <div class="campos" style="margin-top:14px"><label class="ancho">${mio?"Cambiar el vídeo guardado":"Guardar el vídeo que te ha gustado"}<input id="vurl" type="url" inputmode="url" placeholder="Pega aquí el enlace de YouTube" value="${esc(mio||"")}"></label></div>
+  <div class="acciones"><button class="btn sec" id="vgua">Guardar enlace</button>${mio?`<button class="btn sec" id="vbor">Quitar</button>`:""}</div><p id="vmsg" class="lead" style="margin:8px 0 0"></p></section>
+  <section class="ficha destaca"><span class="sig">Paso 2</span><h2>Ahora, preguntas</h2><p>15 preguntas de este tema para comprobar que te ha quedado claro. Las que falles vuelven en las flashcards.</p>
+  <div class="acciones"><button class="btn" id="vpre">Ya lo he visto: empezar</button></div></section>`;
+  app.innerHTML=h;
+  document.getElementById("vol").onclick=volverTemas;
+  const msg=document.getElementById("vmsg");
+  document.getElementById("vgua").onclick=()=>{const v=document.getElementById("vurl").value.trim();
+    if(!/^https?:\/\/(www\.|m\.)?(youtube\.com|youtu\.be)\//i.test(v)){msg.textContent="Pega un enlace de YouTube (empieza por https:/"+"/www.youtube.com o https:/"+"/youtu.be).";return}
+    datos._vid[key]=v;guardar(datos);videoTema(tid)};
+  const bb=document.getElementById("vbor");if(bb)bb.onclick=()=>{delete datos._vid[key];guardar(datos);videoTema(tid)};
+  document.getElementById("vpre").onclick=()=>{const empezar=()=>{ses={tipo:"tema",t,modo:"video",items:barajar(t.preguntas).slice(0,15).map(p=>({p,o:opo,t})),i:0,aciertos:0,fallos:[],repetir:empezar};pregunta()};empezar()};
+  arriba();
 }
 
 /* ---------- Popurrí ---------- */
