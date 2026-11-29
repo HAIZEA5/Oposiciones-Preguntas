@@ -800,17 +800,20 @@ function flashcards(items,titulo,repetir,salirA,alAcabar){
   const tarjeta=()=>{
     const it=fs.items[fs.i], p=it.p;
     const hechas=Math.min(fs.i,total);
-    app.innerHTML=`<div class="barra"><button id="salir">Salir</button><span>${esc(titulo)} · ${fs.i<total?`tarjeta ${fs.i+1} de ${total}`:"repaso de las que no sabías"}</span><span></span></div>
+    app.innerHTML=`<div class="barra"><button id="salir">Salir</button><span>${esc(titulo)} · ${fs.i<total?`tarjeta ${fs.i+1} de ${total}`:"repaso de las que no sabías"}</span>${botonEscucha()}</div>
     <div class="progreso"><i style="width:${(hechas/total)*100}%"></i></div><p class="tag">${esc(it.t.sig||"")} — ${esc(it.t.titulo.replace(/^(Tema|Bloque|Ayudante) [^.]*\.\s*/,""))}</p>
     <div class="fc" id="fc"><div class="lado">Pregunta</div><p class="pregunta" style="margin:0">${esc(p.q)}</p></div>
     <p class="pista">Di la respuesta en voz alta o en tu cabeza antes de darle la vuelta.</p>
     <button class="btn siguiente" id="vuelta">Dar la vuelta</button>`;
-    document.getElementById("salir").onclick=volver;
+    document.getElementById("salir").onclick=()=>{if(window.speechSynthesis)speechSynthesis.cancel();volver()};
+    {const al=document.getElementById("altavoz");if(al)al.onclick=()=>{datos._cfg.escucha=!escucha();guardar(datos);al.setAttribute("aria-pressed",escucha());al.textContent=escucha()?"🔊 Escucha":"🔈 Escucha";if(escucha())decir(p.q);else speechSynthesis.cancel()}}
+    if(escucha())decir(p.q);
     const b=document.getElementById("vuelta"); b.focus({preventScroll:true});
     b.onclick=()=>{
       const ck=p.c||0, resp=p.o[ck], lista=REFIERE.test(resp)?`<ul>${p.o.map((o,k)=>`<li class="${k===ck?"ok":""}">${"abcd"[k]}) ${esc(o)}</li>`).join("")}</ul>`:"";
       app.querySelector(".pista").remove(); b.remove();
       const fc=document.getElementById("fc"); fc.classList.add("gira");
+      if(escucha())decir("Respuesta: "+resp+". "+(p.e||""));
       fc.innerHTML=`<p class="fc-q">${esc(p.q)}</p><div class="lado">Respuesta</div><div class="resp">${esc(resp)}</div>${lista}
       <div class="explica" style="margin-top:14px">${esc(p.e||"")}<div class="ref">${esc(p.r||"")}</div></div>`;
       fc.insertAdjacentHTML("afterend",`<div class="conf"><p>¿La sabías?</p><div class="tres">
@@ -1190,11 +1193,21 @@ function etiqueta(it){
   const lugar=ses.comun?`${esc(corto(it.o))} · ${esc(it.t.sig||"")}`:esc(it.t.sig||"");
   return `<p class="tag">${lugar} — ${esc(it.t.titulo.replace(/^Tema \d+\.\s*/,""))}</p>`;
 }
+/* Modo escucha: con el altavoz activado, la app lee en voz alta cada pregunta con sus opciones
+   y, al responder, si has acertado, la respuesta correcta y la explicación. Se recuerda. */
+function decir(txt,alAcabar){
+  const ss=window.speechSynthesis; if(!ss)return; ss.cancel();
+  const u=new SpeechSynthesisUtterance(plano(txt)); u.lang="es-ES"; u.rate=datos._cfg.velVoz||1;
+  const v=ss.getVoices().find(x=>/^es(-|_)ES/i.test(x.lang))||ss.getVoices().find(x=>/^es/i.test(x.lang)); if(v)u.voice=v;
+  if(alAcabar)u.onend=alAcabar; ss.speak(u);
+}
+const escucha=()=>!!datos._cfg.escucha&&!!window.speechSynthesis;
+function botonEscucha(){return window.speechSynthesis?`<button id="altavoz" aria-pressed="${escucha()}" title="Modo escucha">${escucha()?"🔊 Escucha":"🔈 Escucha"}</button>`:"<span></span>"}
 function pregunta(){
   const it=ses.items[ses.i], p=it.p, n=ses.items.length;
   const ops=opciones(p);
   const piensa=false;
-  let h=`<div class="barra"><button id="salir">Salir</button><span>Pregunta ${ses.i+1} de ${n}</span><span></span></div>
+  let h=`<div class="barra"><button id="salir">Salir</button><span>Pregunta ${ses.i+1} de ${n}</span>${botonEscucha()}</div>
   <div class="progreso"><i style="width:${(ses.i/n)*100}%"></i></div>${etiqueta(it)}
   <p class="pregunta">${esc(p.q)}</p>`;
   if(piensa)h+=`<div class="piensa" id="piensa"><p>Antes de ver las opciones, di la respuesta en voz alta o en tu cabeza.</p><div class="acciones"><button class="btn" id="verop">Ya la tengo: ver opciones</button><button class="btn sec" id="nose">No lo sé</button></div></div>`;
@@ -1208,7 +1221,10 @@ function pregunta(){
     document.getElementById("verop").onclick=ver;
     document.getElementById("nose").onclick=()=>{noSe=true;ver()};
   }
-  document.getElementById("salir").onclick=async()=>{const ir=ses.ajustes||volverTemas;if(ses.i===0||await pedir("¿Salir del test? Lo que llevas respondido ya está guardado.","Salir","Seguir"))ir()};
+  document.getElementById("salir").onclick=async()=>{if(window.speechSynthesis)speechSynthesis.cancel();const ir=ses.ajustes||volverTemas;if(ses.i===0||await pedir("¿Salir del test? Lo que llevas respondido ya está guardado.","Salir","Seguir"))ir()};
+  const leerPregunta=()=>decir(p.q+". "+ops.map((o,k)=>"abcd"[k]+": "+o.txt).join(". "));
+  {const al=document.getElementById("altavoz");if(al)al.onclick=()=>{datos._cfg.escucha=!escucha();guardar(datos);al.setAttribute("aria-pressed",escucha());al.textContent=escucha()?"🔊 Escucha":"🔈 Escucha";if(escucha())leerPregunta();else speechSynthesis.cancel()}}
+  if(escucha())leerPregunta();
   const botones=[...app.querySelectorAll(".op")];
   botones.forEach(b=>b.onclick=()=>{
     const elegida=ops[+b.dataset.k];
@@ -1218,7 +1234,7 @@ function pregunta(){
     it.ok=elegida.ok;
     registrar(p,elegida.ok);
     const ult=ses.i===n-1;
-    const avanzar=()=>{if(ult)resultado();else{ses.i++;pregunta();arriba()}};
+    const avanzar=()=>{if(window.speechSynthesis)speechSynthesis.cancel();if(ult)resultado();else{ses.i++;pregunta();arriba()}};
     const preguntaConf=elegida.ok&&!noSe;
     if(elegida.ok&&noSe){confianza(p,0);it.conf=0;ses.suerte=(ses.suerte||0)+1}
     let pie;
@@ -1231,6 +1247,7 @@ function pregunta(){
     document.getElementById("tras").innerHTML=`<div class="explica"><strong>${elegida.ok?"Correcto.":"No es esa."}</strong>${esc(p.e||"")}<div class="ref">${esc(p.r||"")}</div></div>${nota}
     <button class="enlace" id="avisar">¿Ves algo mal en esta pregunta? Avísame</button><div id="avisobox"></div>${pie}`;
     document.getElementById("avisar").onclick=()=>formAviso(it,document.getElementById("avisobox"),document.getElementById("avisar"));
+    if(escucha())decir((elegida.ok?"Correcto. ":"No. La correcta es: "+ops.find(x=>x.ok).txt+". ")+(p.e||""));
     const foco=document.getElementById("sig")||app.querySelector(".conf button");
     foco.focus({preventScroll:true});
     foco.scrollIntoView({block:"nearest",behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth"});
