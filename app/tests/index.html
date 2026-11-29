@@ -1176,6 +1176,22 @@ function empezarTema(tid,modo){
 /* Paso 1: ver un vídeo del tema (búsqueda en YouTube o el vídeo que hayas guardado). Paso 2: 15 preguntas del tema. */
 const YT="https:"+"/"+"/www.youtube.com/results?search_query=";
 const temaCorto=t=>(t.titulo||t.id).replace(/^.*?Tema\s+[\w.]+\s*[.:·-]\s*/i,"").split(/[.(]/)[0].trim();
+/* Cursos de YouTube que Haizea ha elegido. Si el tema encaja, se ofrecen sus vídeos en vez de buscar. */
+const YTW="https:"+"/"+"/www.youtube.com/watch?v=";
+const CURSOS=[{re:/constituci/i,nombre:"Constitución Española · Paco Barbié",lista:"PLM96U4ATrC6yDa4_sxp-gi6kCRDVbbuwY",videos:[
+ ["tWs1igYi0k8","1. Estructura y fechas importantes","9:34",/estructura|fecha|general/],["qIAXe5uetd8","2. Preámbulo y Título Preliminar","16:13",/pre[áa]mbulo|preliminar|principios/],
+ ["A1QjEy4_hgo","3. Título I · Cap. 1 (españoles y extranjeros)","8:34",/nacionalidad|extranjer|t[íi]tulo i\b|derechos/],["QLUqclHnKKc","4. Título I · Cap. 2 · Sección 1.ª (derechos fundamentales)","39:04",/derechos|fundamental|libertad/],
+ ["Wfh6eidWTuY","5. Título I · Cap. 2 · Sección 2.ª (derechos y deberes)","17:16",/derechos|deberes/],["_vO3Rj1lrfc","6. Título I · Cap. 3 (principios rectores)","33:31",/rectores|pol[íi]tica social/],
+ ["l5VHb3wacGg","7. Título I · Cap. 4 y 5 (garantías y suspensión)","24:13",/garant|suspensi|defensor/],["H6Sv9_cZWG0","8. Título II · La Corona","32:08",/corona|rey/],
+ ["RAbSrFdrb_s","9. Título III · Cap. 1 · Las Cámaras","47:24",/cortes|c[áa]mara|congreso|senado/],["yBP2aFnjLFc","10. Título III · Cap. 2 · Elaboración de las leyes","38:11",/leyes|legislativ|elaboraci/],
+ ["hc9d01YO5G0","11. Título III · Cap. 3 · Tratados internacionales","15:48",/tratados/],["4qO6iQFA6QM","12. Título IV · Gobierno y Administración","31:00",/gobierno|administraci/],
+ ["ebuZRovIIX0","13. Título V · Gobierno y Cortes","28:53",/gobierno|cortes|moci[óo]n|confianza/],["PnKLkX5MVi8","14. Título VI · Poder Judicial","21:38",/judicial/],
+ ["MtnF2bqMQmQ","15. Título VII · Economía","13:31",/econom/],["YdzH4mEF1AQ","16. Título VII · Hacienda","16:43",/hacienda|presupuest/],
+ ["eq2SwdWjGK4","17. Título VIII · Principios generales","7:38",/territorial/],["hGuZ9sn4seA","18. Título VIII · Administración Local","8:28",/local|municipio|provincia/],
+ ["j2ucdbcIun0","19. Título VIII · Comunidades Autónomas","33:29",/auton[óo]m|territorial/],["470rYGv-XCI","20. Título IX · Tribunal Constitucional","18:08",/tribunal constitucional/],
+ ["FAefop6OEn0","21. Título X · Reforma constitucional","11:14",/reforma/],["5Fine8d3uU0","Completa, todo seguido (7 h 31 min)","7:31:17",/^$/]]}];
+function cursoDe(t){const txt=(t.titulo||"")+" "+(t.enunciado||"");const c=CURSOS.find(c=>c.re.test(txt));if(!c)return null;
+  const rec=c.videos.filter(v=>v[3].test(txt.toLowerCase()));return {c,rec:rec.length&&rec.length<c.videos.length-3?rec:[]}}
 function videoTema(tid){
   const t=opo.temas.find(x=>x.id===tid), key=opo.id+"/"+tid;
   datos._vid=datos._vid||{};
@@ -1185,6 +1201,10 @@ function videoTema(tid){
   <section class="ficha destaca"><span class="sig">Paso 1</span><h2>Mira un vídeo del tema</h2>
   <p>${mio?"Tienes guardado un vídeo para este tema.":"Busca un vídeo corto (10-20 minutos) que lo explique fácil. Cuando encuentres uno que te guste, pega aquí el enlace y la próxima vez te lo abro directamente."}</p>
   <div class="acciones">${mio?`<a class="btn" href="${esc(mio)}" target="_blank" rel="noopener">Ver mi vídeo</a>`:""}<a class="btn${mio?" sec":""}" href="${YT+q}" target="_blank" rel="noopener">Buscar en YouTube</a></div>
+  ${(()=>{const cu=cursoDe(t);if(!cu)return "";const vs=cu.rec.length?cu.rec:cu.c.videos;
+    return `<h3 style="margin:16px 0 6px">${esc(cu.c.nombre)}</h3><p style="margin:0 0 8px">${cu.rec.length?"Los vídeos de este tema:":"Elige el vídeo de la parte que te toca:"}</p>
+    <ul class="lista-vid" style="list-style:none;padding:0;margin:0;display:grid;gap:6px">${vs.map(v=>`<li><a class="btn sec" style="width:100%;text-align:left" href="${YTW+v[0]}&list=${cu.c.lista}" target="_blank" rel="noopener">▶ ${esc(v[1])} · ${v[2]}</a></li>`).join("")}</ul>
+    ${cu.rec.length?`<details style="margin-top:8px"><summary>Ver el curso entero (${cu.c.videos.length} vídeos)</summary><ul style="list-style:none;padding:0;display:grid;gap:6px">${cu.c.videos.map(v=>`<li><a class="btn sec" style="width:100%;text-align:left" href="${YTW+v[0]}&list=${cu.c.lista}" target="_blank" rel="noopener">▶ ${esc(v[1])} · ${v[2]}</a></li>`).join("")}</ul></details>`:""}`})()}
   <div class="campos" style="margin-top:14px"><label class="ancho">${mio?"Cambiar el vídeo guardado":"Guardar el vídeo que te ha gustado"}<input id="vurl" type="url" inputmode="url" placeholder="Pega aquí el enlace de YouTube" value="${esc(mio||"")}"></label></div>
   <div class="acciones"><button class="btn sec" id="vgua">Guardar enlace</button>${mio?`<button class="btn sec" id="vbor">Quitar</button>`:""}</div><p id="vmsg" class="lead" style="margin:8px 0 0"></p></section>
   <section class="ficha destaca"><span class="sig">Paso 2</span><h2>Ahora, preguntas</h2><p>15 preguntas de este tema para comprobar que te ha quedado claro. Las que falles vuelven en las flashcards.</p>
