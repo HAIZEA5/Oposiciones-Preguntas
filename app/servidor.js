@@ -26,7 +26,24 @@ function conectarWeb() {
   var props = PropertiesService.getScriptProperties();
   var k = props.getProperty('clave_web');
   if (!k) { k = (Utilities.getUuid() + Utilities.getUuid()).replace(/-/g, ''); props.setProperty('clave_web', k); }
-  var cfg = Utilities.base64EncodeWebSafe(JSON.stringify({ u: ScriptApp.getService().getUrl(), k: k }));
+  /* ScriptApp.getService().getUrl() devuelve a veces la URL de pruebas (/dev), que solo abre su dueña y no sirve para la web.
+     La buena (/exec) se pega una vez en la pestaña CONEXION de esta hoja (Implementar → Gestionar implementaciones → Copiar). */
+  var url = String(ScriptApp.getService().getUrl() || '');
+  var ss = SpreadsheetApp.getActive(), shc = ss.getSheetByName('CONEXION');
+  var pegada = shc ? String(shc.getRange('B2').getDisplayValue() || '').trim() : '';
+  if (/\/exec$/.test(pegada)) url = pegada;
+  if (!/\/exec$/.test(url)) {
+    if (!shc) {
+      shc = ss.insertSheet('CONEXION');
+      shc.getRange('A1:B1').setValues([['Pega en B2 la URL de la aplicación web (acaba en /exec)', 'Apps Script → Implementar → Gestionar implementaciones → Copiar la URL']]);
+      shc.getRange('A2').setValue('URL /exec →');
+      shc.getRange('B2').setBackground('#fff4cc');
+    }
+    var aviso = 'Falta la URL buena: en Apps Script, Implementar → Gestionar implementaciones → Copiar la URL (acaba en /exec), pégala en la celda B2 de la pestaña CONEXION de la hoja y vuelve a ejecutar conectarWeb.';
+    Logger.log(aviso);
+    return aviso;
+  }
+  var cfg = Utilities.base64EncodeWebSafe(JSON.stringify({ u: url, k: k }));
   var enlace = WEB + 'panel/#cfg=' + cfg;
   /* Session.getEffectiveUser necesita un permiso que el cargador no pide: se saca el correo del dueño del Drive. */
   var yo = '';
