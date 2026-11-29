@@ -29,8 +29,19 @@
         if (document.getElementById("cdc-cfg")) return;
         var d = document.createElement("div"); d.id = "cdc-cfg";
         d.style.cssText = "position:fixed;left:12px;right:12px;top:12px;z-index:9999;background:#25291F;color:#fff;border-radius:12px;padding:14px 16px;font:15px/1.45 system-ui,sans-serif";
-        d.innerHTML = "<b>Falta conectar esta web con tus datos.</b><br>Abre en este navegador el enlace del correo «Conectar tu panel». Solo hace falta una vez.";
+        d.innerHTML = "<b>Falta conectar esta web con tus datos.</b><br>Abre en este navegador el enlace del correo «Conectar tu panel». Si usas el panel desde el icono de la pantalla de inicio, copia ese enlace (mantén pulsado → Copiar) y pégalo aquí:" +
+          "<div style='display:flex;gap:6px;margin-top:8px'><input id='cdc-cfg-in' placeholder='Pega aquí el enlace del correo' style='flex:1;min-width:0;border:0;border-radius:8px;padding:8px;font:inherit'>" +
+          "<button id='cdc-cfg-ok' style='border:0;border-radius:8px;padding:8px 12px;background:#9fd3bd;color:#17231f;font:inherit;font-weight:700'>Conectar</button></div><div id='cdc-cfg-msg' style='margin-top:6px'></div>";
         document.body.appendChild(d);
+        document.getElementById("cdc-cfg-ok").onclick = function () {
+          var v = document.getElementById("cdc-cfg-in").value || "", m = v.match(/cfg=([A-Za-z0-9_=-]+)/);
+          try {
+            var c2 = JSON.parse(decodeURIComponent(escape(atob(m[1].replace(/-/g, "+").replace(/_/g, "/")))));
+            if (!c2 || !c2.u || !c2.k) throw 0;
+            localStorage.setItem("cdc:cfg", JSON.stringify({ u: c2.u, k: c2.k }));
+            location.reload();
+          } catch (e) { document.getElementById("cdc-cfg-msg").textContent = "Ese enlace no vale: copia el enlace entero del correo «Conectar tu panel»."; }
+        };
       };
       if (document.body) pedirCfg(); else document.addEventListener("DOMContentLoaded", pedirCfg);
     }
