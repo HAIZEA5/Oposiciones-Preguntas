@@ -51,7 +51,7 @@ button:focus-visible{outline:3px solid var(--brass);outline-offset:2px}
 .ficha h2{font-size:1.25rem;padding-right:64px}
 .ficha p{margin:6px 0 0;color:var(--soft);font-size:.95rem}
 .acciones{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
-.pasos{display:flex;gap:6px;margin:0 0 12px}.pasos b{flex:1;text-align:center;font-size:.78rem;padding:6px 4px;border-radius:6px;background:var(--line);color:var(--soft)}.pasos b.on{background:var(--green);color:var(--card)}.hoy-grande h2{font-size:1.5rem}.hoy-grande .btn.siguiente{margin-top:10px}.lista-check{display:grid;gap:8px;margin:10px 0}.fila-check{display:flex;gap:10px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:6px;padding:12px;font-weight:600}.fila-check input{width:20px;height:20px}a.btn{text-decoration:none;display:inline-block;text-align:center}.btn{border:0;border-radius:6px;padding:12px 18px;font-weight:700;background:var(--green);color:var(--card)}
+.pasos{display:flex;gap:6px;margin:0 0 12px}.pasos b{flex:1;text-align:center;font-size:.78rem;padding:6px 4px;border-radius:6px;background:var(--line);color:var(--soft)}.pasos b.on{background:var(--green);color:var(--card)}.hoy-grande h2{font-size:1.5rem}.hoy-grande .btn.siguiente{margin-top:10px}.lista-check{display:grid;gap:8px;margin:10px 0}.fila-check{display:flex;gap:10px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:6px;padding:12px;font-weight:600}.fila-check input{width:20px;height:20px}.arbol{width:100%;max-width:320px;display:block;margin:6px auto 0}.arbol-ficha h2{margin-bottom:0}a.btn{text-decoration:none;display:inline-block;text-align:center}.btn{border:0;border-radius:6px;padding:12px 18px;font-weight:700;background:var(--green);color:var(--card)}
 .btn.sec{background:transparent;color:var(--green);border:1.5px solid var(--green)}
 .btn[disabled]{opacity:.4;cursor:default}
 .barra{display:flex;justify-content:space-between;align-items:baseline;font-size:.9rem;color:var(--soft);margin-bottom:8px}
@@ -441,7 +441,7 @@ function fusionar(a,b){
   const mez=k=>Object.assign({},vi[k]||{},nu[k]||{});
   Object.keys(vi).concat(Object.keys(nu)).forEach(k=>{
     if(k in o)return;
-    if(/^_(q|sr|conf|leido|secs|sup|apr|dias|vid)$/.test(k))o[k]=mez(k);
+    if(/^_(q|sr|conf|leido|secs|sup|apr|dias|vid|hoyHechas|retos)$/.test(k))o[k]=mez(k);
     else if(k==="_hist"){o[k]={};Object.keys(Object.assign({},vi._hist,nu._hist)).forEach(d=>o[k][d]=Object.assign({},(vi._hist||{})[d],(nu._hist||{})[d]))}
     else if(k==="_sims"){const v=new Set(),L=[];(vi._sims||[]).concat(nu._sims||[]).forEach(x=>{const id=JSON.stringify(x);if(!v.has(id)){v.add(id);L.push(x)}});o[k]=L}
     else if(k==="_avisos"){o[k]=(vi._avisos||[]).concat((nu._avisos||[]).filter(x=>!(vi._avisos||[]).some(y=>y.k===x.k&&y.t===x.t)))}
@@ -672,7 +672,8 @@ function finHoy(o,nfc){
   app.innerHTML=`<div class="pasos"><b>1 Aprende</b><b>2 Pregunta</b><b>3 Repasa</b><b class="on">4 Hecho</b></div>
   <h1>Hecho por hoy</h1><p class="nota">${n===1?"1 sesión":n+" sesiones"}</p>
   <p class="lead">${r>1?`Llevas ${r} días seguidos estudiando. `:""}${res?`Del tema «${esc(temaCorto(t))}» llevas ${hechas} de ${total} píldoras.`:""}${nfc?` Has repasado ${nfc} tarjetas.`:""} Con esto ya has cumplido; si te apetece, otra más.</p>
-  <div class="acciones"><button class="btn" id="otra">Otra píldora (unos 10 min)</button><button class="btn sec" id="ini">Volver al inicio</button></div>`;
+  ${svgArbol(puntosArbol()).svg}<div class="acciones"><button class="btn" id="otra">Otra píldora (unos 10 min)</button><button class="btn sec" id="retof">Reto rápido (3 min)</button><button class="btn sec" id="ini">Volver al inicio</button></div>`;
+  document.getElementById("retof").onclick=retoRapido;
   document.getElementById("otra").onclick=()=>sesionHoy(o.id);
   document.getElementById("ini").onclick=portada;
   arriba();
@@ -696,6 +697,57 @@ function elegirActivas(){
   arriba();
 }
 
+/* ---------- Tu árbol: el progreso que se ve ----------
+   Cada píldora leída es una hoja, cada sesión de «Estudiar hoy» y cada reto suman, y cada tema
+   leído entero es una rama con flor. El árbol crece por etapas (brote → árbol grande). */
+function puntosArbol(){
+  const pil=Object.values(datos._secs||{}).reduce((a,v)=>a+(v||[]).length,0);
+  const ses=Object.values(datos._hoyHechas||{}).reduce((a,v)=>a+v,0);
+  const ret=Object.values(datos._retos||{}).reduce((a,v)=>a+(v.n||0),0);
+  const temas=Object.keys(datos._leido||{}).length;
+  return {pil,ses,ret,temas,pts:pil+ses*2+ret*2+temas*5};
+}
+function svgArbol(A){
+  const etapas=[0,10,30,60,110,180,270], et=etapas.filter(x=>A.pts>=x).length; /* 1..7 */
+  const alto=40+et*16, cx=150, base=210, tope=base-alto;
+  let r=(A.pts*9301+49297)%233280; const rnd=()=>(r=(r*9301+49297)%233280)/233280;
+  let s=`<svg viewBox="0 0 300 230" class="arbol" role="img" aria-label="Tu árbol, etapa ${et} de 7"><ellipse cx="150" cy="214" rx="110" ry="10" fill="#e3e9dc"/>`;
+  s+=`<path d="M${cx-6-et} ${base} Q${cx-3} ${base-alto/2} ${cx-2} ${tope} L${cx+2} ${tope} Q${cx+3} ${base-alto/2} ${cx+6+et} ${base} Z" fill="#7a5a3a"/>`;
+  const ramas=Math.min(8,1+Math.floor(et*1.2)+A.temas);
+  for(let i=0;i<ramas;i++){const y=tope+10+i*(alto*0.6/ramas),lado=i%2?1:-1,l=25+et*6+rnd()*15;
+    s+=`<path d="M${cx} ${y} q${lado*l*0.5} -10 ${lado*l} -${12+rnd()*10}" stroke="#7a5a3a" stroke-width="${2+et*0.4}" fill="none" stroke-linecap="round"/>`}
+  const hojas=Math.min(160,A.pil*2+A.ses*2+A.ret+4), radio=20+et*13;
+  for(let i=0;i<hojas;i++){const a=rnd()*Math.PI*2,d=Math.sqrt(rnd())*radio,x=cx+Math.cos(a)*d*1.25,y=tope+10+Math.sin(a)*d*0.8;
+    const c=["#3f7d4f","#4f9a5f","#2e6a40","#6aab5e"][i%4]; s+=`<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${(4+rnd()*3).toFixed(1)}" fill="${c}" opacity=".9"/>`}
+  for(let i=0;i<Math.min(A.temas,20);i++){const a=rnd()*Math.PI*2,d=Math.sqrt(rnd())*radio,x=cx+Math.cos(a)*d*1.2,y=tope+10+Math.sin(a)*d*0.75;
+    s+=`<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="4" fill="#f2b8c6"/><circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="1.6" fill="#e9c46a"/>`}
+  return {svg:s+"</svg>",et};
+}
+function fichaArbol(){
+  const A=puntosArbol(), {svg,et}=svgArbol(A), r=racha();
+  const nombres=["Semilla","Brote","Arbolito","Árbol joven","Árbol","Árbol frondoso","Árbol en flor"];
+  const sig=[10,30,60,110,180,270][et-1], falta=sig?sig-A.pts:0;
+  return `<section class="ficha arbol-ficha"><span class="sig">${r>0?`🔥 ${r} ${r===1?"día":"días"} seguidos`:"Empieza tu racha hoy"}</span><h2>Tu árbol: ${nombres[et-1]}</h2>${svg}
+  <p class="lead" style="margin:6px 0 0">${A.pil} píldoras · ${A.ses} sesiones · ${A.ret} retos · ${A.temas} temas leídos enteros${falta>0?` — te faltan ${falta} puntos para que crezca`:" — ¡ya está en flor!"}</p>
+  <div class="acciones"><button class="btn sec" id="reto">Reto rápido: 10 preguntas en 3 minutos</button></div></section>`;
+}
+/* Reto rápido: 10 preguntas de tus oposiciones en 3 minutos. Al acabar el tiempo se corrige lo que lleves. */
+let retoTimer=null;
+const pararReto=()=>{if(retoTimer){clearInterval(retoTimer);retoTimer=null}};
+function retoRapido(){
+  pararReto();
+  const pool=reunir(activas().flatMap(x=>x.temas.map(t=>({o:x,t}))));
+  const toca=barajar(pool.filter(it=>datos._q[it.p.k]!==undefined&&tocaHoy(it.p.k))), resto=barajar(pool);
+  const items=toca.slice(0,5).concat(resto.filter(it=>!toca.slice(0,5).includes(it))).slice(0,10);
+  if(!items.length){portada();return}
+  opo=null;
+  const fin=Date.now()+180000;
+  ses={tipo:"reto",items,i:0,aciertos:0,fallos:[],fin,repetir:retoRapido,ajustes:()=>{pararReto();portada()}};
+  retoTimer=setInterval(()=>{const q=Math.max(0,Math.round((ses&&ses.fin?ses.fin-Date.now():0)/1000));const el=document.getElementById("crono");if(el)el.textContent=`⏱ ${Math.floor(q/60)}:${String(q%60).padStart(2,"0")}`;
+    if(ses&&ses.tipo==="reto"&&q<=0){pararReto();ses.items=ses.items.slice(0,Math.max(1,ses.i));resultado()}},500);
+  pregunta();
+}
+
 /* ---------- Portada ---------- */
 function portada(){
   pararReloj(); opo=null; ses=null;
@@ -704,6 +756,7 @@ function portada(){
   const orden=visibles.slice().sort((a,b)=>{const ea=exDe(a),eb=exDe(b);return ea&&eb?ea.fecha.localeCompare(eb.fecha):ea?-1:eb?1:0});
   let h='<h1>Tests de oposiciones</h1>';
   h+=fichaEstudiarHoy();
+  h+=fichaArbol();
   h+=`<details class="otras"><summary>Más formas de estudiar (tanda del día, progreso, plan)</summary>${fichaHoy()}${fichaProgreso()}${fichaPlan()}</details>`;
   const pasada=o=>EXAMENES.some(e=>e.id===o.id)&&!exDe(o);
   const fila=o=>{const n=nivel(o), ex=exDe(o), d=ex?diasHasta(ex.fecha):null;
@@ -720,6 +773,7 @@ function portada(){
   {const be=document.getElementById("estudiar");if(be)be.onclick=()=>sesionHoy();}
   app.querySelectorAll("[data-obj]").forEach(b=>b.onclick=()=>{datos._cfg.objetivo=b.dataset.obj;guardar(datos);portada()});
   document.getElementById("misopos").onclick=elegirActivas;
+  document.getElementById("reto").onclick=retoRapido;
   enlazarHoy(portada);
   enlazarPlan();
   arriba();
@@ -1208,7 +1262,7 @@ function pregunta(){
   const it=ses.items[ses.i], p=it.p, n=ses.items.length;
   const ops=opciones(p);
   const piensa=false;
-  let h=`<div class="barra"><button id="salir">Salir</button><span>Pregunta ${ses.i+1} de ${n}</span>${botonEscucha()}</div>
+  let h=`<div class="barra"><button id="salir">Salir</button><span>Pregunta ${ses.i+1} de ${n}${ses.tipo==="reto"?` · <b id="crono">⏱</b>`:""}</span>${botonEscucha()}</div>
   <div class="progreso"><i style="width:${(ses.i/n)*100}%"></i></div>${etiqueta(it)}
   <p class="pregunta">${esc(p.q)}</p>`;
   if(piensa)h+=`<div class="piensa" id="piensa"><p>Antes de ver las opciones, di la respuesta en voz alta o en tu cabeza.</p><div class="acciones"><button class="btn" id="verop">Ya la tengo: ver opciones</button><button class="btn sec" id="nose">No lo sé</button></div></div>`;
@@ -1303,6 +1357,7 @@ function listaFallos(items,simul){
 }
 
 function resultado(){
+  if(ses&&ses.tipo==="reto"){pararReto();datos._retos=datos._retos||{};const r=datos._retos[hoyISO()]||{n:0,mejor:0};r.n++;r.mejor=Math.max(r.mejor,ses.aciertos);datos._retos[hoyISO()]=r;guardar(datos)}
   const n=ses.items.length, a=ses.aciertos;
   let h;
   if(ses.tipo==="tema"){
