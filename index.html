@@ -51,7 +51,7 @@ button:focus-visible{outline:3px solid var(--brass);outline-offset:2px}
 .ficha h2{font-size:1.25rem;padding-right:64px}
 .ficha p{margin:6px 0 0;color:var(--soft);font-size:.95rem}
 .acciones{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
-a.btn{text-decoration:none;display:inline-block;text-align:center}.btn{border:0;border-radius:6px;padding:12px 18px;font-weight:700;background:var(--green);color:var(--card)}
+.pasos{display:flex;gap:6px;margin:0 0 12px}.pasos b{flex:1;text-align:center;font-size:.78rem;padding:6px 4px;border-radius:6px;background:var(--line);color:var(--soft)}.pasos b.on{background:var(--green);color:var(--card)}.hoy-grande h2{font-size:1.5rem}.hoy-grande .btn.siguiente{margin-top:10px}.lista-check{display:grid;gap:8px;margin:10px 0}.fila-check{display:flex;gap:10px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:6px;padding:12px;font-weight:600}.fila-check input{width:20px;height:20px}a.btn{text-decoration:none;display:inline-block;text-align:center}.btn{border:0;border-radius:6px;padding:12px 18px;font-weight:700;background:var(--green);color:var(--card)}
 .btn.sec{background:transparent;color:var(--green);border:1.5px solid var(--green)}
 .btn[disabled]{opacity:.4;cursor:default}
 .barra{display:flex;justify-content:space-between;align-items:baseline;font-size:.9rem;color:var(--soft);margin-bottom:8px}
@@ -572,17 +572,138 @@ function resumenPool(pool){
   return `${pl(pool.length,"pregunta distinta","preguntas distintas")} · ${f} para repasar hoy · ${nv} sin ver`;
 }
 
+/* ---------- Estudiar hoy: sesión guiada ----------
+   Un solo botón. La app elige la oposición (la de examen más cercano, o la que fijes), sigue con el
+   tema que dejaste a medias y monta: 1) una píldora corta (un apartado del resumen, o 5 datos clave),
+   con «Escuchar» y vídeo opcional; 2) 8 preguntas de lo que acabas de ver; 3) hasta 5 flashcards
+   de repaso; 4) «Hecho por hoy». */
+const visiblesOpos=()=>OPOSICIONES.filter(o=>o.temas.some(t=>t.preguntas.length)&&!OCULTAS.includes(o.id));
+function activas(){
+  const vis=visiblesOpos(), a=datos._cfg.activas;
+  if(Array.isArray(a)){const r=vis.filter(o=>a.includes(o.id));if(r.length)return r}
+  const h=hoyISO(), pas=o=>EXAMENES.some(e=>e.id===o.id)&&!EXAMENES.some(e=>e.id===o.id&&e.fecha>=h);
+  return vis.filter(o=>!pas(o));
+}
+function objetivoHoy(){
+  const act=activas(), f=datos._cfg.objetivo;
+  if(f&&act.some(o=>o.id===f))return act.find(o=>o.id===f);
+  const ex=proximoExamen(); if(ex&&act.some(o=>o.id===ex.id))return act.find(o=>o.id===ex.id);
+  return act[0]||visiblesOpos()[0];
+}
+const secsDe=key=>new Set((datos._secs||{})[key]||[]);
+function temaHoy(o){
+  const conP=o.temas.filter(t=>t.preguntas.length);
+  const pend=t=>{const r=RESUMENES[o.id+"/"+t.id];if(!r)return false;return secsDe(o.id+"/"+t.id).size<partes(r).ps.length};
+  const sig=(datos._cfg.hoyTema||{})[o.id], t0=sig&&conP.find(t=>t.id===sig);
+  if(t0&&(pend(t0)||!RESUMENES[o.id+"/"+t0.id]&&t0.preguntas.some(p=>datos._q[p.k]===undefined)))return t0;
+  const fl=flojosC(o).map(x=>x.t).filter(t=>conP.includes(t));
+  return fl.find(pend)||conP.find(pend)||fl[0]||
+    conP.slice().sort((a,b)=>{const sa=stats(a.preguntas),sb=stats(b.preguntas);return (sa.v?sa.pct:-1)-(sb.v?sb.pct:-1)||sa.v-sb.v})[0];
+}
+const plano=s=>String(s).replace(/[*#]/g,"").replace(/^\s*-\s*/gm,"").replace(/\s+/g," ").trim();
+const palabras=s=>new Set(String(s).toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g,"").match(/[a-zñ0-9]{5,}/g)||[]);
+function hablar(txt,btn){
+  const ss=window.speechSynthesis; if(!ss){btn.textContent="Tu navegador no puede leer en voz alta";return}
+  if(ss.speaking){ss.cancel();btn.textContent="Escuchar";return}
+  const u=new SpeechSynthesisUtterance(plano(txt)); u.lang="es-ES"; u.rate=1;
+  const v=ss.getVoices().find(x=>/^es(-|_)ES/i.test(x.lang))||ss.getVoices().find(x=>/^es/i.test(x.lang)); if(v)u.voice=v;
+  u.onend=()=>{btn.textContent="Escuchar"}; btn.textContent="Parar"; ss.speak(u);
+}
+function sesionHoy(oid){
+  pararReloj(); if(window.speechSynthesis)speechSynthesis.cancel();
+  const o=oid?OPOSICIONES.find(x=>x.id===oid):objetivoHoy(); if(!o){portada();return}
+  opo=o; ses=null;
+  const t=temaHoy(o), key=o.id+"/"+t.id, res=RESUMENES[key];
+  datos._cfg.hoyTema=Object.assign({},datos._cfg.hoyTema,{[o.id]:t.id}); guardar(datos);
+  let titulo, cuerpo, texto, total, num, relacion;
+  if(res){
+    const ps=partes(res).ps, hechas=secsDe(key); let i=ps.findIndex((_,j)=>!hechas.has(j)); if(i<0)i=0;
+    titulo=ps[i].t; cuerpo=md(ps[i].c); texto=ps[i].t+". "+ps[i].c; total=ps.length; num=i+1;
+    relacion={tipo:"sec",i,txt:ps[i].t+" "+ps[i].c};
+  }else{
+    const nuevas=barajar(t.preguntas.filter(p=>datos._q[p.k]===undefined)), base=(nuevas.length?nuevas:barajar(t.preguntas)).slice(0,5);
+    titulo="5 datos clave"; cuerpo="<ul>"+base.map(p=>`<li><b>${esc(qLimpia(p))}</b><br>${esc(correcta(p))}${p.e?`<br><small>${esc(p.e)}</small>`:""}</li>`).join("")+"</ul>";
+    texto=base.map(p=>qLimpia(p)+" "+correcta(p)+". "+(p.e||"")).join(" ");
+    const vistas=t.preguntas.filter(p=>datos._q[p.k]!==undefined).length; total=Math.ceil(t.preguntas.length/5); num=Math.min(total,Math.floor(vistas/5)+1);
+    relacion={tipo:"datos",ps:base};
+  }
+  const q=encodeURIComponent((titulo==="5 datos clave"?temaCorto(t):titulo+" "+temaCorto(t))+" oposiciones explicación");
+  const ex=EXAMENES.find(e=>e.id===o.id&&e.fecha>=hoyISO()), d=ex?diasHasta(ex.fecha):null;
+  app.innerHTML=`<button class="volver" id="vol">← Inicio</button>
+  <div class="pasos"><b class="on">1 Aprende</b><b>2 Pregunta</b><b>3 Repasa</b><b>4 Hecho</b></div>
+  <p class="tag">${esc(corto(o))}${d!==null?` · examen ${d===0?"hoy":d===1?"mañana":"en "+d+" días"}`:""} · ${esc(t.sig||"")} ${esc(temaCorto(t))}</p>
+  <h1>${esc(titulo)}</h1><p class="lead">Píldora ${num} de ${total} de este tema · unos ${minutos(texto)} min</p>
+  <div class="acciones" style="margin-bottom:12px"><button class="btn sec" id="oir">Escuchar</button><a class="btn sec" href="${YT+q}" target="_blank" rel="noopener">Ver un vídeo de esto</a></div>
+  <div class="lectura ficha">${cuerpo}</div>
+  <button class="btn siguiente" id="ok">Entendido: a las preguntas</button>`;
+  document.getElementById("vol").onclick=()=>{if(window.speechSynthesis)speechSynthesis.cancel();portada()};
+  const bo=document.getElementById("oir"); bo.onclick=()=>hablar(texto,bo);
+  document.getElementById("ok").onclick=()=>{
+    if(window.speechSynthesis)speechSynthesis.cancel();
+    if(relacion.tipo==="sec"){const s=secsDe(key);s.add(relacion.i);datos._secs=datos._secs||{};datos._secs[key]=[...s];if(s.size===partes(res).ps.length)datos._leido[key]=hoyISO();guardar(datos)}
+    let items;
+    if(relacion.tipo==="sec"){
+      const w=palabras(relacion.txt);
+      const sc=barajar(t.preguntas).map(p=>{const pw=palabras(p.q+" "+correcta(p));let n=0;pw.forEach(x=>{if(w.has(x))n++});return {p,n}}).sort((a,b)=>b.n-a.n);
+      items=sc.filter(x=>x.n>=2).slice(0,8).map(x=>x.p);
+      if(items.length<8)items=items.concat(sc.filter(x=>!items.includes(x.p)).map(x=>x.p).slice(0,8-items.length));
+    }else{
+      items=relacion.ps.concat(barajar(t.preguntas.filter(p=>!relacion.ps.includes(p))).slice(0,3));
+    }
+    ses={tipo:"hoy",items:barajar(items).map(p=>({p,o,t})),i:0,aciertos:0,fallos:[],paso:2,
+      repetir:()=>sesionHoy(o.id),ajustes:portada,siguiente:()=>repasoHoy(o)};
+    pregunta();
+  };
+  arriba();
+}
+function repasoHoy(o){
+  const pool=reunir(activas().flatMap(x=>x.temas.map(t=>({o:x,t})))).filter(it=>datos._q[it.p.k]!==undefined&&tocaHoy(it.p.k));
+  const it=barajar(pool).slice(0,5);
+  if(!it.length){finHoy(o,0);return}
+  flashcards(it,"Repaso de hoy",()=>finHoy(o,it.length),()=>finHoy(o,it.length),()=>finHoy(o,it.length));
+}
+function finHoy(o,nfc){
+  if(window.speechSynthesis)speechSynthesis.cancel();
+  const t=temaHoy(o), key=o.id+"/"+t.id, res=RESUMENES[key];
+  const hechas=res?secsDe(key).size:null, total=res?partes(res).ps.length:null, r=racha();
+  datos._hoyHechas=datos._hoyHechas||{}; datos._hoyHechas[hoyISO()]=(datos._hoyHechas[hoyISO()]||0)+1; guardar(datos);
+  const n=datos._hoyHechas[hoyISO()];
+  app.innerHTML=`<div class="pasos"><b>1 Aprende</b><b>2 Pregunta</b><b>3 Repasa</b><b class="on">4 Hecho</b></div>
+  <h1>Hecho por hoy</h1><p class="nota">${n===1?"1 sesión":n+" sesiones"}</p>
+  <p class="lead">${r>1?`Llevas ${r} días seguidos estudiando. `:""}${res?`Del tema «${esc(temaCorto(t))}» llevas ${hechas} de ${total} píldoras.`:""}${nfc?` Has repasado ${nfc} tarjetas.`:""} Con esto ya has cumplido; si te apetece, otra más.</p>
+  <div class="acciones"><button class="btn" id="otra">Otra píldora (unos 10 min)</button><button class="btn sec" id="ini">Volver al inicio</button></div>`;
+  document.getElementById("otra").onclick=()=>sesionHoy(o.id);
+  document.getElementById("ini").onclick=portada;
+  arriba();
+}
+function fichaEstudiarHoy(){
+  const o=objetivoHoy(); if(!o)return "";
+  const t=temaHoy(o), ex=EXAMENES.find(e=>e.id===o.id&&e.fecha>=hoyISO()), d=ex?diasHasta(ex.fecha):null;
+  const n=(datos._hoyHechas||{})[hoyISO()]||0, act=activas();
+  return `<section class="ficha destaca hoy-grande"><span class="sig">${n?`✓ ${n===1?"1 sesión hoy":n+" sesiones hoy"}`:"20 minutos"}</span><h2>Estudiar hoy</h2>
+  <p>${esc(corto(o))}${d!==null?` · examen ${d===0?"hoy":d===1?"mañana":"en "+d+" días"}`:""}<br><small>Toca: ${esc(t.sig||"")} ${esc(temaCorto(t))}</small></p>
+  <button class="btn siguiente" id="estudiar">${n?"Otra sesión":"Empezar"}</button>
+  ${act.length>1?`<div class="chips mini-chips">${act.map(x=>`<button class="chip" data-obj="${x.id}" aria-pressed="${x.id===o.id}">${esc(corto(x))}</button>`).join("")}</div>`:""}</section>`;
+}
+function elegirActivas(){
+  const vis=visiblesOpos(), act=new Set(activas().map(o=>o.id));
+  app.innerHTML=`<button class="volver" id="vol">← Inicio</button><h1>Mis oposiciones</h1><p class="lead">Marca las que estás preparando. Las demás se esconden (no se borra nada y sus preguntas se siguen usando en los temas comunes).</p>
+  <div class="lista-check">${vis.map(o=>`<label class="fila-check"><input type="checkbox" value="${o.id}" ${act.has(o.id)?"checked":""}> ${esc(o.nombre)}</label>`).join("")}</div>
+  <button class="btn siguiente" id="gua">Guardar</button>`;
+  document.getElementById("vol").onclick=portada;
+  document.getElementById("gua").onclick=()=>{const s=[...app.querySelectorAll("input:checked")].map(x=>x.value);datos._cfg.activas=s.length?s:null;guardar(datos);portada()};
+  arriba();
+}
+
 /* ---------- Portada ---------- */
 function portada(){
   pararReloj(); opo=null; ses=null;
-  const visibles=OPOSICIONES.filter(o=>o.temas.some(t=>t.preguntas.length)&&!OCULTAS.includes(o.id));
-  if(visibles.length===1){temas(visibles[0].id,true);return}
+  const todas=visiblesOpos(), visibles=activas(), ocultas=todas.filter(o=>!visibles.includes(o));
   const h0=hoyISO(), exDe=o=>EXAMENES.find(e=>e.id===o.id&&e.fecha>=h0);
   const orden=visibles.slice().sort((a,b)=>{const ea=exDe(a),eb=exDe(b);return ea&&eb?ea.fecha.localeCompare(eb.fecha):ea?-1:eb?1:0});
   let h='<h1>Tests de oposiciones</h1>';
-  h+=fichaHoy();
-  h+=fichaProgreso();
-  h+=fichaPlan();
+  h+=fichaEstudiarHoy();
+  h+=`<details class="otras"><summary>Más formas de estudiar (tanda del día, progreso, plan)</summary>${fichaHoy()}${fichaProgreso()}${fichaPlan()}</details>`;
   const pasada=o=>EXAMENES.some(e=>e.id===o.id)&&!exDe(o);
   const fila=o=>{const n=nivel(o), ex=exDe(o), d=ex?diasHasta(ex.fecha):null;
     return `<button class="fila-opo" data-o="${o.id}"><span class="nm">${esc(corto(o))}<small>${ex?(d===0?"Examen hoy":`Examen en ${d} días`):pasada(o)?"Examen hecho":"Sin examen a la vista"}</small></span><span class="pc"><b>${Math.round(n.pct*100)} %</b><small>dominado</small></span><span aria-hidden="true">›</span></button>`};
@@ -590,9 +711,14 @@ function portada(){
   h+='<h2 class="apartado">Mis oposiciones</h2><div class="lista-opos">'+conEx.map(fila).join("")+'</div>';
   if(sinEx.length)h+=`<details class="otras"><summary>Otras, sin examen a la vista (${sinEx.length})</summary><div class="lista-opos">${sinEx.map(fila).join("")}</div></details>`;
   if(hechas.length)h+=`<details class="otras"><summary>Ya examinadas (${hechas.length})</summary><div class="lista-opos">${hechas.map(fila).join("")}</div></details>`;
+  if(ocultas.length)h+=`<details class="otras"><summary>Escondidas (${ocultas.length})</summary><div class="lista-opos">${ocultas.map(fila).join("")}</div></details>`;
+  h+=`<div class="acciones" style="margin-top:12px"><button class="btn sec" id="misopos">Elegir mis oposiciones</button></div>`;
   app.innerHTML=h;
   app.querySelectorAll("[data-o]").forEach(b=>b.onclick=()=>temas(b.dataset.o));
   app.querySelectorAll("[data-aprop]").forEach(b=>b.onclick=()=>abrirAprender(b.dataset.aprop));
+  {const be=document.getElementById("estudiar");if(be)be.onclick=()=>sesionHoy();}
+  app.querySelectorAll("[data-obj]").forEach(b=>b.onclick=()=>{datos._cfg.objetivo=b.dataset.obj;guardar(datos);portada()});
+  document.getElementById("misopos").onclick=elegirActivas;
   enlazarHoy(portada);
   enlazarPlan();
   arriba();
@@ -665,7 +791,7 @@ function temas(oid,unica){
 /* ---------- Flashcards ---------- */
 /* Delante la pregunta, detrás la respuesta correcta y la explicación. Tú dices si la sabías: cuenta para el repaso igual que el test. */
 const REFIERE=/todas|ninguna|anteriores|son correctas|son ciertas|^(las|los) (dos|tres)|^[a-d]\) y [a-d]\)/i;
-function flashcards(items,titulo,repetir,salirA){
+function flashcards(items,titulo,repetir,salirA,alAcabar){
   pararReloj();
   const volver=salirA||(()=>temas(opo.id,OPOSICIONES.length===1));
   if(!items.length){volver();return}
@@ -702,11 +828,12 @@ function flashcards(items,titulo,repetir,salirA){
     };
   };
   const final=()=>{
+    if(alAcabar){alAcabar(fs);return}
     app.innerHTML=`<h1>Flashcards hechas</h1><p class="nota">${fs.sabia} de ${total}</p>
     <p class="lead">${fs.sabia} las sabías, ${fs.duda} más o menos y ${fs.no.length} no. Cuentan para el repaso igual que los tests: las que no sabías vuelven mañana.</p>
     <div class="acciones"><button class="btn" id="otra">Otra tanda</button>${fs.no.length?`<button class="btn sec" id="nos">Otra vez las que no sabía (${fs.no.length})</button>`:""}<button class="btn sec" id="vol">Volver</button></div>`;
     document.getElementById("otra").onclick=repetir;
-    const bn=document.getElementById("nos"); if(bn){const nos=fs.no.slice();bn.onclick=()=>flashcards(barajar(nos),titulo,repetir,salirA)}
+    const bn=document.getElementById("nos"); if(bn){const nos=fs.no.slice();bn.onclick=()=>flashcards(barajar(nos),titulo,repetir,salirA,alAcabar)}
     document.getElementById("vol").onclick=volver;
     arriba();
   };
@@ -1173,7 +1300,8 @@ function resultado(){
   if(ses.tipo==="tema"){
     const s=estado(opo.id,ses.t.id), f=ses.t.preguntas.filter(p=>s.falladas.includes(fk(p))).length;
     h+=`<button class="btn" id="rep">Repetir el test</button><button class="btn sec" id="fal" ${f?"":"disabled"}>Flashcards de las falladas (${f})</button>`;
-  }else h+='<button class="btn" id="rep">Otra tanda igual</button><button class="btn sec" id="aj">Volver</button>';
+  }else if(ses.siguiente)h+='<button class="btn" id="sig">Siguiente: repaso rápido →</button><button class="btn sec" id="aj">Dejarlo aquí</button>';
+  else h+='<button class="btn" id="rep">Otra tanda igual</button><button class="btn sec" id="aj">Volver</button>';
   h+=`<button class="btn sec" id="vol">${opo?"Volver a los temas":"Volver al inicio"}</button></div>`;
   if(ses.tipo!=="tema")h+=tablaTemas(ses.items,ses.comun);
   h+=listaFallos(ses.fallos,false);
@@ -1181,7 +1309,8 @@ function resultado(){
   if(suerte.length)h+=listaFallos(suerte,false).replace("Las que has fallado","Las que acertaste de suerte");
   app.innerHTML=h;
   const tid=ses.t&&ses.t.id;
-  document.getElementById("rep").onclick=ses.repetir;
+  {const bs=document.getElementById("sig");if(bs)bs.onclick=ses.siguiente;}
+  {const br=document.getElementById("rep");if(br)br.onclick=ses.repetir;}
   if(ses.tipo==="tema")document.getElementById("fal").onclick=()=>{const t=ses.t,s=estado(opo.id,t.id);flashcards(barajar(t.preguntas.filter(p=>s.falladas.includes(fk(p)))).map(p=>({p,o:opo,t})),(t.sig||"")+" · falladas",()=>temas(opo.id,OPOSICIONES.length===1))};
   else document.getElementById("aj").onclick=ses.ajustes;
   document.getElementById("vol").onclick=volverTemas;
