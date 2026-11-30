@@ -285,7 +285,7 @@ a.mini{text-decoration:none;display:inline-flex;align-items:center}
 .pres .top{display:flex;justify-content:space-between;gap:8px;font-size:.88rem}
 .pres .top span:last-child{color:var(--muted);font-variant-numeric:tabular-nums;white-space:nowrap}
 .pres .bar i.medio{background:var(--warn)} .pres .bar i.pasado{background:var(--late)}
-.din .ok{color:var(--pine);font-weight:600} .din .mal{color:var(--late);font-weight:600}
+.din .ok{color:var(--pine);font-weight:600} .din .fch{color:var(--muted);font-size:.72rem;font-weight:500} .din .act{font-size:.8rem;color:var(--muted);margin:4px 0 2px} .din .mal{color:var(--late);font-weight:600}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 
 /* Secciones Coche, Práctico, Casa, Canal y vacaciones (modulos.js) */
@@ -1089,7 +1089,8 @@ details.card summary{cursor:pointer;list-style:none} details.card summary::-webk
     box.innerHTML = `
       <div class="card"><h3>Ahora</h3><div class="big">${fmtEur(d.disp)}</div><div class="sub">disponible (cuentas + fondo monetario)</div>
         <div class="sub">Patrimonio total: <b>${fmtEur(d.total)}</b> · este mes ${signo(d.vari)}</div>
-        <table>${d.cuentas.map(c=>`<tr><td>${esc(NOMBRE_CTA[c.n]||c.n)}</td><td class="n">${fmtEur(c.v)}</td></tr>`).join("")}</table></div>
+        <div class="sub act">${(() => { const fs = d.cuadre.map(c=>c.f).filter(Boolean).map(f=>f.split("/").reverse().join("")).sort(); const corta = s => s ? s.slice(6,8)+"/"+s.slice(4,6) : ""; const h = d.hora ? d.hora.toLocaleTimeString("es-ES",{hour:"2-digit",minute:"2-digit"}) : ""; return (fs.length ? `Actualizado con el banco: ${fs[0]===fs[fs.length-1] ? "el "+corta(fs[0]) : "entre el "+corta(fs[0])+" y el "+corta(fs[fs.length-1])}` : "Sin fecha de actualización en CUADRE") + (h ? ` · leído de la hoja a las ${h}` : ""); })()}</div>
+        <table>${d.cuentas.map(c=>{ const q = d.cuadre.find(x=>x.n===c.n); const f = q&&q.f ? q.f.slice(0,5) : ""; return `<tr><td>${esc(NOMBRE_CTA[c.n]||c.n)}${f?` <small class="fch">al ${esc(f)}</small>`:""}</td><td class="n">${fmtEur(c.v)}</td></tr>`; }).join("")}</table></div>
       <div class="card"><h3>Presupuesto de ${esc(mesN)}</h3>
         ${d.totalPres?`<div><span class="big" style="font-size:1.6rem">${fmtEur(d.totalPres.gastado)}</span> <span class="sub">de ${fmtEur(d.totalPres.tope)} · te quedan ${fmtEur(d.totalPres.queda)}</span></div><span class="bar"><i class="${barCls(d.totalPres.pct)}" style="width:${Math.min(100,d.totalPres.pct)}%"></i></span>`:""}
         <div class="pres">${d.grupos.map(g=>`<div class="fila"><div class="top"><span>${esc(g.g)}</span><span>${fmtEur(g.gastado)} / ${fmtEur(g.tope)}</span></div><span class="bar"><i class="${barCls(g.pct)}" style="width:${Math.min(100,g.pct)}%"></i></span></div>`).join("")}</div>
