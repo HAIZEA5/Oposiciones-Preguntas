@@ -138,6 +138,7 @@
     const minutos = clases.reduce((s, c) => s + (+c.minutos || 0), 0);
     const gasto = clases.length * (+p.precio || 0);
     const dEx = dias(p.examen);
+    const ed = st.editClase ? st.clases.find(c => c.id === st.editClase) : null;
     const flojas = MANIOBRAS.filter(([k]) => niveles[k] === 1).concat(MANIOBRAS.filter(([k]) => !niveles[k]));
     $("#mod-practico").innerHTML = `
       <div class="hoy">
@@ -150,20 +151,20 @@
           <div class="campos2"><label>Autoescuela<input type="text" data-pr="autoescuela" value="${esc(p.autoescuela || "")}" placeholder="Nombre"></label><label>€ por clase<input type="number" step="0.5" min="0" data-pr="precio" value="${esc(p.precio || "")}"></label></div>
         </div>
       </div>
-      <div class="card"><h3>Apuntar una clase</h3>
-        <form id="clase-nueva" class="clase-form">
-          <div class="campos2"><label>Día<input type="date" name="f" value="${HOY}" required></label><label>Duración<select name="m"><option value="45">45 min</option><option value="60" selected>1 hora</option><option value="90">1 h 30</option><option value="120">2 horas</option></select></label></div>
-          <fieldset><legend>Qué has practicado</legend><div class="chips">${MANIOBRAS.map(([k, t]) => `<label class="chip-c"><input type="checkbox" name="man" value="${k}"><span>${esc(t)}</span></label>`).join("")}</div></fieldset>
-          <label>Qué me ha dicho el profe / qué he fallado<textarea name="fallos" rows="2" maxlength="600" placeholder="p. ej. Miro poco el retrovisor antes de cambiar de carril"></textarea></label>
-          <fieldset><legend>Cómo ha ido</legend><div class="chips">${["Bien", "Regular", "Mal"].map((t, i) => `<label class="chip-c"><input type="radio" name="ido" value="${t}" ${i === 0 ? "checked" : ""}><span>${t}</span></label>`).join("")}</div></fieldset>
-          <button class="btn">Guardar la clase</button>
+      <div class="card" id="clase-card"><h3>${ed ? "Editar la clase del " + fCorta(ed.fecha) : "Apuntar una clase"}</h3>
+        <form id="clase-nueva" class="clase-form"${ed ? ` data-editar="${esc(ed.id)}"` : ""}>
+          <div class="campos2"><label>Día<input type="date" name="f" value="${esc(ed ? ed.fecha : HOY)}" required></label><label>Duración<select name="m">${[[45, "45 min"], [60, "1 hora"], [90, "1 h 30"], [120, "2 horas"]].map(([m, tx]) => `<option value="${m}" ${(ed ? +ed.minutos : 60) === m ? "selected" : ""}>${tx}</option>`).join("")}</select></label></div>
+          <fieldset><legend>Qué has practicado</legend><div class="chips">${MANIOBRAS.map(([k, t]) => `<label class="chip-c"><input type="checkbox" name="man" value="${k}" ${ed && (ed.maniobras || []).includes(k) ? "checked" : ""}><span>${esc(t)}</span></label>`).join("")}</div></fieldset>
+          <label>Qué me ha dicho el profe / qué he fallado<textarea name="fallos" rows="2" maxlength="600" placeholder="p. ej. Miro poco el retrovisor antes de cambiar de carril">${esc(ed ? ed.fallos || "" : "")}</textarea></label>
+          <fieldset><legend>Cómo ha ido</legend><div class="chips">${["Bien", "Regular", "Mal"].map((t, i) => `<label class="chip-c"><input type="radio" name="ido" value="${t}" ${(ed ? ed.ido === t : i === 0) ? "checked" : ""}><span>${t}</span></label>`).join("")}</div></fieldset>
+          <button class="btn">${ed ? "Guardar los cambios" : "Guardar la clase"}</button>${ed ? ` <button type="button" class="mini" data-clase-cancelar="1">Cancelar</button>` : ""}
         </form>
       </div>
       <div class="card"><h3>Cómo voy en cada maniobra</h3><p class="note">Toca para cambiar: ${NIVELES.slice(1).join(" → ")}.</p>
         <div class="niveles">${MANIOBRAS.map(([k, t]) => { const n = niveles[k] || 0; return `<button type="button" class="nivel n${n}" data-man="${k}"><span>${esc(t)}</span><small>${NIVELES[n]}</small></button>`; }).join("")}</div>
         ${flojas.length && clases.length ? `<p class="note">Para la próxima clase, pide practicar: ${flojas.slice(0, 3).map(([, t]) => esc(t.toLowerCase())).join(", ")}.</p>` : ""}
       </div>
-      <div class="card"><h3>Últimas clases</h3>${clases.length ? `<ul class="clases">${clases.slice(0, 8).map(c => `<li><div><strong>${fCorta(c.fecha)}</strong> · ${c.minutos} min · ${esc(c.ido || "")}</div>${(c.maniobras || []).length ? `<small>${c.maniobras.map(k => esc((MANIOBRAS.find(m => m[0] === k) || [k, k])[1])).join(", ")}</small>` : ""}${c.fallos ? `<p>${esc(c.fallos)}</p>` : ""}<button type="button" class="mini" data-clase-borrar="${esc(c.id)}">Borrar</button></li>`).join("")}</ul>` : `<p class="note">Todavía no has apuntado ninguna clase.</p>`}</div>
+      <div class="card"><h3>Últimas clases</h3>${clases.length ? `<ul class="clases">${clases.slice(0, 40).map((c, i) => `<li><div><strong>${clases.length - i}.ª · ${fCorta(c.fecha)}</strong> · ${c.minutos} min${c.ido ? " · " + esc(c.ido) : ""}${!(c.maniobras || []).length && !c.fallos ? ` · <em>sin apuntar qué hiciste</em>` : ""}</div>${(c.maniobras || []).length ? `<small>${c.maniobras.map(k => esc((MANIOBRAS.find(m => m[0] === k) || [k, k])[1])).join(", ")}</small>` : ""}${c.fallos ? `<p>${esc(c.fallos)}</p>` : ""}<button type="button" class="mini" data-clase-editar="${esc(c.id)}">Editar</button> <button type="button" class="mini" data-clase-borrar="${esc(c.id)}">Borrar</button></li>`).join("")}</ul>` : `<p class="note">Todavía no has apuntado ninguna clase.</p>`}</div>
       <details class="card"><summary><h3 style="display:inline">Cómo se aprueba el práctico</h3></summary>
         <ul class="info"><li><b>Suspendes</b> con 1 falta eliminatoria, 2 deficientes o 10 leves.</li>
         <li><b>Eliminatorias típicas:</b> saltarte un stop o un semáforo en rojo, no ceder el paso, invadir el sentido contrario, subirte a la acera o que el examinador tenga que frenar.</li>
@@ -271,6 +272,8 @@
       if (t.matches("[data-rec-hecho]") && recEl) { const r = st.rec.find(x => x.id === recEl.dataset.rec); if (r && r.proxima) { r.proxima = sumarMeses(r.proxima < HOY ? HOY : r.proxima, r.cadaMeses); col("recordatorios").doc(r.id).update({ proxima: r.proxima }).catch(fallo); pintar(); } }
       else if (t.matches("[data-rec-borrar]") && recEl) confirmarYBorrar(t, "recordatorios", recEl.dataset.rec, "rec");
       else if (t.dataset.gastoBorrar) confirmarYBorrar(t, "coche_gastos", t.dataset.gastoBorrar, "gastos");
+      else if (t.dataset.claseEditar) { st.editClase = t.dataset.claseEditar; pintar(); const c = document.getElementById("clase-card"); if (c) c.scrollIntoView({ behavior: "smooth", block: "start" }); }
+      else if (t.dataset.claseCancelar) { st.editClase = null; pintar(); }
       else if (t.dataset.claseBorrar) confirmarYBorrar(t, "practico_clases", t.dataset.claseBorrar, "clases");
       else if (t.matches("[data-casa-borrar]")) confirmarYBorrar(t, "casa_proyectos", t.closest("[data-casa]").dataset.casa, "casa");
       else if (t.dataset.casaZona !== undefined) guardarAjuste("casa", { zona: t.dataset.casaZona });
@@ -282,6 +285,7 @@
       const f = ev.target, v = n => (f.elements[n] ? f.elements[n].value.trim() : "");
       if (f.dataset.recNuevo) { ev.preventDefault(); añadir("recordatorios", "rec", { grupo: f.dataset.recNuevo, titulo: v("t"), cadaMeses: +v("m"), proxima: "", nota: "" }, v("t")); f.reset(); }
       else if (f.id === "gasto-nuevo") { ev.preventDefault(); añadir("coche_gastos", "gastos", { fecha: v("f"), tipo: v("t"), importe: +v("i") }, "gasto"); f.elements.i.value = ""; }
+      else if (f.id === "clase-nueva" && f.dataset.editar) { ev.preventDefault(); const c = st.clases.find(x => x.id === f.dataset.editar); if (!c) return; const d = { fecha: v("f"), minutos: +v("m"), maniobras: [...f.querySelectorAll("[name=man]:checked")].map(x => x.value), fallos: v("fallos"), ido: (f.querySelector("[name=ido]:checked") || {}).value || "" }; Object.assign(c, d); st.editClase = null; pintar(); col("practico_clases").doc(c.id).set(d).catch(fallo); }
       else if (f.id === "clase-nueva") { ev.preventDefault(); añadir("practico_clases", "clases", { fecha: v("f"), minutos: +v("m"), maniobras: [...f.querySelectorAll("[name=man]:checked")].map(x => x.value), fallos: v("fallos"), ido: (f.querySelector("[name=ido]:checked") || {}).value || "" }, "clase"); }
       else if (f.id === "casa-nuevo") { ev.preventDefault(); añadir("casa_proyectos", "casa", { titulo: v("t"), zona: v("z"), coste: +v("c") || 0, gastado: 0, estado: "idea", nota: "", t: Date.now() }, v("t")); f.reset(); }
       else if (f.id === "canal-nuevo") { ev.preventDefault(); añadir("canal", "canal", { titulo: v("t"), tipo: v("tipo"), estado: "idea", fecha: "" }, v("t")); f.reset(); }
