@@ -171,8 +171,8 @@
           <button class="btn">${ed ? "Guardar los cambios" : "Guardar la clase"}</button>${ed ? ` <button type="button" class="mini" data-clase-cancelar="1">Cancelar</button>` : ""}
         </form>
       </div>
-      <div class="card"><h3>Cómo voy en cada maniobra</h3><p class="note">Toca para cambiar: ${NIVELES.slice(1).join(" → ")}.</p>
-        <div class="niveles">${MANIOBRAS.map(([k, t]) => { const n = niveles[k] || 0; return `<button type="button" class="nivel n${n}" data-man="${k}"><span>${esc(t)}</span><small>${NIVELES[n]}</small></button>`; }).join("")}</div>
+      <div class="card"><h3>Cómo voy en cada maniobra</h3><p class="note">Elige en cada una cómo la llevas. Solo cambia si eliges otra opción, no al tocar sin querer.</p>
+        <div class="niveles">${MANIOBRAS.map(([k, t]) => { const n = niveles[k] || 0; return `<label class="nivel n${n}"><span>${esc(t)}</span><select data-man-sel="${k}">${NIVELES.map((tx, i) => `<option value="${i}" ${i === n ? "selected" : ""}>${tx}</option>`).join("")}</select></label>`; }).join("")}</div>
         ${flojas.length && clases.length ? `<p class="note">Para la próxima clase, pide practicar: ${flojas.slice(0, 3).map(([, t]) => esc(t.toLowerCase())).join(", ")}.</p>` : ""}
       </div>
       <div class="card"><h3>Últimas clases</h3>${clases.length ? `<ul class="clases">${clases.slice(0, 40).map((c, i) => `<li><div><strong>${clases.length - i}.ª · ${fCorta(c.fecha)}</strong> · ${c.minutos} min${c.ido ? " · " + esc(c.ido) : ""}${veredicto(c) ? ` · <b class="${veredicto(c) === "Apto" ? "ok" : "ko"}">${veredicto(c)}</b> (${+c.fE || 0} E · ${+c.fD || 0} D · ${+c.fL || 0} L)` : ""}${!(c.maniobras || []).length && !c.fallos ? ` · <em>sin apuntar qué hiciste</em>` : ""}</div>${(c.maniobras || []).length ? `<small>${c.maniobras.map(k => esc((MANIOBRAS.find(m => m[0] === k) || [k, k])[1])).join(", ")}</small>` : ""}${c.fallos ? `<p>${esc(c.fallos)}</p>` : ""}<button type="button" class="mini" data-clase-editar="${esc(c.id)}">Editar</button> <button type="button" class="mini" data-clase-borrar="${esc(c.id)}">Borrar</button></li>`).join("")}</ul>` : `<p class="note">Todavía no has apuntado ninguna clase.</p>`}</div>
@@ -272,6 +272,7 @@
       const t = ev.target;
       if (t.matches("[data-rec-fecha]")) { const r = st.rec.find(x => x.id === t.closest("[data-rec]").dataset.rec); if (r) { r.proxima = t.value; col("recordatorios").doc(r.id).update({ proxima: t.value }).catch(fallo); pintar(); } }
       else if (t.matches("[data-maletero]")) { const h = Object.assign({}, ajuste("maletero").hecho); h[t.dataset.maletero] = t.checked; guardarAjuste("maletero", { hecho: h }); }
+      else if (t.matches("[data-man-sel]")) { const n = Object.assign({}, ajuste("maniobras").nivel); n[t.dataset.manSel] = +t.value; guardarAjuste("maniobras", { nivel: n }); }
       else if (t.matches("[data-pr]")) guardarAjuste("practico", { [t.dataset.pr]: t.value.trim() });
       else if (t.matches("[data-casa-campo]")) { const x = st.casa.find(c => c.id === t.closest("[data-casa]").dataset.casa); if (!x) return; const k = t.dataset.casaCampo, v = k === "gastado" ? (+t.value || 0) : t.value; x[k] = v; col("casa_proyectos").doc(x.id).update({ [k]: v }).catch(fallo); if (k !== "nota") pintar(); }
       else if (t.matches("[data-casa-foto]")) fotoCasa(t);
@@ -289,7 +290,6 @@
       else if (t.matches("[data-casa-borrar]")) confirmarYBorrar(t, "casa_proyectos", t.closest("[data-casa]").dataset.casa, "casa");
       else if (t.dataset.casaZona !== undefined) guardarAjuste("casa", { zona: t.dataset.casaZona });
       else if (t.matches("[data-canal-borrar]")) confirmarYBorrar(t, "canal", t.closest("[data-canal]").dataset.canal, "canal");
-      else if (t.dataset.man) { const n = Object.assign({}, ajuste("maniobras").nivel); n[t.dataset.man] = (n[t.dataset.man] || 0) % (NIVELES.length - 1) + 1; guardarAjuste("maniobras", { nivel: n }); }
       else if (t.dataset.vac) guardarAjuste("vacaciones", { dias: diasVacaciones().filter(d => d !== t.dataset.vac) });
     });
     document.addEventListener("submit", ev => {

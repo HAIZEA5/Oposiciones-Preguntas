@@ -327,7 +327,7 @@ a.mini{text-decoration:none;display:inline-flex;align-items:center}
 .chip-c input:focus-visible+span{outline:2px solid var(--pine);outline-offset:1px}
 .niveles{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}
 .nivel{display:grid;gap:2px;text-align:left;border:1px solid var(--line);border-radius:10px;padding:9px 10px;cursor:pointer;background:var(--bg)}
-.nivel small{font-size:.75rem;font-weight:600}
+.nivel small{font-size:.75rem;font-weight:600} .nivel select{font:inherit;font-size:.8rem;font-weight:600;border:0;background:transparent;padding:2px 0;margin:0;color:var(--muted);-webkit-appearance:menulist} .nivel.n1 select{color:var(--late)} .nivel.n2 select{color:var(--warn)} .nivel.n3 select{color:var(--pine)}
 .nivel.n0 small{color:var(--muted)} .nivel.n1 small{color:var(--late)} .nivel.n2 small{color:var(--warn)} .nivel.n3{border-color:var(--pine)} .nivel.n3 small{color:var(--pine)}
 .clases li{display:grid;gap:3px;padding:10px;border:1px solid var(--line);border-radius:10px}
 .clases small{color:var(--muted)} .clases p{margin:0;font-size:.9rem} .clases .mini{justify-self:start}
@@ -1337,5 +1337,5 @@ details.card summary{cursor:pointer;list-style:none} details.card summary::-webk
   loadDinero();
 })();
 </script>
-<script src="modulos.js?v=5"></script>
+<script src="modulos.js?v=6"></script>
 <script src="casa.js"></script>
