@@ -50,7 +50,12 @@
     ["rotondas", "Rotondas"], ["cruces", "Cruces y prioridad"], ["senales", "Señales y semáforos"], ["peatones", "Peatones y ciclistas"],
     ["velocidad", "Velocidad adecuada"], ["distancia", "Distancia de seguridad"], ["adelantar", "Adelantamientos"], ["autovia", "Entrar y salir de la autovía"],
     ["sentido", "Cambio de sentido"], ["linea", "Aparcar en línea"], ["bateria", "Aparcar en batería"], ["atras", "Marcha atrás"],
-    ["pendiente", "Arrancar en cuesta"], ["luces", "Luces"], ["eficiente", "Conducción eficiente"]
+    ["pendiente", "Arrancar en cuesta"], ["luces", "Luces"], ["eficiente", "Conducción eficiente"],
+    ["volante", "Manejo del volante"], ["marchas", "Cambiar de marcha (embrague)"], ["frenar", "Frenar y parar suave"], ["retrovisores", "Mirar retrovisores"],
+    ["intermitentes", "Intermitentes a tiempo"], ["girar", "Girar a derecha e izquierda"], ["stop", "Stop y ceda el paso"], ["pasos", "Pasos de peatones"],
+    ["ciudad", "Conducir por ciudad"], ["carretera", "Carretera convencional"], ["incorporaciones", "Carriles de incorporación"], ["semirrotondas", "Glorietas de varios carriles"],
+    ["estrechos", "Calles estrechas y obstáculos"], ["parar", "Parar y estacionar"], ["salir_aparcado", "Salir de un aparcamiento"], ["bus_bici", "Carril bus y carril bici"],
+    ["tunel", "Túneles"], ["noche", "Conducir de noche"], ["lluvia", "Lluvia o niebla"], ["recorrido", "Recorrido del examen"], ["simulacro", "Simulacro de examen"]
   ];
   const NIVELES = ["Sin practicar", "Me cuesta", "Regular", "Lo domino"];
   const TIPOS_GASTO = ["Gasolina", "Taller", "ITV", "Seguro", "Impuestos", "Aparcamiento", "Otros"];
