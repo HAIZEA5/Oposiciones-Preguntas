@@ -70,7 +70,7 @@
   const TIPOS_CANAL = ["Cuento", "Música para dormir"];
   const ZONAS_CASA = ["Salón", "Cocina", "Baño", "Dormitorio", "Entrada y pasillo", "Terraza o patio", "Toda la casa", "Otra"];
   const ESTADOS_CASA = [["idea", "Idea"], ["presupuesto", "Mirando precios"], ["marcha", "En marcha"], ["hecho", "Hecho"]];
-  const ESTADOS_CANAL = [["idea", "Idea"], ["guion", "Guion"], ["hecho", "Hecho"], ["publicado", "Publicado"]];
+  const ESTADOS_CANAL = [["idea", "Idea"], ["guion", "Por hacer (el ordenador)"], ["hecho", "Subido y programado"], ["publicado", "Publicado"]];
   const SECCIONES = [
     { id: "coche", nombre: "Coche" }, { id: "practico", nombre: "Práctico" },
     { id: "casa", nombre: "Casa" }, { id: "canal", nombre: "Canal" }
@@ -225,7 +225,7 @@
     const estaSemana = st.canal.filter(c => c.fecha && c.fecha >= lunes && c.fecha <= domingo);
     const orden = (a, b) => (a.fecha || "9999").localeCompare(b.fecha || "9999");
     $("#mod-canal").innerHTML = `
-      <div class="card"><h3>Esta semana (${fCorta(lunes)} – ${fCorta(domingo)})</h3>${estaSemana.length ? `<ul class="filas">${estaSemana.sort(orden).map(c => `<li><span>${fCorta(c.fecha)}</span><span>${esc(c.titulo)}</span><b>${esc((ESTADOS_CANAL.find(e => e[0] === c.estado) || ["", ""])[1])}</b></li>`).join("")}</ul>` : `<p class="note">No tienes nada con fecha esta semana. Pon fecha a una idea para no saltarte la publicación semanal.</p>`}</div>
+      <div class="card"><h3>Sale esta semana (${fCorta(lunes)} – ${fCorta(domingo)})</h3>${estaSemana.length ? `<ul class="filas">${estaSemana.sort(orden).map(c => `<li><span>${fCorta(c.fecha)}</span><span>${esc(c.titulo)}</span><b>${esc((ESTADOS_CANAL.find(e => e[0] === c.estado) || ["", ""])[1])}</b></li>`).join("")}</ul>` : `<p class="note">No tienes nada con fecha esta semana. Pon fecha a una idea para no saltarte la publicación semanal.</p>`}</div>
       <div class="card"><h3>Nueva idea</h3><form class="mod-form" id="canal-nuevo"><input type="text" name="t" placeholder="Título del cuento o del vídeo" maxlength="120" required><select name="tipo" aria-label="Tipo">${TIPOS_CANAL.map(t => `<option>${t}</option>`).join("")}</select><button class="btn">Añadir</button></form></div>
       <div class="cols">${ESTADOS_CANAL.map(([k, nombre]) => { const xs = st.canal.filter(c => (c.estado || "idea") === k).sort(orden); return `<div class="card"><h3>${nombre} · ${xs.length}</h3>${xs.length ? `<ul class="canal">${xs.map(c => `<li data-canal="${esc(c.id)}"><strong>${esc(c.titulo)}</strong><small>${esc(c.tipo || "")}</small><div class="campos2"><input type="date" value="${esc(c.fecha || "")}" data-canal-fecha aria-label="Fecha de publicación"><select data-canal-estado aria-label="Estado">${ESTADOS_CANAL.map(([v, t]) => `<option value="${v}" ${v === (c.estado || "idea") ? "selected" : ""}>${t}</option>`).join("")}</select></div><button type="button" class="mini" data-canal-borrar>Quitar</button></li>`).join("")}</ul>` : `<p class="note">Nada.</p>`}</div>`; }).join("")}</div>`;
   }
