@@ -61,7 +61,11 @@
   ];
   /* Cómo califica la DGT: no apto con 1 eliminatoria, 2 deficientes, 1 deficiente + 5 leves o 10 leves. */
   const veredicto = c => { const e = +c.fE || 0, d = +c.fD || 0, l = +c.fL || 0; if (c.fE === undefined && c.fD === undefined && c.fL === undefined) return null; return (e >= 1 || d >= 2 || (d >= 1 && l >= 5) || l >= 10) ? "No apto" : "Apto"; };
-  const NIVELES = ["Sin practicar", "Me cuesta", "Regular", "Lo domino"];
+  const NIVELES = ["Sin practicar", "Me cuesta", "Regular", "Lo domino"];   /* códigos antiguos 0-3: no cambiarlos */
+  /* Opciones del desplegable, de peor a mejor: [código guardado, texto, color (0 gris, 1 rojo, 2 ámbar, 3 verde)] */
+  const NIVELES_OPC = [[0, "Sin practicar", 0], [4, "Solo lo he visto", 0], [5, "Me cuesta mucho", 1], [1, "Me cuesta", 1], [6, "Lo voy pillando", 2], [2, "Regular", 2],
+    [7, "Casi lo tengo", 2], [8, "Bien, con algún fallo", 3], [3, "Lo domino", 3], [9, "Listo para el examen", 3]];
+  const colorNivel = n => (NIVELES_OPC.find(o => o[0] === n) || [0, "", 0])[2];
   const TIPOS_GASTO = ["Gasolina", "Taller", "ITV", "Seguro", "Impuestos", "Aparcamiento", "Otros"];
   const TIPOS_CANAL = ["Cuento", "Música para dormir"];
   const ZONAS_CASA = ["Salón", "Cocina", "Baño", "Dormitorio", "Entrada y pasillo", "Terraza o patio", "Toda la casa", "Otra"];
@@ -148,7 +152,7 @@
     const gasto = clases.length * (+p.precio || 0);
     const dEx = dias(p.examen);
     const ed = st.editClase ? st.clases.find(c => c.id === st.editClase) : null;
-    const flojas = MANIOBRAS.filter(([k]) => niveles[k] === 1).concat(MANIOBRAS.filter(([k]) => !niveles[k]));
+    const flojas = MANIOBRAS.filter(([k]) => colorNivel(niveles[k] || 0) === 1).concat(MANIOBRAS.filter(([k]) => [0, 4].includes(niveles[k] || 0)));
     $("#mod-practico").innerHTML = `
       <div class="hoy">
         <div class="card"><h3>Examen práctico</h3>
@@ -172,7 +176,7 @@
         </form>
       </div>
       <div class="card"><h3>Cómo voy en cada maniobra</h3><p class="note">Elige en cada una cómo la llevas. Solo cambia si eliges otra opción, no al tocar sin querer.</p>
-        <div class="niveles">${MANIOBRAS.map(([k, t]) => { const n = niveles[k] || 0; return `<label class="nivel n${n}"><span>${esc(t)}</span><select data-man-sel="${k}">${NIVELES.map((tx, i) => `<option value="${i}" ${i === n ? "selected" : ""}>${tx}</option>`).join("")}</select></label>`; }).join("")}</div>
+        <div class="niveles">${MANIOBRAS.map(([k, t]) => { const n = niveles[k] || 0; return `<label class="nivel n${colorNivel(n)}"><span>${esc(t)}</span><select data-man-sel="${k}">${NIVELES_OPC.map(([v, tx]) => `<option value="${v}" ${v === n ? "selected" : ""}>${tx}</option>`).join("")}</select></label>`; }).join("")}</div>
         ${flojas.length && clases.length ? `<p class="note">Para la próxima clase, pide practicar: ${flojas.slice(0, 3).map(([, t]) => esc(t.toLowerCase())).join(", ")}.</p>` : ""}
       </div>
       <div class="card"><h3>Últimas clases</h3>${clases.length ? `<ul class="clases">${clases.slice(0, 40).map((c, i) => `<li><div><strong>${clases.length - i}.ª · ${fCorta(c.fecha)}</strong> · ${c.minutos} min${c.ido ? " · " + esc(c.ido) : ""}${veredicto(c) ? ` · <b class="${veredicto(c) === "Apto" ? "ok" : "ko"}">${veredicto(c)}</b> (${+c.fE || 0} E · ${+c.fD || 0} D · ${+c.fL || 0} L)` : ""}${!(c.maniobras || []).length && !c.fallos ? ` · <em>sin apuntar qué hiciste</em>` : ""}</div>${(c.maniobras || []).length ? `<small>${c.maniobras.map(k => esc((MANIOBRAS.find(m => m[0] === k) || [k, k])[1])).join(", ")}</small>` : ""}${c.fallos ? `<p>${esc(c.fallos)}</p>` : ""}<button type="button" class="mini" data-clase-editar="${esc(c.id)}">Editar</button> <button type="button" class="mini" data-clase-borrar="${esc(c.id)}">Borrar</button></li>`).join("")}</ul>` : `<p class="note">Todavía no has apuntado ninguna clase.</p>`}</div>
