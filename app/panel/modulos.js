@@ -146,7 +146,7 @@
 
   /* ---------- Práctico ---------- */
   function pintarPractico() {
-    const p = ajuste("practico"), niveles = ajuste("maniobras").nivel || {};
+    const p = ajuste("practico"), niveles = nivelesActuales();
     const clases = st.clases.slice().sort((a, b) => (b.fecha || "").localeCompare(a.fecha || ""));
     const minutos = clases.reduce((s, c) => s + (+c.minutos || 0), 0);
     const gasto = clases.length * (+p.precio || 0);
@@ -276,7 +276,7 @@
       const t = ev.target;
       if (t.matches("[data-rec-fecha]")) { const r = st.rec.find(x => x.id === t.closest("[data-rec]").dataset.rec); if (r) { r.proxima = t.value; col("recordatorios").doc(r.id).update({ proxima: t.value }).catch(fallo); pintar(); } }
       else if (t.matches("[data-maletero]")) { const h = Object.assign({}, ajuste("maletero").hecho); h[t.dataset.maletero] = t.checked; guardarAjuste("maletero", { hecho: h }); }
-      else if (t.matches("[data-man-sel]")) { const n = Object.assign({}, ajuste("maniobras").nivel); n[t.dataset.manSel] = +t.value; guardarAjuste("maniobras", { nivel: n }); }
+      else if (t.matches("[data-man-sel]")) guardarNivel(t.dataset.manSel, +t.value);
       else if (t.matches("[data-pr]")) guardarAjuste("practico", { [t.dataset.pr]: t.value.trim() });
       else if (t.matches("[data-casa-campo]")) { const x = st.casa.find(c => c.id === t.closest("[data-casa]").dataset.casa); if (!x) return; const k = t.dataset.casaCampo, v = k === "gastado" ? (+t.value || 0) : t.value; x[k] = v; col("casa_proyectos").doc(x.id).update({ [k]: v }).catch(fallo); if (k !== "nota") pintar(); }
       else if (t.matches("[data-casa-foto]")) fotoCasa(t);
@@ -306,6 +306,24 @@
       else if (f.id === "canal-nuevo") { ev.preventDefault(); añadir("canal", "canal", { titulo: v("t"), tipo: v("tipo"), estado: "idea", fecha: "" }, v("t")); f.reset(); }
       else if (f.id === "vac-nuevo") { ev.preventDefault(); const d = v("f"); if (d && !diasVacaciones().includes(d)) guardarAjuste("vacaciones", { dias: diasVacaciones().concat(d) }); }
     });
+  }
+  /* Niveles de maniobra: cada uno se guarda en su propio campo (n_<maniobra>) y se fusiona en Google,
+     así dos cambios seguidos no se pisan aunque lleguen desordenados. Mientras Google no confirma,
+     el valor elegido manda sobre lo que llegue en una recarga (antes se «cambiaban solos»). */
+  const pendNivel = {};
+  function nivelesActuales() {
+    const a = ajuste("maniobras"), n = Object.assign({}, a.nivel || {});
+    Object.keys(a).forEach(f => { if (f.indexOf("n_") === 0) n[f.slice(2)] = +a[f]; });
+    Object.keys(pendNivel).forEach(k => { n[k] = pendNivel[k].v; });
+    return n;
+  }
+  function guardarNivel(k, v) {
+    const marca = { v, t: Date.now() }; pendNivel[k] = marca;
+    st.ajustes.maniobras = Object.assign({}, ajuste("maniobras"), { ["n_" + k]: v }); pintar();
+    if (!db) return;
+    db.collection("ajustes").doc("maniobras").update({ ["n_" + k]: v })
+      .then(() => setTimeout(() => { if (pendNivel[k] === marca) { delete pendNivel[k]; pintar(); } }, 20000))
+      .catch(() => { if (pendNivel[k] === marca) delete pendNivel[k]; fallo(); pintar(); });
   }
   function añadir(coleccion, clave, datos, base) {
     const nuevo = Object.assign({ id: id(base) }, datos);
