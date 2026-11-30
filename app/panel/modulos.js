@@ -259,6 +259,7 @@
     const p = ajuste("practico"), dEx = dias(p.examen);
     if (dEx !== null && dEx >= 0 && dEx <= 30) out.push({ d: dEx, txt: `Examen práctico del carnet ${cuando(dEx)}`, ir: "practico" });
     const lunes = lunesDe(HOY), domingo = iso(new Date(aFecha(lunes).getTime() + 6 * 86400000));
+    st.canal.forEach(c => { const d = dias(c.fecha); if (d !== null && d >= 0 && d <= 2 && c.estado !== "publicado") out.push({ d, txt: `Canal: sale «${c.titulo}»${c.estado === "hecho" ? " (ya programado, 21:00)" : " (el ordenador aún lo está haciendo)"}`, ir: "canal" }); });
     if (st.cargado.has("canal") && !st.canal.some(c => c.fecha && c.fecha >= lunes && c.fecha <= domingo)) out.push({ d: 7, txt: "Canal: nada con fecha esta semana", ir: "canal" });
     out.sort((a, b) => a.d - b.d);
     el.className = out.length ? "" : "vacio";
