@@ -1,0 +1,87 @@
+Q ¿Cómo se gestionan los padrones municipales según el art. 60.2?
+= Por medios electrónicos, interconectados con el INE.
+- En papel, con copia anual al INE.
+- Cada Ayuntamiento como quiera, sin obligación de usar medios electrónicos.
+- Los gestiona directamente el INE.
+E Las Diputaciones (también las forales) y otros entes apoyan técnica y económicamente a los municipios con menor capacidad y pueden asumir la gestión informatizada de sus padrones.
+R RD 1690/1986 art. 60.2
+
+Q ¿Qué diferencia hay entre un certificado y un volante de empadronamiento?
+= El volante es un documento puramente informativo, sin las formalidades del certificado.
+- No hay ninguna diferencia.
+- El volante lo expide el INE y el certificado el Ayuntamiento.
+- El volante tiene más valor que el certificado.
+E Las certificaciones son documento público y fehaciente y las expide el Secretario; también pueden expedirse por actuación administrativa automatizada (art. 61).
+R RD 1690/1986 art. 61
+
+Q ¿Con qué periodicidad mínima remiten el Registro Civil y el Ministerio del Interior las variaciones de datos para actualizar los padrones?
+= Al menos mensualmente.
+- Una vez al año.
+- Cada cinco años.
+- Solo cuando lo pide el Ayuntamiento.
+E El Registro Civil comunica nacimientos, defunciones y cambios de nombre, apellidos, sexo y nacionalidad; Interior, los datos del DNI y de los documentos de extranjeros. Las variaciones llegan a los Ayuntamientos a través del INE (arts. 63 y 64).
+R RD 1690/1986 art. 63
+
+Q ¿Cómo remiten los Ayuntamientos al INE las variaciones de sus padrones?
+= Mediante un sistema de intercambio de datos en tiempo real.
+- Una vez al mes, por correo certificado.
+- Solo con la revisión anual del 1 de enero.
+- A través de la Diputación Foral, cada trimestre.
+E Art. 65, sin perjuicio de la información que deben enviar a la Oficina del Censo Electoral.
+R RD 1690/1986 art. 65
+
+Q Si el INE detecta discrepancias en el padrón de un Ayuntamiento:
+= Se las comunica al Ayuntamiento para que haga las correcciones que procedan.
+- Las corrige directamente sin avisar.
+- Pone una sanción al Ayuntamiento.
+- Anula el padrón y ordena hacerlo de nuevo.
+E Art. 66.1. La Oficina del Censo Electoral también comunica sus variaciones para que padrón y censo electoral concuerden (art. 66.2).
+R RD 1690/1986 art. 66
+
+Q ¿Quién debe comunicar al Ayuntamiento las variaciones de los datos padronales de un menor de edad?
+= Sus padres o tutores.
+- El propio menor.
+- El centro escolar.
+- Los servicios sociales.
+E Art. 68.
+R RD 1690/1986 art. 68
+
+Q ¿Con qué frecuencia mínima debe cada vecino poder conocer la información padronal que le concierne?
+= Al menos una vez cada cinco años.
+- Cada año, el 1 de enero.
+- Cada dos años.
+- Solo cuando lo pide por escrito.
+E Art. 69.3.
+R RD 1690/1986 art. 69.3
+
+Q Si una persona figura inscrita dos veces en el mismo padrón con datos parcialmente distintos, y no indica cuál es la errónea, ¿cuál se da de baja?
+= La más antigua, previa audiencia del interesado.
+- La más reciente.
+- Las dos, y debe inscribirse de nuevo.
+- La que elija el INE.
+E Art. 71.1. Si el INE detecta la duplicidad entre varios municipios, actúa el Ayuntamiento de la inscripción más reciente (art. 71.2).
+R RD 1690/1986 art. 71
+
+Q El alta de oficio de una persona que vive en el municipio sin estar inscrita, cuando el interesado la acepta expresamente:
+= Su declaración por escrito supone la baja automática en el padrón en que estuviera inscrito antes.
+- Necesita siempre informe favorable del Consejo de Empadronamiento.
+- Necesita acuerdo del Pleno.
+- No es posible: el alta solo puede pedirla el interesado.
+E Si no acepta el alta, solo puede hacerse con informe favorable del Consejo de Empadronamiento (art. 73).
+R RD 1690/1986 art. 73
+
+Q El cambio de domicilio de oficio dentro del mismo municipio (art. 73 bis), cuando el interesado no lo acepta:
+= Se tramita con expediente y audiencia, pero no necesita informe del Consejo de Empadronamiento.
+- Necesita informe favorable del Consejo de Empadronamiento.
+- No puede hacerse sin la conformidad del interesado.
+- Lo resuelve el Presidente del INE.
+E Art. 73 bis, añadido por el RD 141/2024.
+R RD 1690/1986 art. 73 bis
+
+Q ¿Quién resuelve las discrepancias en materia de empadronamiento entre Ayuntamientos, Diputaciones o el INE?
+= La Presidencia del INE, a propuesta del Consejo de Empadronamiento.
+- El Pleno del Ayuntamiento afectado.
+- El Ministerio del Interior.
+- Los tribunales contencioso-administrativos, siempre.
+E Art. 74.2 (gestión) y art. 80 (comprobación y control).
+R RD 1690/1986 arts. 74.2 y 80

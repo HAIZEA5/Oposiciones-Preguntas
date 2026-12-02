@@ -1,0 +1,71 @@
+Q Según el Reglamento de Población, ¿qué carácter tienen los datos del padrón municipal?
+= Constituyen prueba de la residencia en el municipio y del domicilio habitual en él.
+- Son meramente informativos y no prueban nada.
+- Prueban la nacionalidad de la persona inscrita.
+- Prueban la residencia legal de los extranjeros en España.
+E Art. 53.1. Las certificaciones que se expidan de esos datos tienen carácter de documento público y fehaciente.
+R RD 1690/1986 art. 53.1
+
+Q Si una persona vive en varios municipios, ¿en cuál debe inscribirse en el padrón?
+= En el que habite durante más tiempo al año.
+- En el que eligió primero.
+- En todos ellos.
+- En el de su lugar de nacimiento.
+E Art. 54.1. Además, solo se puede ser vecino de un municipio (art. 55.2).
+R RD 1690/1986 art. 54.1
+
+Q Los menores de edad no emancipados tienen la vecindad de:
+= Quien ejerza su guarda y custodia o, en su defecto, sus representantes legales, salvo autorización por escrito para residir en otro domicilio o municipio.
+- Siempre la del padre.
+- La del municipio en que nacieron.
+- La que elijan los propios menores a partir de los 14 años.
+E Art. 54.2 (redacción del RD 141/2024).
+R RD 1690/1986 art. 54.2
+
+Q ¿Desde cuándo se adquiere la condición de vecino?
+= Desde el mismo momento de la inscripción en el padrón.
+- A los seis meses de residir en el municipio.
+- Desde que el Pleno aprueba la revisión anual del padrón.
+- Desde que se obtiene el certificado de empadronamiento.
+E Art. 55.1. El conjunto de vecinos constituye la población del municipio (art. 55.3).
+R RD 1690/1986 art. 55.1
+
+Q ¿Qué efecto tiene la inscripción de un extranjero en el padrón sobre su residencia legal?
+= Ninguno: no constituye prueba de su residencia legal en España ni le atribuye derechos que no le confiera la legislación vigente.
+- Le concede automáticamente la autorización de residencia.
+- Le da la nacionalidad tras diez años.
+- Le permite votar en las elecciones autonómicas.
+E Art. 56.2.
+R RD 1690/1986 art. 56.2
+
+Q ¿Cuál de estos datos es VOLUNTARIO en la inscripción padronal según el art. 57.2?
+= El número de teléfono o el correo electrónico.
+- El sexo.
+- El lugar y la fecha de nacimiento.
+- El certificado o título escolar o académico.
+E Son voluntarios: las personas que pueden representar al vecino ante el Ayuntamiento a efectos padronales, el teléfono y el correo electrónico. Los formularios deben indicar claramente que son voluntarios (art. 58.2).
+R RD 1690/1986 art. 57.2
+
+Q ¿Pueden cederse a otras Administraciones los datos voluntarios del padrón?
+= No, salvo en los supuestos previstos en la ley.
+- Sí, siempre que lo pidan por escrito.
+- Sí, sin ninguna limitación.
+- Solo al INE para el censo electoral.
+E Los datos obligatorios sí se ceden sin consentimiento, solo cuando son necesarios para las competencias de la Administración que los pide y la residencia o el domicilio son relevantes (art. 53.2).
+R RD 1690/1986 art. 53.2
+
+Q ¿Qué documento puede exigir el Ayuntamiento para comprobar el domicilio al inscribir a un vecino?
+= El título que legitime la ocupación de la vivienda (por ejemplo, el contrato de alquiler o la escritura).
+- Un certificado de buena conducta.
+- La declaración de la renta.
+- El certificado de antecedentes penales.
+E Art. 59.2: DNI, tarjeta de identidad de extranjero, pasaporte, libro de familia, título de ocupación de la vivienda u otros documentos análogos.
+R RD 1690/1986 art. 59.2
+
+Q La inscripción en el padrón surte efecto:
+= Mientras subsista el hecho que la motivó (la residencia habitual en el municipio).
+- Durante cinco años, y después hay que renovarla.
+- Para siempre, aunque la persona se marche.
+- Solo hasta la siguiente revisión anual.
+E Art. 54 bis.1 (añadido por el RD 141/2024).
+R RD 1690/1986 art. 54 bis.1

@@ -13,3 +13,59 @@ Q ¿Quién preside el Consejo de Empadronamiento?
 - Un representante elegido por las entidades locales.
 E El Consejo de Empadronamiento lo preside el Presidente del INE; el Vicepresidente lo eligen los representantes de las entidades locales.
 R LBRL art. 17.4
+
+Q ¿Con qué frecuencia mínima deben los Ayuntamientos revisar la relación de entidades y núcleos de población y la división en secciones de su término?
+= Al menos una vez al año.
+- Cada cinco años.
+- Cada diez años, con el censo.
+- Solo cuando cambia la población.
+E El resultado se remite al INE para su comprobación (art. 76).
+R RD 1690/1986 art. 76
+
+Q Según el art. 75, los Ayuntamientos deben mantener actualizadas:
+= La nomenclatura y rotulación de las vías públicas y la numeración de los edificios.
+- Las listas del censo electoral.
+- Las cifras oficiales de población de toda la provincia.
+- Los datos del Registro Civil.
+E También deben mantener la cartografía o una referencia precisa de las direcciones postales (art. 75.1).
+R RD 1690/1986 art. 75
+
+Q ¿En qué zonas deben intensificarse las operaciones de muestreo y control del padrón (art. 77)?
+= En los sectores de mayor movilidad, con atención a las zonas con licencias de urbanización, construcción o demolición.
+- Solo en el casco histórico.
+- En las zonas con más personas mayores.
+- En los barrios con menos población.
+E Los Ayuntamientos informan al INE de los resultados; el INE les presta apoyo técnico si lo piden.
+R RD 1690/1986 art. 77
+
+Q ¿A quién corresponde en exclusiva la formación del censo de población?
+= Al Instituto Nacional de Estadística (INE).
+- A cada Ayuntamiento.
+- A las Diputaciones Forales.
+- Al Eustat.
+E Los Ayuntamientos colaboran cuando el INE lo pide; los datos censales están sujetos a secreto estadístico (art. 79).
+R RD 1690/1986 art. 79
+
+Q Tras la revisión anual, ¿qué remiten los Ayuntamientos al INE?
+= La cifra de población resultante y una copia de los datos obligatorios del padrón completo, referidos al 1 de enero.
+- Solo el número de altas y bajas del año.
+- El presupuesto municipal.
+- Los certificados expedidos durante el año.
+E Art. 81 (redacción del RD 141/2024).
+R RD 1690/1986 art. 81
+
+Q Si el INE no está de acuerdo con las cifras de población que le remite un Ayuntamiento:
+= Formula reparos y, si no hay acuerdo, somete las discrepancias al Consejo de Empadronamiento, que emite informe.
+- Aprueba directamente sus propias cifras.
+- Anula la revisión del padrón.
+- Lo resuelve el Tribunal Supremo.
+E Art. 82.1. Luego la Presidencia del INE, con informe favorable del Consejo, propone al Gobierno las cifras oficiales, que se aprueban por Real Decreto (art. 82.2).
+R RD 1690/1986 art. 82
+
+Q ¿Pueden usarse los datos del padrón que tiene el INE para expedir certificados o volantes de empadronamiento?
+= No: esos certificados y volantes los expide el Ayuntamiento con sus propios datos.
+- Sí, el INE expide los certificados de todo el país.
+- Sí, pero solo los volantes.
+- Solo para extranjeros.
+E Art. 83.3 (redacción del RD 141/2024). Los Ayuntamientos sí pueden consultar telemáticamente sus datos en el INE (art. 83.2).
+R RD 1690/1986 art. 83.3
