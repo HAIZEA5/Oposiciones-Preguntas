@@ -1,0 +1,15 @@
+Q Según el art. 17.3 de la LBRL, ¿para qué remiten los Ayuntamientos al INE los datos de sus padrones?
+= Para que el INE haga las comprobaciones oportunas y coordine los padrones de todos los municipios, evitando errores y duplicidades.
+- Para que el INE apruebe cada mes el padrón de cada municipio.
+- Para que el INE expida los certificados de empadronamiento.
+- Solo para elaborar el censo electoral.
+E El INE coordina los padrones y comprueba los datos para corregir errores y duplicidades; la formación, mantenimiento, revisión y custodia del padrón siguen siendo del Ayuntamiento.
+R LBRL art. 17.3
+
+Q ¿Quién preside el Consejo de Empadronamiento?
+= El Presidente del Instituto Nacional de Estadística.
+- El Alcalde del municipio más poblado.
+- El Ministro de Hacienda.
+- Un representante elegido por las entidades locales.
+E El Consejo de Empadronamiento lo preside el Presidente del INE; el Vicepresidente lo eligen los representantes de las entidades locales.
+R LBRL art. 17.4

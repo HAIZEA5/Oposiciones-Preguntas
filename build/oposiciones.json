@@ -5,5 +5,6 @@
  {"id": "gobierno-vasco-administrativo", "nombre": "Administrativo/a · Gobierno Vasco", "sub": "Escala Administrativa (C1), OPE 2026, turno libre. BOPV nº 157, 19/08/2026. 34 temas."},
  {"id": "age-administrativo", "nombre": "Administrativo/a · Administración del Estado", "sub": "Cuerpo General Administrativo (C1), turno libre. 2.300 plazas (unas 50 en Euskadi). BOE nº 294, 26/11/2026. 45 temas en 6 bloques."},
  {"id": "age-auxiliar", "nombre": "Auxiliar Administrativo/a · Administración del Estado", "sub": "Cuerpo General Auxiliar (C2), turno libre. 1.450 plazas (unas 30 en Euskadi). BOE nº 294, 26/11/2026. 28 temas + psicotécnicos."},
- {"id": "age-tai", "nombre": "Técnico/a Auxiliar de Informática · Administración del Estado", "sub": "Cuerpo de Técnicos Auxiliares de Informática (TAI, C1), turno libre. 1.103 plazas. BOE nº 294, 26/11/2026. 34 temas en 4 bloques."}
+ {"id": "age-tai", "nombre": "Técnico/a Auxiliar de Informática · Administración del Estado", "sub": "Cuerpo de Técnicos Auxiliares de Informática (TAI, C1), turno libre. 1.103 plazas. BOE nº 294, 26/11/2026. 34 temas en 4 bloques."},
+ {"id": "trapaga-auxiliar", "nombre": "Auxiliar Administrativo/a · Ayuntamiento de Trápaga", "sub": "1 plaza de Registro de Entrada y Servicios Generales, C2, PL2. Bases BOB nº 136, 20/07/2026; BOE 02/12/2026 (plazo: 20 días hábiles). Prueba única: dos test (general y específico), de 0 a 20, aprobado con 10. 21 temas."}
 ]
