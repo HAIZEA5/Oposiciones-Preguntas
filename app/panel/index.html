@@ -1158,9 +1158,10 @@ details.card summary{cursor:pointer;list-style:none} details.card summary::-webk
     if (/excluid/.test(est) && !/admitid/.test(est)) return {txt:"Excluida provisional", cls:"urge"};
     if (f.res_estado==="aprobado") return {txt:"Aprobado", cls:"ok"};
     if (f.res_estado==="suspendido") return {txt:"Suspendido", cls:""};
-    if (e.examen && dayDiff(e.examen)<0) return {txt:"Esperando notas", cls:"espera"};
+    if (/esperando notas/.test(est) || (e.examen && dayDiff(e.examen)<0)) return {txt:"Esperando notas", cls:"espera"};
     if (/admitid/.test(est) && /provisional/.test(est)) return {txt:"Admitida provisional", cls:"espera"};
     if (/admitid/.test(est)) return {txt:"Admitida", cls:"ok"};
+    if (/apuntad|inscrit/.test(est)) return {txt:"Apuntada", cls:"ok"};
     if (proximo(e)) return {txt:"Examen próximo", cls:"espera"};
     if (f.solicitud || f.tasa_pagada || f.justificante) return {txt:"Apuntada", cls:"ok"};
     return {txt:"En espera", cls:""};
@@ -1229,10 +1230,10 @@ details.card summary{cursor:pointer;list-style:none} details.card summary::-webk
       const ex = editingExam===e.id
         ? `<input type="date" data-exdate="${e.id}" value="${e.examen||""}" aria-label="Fecha de examen de ${esc(opoName(e))}"> <button type="button" class="mini" data-exsave="${e.id}">Guardar</button> <button type="button" class="mini" data-exdel="${e.id}">Quitar</button>`
         : `<button type="button" class="mini" data-exedit="${e.id}">${e.examen ? fmtShort(e.examen)+(e.approx?" aprox.":"") : "Poner fecha"}</button>`;
-      return `<tr><td><button type="button" class="opo-nm" data-ficha="${esc(e.id)}" title="Ver la ficha"><b>${esc(e.organismo)}</b> · ${esc(e.puesto)} ›</button>${(()=>{const ed=estadoDerivado(e);return `<span class="st"><span class="estado-op ${ed.cls}">${ed.txt}</span>${e.estado?" "+esc(corta(e.estado,60)):""}</span>`})()}</td><td>${ex}</td></tr>`;
+      return `<tr><td><button type="button" class="opo-nm" data-ficha="${esc(e.id)}" title="Ver la ficha"><b>${esc(e.organismo)}</b> · ${esc(e.puesto)} ›</button>${(()=>{const ed=estadoDerivado(e);const norm=t=>String(t||"").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/[^a-z0-9 ]/g," ").replace(/\s+/g," ").trim();const extra=e.estado&&norm(corta(e.estado,60))!==norm(ed.txt)&&!norm(ed.txt).includes(norm(corta(e.estado,60)))?" "+esc(corta(e.estado,60)):"";return `<span class="st"><span class="estado-op ${ed.cls}">${ed.txt}</span>${extra}</span>`})()}</td><td>${ex}</td></tr>`;
     };
     const activas = sorted.filter(e=>!cerrada(e)), cerradas = sorted.filter(cerrada);
-    const enMarcha = e => proximo(e) || segunda.includes(e) || estadoDerivado(e).txt==="Esperando notas" || plazosDe(e).some(x=>x.d<=14);
+    const enMarcha = e => proximo(e) || segunda.includes(e) || ["Apuntada","Admitida provisional","Admitida","Excluida provisional","Esperando notas"].includes(estadoDerivado(e).txt) || plazosDe(e).some(x=>x.d<=14);
     const marcha = activas.filter(enMarcha), espera = activas.filter(e=>!enMarcha(e));
     rowsEl.innerHTML = (marcha.length?`<tr class="sep"><td colspan="2">En marcha (${marcha.length})</td></tr>`+marcha.map(fila).join(""):"")
       + (espera.length?`<tr class="sep"><td colspan="2">En espera, sin fecha (${espera.length})</td></tr>`+espera.map(fila).join(""):"");
