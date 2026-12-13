@@ -227,6 +227,7 @@ details.otras{margin:-4px 0 16px}details.otras summary{cursor:pointer;color:var(
 <script src="data/getxo-conserje.js"></script>
 <script src="data/barakaldo-conserje-escolar.js"></script>
 <script src="data/trapaga-auxiliar.js"></script>
+<script src="data/tolosa-administrativo.js"></script>
 <script>const RESUMENES = {};</script>
 <script src="data/resumenes-biblioteca.js"></script>
 <script src="data/resumenes-age.js"></script>
@@ -244,14 +245,14 @@ details.otras{margin:-4px 0 16px}details.otras summary{cursor:pointer;color:var(
     t.incluye.forEach(ref=>{
       const m=ref.match(/^([^/]+)\/([^:]+)(?::(.+))?$/); if(!m)return;
       const src=buscar(m[1],m[2]); if(!src)return;
-      let ps=src.preguntas.filter(p=>!p._inc);
+      let ps=src.preguntas.slice();
       if(m[3]){const all=ps;ps=[];m[3].split("+").forEach(r=>{const [a,b]=r.split("-").map(Number);ps=ps.concat(all.slice(a-1,b||a))})}
-      ps.forEach(p=>extra.push(Object.assign({},p,{q:p.q.replace(/^Solo Ayudante\.\s*/,""),_inc:1})));
+      const ya=new Set(t.preguntas.map(p=>p.k)); ps.forEach(p=>{ if(ya.has(p.k))return; ya.add(p.k); extra.push(Object.assign({},p,{q:p.q.replace(/^Solo Ayudante\.\s*/,""),_inc:1})) });
     });
     t.preguntas=extra.concat(t.preguntas);
   }));
 })();
-const CORTO={"getxo-administrativo":"Getxo","abanto-administrativo":"Abanto","getxo-kirolak-auxiliar":"Getxo Kirolak","biblioteca-dfb":"Biblioteca DFB","ehu-administrativa":"UPV/EHU","getxo-conserje":"Getxo Conserje","barakaldo-conserje-escolar":"Barakaldo Conserje","gobierno-vasco-administrativo":"Gobierno Vasco","age-administrativo":"Estado C1","age-auxiliar":"Estado C2","age-tai":"Estado TAI","trapaga-auxiliar":"Trápaga"};
+const CORTO={"getxo-administrativo":"Getxo","abanto-administrativo":"Abanto","getxo-kirolak-auxiliar":"Getxo Kirolak","biblioteca-dfb":"Biblioteca DFB","ehu-administrativa":"UPV/EHU","getxo-conserje":"Getxo Conserje","barakaldo-conserje-escolar":"Barakaldo Conserje","gobierno-vasco-administrativo":"Gobierno Vasco","age-administrativo":"Estado C1","age-auxiliar":"Estado C2","age-tai":"Estado TAI","trapaga-auxiliar":"Trápaga","tolosa-administrativo":"Tolosa"};
 const corto=o=>CORTO[o.id]||o.nombre;
 /* Cómo puntúa el examen real según las bases (para traducir el simulacro a puntos de verdad) */
 const REAL={
@@ -288,7 +289,7 @@ function textoFlojos(o){
 /* La UPV/EHU se oculta al acabar su examen (21/11, 12:00); sus preguntas siguen sirviendo en los temas de las demás (incluye). */
 /* Getxo Conserje y Conserje de escuela: no va al 2.º ejercicio (30/11). Biblioteca DFB se oculta al acabar el examen de Auxiliar (30/11, 19:00). */
 const OCULTAS=["abanto-administrativo","getxo-administrativo","getxo-conserje"].concat(Date.now()>=Date.parse("2026-11-21T12:00:00+01:00")?["ehu-administrativa"]:[]).concat(Date.now()>=Date.parse("2026-11-30T19:00:00+01:00")?["biblioteca-dfb"]:[]);
-const EXAMENES=[{id:"ehu-administrativa",fecha:"2026-11-21",txt:"sábado 21/11 a las 10:00, BEC"},{id:"biblioteca-dfb",fecha:"2026-11-30",txt:"lunes 30/11 a las 16:00, Auxiliar de biblioteca (Sala Luxua, BEC; presentarse a las 15:30)"},{id:"gobierno-vasco-administrativo",fecha:"2027-01-16",txt:"sábado 16/01/2027 (fecha prevista: 1.ª prueba por la mañana y 2.ª por la tarde)"}];
+const EXAMENES=[{id:"ehu-administrativa",fecha:"2026-11-21",txt:"sábado 21/11 a las 10:00, BEC"},{id:"biblioteca-dfb",fecha:"2026-11-30",txt:"lunes 30/11 a las 16:00, Auxiliar de biblioteca (Sala Luxua, BEC; presentarse a las 15:30)"},{id:"tolosa-administrativo",fecha:"2027-01-14",txt:"jueves 14/01/2027 a las 10:00, frontón Beotibar (Tolosa)"},{id:"gobierno-vasco-administrativo",fecha:"2027-01-16",txt:"sábado 16/01/2027 (fecha prevista: 1.ª prueba por la mañana y 2.ª por la tarde)"}];
 function proximoExamen(){const h=hoyISO();return EXAMENES.filter(e=>e.fecha>=h&&OPOSICIONES.some(o=>o.id===e.id)).sort((a,b)=>a.fecha.localeCompare(b.fecha))[0]||null}
 const diasHasta=f=>{const [y,m,d]=f.split("-").map(Number);const a=new Date(y,m-1,d),n=new Date();n.setHours(0,0,0,0);return Math.round((a-n)/86400000)};
 /* Selección del día: primero lo que toca repasar, luego lo no visto de los temas más flojos, luego el resto no visto */
@@ -347,6 +348,14 @@ function logros(){
     {ok:sims.some(x=>x.nota>=5),t:"Simulacro aprobado",p:""},
     {ok:!!temaDominado,t:temaDominado?`Tema dominado: ${nombreTema(temaDominado.t)}`:"Un tema dominado (90 % de 15 o más)",p:""}
   ];
+}
+function graficoEstudio(){
+  const E=datos._estudio||{}, dias=[];
+  for(let i=13;i>=0;i--){const f=diaAntes(hoyISO(),i);dias.push({f,n:(E[f]||{}).preguntas||0,min:(E[f]||{}).minutos||0})}
+  const max=Math.max(10,...dias.map(d=>d.n));
+  const barras=dias.map(d=>`<span title="${d.f}: ${d.n} preguntas, ~${Math.round(d.min)} min" style="flex:1;display:flex;flex-direction:column;justify-content:flex-end;height:64px"><i style="display:block;background:var(--green,#2f6f4e);border-radius:3px 3px 0 0;height:${Math.max(2,Math.round(d.n/max*56))}px"></i><small style="text-align:center;font-size:.62rem;color:var(--soft)">${+d.f.slice(8)}</small></span>`).join("");
+  const tot=dias.reduce((a,d)=>a+d.n,0), min=dias.reduce((a,d)=>a+d.min,0);
+  return `<section class="ficha"><h2>Tu estudio (14 días)</h2><div style="display:flex;gap:3px;align-items:flex-end">${barras}</div><p class="resumen">${tot} preguntas · ~${Math.round(min)} minutos estimados en dos semanas.</p></section>`;
 }
 function fichaProgreso(){
   const r=racha(), sig=logros().find(x=>!x.ok);
@@ -519,6 +528,9 @@ function registrar(p,ok){
   let b=ok?(prev?Math.min(5,prev.b+1):(visto?2:2)):0;
   datos._sr[p.k]={b,d:masDias(ok?INTERVALO[b]:1)};
   const h=hoyISO();datos._dia={[h]:(datos._dia[h]||0)+1};apuntarDia();
+  datos._estudio=datos._estudio||{}; const _es=datos._estudio[h]=datos._estudio[h]||{preguntas:0,minutos:0};
+  _es.preguntas++; _es.minutos=Math.round((_es.minutos+0.5)*10)/10;
+  const _ks=Object.keys(datos._estudio).sort(); while(_ks.length>180)delete datos._estudio[_ks.shift()];
   datos._q[p.k]=ok?1:0;
   apuntarHist(p,ok);
   (DONDE.get(p.k)||[]).forEach(d=>{
@@ -759,10 +771,10 @@ function portada(){
   let h='<h1>Tests de oposiciones</h1>';
   h+=fichaEstudiarHoy();
   h+=fichaArbol();
-  h+=`<details class="otras"><summary>Más formas de estudiar (tanda del día, progreso, plan)</summary>${fichaHoy()}${fichaProgreso()}${fichaPlan()}</details>`;
+  h+=`<details class="otras"><summary>Más formas de estudiar (tanda del día, progreso, plan)</summary>${fichaHoy()}${fichaProgreso()}${graficoEstudio()}${fichaPlan()}</details>`;
   const pasada=o=>EXAMENES.some(e=>e.id===o.id)&&!exDe(o);
   const fila=o=>{const n=nivel(o), ex=exDe(o), d=ex?diasHasta(ex.fecha):null;
-    return `<button class="fila-opo" data-o="${o.id}"><span class="nm">${esc(corto(o))}<small>${ex?(d===0?"Examen hoy":`Examen en ${d} días`):pasada(o)?"Examen hecho":"Sin examen a la vista"}</small></span><span class="pc"><b>${Math.round(n.pct*100)} %</b><small>dominado</small></span><span aria-hidden="true">›</span></button>`};
+    return `<button class="fila-opo" data-o="${o.id}"><span class="nm">${esc(corto(o))}<small>${nivel(o).total} preguntas · ${o.temas.filter(x=>x.preguntas.length).length} temas · </small><small>${ex?(d===0?"Examen hoy":`Examen en ${d} días`):pasada(o)?"Examen hecho":"Sin examen a la vista"}</small></span><span class="pc"><b>${Math.round(n.pct*100)} %</b><small>dominado</small></span><span aria-hidden="true">›</span></button>`};
   const conEx=orden.filter(exDe), sinEx=orden.filter(o=>!exDe(o)&&!pasada(o)), hechas=orden.filter(pasada);
   h+='<h2 class="apartado">Mis oposiciones</h2><div class="lista-opos">'+conEx.map(fila).join("")+'</div>';
   if(sinEx.length)h+=`<details class="otras"><summary>Otras, sin examen a la vista (${sinEx.length})</summary><div class="lista-opos">${sinEx.map(fila).join("")}</div></details>`;
@@ -824,7 +836,7 @@ function temas(oid,unica){
     if(!t.preguntas.length)return;
     const s=estado(opo.id,t.id), n=t.preguntas.length, f=t.preguntas.filter(p=>s.falladas.includes(fk(p))).length;
     const st=stats(t.preguntas), ap=Object.keys((datos._apr||{})[opo.id+"/"+t.id]||{}).length, nl=Math.ceil(n/POR_LECCION);
-    const info=[pl(n,"pregunta","preguntas"), st.v?`<span class="pct ${clasePct(st.pct)}">${Math.round(st.pct*100)} %</span>`:"sin empezar", ap?`${ap}/${nl} lecciones`:""].filter(Boolean).join(" · ");
+    const sem=!st.v?"⚪ sin empezar":st.pct<.5?"🔴 flojo":st.pct<.8?"🟠 en marcha":"🟢 bien"; const info=[pl(n,"pregunta","preguntas"), sem+(st.v?` · ${Math.round(st.pct*100)} %`:""), ap?`${ap}/${nl} lecciones`:""].filter(Boolean).join(" · ");
     h+=`<details class="tema"><summary><span class="ts">${esc(t.sig||"")}</span><span class="tt">${esc(nombreTema(t))}<small>${info}</small></span></summary>
     <div class="acciones"><button class="btn" data-vid="${t.id}">Vídeo + preguntas</button><button class="btn sec" data-apr="${t.id}">Aprender jugando</button><button class="btn sec" data-fc="${t.id}">Flashcards</button><button class="btn sec" data-a="todo" data-t="${t.id}">Test</button><button class="btn sec" data-leer="${t.id}">Leer</button>${f?`<button class="btn sec" data-fcf="${t.id}">Flashcards de falladas (${f})</button>`:""}</div></details>`;
   });
@@ -1007,7 +1019,7 @@ function leerTema(tid,vista){
   }else{
     h+=`<p class="lead" style="margin-top:4px">Cada pregunta del banco con su respuesta correcta. Para estudiar activamente, oculta las respuestas e intenta decirlas antes de tocar.</p>
     <div class="chips"><button class="chip" id="ocultar" aria-pressed="false">Ocultar respuestas</button></div>
-    <div class="lectura"><ul class="claves" id="claves">${t.preguntas.map(p=>`<li><div class="q">${esc(p.q.replace(/^Solo Ayudante\.\s*/,""))}</div><div class="r">${esc(correcta(p))}</div>${p.e?`<div class="e">${esc(p.e)} <span class="ref">${esc(p.r||"")}</span></div>`:""}</li>`).join("")}</ul></div>`;
+    <div class="lectura"><ul class="claves" id="claves">${t.preguntas.map(p=>`<li><div class="q">${esc(p.q.replace(/^Solo Ayudante\.\s*/,""))}</div><div class="r">${esc(correcta(p))}</div>${p.o&&p.o.length?`<div class="e">Opciones: ${p.o.map(esc).join(" · ")}</div>`:""}${p.e?`<div class="e">${esc(p.e)} <span class="ref">${esc(p.r||"")}</span></div>`:""}</li>`).join("")}</ul></div>`;
   }
   h+=`<button class="btn siguiente" id="hecho">Hacer el test de este tema</button>`;
   app.innerHTML=h;

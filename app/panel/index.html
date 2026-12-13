@@ -344,6 +344,31 @@ details.card summary{cursor:pointer;list-style:none} details.card summary::-webk
 .fotos label.mini{display:inline-flex!important;font-weight:400!important}
 .casa-form{grid-template-columns:1fr auto 90px auto}
 @media (max-width:520px){.casa-form{grid-template-columns:1fr 1fr}}
+
+/* Registro de oposiciones: semana, plazos, línea de tiempo, documentos */
+.semana{background:var(--surface);border:1px solid var(--warn);border-radius:var(--r);padding:14px 16px;display:grid;gap:8px}
+.semana h3{font-size:.8rem;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);font-family:var(--f-body);font-weight:600}
+.semana ul{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.semana li{display:grid;grid-template-columns:86px 1fr;gap:8px;font-size:.92rem}
+.semana .cuando{font-weight:700;font-variant-numeric:tabular-nums}
+.semana .urge{color:var(--late)} .semana .pronto{color:var(--warn)}
+.estado-op{display:inline-block;border-radius:999px;padding:2px 9px;font-size:.75rem;font-weight:700;background:var(--sky-soft);color:var(--sky)}
+.estado-op.urge{background:var(--late-soft);color:var(--late)} .estado-op.ok{background:var(--pine-soft);color:var(--pine)} .estado-op.espera{background:var(--warn-soft);color:var(--warn)}
+.timeline{list-style:none;margin:0;padding:0;display:grid;gap:0}
+.timeline li{display:grid;grid-template-columns:18px 1fr auto;gap:8px;padding:6px 0;border-bottom:1px solid var(--line);font-size:.9rem;align-items:start}
+.timeline li:last-child{border-bottom:0}
+.timeline .pt{width:10px;height:10px;border-radius:50%;background:var(--line);margin-top:5px}
+.timeline li.hecho .pt{background:var(--pine)} .timeline li.proximo .pt{background:var(--warn)}
+.timeline .f{color:var(--muted);font-variant-numeric:tabular-nums;white-space:nowrap}
+.timeline .urge{color:var(--late);font-weight:700}
+.docs{display:grid;gap:6px;font-size:.92rem}
+.docs .doc{display:flex;gap:8px;align-items:center}
+.docs .tick{font-weight:700;color:var(--pine)} .docs .falta{color:var(--warn);font-weight:700}
+.tabs{mask-image:linear-gradient(to right,#000 92%,transparent)}
+.tabs button,.mini,.nav-btn,.today-btn{min-height:40px}
+.mini{display:inline-flex;align-items:center}
+.sin-conexion{border:1px dashed var(--warn);border-radius:10px;padding:12px;color:var(--muted)}
+@media (max-width:560px){.semana li{grid-template-columns:72px 1fr}input[type=date],input[type=time]{max-width:100%}}
 </style>
 
 <div class="wrap">
@@ -355,14 +380,14 @@ details.card summary{cursor:pointer;list-style:none} details.card summary::-webk
       <span class="chip pending"><span class="dot"></span>Cargando tareas…</span>
     </div>
     <form class="quick" id="quick" autocomplete="off">
-      <input type="text" id="quick-txt" placeholder="Apuntar algo rápido… (p. ej. «llamar a la autoescuela mañana»)" aria-label="Apuntar algo rápido" maxlength="160">
+      <input type="text" id="quick-txt" placeholder="Apuntar algo rápido…" aria-label="Apuntar algo rápido" maxlength="160">
       <button class="btn" type="submit">Apuntar</button>
     </form>
     <div class="quick-ok" id="quick-ok" role="status"></div>
     <nav class="atajos" aria-label="Lo que más uso">
       <a href="https://claude.ai/code/artifact/790360f7-59fe-49e3-837c-8eceaec48e51" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11l2 2 4-4"/><rect x="4" y="3" width="16" height="18" rx="2"/></svg><span>Tests</span></a>
       <a href="https://claude.ai/artifact/W5j3MvqeFmroz35Y9Vw6sS" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="14" r="6"/><path d="M6 12c2 1 6 1 8 0M5 16c3 1 7 1 10 0M14 10l7-7"/></svg><span>Mis labores</span></a>
-      <a href="https://docs.google.com/spreadsheets/d/1PDJgHIyXc6fgZb7BoXJ-26AftYXayJ6QyFWMHlh0XUg/edit" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6" width="18" height="13" rx="2"/><path d="M3 10h18M7 15h3"/></svg><span>Economía</span></a>
+      <a href="#dinero" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6" width="18" height="13" rx="2"/><path d="M3 10h18M7 15h3"/></svg><span>Economía</span></a>
     </nav>
   </header>
 
@@ -408,7 +433,7 @@ details.card summary{cursor:pointer;list-style:none} details.card summary::-webk
   </section>
 
   <section data-tab="dinero" hidden aria-labelledby="h-dinero" style="display:grid;gap:14px">
-    <div class="tasks-head"><h2 id="h-dinero">Dinero</h2><a class="mini" href="https://docs.google.com/spreadsheets/d/1PDJgHIyXc6fgZb7BoXJ-26AftYXayJ6QyFWMHlh0XUg/edit" target="_blank" rel="noopener">Abrir HAIZEA FINANZAS ↗</a></div>
+    <div class="tasks-head"><h2 id="h-dinero">Dinero</h2><a class="mini" href="#dinero" target="_blank" rel="noopener">Ver resumen</a></div>
     <div id="din" class="din"><div class="empty">Leyendo tu hoja de finanzas…</div></div>
   </section>
 
@@ -441,12 +466,12 @@ details.card summary{cursor:pointer;list-style:none} details.card summary::-webk
 
       <div class="group">
         <h3>Dinero</h3>
-        <a class="link" href="https://docs.google.com/spreadsheets/d/1PDJgHIyXc6fgZb7BoXJ-26AftYXayJ6QyFWMHlh0XUg/edit" target="_blank" rel="noopener">
+        <a class="link" href="#dinero" target="_blank" rel="noopener">
           <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6" width="18" height="13" rx="2"/><path d="M3 10h18M7 15h3"/></svg></span>
-          <span class="txt"><strong>Economía</strong><small>HAIZEA FINANZAS</small></span>
+          <span class="txt"><strong>Economía</strong><small>Resumen en la pestaña Dinero</small></span>
           <span class="go">↗</span>
         </a>
-        <a class="link" href="https://docs.google.com/spreadsheets/d/1-RkNVOnYj92pVR6-uo5ZhGg5FcpRkUK1kZqy_pj8ynk/edit" target="_blank" rel="noopener">
+        <a class="link" href="#dinero" target="_blank" rel="noopener">
           <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19V5M4 19h16"/><path d="M7 15l4-4 3 3 5-6"/></svg></span>
           <span class="txt"><strong>Fondo monetario</strong><small>Revolut intereses</small></span>
           <span class="go">↗</span>
@@ -574,7 +599,7 @@ details.card summary{cursor:pointer;list-style:none} details.card summary::-webk
 
   const now = new Date();
   const h = now.getHours();
-  $("#greet").textContent = (h < 14 ? "Egun on" : h < 21 ? "Arratsalde on" : "Gabon") + ", Haizea";
+  $("#greet").textContent = (h >= 6 && h < 14 ? "Egun on" : h < 21 ? "Arratsalde on" : "Gabon") + ", Haizea";
   $("#today").textContent = now.toLocaleDateString("es-ES",{weekday:"long",day:"numeric",month:"long",year:"numeric"});
 
   function dayDiff(iso){
@@ -615,6 +640,7 @@ details.card summary{cursor:pointer;list-style:none} details.card summary::-webk
   }
 
   function renderList(){
+    if (!col){ $("#list").innerHTML = `<li class="empty sin-conexion">Sin conexión: no se pueden ver tus tareas. Conecta tus datos y reintenta.<br><button type="button" class="mini" onclick="location.reload()">Reintentar</button></li>`; return; }
     document.querySelectorAll(".filters button").forEach(b=>b.setAttribute("aria-pressed", String(b.dataset.f===filter)));
     const q = (document.getElementById("task-q").value||"").trim().toLowerCase();
     let rows = tasks.filter(t => filter==="todas" ? true : filter==="hechas" ? t.status==="hecha" : t.status!=="hecha");
@@ -1109,13 +1135,64 @@ details.card summary{cursor:pointer;list-style:none} details.card summary::-webk
   let exams = [], examCol = null, editingExam = null, examsLoaded = false;
   const fmtShort = iso => { if(!iso) return "—"; const [y,m,d]=iso.split("-"); return `${+d}/${+m}/${y.slice(2)}`; };
   const opoName = e => e.organismo + " · " + e.puesto;
-  const TESTS = "https:/\/claude.ai/code/artifact/790360f7-59fe-49e3-837c-8eceaec48e51";
+  const TESTS = "../tests/";
   const TEST_DE = {"getxo-conserje":"getxo-conserje","getxo-conserje-escuela":"getxo-conserje","ehu-admin":"ehu-administrativa","dfb-aux-biblio":"biblioteca-dfb","dfb-ayud-tec-biblio":"biblioteca-dfb","getxo-kirolak-aux-admin":"getxo-kirolak-auxiliar","abanto-admin":"abanto-administrativo","getxo-admin":"getxo-administrativo","gv-admin":"gobierno-vasco-administrativo"};
-  const testUrl = e => TEST_DE[e.id] ? TESTS + "#" + TEST_DE[e.id] : null;
+  const TEST_NOMBRE = [[/tolosa/i,"tolosa-administrativo"],[/tr[aá]paga/i,"trapaga-auxiliar"],[/barakaldo.*conserje|conserje.*barakaldo/i,"barakaldo-conserje-escolar"],[/getxo kirolak/i,"getxo-kirolak-auxiliar"],[/gobierno vasco|euskadi/i,"gobierno-vasco-administrativo"],[/estado.*(administrativo|c1)|administrativo.*estado/i,"age-administrativo"],[/estado.*(auxiliar|c2)|auxiliar.*estado/i,"age-auxiliar"]];
+  const testId = e => TEST_DE[e.id] || (TEST_NOMBRE.find(([re])=>re.test((e.organismo||"")+" "+(e.puesto||""))) || [])[1] || null;
+  const testUrl = e => { const id=testId(e); return id ? TESTS + "#" + id : null; };
   const cerrada = e => /^\s*(cerrad|no me presento)/i.test(e.estado||"");
   /* Examen marcado como hecho: deja de salir como próximo hasta que su fecha cambie (p. ej., a la 2.ª parte) */
   const hecho = e => { const f=e.ficha||{}; return !!(f.res_estado && f.hecho_fecha && e.examen && f.hecho_fecha===e.examen); };
   const proximo = e => e.examen && dayDiff(e.examen)>=0 && !cerrada(e) && !hecho(e);
+
+  /* --- Registro de estado: estado derivado, hitos, plazos y documentos --- */
+  const HITOS = [
+    ["inscripcion_hasta","Fin de inscripción"],["lista_prov","Lista provisional"],
+    ["subsanacion_hasta","Subsanación hasta"],["lista_def","Lista definitiva"],
+    ["examen","Examen"],["impugnar_hasta","Impugnar preguntas hasta"],
+    ["notas_fecha","Notas"],["bolsa_fecha","Bolsa de trabajo"]];
+  const fechaHito = (e,k) => k==="examen" ? e.examen : (e.ficha||{})[k] || null;
+  function estadoDerivado(e){
+    const f=e.ficha||{}, est=(e.estado||"").toLowerCase();
+    if (cerrada(e)) return {txt:"Cerrada", cls:""};
+    if (/excluid/.test(est) && !/admitid/.test(est)) return {txt:"Excluida provisional", cls:"urge"};
+    if (f.res_estado==="aprobado") return {txt:"Aprobado", cls:"ok"};
+    if (f.res_estado==="suspendido") return {txt:"Suspendido", cls:""};
+    if (e.examen && dayDiff(e.examen)<0) return {txt:"Esperando notas", cls:"espera"};
+    if (/admitid/.test(est) && /provisional/.test(est)) return {txt:"Admitida provisional", cls:"espera"};
+    if (/admitid/.test(est)) return {txt:"Admitida", cls:"ok"};
+    if (proximo(e)) return {txt:"Examen próximo", cls:"espera"};
+    if (f.solicitud || f.tasa_pagada || f.justificante) return {txt:"Apuntada", cls:"ok"};
+    return {txt:"En espera", cls:""};
+  }
+  function plazosDe(e){
+    return HITOS.map(([k,nombre])=>({e,k,nombre,fecha:fechaHito(e,k)}))
+      .filter(x=>x.fecha && dayDiff(x.fecha)!==null && dayDiff(x.fecha)>=-1)
+      .map(x=>({...x,d:dayDiff(x.fecha)}));
+  }
+  function vistaSemana(){
+    const items = exams.filter(e=>!cerrada(e)).flatMap(plazosDe)
+      .filter(x=>x.d<=7).sort((a,b)=>a.d-b.d || a.fecha.localeCompare(b.fecha));
+    if (!items.length) return `<div class="semana"><h3>Qué toca esta semana</h3><p class="note" style="margin:0">Sin plazos ni exámenes en los próximos 7 días.</p></div>`;
+    const cuando = d => d<0?"Ayer":d===0?"Hoy":d===1?"Mañana":`En ${d} días`;
+    return `<div class="semana"><h3>Qué toca esta semana</h3><ul>${items.map(x=>
+      `<li><span class="cuando ${x.d<=2?"urge":"pronto"}">${cuando(x.d)}</span><span><strong>${esc(x.nombre)}</strong> · ${esc(opoName(x.e))} <span class="note">(${fmtShort(x.fecha)})</span></span></li>`).join("")}</ul></div>`;
+  }
+  function lineaTiempo(e){
+    const f=e.ficha||{};
+    const filas = HITOS.map(([k,nombre])=>{
+      const fecha = fechaHito(e,k), d = fecha?dayDiff(fecha):null;
+      const cls = d===null?"":d<0?"hecho":"proximo";
+      const enlace = (f.enlaces_hitos||{})[k];
+      return `<li class="${cls}"><span class="pt"></span><span>${nombre}${enlace?` · <a href="${esc(enlace)}" target="_blank" rel="noopener">oficial ↗</a>`:""}</span><span class="f ${d!==null&&d>=0&&d<=3?"urge":""}">${fecha?fmtShort(fecha)+(d>=0?` · ${d===0?"hoy":d===1?"mañana":d+" días"}`:""):"—"}</span></li>`;
+    }).join("");
+    return `<ol class="timeline">${filas}</ol>`;
+  }
+  function documentosDe(e){
+    const f=e.ficha||{};
+    const doc=(ok,txt)=>`<span class="doc"><span class="${ok?"tick":"falta"}">${ok?"✓":"○"}</span>${txt}</span>`;
+    return `<div class="docs">${doc(!!f.justificante,"Justificante de inscripción")}${doc(!!f.tasa_pagada,"Tasa pagada")}${doc(!!f.meritos_aportados,"Méritos aportados")}</div>`;
+  }
   function verEnCalendario(iso){
     selected = iso; const [y,m] = iso.split("-").map(Number); viewY = y; viewM = m-1;
     renderCal(); loadEvents(false);
@@ -1132,18 +1209,19 @@ details.card summary{cursor:pointer;list-style:none} details.card summary::-webk
   }
   function renderExams(){
     const list = $("#exam-list"), rowsEl = $("#opo-rows");
-    if (!examCol){ list.innerHTML = `<div class="empty">Sin conexión: no se puede ver tus oposiciones. Recarga la página.</div>`; rowsEl.innerHTML=""; renderHoy(); return; }
+    if (!examCol){ list.innerHTML = `<div class="empty sin-conexion">Sin conexión: no se pueden ver tus oposiciones. Conecta tus datos y reintenta.<br><button type="button" class="mini" onclick="location.reload()">Reintentar</button></div>`; rowsEl.innerHTML=""; renderHoy(); return; }
+    const semanaHtml = vistaSemana();
     const upcoming = exams.filter(proximo).sort((a,b)=>a.examen.localeCompare(b.examen));
     const segunda = exams.filter(e=>!cerrada(e) && (e.ficha||{}).siguiente_parte && (e.ficha||{}).res_estado && e.ficha.res_estado!=="suspendido" && !proximo(e));
     if (!upcoming.length && !segunda.length){
-      list.innerHTML = `<div class="empty">Ninguna convocatoria tiene fecha de examen todavía. Pónsela en «Todas mis convocatorias».</div>`;
+      list.innerHTML = semanaHtml + `<div class="empty">Ninguna convocatoria tiene fecha de examen todavía. Pónsela en «Todas mis convocatorias».</div>`;
     } else {
-      list.innerHTML = upcoming.map(e=>{
+      list.innerHTML = semanaHtml + upcoming.map(e=>{
         const d = dayDiff(e.examen), cls = d<=14 ? " soon" : "";
         const cd = d===0 ? "Hoy" : `${d}<small>día${d===1?"":"s"}</small>`;
         const dt = new Date(e.examen+"T12:00").toLocaleDateString("es-ES",{weekday:"short",day:"numeric",month:"long"}) + (e.approx?" · aprox.":"");
         const fi = e.ficha||{}, prio = fi.prioridad?`<span class="prio" aria-label="Prioridad ${fi.prioridad} de 3">${"★".repeat(fi.prioridad)}</span>`:"";
-        return `<div class="exam${cls}"><span class="cd">${cd}</span><span class="nm">${esc(opoName(e))} ${prio}</span><span class="dt">${esc(dt)}${e.nota?" · "+esc(corta(e.nota,60)):""}</span>${botonesExamen(e)}</div>`;
+        const ed=estadoDerivado(e); return `<div class="exam${cls}"><span class="cd">${cd}</span><span class="estado-op ${ed.cls}">${ed.txt}</span><span class="nm">${esc(opoName(e))} ${prio}</span><span class="dt">${esc(dt)}${e.nota?" · "+esc(corta(e.nota,60)):""}</span>${botonesExamen(e)}</div>`;
       }).join("") + segunda.map(e=>`<div class="exam"><span class="cd" style="font-size:1.1rem">Siguiente parte</span><span class="nm">${esc(opoName(e))}${resLinea(e)}</span><span class="dt">${esc(corta(e.ficha.siguiente_parte))}</span>${botonesExamen(e)}</div>`).join("") + exams.filter(e=>e.ficha&&e.ficha.impugnar_hasta&&dayDiff(e.ficha.impugnar_hasta)>=0&&!proximo(e)).map(e=>`<div class="exam soon"><span class="cd">${dayDiff(e.ficha.impugnar_hasta)}<small>días</small></span><span class="nm">${esc(opoName(e))}${resLinea(e)}</span><span class="plazo">${esc(e.ficha.impugnar_txt||"Impugnar preguntas")} hasta el ${fmtShort(e.ficha.impugnar_hasta)}</span>${botonesExamen(e)}</div>`).join("");
     }
     const sorted = exams.slice().sort((a,b)=>a.organismo.localeCompare(b.organismo,"es") || a.puesto.localeCompare(b.puesto,"es"));
@@ -1151,10 +1229,10 @@ details.card summary{cursor:pointer;list-style:none} details.card summary::-webk
       const ex = editingExam===e.id
         ? `<input type="date" data-exdate="${e.id}" value="${e.examen||""}" aria-label="Fecha de examen de ${esc(opoName(e))}"> <button type="button" class="mini" data-exsave="${e.id}">Guardar</button> <button type="button" class="mini" data-exdel="${e.id}">Quitar</button>`
         : `<button type="button" class="mini" data-exedit="${e.id}">${e.examen ? fmtShort(e.examen)+(e.approx?" aprox.":"") : "Poner fecha"}</button>`;
-      return `<tr><td><button type="button" class="opo-nm" data-ficha="${esc(e.id)}" title="Ver la ficha"><b>${esc(e.organismo)}</b> · ${esc(e.puesto)} ›</button>${e.estado?`<span class="st">${esc(corta(e.estado,60))}</span>`:""}</td><td>${ex}</td></tr>`;
+      return `<tr><td><button type="button" class="opo-nm" data-ficha="${esc(e.id)}" title="Ver la ficha"><b>${esc(e.organismo)}</b> · ${esc(e.puesto)} ›</button>${(()=>{const ed=estadoDerivado(e);return `<span class="st"><span class="estado-op ${ed.cls}">${ed.txt}</span>${e.estado?" "+esc(corta(e.estado,60)):""}</span>`})()}</td><td>${ex}</td></tr>`;
     };
     const activas = sorted.filter(e=>!cerrada(e)), cerradas = sorted.filter(cerrada);
-    const enMarcha = e => proximo(e) || segunda.includes(e) || !!(e.ficha&&e.ficha.impugnar_hasta&&dayDiff(e.ficha.impugnar_hasta)>=0);
+    const enMarcha = e => proximo(e) || segunda.includes(e) || estadoDerivado(e).txt==="Esperando notas" || plazosDe(e).some(x=>x.d<=14);
     const marcha = activas.filter(enMarcha), espera = activas.filter(e=>!enMarcha(e));
     rowsEl.innerHTML = (marcha.length?`<tr class="sep"><td colspan="2">En marcha (${marcha.length})</td></tr>`+marcha.map(fila).join(""):"")
       + (espera.length?`<tr class="sep"><td colspan="2">En espera, sin fecha (${espera.length})</td></tr>`+espera.map(fila).join(""):"");
@@ -1205,6 +1283,8 @@ details.card summary{cursor:pointer;list-style:none} details.card summary::-webk
         ${fila("Plazas","plazas")}${fila("Grupo","grupo")}${fila("Euskera","euskera")}${cumplo?`<dt>¿Lo cumplo?</dt><dd>${cumplo}</dd>`:""}${compe}
       </dl>${dinero}
         ${enl||tu?`<p style="margin:4px 0 0">${tu?`<a class="mini pri" href="${tu}" target="_blank" rel="noopener">Practicar ↗</a> `:""}${enl}</p>`:""}</section>
+      <section><h3>Línea de tiempo</h3>${lineaTiempo(e)}</section>
+      <section><h3>Documentos</h3>${documentosDe(e)}</section>
       ${masInfo?`<details class="fi-mas"><summary>Más información</summary><dl>${masInfo}</dl></details>`:""}
       <details class="fi-mas"><summary>Mi solicitud y resultado</summary><div class="campos">
         <label>Prioridad<span class="estrellas" id="fi-prio">${[1,2,3].map(n=>`<button type="button" data-p="${n}" class="${(f.prioridad||0)>=n?"on":""}" aria-label="${n} de 3">★</button>`).join("")}</span></label>
@@ -1215,6 +1295,8 @@ details.card summary{cursor:pointer;list-style:none} details.card summary::-webk
         <label for="fi-nota">Mi nota<input id="fi-nota" data-k="res_nota" value="${esc(f.res_nota||"")}" placeholder="p. ej. 14,2 de 25"></label>
         <label for="fi-pos">Posición<input id="fi-pos" data-k="res_posicion" value="${esc(f.res_posicion||"")}" placeholder="p. ej. 35 de 412"></label>
         <label for="fi-imp">Impugnar preguntas hasta<input type="date" id="fi-imp" data-k="impugnar_hasta" value="${esc(f.impugnar_hasta||"")}"></label>
+        <label class="chk" style="align-self:end"><input type="checkbox" data-k="meritos_aportados" ${f.meritos_aportados?"checked":""}> Méritos aportados</label>
+        ${HITOS.filter(([k])=>k!=="examen"&&k!=="impugnar_hasta").map(([k,nombre])=>`<label>${nombre}<input type="date" data-k="${k}" value="${esc(f[k]||"")}"></label>`).join("")}
       </div></details>
       <details class="fi-mas"${f.notas_mias?" open":""}><summary>Mis notas</summary><textarea id="fi-notas" placeholder="Lo que quieras apuntar de esta convocatoria…">${esc(f.notas_mias||"")}</textarea></details>
       <span class="note" id="fi-ok" role="status"></span>
@@ -1278,10 +1360,11 @@ details.card summary{cursor:pointer;list-style:none} details.card summary::-webk
     if (!db){ renderExams(); return; }
     examCol = db.collection("examenes");
     examsLoaded = true;
-    examCol.onSnapshot(snap=>{
+    const sinRespuesta = setTimeout(()=>{ if (!exams.length){ const l=$("#exam-list"); if(l) l.innerHTML = `<div class="empty sin-conexion">Tarda demasiado en cargar tus oposiciones.<br><button type="button" class="mini" onclick="location.reload()">Reintentar</button></div>`; } }, 15000);
+    examCol.onSnapshot(snap=>{ clearTimeout(sinRespuesta);
       exams = snap.docs.filter(d=>d.exists).map(d=>{const v=d.data()||{};return {id:d.id,organismo:String(v.organismo||v.name||""),puesto:String(v.puesto||""),bob:v.bob||null,boe:v.boe||null,examen:v.examen||v.date||null,approx:!!v.approx,nota:String(v.nota||""),estado:String(v.estado||""),ficha:(v.ficha&&typeof v.ficha==="object")?v.ficha:null}});
       renderExams();
-    }, ()=>{});
+    }, ()=>{ clearTimeout(sinRespuesta); const l=$("#exam-list"); if(l) l.innerHTML = `<div class="empty sin-conexion">No se han podido cargar tus oposiciones.<br><button type="button" class="mini" onclick="location.reload()">Reintentar</button></div>`; });
   })();
   /* ---------- Hoy ---------- */
   /* Ficha del día del examen: sale en Hoy cuando falta una semana o menos */
@@ -1336,6 +1419,24 @@ details.card summary{cursor:pointer;list-style:none} details.card summary::-webk
   renderHoy();
   loadFondo();
   loadDinero();
+})();
+</script>
+
+<script>
+/* Sin conexión: formularios desactivados y ningún «Cargando…» eterno ni vacío engañoso. */
+(function(){
+  var conectado = false;
+  try { conectado = !!localStorage.getItem("cdc:cfg") || !!(window.google && google.script && google.script.run); } catch(e){}
+  if (conectado) return;
+  document.querySelectorAll("form").forEach(function(f){
+    f.querySelectorAll("input,button,select,textarea").forEach(function(el){ el.disabled = true; });
+    f.setAttribute("aria-disabled","true");
+    var n=document.createElement("p"); n.className="note"; n.textContent="Conecta tus datos para poder añadir.";
+    f.appendChild(n);
+  });
+  document.querySelectorAll("#summary .chip,#hoy-agenda,#hoy-tareas,#hoy-examen,#hoy-dinero,#din,#fondo-live").forEach(function(el){
+    if (/Cargando|Leyendo/.test(el.textContent)) el.textContent = "— Sin conexión";
+  });
 })();
 </script>
 <script src="modulos.js?v=11"></script>
