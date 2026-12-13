@@ -1274,12 +1274,21 @@ details.card summary{cursor:pointer;list-style:none} details.card summary::-webk
     const plazoImp = f.impugnar_hasta ? (()=>{const d=dayDiff(f.impugnar_hasta);return d>=0?`<div class="aviso-plazo${d<=2?" urge":""}">Plazo para impugnar preguntas: hasta el ${fmtShort(f.impugnar_hasta)}${d===0?" (hoy)":d===1?" (mañana)":` (faltan ${d} días)`}</div>`:""})() : "";
     const masInfo = [fila("Tipo","tipo"),fila("Funciones","funciones"),fila("Titulación","titulacion"),fila("Otros requisitos","otros_req"),fila("Fechas clave","fechas"),fila("Cómo es el examen","examen_formato"),fila("Temario","temario"),fila("Méritos que puntúan","meritos"),fila("Mis méritos","mis_meritos"),fila("Dónde se trabaja","lugar_trabajo"),fila("Cómo llegaría","transporte"),fila("Horario","horario"),fila("Bolsa de trabajo","bolsa"),fila("Plantilla de respuestas","plantilla"),fila("Si apruebo","si_apruebo"),fila("Méritos: cuándo","meritos_plazo"),fila("Sueldo: de dónde sale","sueldo_fuente")].join("");
     const velo = document.createElement("div"); velo.className="velo";
+    const ESTADOS = ["En espera","Apuntada","Admitida provisional","Admitida","Excluida provisional","Esperando notas","Cerrada","No me presento"];
+    const estadoActual = (e.estado||"").trim();
+    const opcionesEstado = (ESTADOS.includes(estadoActual) || !estadoActual ? ESTADOS : [estadoActual, ...ESTADOS])
+      .map(v=>`<option value="${esc(v)}" ${v===estadoActual?"selected":""}>${esc(v)}</option>`).join("");
     velo.innerHTML = `<div class="ficha" role="dialog" aria-modal="true" aria-labelledby="fi-t">
-      <header><div><span class="eyebrow">${esc(e.organismo)}</span><h2 id="fi-t">${esc(e.puesto)}</h2><p class="note" style="margin:4px 0 0">${esc(e.estado||"")}</p></div><button type="button" class="cerrar" aria-label="Cerrar">×</button></header>
+      <header><div><span class="eyebrow">${esc(e.organismo)}</span><h2 id="fi-t">${esc(e.puesto)}</h2><p class="note" id="fi-estado-txt" style="margin:4px 0 0">${esc(e.estado||"")}</p></div><button type="button" class="cerrar" aria-label="Cerrar">×</button></header>
       ${plazoImp}
+      <section><h3>Estado y próximo paso</h3><div class="campos">
+        <label for="fi-estado">Estado<select id="fi-estado">${opcionesEstado}</select></label>
+        <label for="fi-paso">Próximo paso<input id="fi-paso" data-k="proximo_paso" value="${esc(f.proximo_paso||"")}" placeholder="p. ej. Apuntarte antes del 04/01/2027"></label>
+        <span style="align-self:end"><button type="button" class="mini" id="fi-cerrar-op">${cerrada(e)?"Reabrir convocatoria":"Cerrar convocatoria"}</button></span>
+      </div></section>
       <section><dl>
         <dt>Examen</dt><dd>${fecha?esc(fecha.charAt(0).toUpperCase()+fecha.slice(1))+(e.approx?" (aprox.)":"")+(e.nota?`<br><span class="note">${esc(e.nota)}</span>`:""):'<span style="color:var(--muted)">Sin fecha</span>'}</dd>
-        ${fila("Próximo paso","proximo_paso")}${f.res_nota?`<dt>Mi nota</dt><dd>${esc(f.res_nota)}${f.res_posicion?" · puesto "+esc(f.res_posicion):""}</dd>`:""}${fila("Siguiente parte","siguiente_parte")}
+        ${f.res_nota?`<dt>Mi nota</dt><dd>${esc(f.res_nota)}${f.res_posicion?" · puesto "+esc(f.res_posicion):""}</dd>`:""}${fila("Siguiente parte","siguiente_parte")}
         ${fila("Plazas","plazas")}${fila("Grupo","grupo")}${fila("Euskera","euskera")}${cumplo?`<dt>¿Lo cumplo?</dt><dd>${cumplo}</dd>`:""}${compe}
       </dl>${dinero}
         ${enl||tu?`<p style="margin:4px 0 0">${tu?`<a class="mini pri" href="${tu}" target="_blank" rel="noopener">Practicar ↗</a> `:""}${enl}</p>`:""}</section>
@@ -1314,6 +1323,25 @@ details.card summary{cursor:pointer;list-style:none} details.card summary::-webk
       catch(_){ velo.querySelector("#fi-ok").textContent = "No se ha podido guardar. Vuelve a intentarlo."; }
     };
     velo.querySelectorAll("[data-k]").forEach(inp=>inp.addEventListener("change", ()=>guardarCampo(inp.dataset.k, inp.type==="checkbox" ? inp.checked : inp.value.trim())));
+    /* Estado editable: se guarda en el campo «estado» del documento, igual que la fecha de examen */
+    const selEstado = velo.querySelector("#fi-estado"), btnCerrarOp = velo.querySelector("#fi-cerrar-op");
+    const guardarEstado = async val=>{
+      const prev = e.estado; e.estado = val;
+      velo.querySelector("#fi-estado-txt").textContent = val;
+      btnCerrarOp.textContent = cerrada(e) ? "Reabrir convocatoria" : "Cerrar convocatoria";
+      if (selEstado.value !== val) selEstado.value = val;
+      renderExams();
+      try{ await examCol.doc(e.id).update({estado: val}); velo.querySelector("#fi-ok").textContent = "Guardado."; }
+      catch(_){
+        e.estado = prev; selEstado.value = prev || "En espera";
+        velo.querySelector("#fi-estado-txt").textContent = prev || "";
+        btnCerrarOp.textContent = cerrada(e) ? "Reabrir convocatoria" : "Cerrar convocatoria";
+        renderExams();
+        velo.querySelector("#fi-ok").textContent = "No se ha podido guardar el estado. Vuelve a intentarlo.";
+      }
+    };
+    selEstado.addEventListener("change", ()=>guardarEstado(selEstado.value));
+    btnCerrarOp.onclick = ()=>guardarEstado(cerrada(e) ? "En espera" : "Cerrada");
     velo.querySelectorAll("#fi-prio [data-p]").forEach(b=>b.onclick=()=>{
       const n = +b.dataset.p, nuevo = (e.ficha&&e.ficha.prioridad)===n ? 0 : n;
       velo.querySelectorAll("#fi-prio [data-p]").forEach(x=>x.classList.toggle("on", +x.dataset.p<=nuevo));
