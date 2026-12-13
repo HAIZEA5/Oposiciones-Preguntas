@@ -28,11 +28,11 @@
       var pedirCfg = function () {
         if (document.getElementById("cdc-cfg")) return;
         var d = document.createElement("div"); d.id = "cdc-cfg";
-        d.style.cssText = "position:fixed;left:12px;right:12px;top:12px;z-index:9999;background:#25291F;color:#fff;border-radius:12px;padding:14px 16px;font:15px/1.45 system-ui,sans-serif";
+        d.style.cssText = "margin:12px;position:relative;z-index:1;background:#25291F;color:#fff;border-radius:12px;padding:14px 16px;font:15px/1.45 system-ui,sans-serif";
         d.innerHTML = "<b>Falta conectar esta web con tus datos.</b><br>Abre en este navegador el enlace del correo «Conectar tu panel». Si usas el panel desde el icono de la pantalla de inicio, copia ese enlace (mantén pulsado → Copiar) y pégalo aquí:" +
           "<div style='display:flex;gap:6px;margin-top:8px'><input id='cdc-cfg-in' placeholder='Pega aquí el enlace del correo' style='flex:1;min-width:0;border:0;border-radius:8px;padding:8px;font:inherit'>" +
           "<button id='cdc-cfg-ok' style='border:0;border-radius:8px;padding:8px 12px;background:#9fd3bd;color:#17231f;font:inherit;font-weight:700'>Conectar</button></div><div id='cdc-cfg-msg' style='margin-top:6px'></div>";
-        document.body.appendChild(d);
+        document.body.insertBefore(d, document.body.firstChild);
         document.getElementById("cdc-cfg-ok").onclick = function () {
           var v = document.getElementById("cdc-cfg-in").value || "", m = v.match(/cfg=([A-Za-z0-9_=-]+)/);
           try {
