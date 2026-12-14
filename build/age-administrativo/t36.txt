@@ -53,3 +53,51 @@ Q Los pagos derivados de obligaciones presupuestarias:
 - Se pagan siempre en metálico
 E El pago material lo hace el Tesoro, normalmente por transferencia bancaria.
 R Ley 47/2003 arts. 73 y 75
+
+Q Los anticipos de caja fija se destinan a atender gastos:
+= Periódicos o repetitivos, como material no inventariable, conservación o suministros
+- De inversión en obras de infraestructura
+- De personal, como las retribuciones mensuales
+- Extraordinarios que no admiten demora alguna
+E Son para gastos corrientes repetitivos que no se prestan al pago directo ordinario.
+R Ley 47/2003 art. 78
+
+Q El sistema de anticipo de caja fija funciona mediante:
+= Una provisión de fondos a una habilitación que paga y luego justifica para reponerlos
+- Un crédito bancario a nombre del centro gestor
+- Pagos directos de la Tesorería sin justificación posterior
+- Una tarjeta de crédito corporativa sin límite
+E La habilitación paga con los fondos anticipados y rinde cuentas para que se le repongan.
+R Ley 47/2003 art. 78; RD 725/1989
+
+Q En los pagos a justificar, quien recibe los fondos debe justificar su aplicación:
+= En el plazo de tres meses, con carácter general, desde que los percibe
+- En el plazo de un mes desde el pago al acreedor
+- Antes de finalizar el ejercicio presupuestario siguiente
+- No necesita justificar si el importe es menor de 5.000 euros
+E La justificación debe presentarse en tres meses, salvo que la norma de concesión fije otro plazo.
+R Ley 47/2003 art. 79
+
+Q Si no se justifica en plazo un pago a justificar, procede:
+= El reintegro de los fondos no justificados al Tesoro Público
+- La ampliación automática del plazo por otros tres meses
+- La conversión del pago en anticipo de caja fija
+- La anulación del gasto sin consecuencias para el perceptor
+E Los fondos no justificados se reintegran, sin perjuicio de la responsabilidad que proceda.
+R Ley 47/2003 art. 79
+
+Q El gasto de compra de un vehículo oficial para un ministerio se imputa al capítulo:
+= 6, inversiones reales
+- 2, gastos corrientes en bienes y servicios
+- 4, transferencias corrientes
+- 1, gastos de personal
+E La adquisición de bienes inventariables es inversión real (capítulo 6); el material no inventariable va al 2.
+R Clasificación económica del gasto
+
+Q Una transferencia del Estado a una comunidad autónoma para financiar gasto corriente se imputa al capítulo:
+= 4, transferencias corrientes
+- 7, transferencias de capital
+- 2, gastos corrientes en bienes y servicios
+- 8, activos financieros
+E Si financia gasto corriente es capítulo 4; si financia inversión, capítulo 7.
+R Clasificación económica del gasto

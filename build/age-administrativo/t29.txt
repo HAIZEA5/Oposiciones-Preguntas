@@ -61,3 +61,51 @@ Q Las pensiones del Régimen de Clases Pasivas se regulan en:
 - La Ley 53/1984
 E Clases Pasivas comprende pensiones de jubilación o retiro y de familiares (viudedad, orfandad, a favor de padres).
 R RDLeg 670/1987
+
+Q Son mutualistas obligatorios de MUFACE, entre otros:
+= Los funcionarios de carrera de la Administración Civil del Estado
+- Todo el personal laboral de la Administración General del Estado
+- Los funcionarios interinos de cualquier Administración pública
+- Los empleados públicos de las comunidades autónomas en general
+E El mutualismo administrativo cubre a los funcionarios civiles del Estado; el personal laboral va al Régimen General.
+R RD Legislativo 4/2000 art. 3
+
+Q La asistencia sanitaria de los mutualistas de MUFACE puede prestarse:
+= Por el sistema público de salud o por entidades de seguro concertadas, a elección del mutualista
+- Solo por entidades privadas de seguro médico concertadas
+- Solo por los servicios de salud de las comunidades autónomas
+- Por hospitales propios de MUFACE en cada provincia
+E Cada año el mutualista puede cambiar de entidad (pública o concertada) en el periodo ordinario de cambio.
+R RD Legislativo 4/2000 arts. 12 y 13
+
+Q A partir del día 91 de incapacidad temporal, un funcionario mutualista percibe de su organismo:
+= Solo las retribuciones básicas, y de MUFACE un subsidio por incapacidad temporal
+- El 100 % de sus retribuciones, como en los primeros 90 días
+- Ninguna retribución hasta que se reincorpore al puesto
+- Solo el complemento específico y el de destino
+E Los tres primeros meses cobra íntegro de su organismo; desde el día 91, básicas del organismo más subsidio de MUFACE.
+R RD Legislativo 4/2000 arts. 20 y 21
+
+Q El subsidio de MUFACE por riesgo durante el embarazo o la lactancia natural cubre:
+= El 100 % de las retribuciones complementarias que se dejan de percibir
+- El 75 % de las retribuciones básicas del tercer mes
+- Una cantidad fija igual para todos los mutualistas
+- Solo los gastos sanitarios derivados del embarazo
+E En riesgo durante embarazo/lactancia el subsidio completa el 100 % de las complementarias.
+R RD Legislativo 4/2000 art. 22
+
+Q Las pensiones de jubilación de los funcionarios ingresados antes de 2011 en el régimen de clases pasivas las reconoce y paga:
+= El Estado, con cargo a los Presupuestos Generales, a través de la Dirección General de Costes de Personal
+- MUFACE, con cargo a las cuotas de los mutualistas
+- La Tesorería General de la Seguridad Social
+- Cada ministerio con cargo a su capítulo de personal
+E Clases pasivas es un régimen a extinguir pagado por el Estado; los ingresados desde 2011 van al Régimen General para pensiones.
+R RD Legislativo 670/1987
+
+Q Entre las prestaciones del mutualismo administrativo están:
+= Asistencia sanitaria, incapacidad temporal, invalidez y prestaciones familiares
+- Jubilación, desempleo y fondo de garantía salarial
+- Solo la asistencia sanitaria y la farmacéutica
+- Pensiones de viudedad y orfandad de clases pasivas
+E MUFACE cubre contingencias sanitarias y sociales; las pensiones de clases pasivas son otro mecanismo.
+R RD Legislativo 4/2000 art. 12

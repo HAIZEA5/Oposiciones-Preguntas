@@ -61,3 +61,51 @@ Q La rendición de cuentas en el gobierno abierto supone:
 - Que los funcionarios fichen su horario
 E Está unida a la transparencia y al buen gobierno.
 R Gobierno abierto
+
+Q Los tres principios clásicos del Gobierno Abierto son:
+= Transparencia, participación y colaboración
+- Transparencia, eficacia y jerarquía
+- Participación, descentralización y coordinación
+- Publicidad, legalidad y seguridad jurídica
+E Son los tres pilares del gobierno abierto: información accesible, ciudadanía que participa y colaboración entre administraciones y sociedad.
+R Gobierno Abierto: principios informadores
+
+Q En el Gobierno Abierto, el principio de transparencia implica que la ciudadanía puede:
+= Acceder a la información pública y conocer cómo se toman las decisiones
+- Votar directamente todas las decisiones administrativas
+- Exigir la dimisión de los responsables políticos
+- Acceder sin límites a los datos personales de terceros
+E La transparencia es acceso a la información y rendición de cuentas, con los límites legales (protección de datos, seguridad, etc.).
+R Ley 19/2013 arts. 5 y 12
+
+Q España forma parte de la Alianza para el Gobierno Abierto (OGP) desde:
+= 2011, como uno de los países que se sumaron en su primer año
+- 2000, como país fundador junto a Estados Unidos
+- 2020, tras aprobar su primer plan de acción
+- No forma parte; solo participan administraciones locales
+E La OGP nació en 2011 y España se incorporó ese mismo año; desde entonces aprueba planes de acción bienales de gobierno abierto.
+R Alianza para el Gobierno Abierto (OGP)
+
+Q Los Planes de Gobierno Abierto de España recogen compromisos que se elaboran:
+= Con participación de la sociedad civil y se evalúan públicamente
+- Solo por el Gobierno, sin consulta a la ciudadanía
+- Por la Comisión Europea para todos los Estados miembros
+- Por las Cortes Generales mediante ley orgánica
+E La metodología OGP exige co-creación con la sociedad civil y evaluación independiente de los compromisos.
+R Planes de Acción de Gobierno Abierto de España
+
+Q La Agenda 2030 se estructura en 17 Objetivos de Desarrollo Sostenible y:
+= 169 metas que concretan esos objetivos
+- 50 metas repartidas entre los objetivos
+- 17 metas, una por cada objetivo
+- 203 metas, una por cada país firmante
+E Los 17 ODS se desglosan en 169 metas con indicadores de seguimiento.
+R Agenda 2030 (ONU, 2015)
+
+Q El ODS 17 se refiere a:
+= Las alianzas para lograr los objetivos
+- La acción por el clima
+- La educación de calidad
+- El fin de la pobreza
+E El último ODS es el de las alianzas: cooperación entre gobiernos, sector privado y sociedad civil. El clima es el 13, la educación el 4 y la pobreza el 1.
+R Agenda 2030: ODS 17

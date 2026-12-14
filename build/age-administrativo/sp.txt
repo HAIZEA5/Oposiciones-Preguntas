@@ -109,3 +109,803 @@ Q Supuesto 4 (sigue). El mismo ciudadano quiere quejarse del trato recibido en l
 - Debe presentarse ante el Tribunal de Cuentas
 E Se tramita conforme al RD 951/2005 y debe contestarse en veinte días hábiles.
 R RD 951/2005 arts. 15 y 16
+
+Q Supuesto 5 — Registro y procedimiento en una Subdelegación. Trabajas en la oficina de asistencia en materia de registros de una Subdelegación del Gobierno. Una ciudadana quiere presentar en papel una solicitud dirigida a un ministerio. ¿Debe admitirse y registrarse?
+= Sí: las oficinas de asistencia registran documentos dirigidos a cualquier órgano administrativo
+- No: solo pueden registrarse documentos dirigidos a la propia Subdelegación
+- Solo si la ciudadana acredita que no tiene acceso a internet
+- Solo si el ministerio destinatario está en la misma provincia
+E El registro es interoperable: se puede presentar para cualquier Administración en las oficinas de asistencia.
+R Ley 39/2015 art. 16
+
+Q Supuesto 5 (sigue). La ciudadana es persona física y no está obligada a relacionarse electrónicamente. Pide ayuda para presentar la solicitud por vía electrónica. La oficina debe:
+= Ayudarla en el uso de medios electrónicos, incluso presentándola en su nombre si así lo solicita
+- Negarse: la presentación electrónica es siempre personal e indelegable
+- Cobrarle una tasa por la asistencia prestada
+- Remitirla a una gestoría privada para que lo haga
+E Las oficinas de asistencia ayudan a los interesados no obligados a usar medios electrónicos.
+R Ley 39/2015 art. 12
+
+Q Supuesto 5 (sigue). Una empresa presenta la misma solicitud en papel en la oficina. ¿Qué debe hacerse?
+= Requerirle que la presente electrónicamente, porque las personas jurídicas están obligadas a ello
+- Registrarla en papel sin más trámite
+- Registrarla y escanearla la propia oficina en su nombre
+- Rechazarla sin darle ninguna explicación
+E Las personas jurídicas están obligadas a relacionarse electrónicamente; la presentación en papel se subsana presentándola por vía electrónica, conservando la fecha inicial si se hace en plazo.
+R Ley 39/2015 arts. 14 y 68.4
+
+Q Supuesto 5 (sigue). Al registrar la solicitud, el asiento debe dejar constancia, entre otros datos, de:
+= Fecha y hora de presentación y número de registro
+- El contenido íntegro de todos los documentos aportados
+- La valoración jurídica de la solicitud por el funcionario
+- El plazo estimado de resolución del procedimiento
+E El registro anota fecha, hora, número, interesado, órgano destinatario y documentos que acompañan.
+R Ley 39/2015 art. 16; RD 203/2021
+
+Q Supuesto 5 (sigue). La solicitud se presenta un sábado a través del registro electrónico. A efectos de plazos, se entiende presentada:
+= En la primera hora del primer día hábil siguiente
+- El mismo sábado, porque el registro electrónico nunca cierra
+- El lunes a las 24 horas
+- No es válida y debe repetirse en día hábil
+E La presentación en día inhábil se entiende hecha en la primera hora del primer día hábil siguiente.
+R Ley 39/2015 art. 31
+
+Q Supuesto 5 (sigue). Revisada la solicitud, falta un documento obligatorio. Se requiere a la ciudadana para subsanar en diez días hábiles y no lo hace. La consecuencia es:
+= Se la tiene por desistida de su solicitud, previa resolución
+- El procedimiento se archiva sin resolución alguna
+- Se resuelve estimando lo solicitado
+- Se le impone una sanción administrativa
+E Si no subsana, se le tiene por desistida y se dicta resolución en ese sentido.
+R Ley 39/2015 art. 68
+
+Q Supuesto 5 (sigue). La ciudadana pide copia de los documentos que ella misma presentó. Tiene derecho a:
+= Obtener copias de los documentos contenidos en el procedimiento en el que es interesada
+- Solo a consultarlos en la oficina, sin copia
+- Solo si paga el coste íntegro de la digitalización
+- Nada, porque los documentos ya son de la Administración
+E Los interesados pueden acceder al expediente y obtener copias en cualquier momento del procedimiento.
+R Ley 39/2015 art. 53
+
+Q Supuesto 5 (sigue). Un tercero que no es interesado pide ver el expediente de la ciudadana. Como regla general:
+= No puede acceder a documentos con datos personales de la interesada sin su consentimiento o habilitación legal
+- Puede verlo todo por el principio de transparencia
+- Puede verlo si paga la tasa de acceso a la información
+- Puede verlo solo los viernes en horario de oficina
+E El acceso de terceros se rige por la Ley de transparencia y la protección de datos; los datos personales están protegidos.
+R Ley 19/2013 art. 15; RGPD
+
+Q Supuesto 5 (sigue). La ciudadana quiere que su representante actúe en su nombre. Para presentar la solicitud inicial, la representación:
+= Debe acreditarse, porque formular solicitudes exige acreditar la representación
+- Se presume siempre sin necesidad de acreditarla
+- Solo puede acreditarse ante notario
+- No es posible: las solicitudes son personalísimas
+E Para formular solicitudes, presentar declaraciones o renunciar a derechos hay que acreditar la representación; para actos de mero trámite se presume.
+R Ley 39/2015 art. 5
+
+Q Supuesto 5 (sigue). El representante inscribe su poder en el registro electrónico de apoderamientos. La validez máxima de ese poder es de:
+= Cinco años, prorrogables
+- Un año improrrogable
+- Diez años, sin prórroga
+- Indefinida hasta su revocación
+E Los poderes inscritos tienen validez máxima de cinco años, prorrogables por otros cinco.
+R Ley 39/2015 art. 6
+
+Q Supuesto 5 (sigue). Durante la instrucción, la ciudadana quiere aportar un documento nuevo antes del trámite de audiencia. Puede hacerlo:
+= En cualquier momento anterior al trámite de audiencia
+- Solo en los diez primeros días del procedimiento
+- Nunca: la documentación se cierra con la solicitud
+- Solo si el instructor lo autoriza discrecionalmente
+E Los interesados pueden aportar documentos en cualquier fase anterior al trámite de audiencia.
+R Ley 39/2015 art. 53
+
+Q Supuesto 5 (sigue). El procedimiento tiene trámite de audiencia. Su plazo general es de:
+= Entre diez y quince días
+- Cinco días hábiles
+- Un mes
+- Dos meses
+E El trámite de audiencia se concede por plazo no inferior a diez días ni superior a quince.
+R Ley 39/2015 art. 82
+
+Q Supuesto 5 (sigue). La resolución se dicta fuera del plazo máximo del procedimiento, que era de tres meses, sin que la norma diga otra cosa. El silencio en un procedimiento iniciado a solicitud del interesado, como regla general, es:
+= Estimatorio, salvo excepciones legales
+- Desestimatorio en todos los casos
+- Inexistente: el procedimiento caduca
+- Estimatorio solo si se pide certificado
+E La regla general del silencio en procedimientos a solicitud es estimatoria, con excepciones (p. ej., derecho de petición o revisión de oficio).
+R Ley 39/2015 art. 24
+
+Q Supuesto 5 (sigue). La ciudadana pide un certificado del silencio producido. La Administración debe expedirlo:
+= En el plazo de quince días desde que se solicita
+- En el plazo de un mes desde que se solicita
+- Solo si el silencio fue desestimatorio
+- No existe tal certificado en la ley
+E El certificado acreditativo del silencio se expide en quince días.
+R Ley 39/2015 art. 24
+
+Q Supuesto 5 (sigue). La resolución deniega la solicitud. La motivación de la resolución es:
+= Obligatoria, porque limita derechos o intereses legítimos
+- Voluntaria si el órgano lo estima oportuno
+- Solo obligatoria en procedimientos sancionadores
+- Innecesaria si se cita la norma aplicable
+E Deben motivarse los actos que limiten derechos subjetivos o intereses legítimos, entre otros.
+R Ley 39/2015 art. 35
+
+Q Supuesto 5 (sigue). Se notifica la resolución en papel en el domicilio y la ciudadana no está. Puede hacerse cargo de la notificación:
+= Cualquier persona mayor de catorce años que se encuentre en el domicilio y haga constar su identidad
+- Solo un familiar directo mayor de edad
+- Solo el portero del edificio
+- Nadie: debe repetirse hasta encontrarla a ella
+E Si el interesado no está, puede entregarse a persona mayor de 14 años presente en el domicilio.
+R Ley 39/2015 art. 42
+
+Q Supuesto 5 (sigue). Si nadie se hace cargo de la notificación en papel, se deja aviso y se repite el intento:
+= Una sola vez más, en una hora distinta dentro de los tres días siguientes
+- Dos veces más, en días consecutivos
+- Una vez más, al mes siguiente
+- No se repite: se publica directamente en el BOE
+E Segundo intento en hora distinta dentro de los tres días siguientes; si también falla, publicación en el BOE.
+R Ley 39/2015 art. 42
+
+Q Supuesto 5 (sigue). La ciudadana no está conforme y el acto no pone fin a la vía administrativa. Puede interponer:
+= Recurso de alzada en el plazo de un mes
+- Recurso de reposición en el plazo de un mes
+- Recurso contencioso-administrativo en el plazo de un mes
+- Recurso extraordinario de revisión en el plazo de un mes
+E Contra actos que no agotan la vía administrativa cabe alzada ante el superior jerárquico.
+R Ley 39/2015 arts. 121 y 122
+
+Q Supuesto 5 (sigue). Interpuesto el recurso de alzada, el órgano competente debe resolverlo y notificarlo en:
+= Tres meses; si no, se entiende desestimado
+- Un mes; si no, se entiende estimado
+- Seis meses; si no, se entiende desestimado
+- Dos meses; si no, se entiende estimado
+E El plazo de resolución de la alzada es de tres meses y el silencio es desestimatorio.
+R Ley 39/2015 art. 122
+
+Q Supuesto 5 (sigue). La ciudadana se queja además del trato recibido en la oficina y presenta una queja. Esa queja:
+= No es un recurso y debe contestarse en veinte días hábiles
+- Suspende los plazos del procedimiento principal
+- Equivale a un recurso de reposición
+- Debe resolverla el Defensor del Pueblo
+E Las quejas del RD 951/2005 no son recursos ni interrumpen plazos; se contestan en 20 días hábiles.
+R RD 951/2005 arts. 15 y 16
+
+Q Supuesto 6 — Personal en una Delegación del Gobierno. En tu unidad hay una plaza vacante de Administrativo que no puede cubrirse con funcionarios de carrera. Se nombra a una funcionaria interina. El nombramiento por vacante puede durar como máximo:
+= Tres años, con la excepción de que se convoque el proceso selectivo en ese plazo
+- Un año, prorrogable por otro año
+- Cinco años improrrogables
+- Hasta que la plaza se amortice
+E Vacante: máximo tres años; si la convocatoria se publica dentro de ese plazo, puede permanecer hasta su resolución.
+R EBEP art. 10.1.a y 10.4
+
+Q Supuesto 6 (sigue). La interina fue seleccionada de una bolsa de empleo. Los procedimientos de selección de interinos deben ser:
+= Públicos y regidos por igualdad, mérito, capacidad y publicidad
+- Internos, entre el personal ya destinado en la unidad
+- Por libre designación del jefe de la unidad
+- Por sorteo entre los aspirantes inscritos
+E Aunque sean temporales, la selección respeta los principios constitucionales de acceso.
+R EBEP art. 10.2
+
+Q Supuesto 6 (sigue). Un funcionario de carrera de la unidad pide una excedencia voluntaria por interés particular. Lleva tres años de servicios efectivos. ¿Puede concedérsele?
+= No: necesita cinco años de servicios efectivos inmediatamente anteriores
+- Sí: basta con dos años de servicios efectivos
+- Sí: no se exige antigüedad alguna
+- Solo si su puesto puede cubrirse con un interino
+E La excedencia voluntaria por interés particular exige cinco años de servicios efectivos inmediatamente anteriores.
+R EBEP art. 89.2
+
+Q Supuesto 6 (sigue). Otra funcionaria pide excedencia para cuidar a su hijo de un año. La duración máxima de esta excedencia es de:
+= Tres años por cada hijo
+- Un año por cada hijo
+- Dos años por cada hijo
+- Cinco años por cada hijo
+E Cuidado de hijo: hasta tres años; los dos primeros con reserva del puesto.
+R EBEP art. 89.4
+
+Q Supuesto 6 (sigue). Un funcionario es nombrado alto cargo de un ministerio. Su situación administrativa será:
+= Servicios especiales
+- Excedencia voluntaria por interés particular
+- Servicio en otras administraciones públicas
+- Suspensión de funciones
+E El nombramiento para cargo político o de confianza de especial responsabilidad da lugar a servicios especiales.
+R EBEP art. 87
+
+Q Supuesto 6 (sigue). Un funcionario en servicios especiales, al cesar en el cargo, tiene derecho a:
+= Reincorporarse a su puesto, computándosele el tiempo a efectos de antigüedad y carrera
+- Solo a participar en el siguiente concurso de traslados
+- A una indemnización por cese en el cargo
+- A elegir cualquier puesto vacante de su cuerpo
+E En servicios especiales se reserva el puesto y el tiempo computa como servicio activo.
+R EBEP art. 87
+
+Q Supuesto 6 (sigue). Una funcionaria quiere trabajar por las tardes en una academia privada dando clases de informática, sin relación con su puesto. Necesita:
+= Autorización previa y expresa de compatibilidad
+- Solo comunicarlo a su jefe inmediato
+- Nada, si es fuera del horario de trabajo
+- Autorización del Ministerio de Educación
+E Toda actividad privada remunerada necesita reconocimiento previo de compatibilidad.
+R Ley 53/1984 art. 14
+
+Q Supuesto 6 (sigue). A un funcionario se le abre expediente disciplinario por una falta grave. La sanción por falta grave puede ser, entre otras:
+= Suspensión de funciones de hasta seis años
+- Separación del servicio
+- Despido disciplinario con indemnización
+- Traslado forzoso con cambio de residencia de por vida
+E La separación del servicio solo procede por falta muy grave; la suspensión firme puede llegar a seis años.
+R EBEP art. 96
+
+Q Supuesto 6 (sigue). En el procedimiento disciplinario, el funcionario expedientado tiene derecho a:
+= Ser informado de la acusación, formular alegaciones y usar los medios de defensa admitidos
+- Conocer solo la sanción final, sin acceso al expediente
+- Que el procedimiento sea público en todo caso
+- Elegir al instructor del expediente
+E El procedimiento disciplinario garantiza audiencia, defensa y presunción de inocencia.
+R EBEP art. 98
+
+Q Supuesto 6 (sigue). La falta leve cometida por un funcionario prescribe, si la ley no dice otra cosa, a los:
+= Seis meses
+- Tres meses
+- Dos años
+- Tres años
+E Muy graves: tres años; graves: dos años; leves: seis meses.
+R EBEP art. 97
+
+Q Supuesto 6 (sigue). Una funcionaria de carrera ingresada en 2020 está de baja por enfermedad más de 90 días. A partir del día 91:
+= Su organismo le paga las retribuciones básicas y MUFACE un subsidio por incapacidad temporal
+- Deja de percibir cualquier retribución
+- MUFACE le paga íntegras todas sus retribuciones
+- Pasa a cobrar la prestación por desempleo
+E Los ingresados desde 2011 cotizan al Régimen General para pensiones, pero siguen en MUFACE para asistencia sanitaria e IT.
+R RD Legislativo 4/2000 arts. 20 y 21
+
+Q Supuesto 6 (sigue). Esa funcionaria quiere cambiar de entidad de asistencia sanitaria. El cambio ordinario puede hacerse:
+= En el mes de enero de cada año
+- En cualquier momento del año
+- Solo al cumplir cinco años de mutualista
+- Solo si cambia de destino
+E El periodo ordinario de cambio de entidad es enero; hay supuestos extraordinarios tasados.
+R MUFACE: cambio de entidad
+
+Q Supuesto 6 (sigue). En la unidad trabaja personal laboral fijo del IV Convenio único, grupo E2. Su titulación de ingreso es:
+= Bachiller o Técnico o equivalentes
+- Graduado en ESO o Título Profesional Básico
+- Nivel 1 del Marco de Cualificaciones para la Educación Superior
+- Ninguna titulación
+E E2 = Bachiller/Técnico; E1 = ESO; M1 = técnico superior.
+R IV Convenio único AGE art. 8
+
+Q Supuesto 6 (sigue). Un trabajador laboral temporal ve extinguido su contrato por no superar el proceso de estabilización estando en activo. Le corresponde:
+= Una compensación de veinte días de retribuciones fijas por año de servicio, hasta doce mensualidades
+- Ninguna compensación en ningún caso
+- La condición de personal laboral fijo
+- Una indemnización de treinta y tres días por año
+E La Ley 20/2021 prevé esa compensación para quien no supera la estabilización.
+R EBEP disposición adicional decimoséptima
+
+Q Supuesto 6 (sigue). La unidad necesita cubrir un puesto por concurso de méritos entre funcionarios. La provisión por concurso se basa en:
+= La valoración de méritos y capacidades según el baremo de la convocatoria
+- La libre elección del titular del órgano
+- La antigüedad exclusivamente
+- El orden de la lista de aprobados de la oposición
+E El concurso es el sistema normal de provisión; la libre designación es excepcional y para puestos determinados.
+R EBEP arts. 78 y 79
+
+Q Supuesto 6 (sigue). Un funcionario promociona internamente del Subgrupo C2 al C1. Para la promoción interna se exige, entre otros requisitos:
+= Dos años de servicio activo en el cuerpo o escala de procedencia y la titulación requerida
+- Cinco años de servicio activo y un máster oficial
+- Solo la titulación, sin antigüedad mínima
+- Superar un concurso de méritos sin pruebas selectivas
+E Promoción interna: titulación del grupo superior y dos años de servicio activo en el de procedencia.
+R EBEP art. 18
+
+Q Supuesto 6 (sigue). Un funcionario solicita un permiso por matrimonio. Su duración es de:
+= Quince días naturales
+- Quince días hábiles
+- Diez días hábiles
+- Un mes natural
+E Permiso por matrimonio o pareja de hecho registrada: 15 días naturales.
+R EBEP art. 48
+
+Q Supuesto 6 (sigue). Las vacaciones anuales retribuidas de los funcionarios son, como mínimo, de:
+= Veintidós días hábiles por año completo de servicio
+- Treinta días naturales sin excepción
+- Veinticinco días hábiles por año completo
+- Veinte días hábiles por año completo
+E El EBEP fija 22 días hábiles, que aumentan por antigüedad según la normativa de cada Administración.
+R EBEP art. 50
+
+Q Supuesto 6 (sigue). Un funcionario cumple la edad de jubilación forzosa. Con carácter general, esa edad es:
+= Sesenta y cinco años, con posibilidad de prolongar la permanencia hasta los setenta
+- Sesenta y siete años en todos los casos
+- Sesenta años para el Subgrupo C1
+- Setenta años sin posibilidad de prolongación
+E Jubilación forzosa a los 65, prolongable voluntariamente hasta los 70 si se cumplen los requisitos.
+R EBEP art. 67
+
+Q Supuesto 6 (sigue). Los datos de la vida administrativa de los funcionarios de la AGE se inscriben en:
+= El Registro Central de Personal
+- El Registro General de la Delegación del Gobierno
+- La relación de puestos de trabajo de cada ministerio
+- El fichero de nóminas de la Intervención Delegada
+E El Registro Central de Personal inscribe actos de la vida administrativa del personal al servicio de la AGE.
+R EBEP art. 71; RD 2073/1999
+
+Q Supuesto 7 — Contratos y gasto en un ministerio. Tu unidad necesita un servicio de limpieza de oficinas por 60.000 euros (IVA excluido) durante un año. ¿Puede tramitarse como contrato menor?
+= No: el contrato menor de servicios exige valor estimado inferior a 15.000 euros
+- Sí: los contratos de servicios menores llegan hasta 100.000 euros
+- Sí, si se divide en cuatro contratos trimestrales de 15.000 euros
+- Solo si la empresa es una pyme
+E Contrato menor: menos de 15.000 euros en servicios y suministros y menos de 40.000 en obras; fraccionar para eludir límites está prohibido.
+R Ley 9/2017 arts. 99 y 118
+
+Q Supuesto 7 (sigue). Se tramita por procedimiento abierto. En este procedimiento:
+= Todo empresario interesado puede presentar una proposición
+- Solo pueden participar las empresas invitadas por el órgano de contratación
+- Se negocia directamente con un único licitador
+- No hay publicidad de la licitación
+E El procedimiento abierto es el ordinario: publicidad y libre concurrencia.
+R Ley 9/2017 art. 156
+
+Q Supuesto 7 (sigue). El anuncio de licitación de un contrato sujeto a regulación armonizada se publica:
+= En el Diario Oficial de la Unión Europea y en el perfil de contratante
+- Solo en el tablón de anuncios del ministerio
+- Solo en el Boletín Oficial del Estado
+- En un periódico de difusión nacional
+E Los contratos SARA se anuncian en el DOUE; además, todo se publica en el perfil de contratante de la Plataforma de Contratación.
+R Ley 9/2017 arts. 134 y 135
+
+Q Supuesto 7 (sigue). La mesa de contratación es:
+= El órgano de asistencia al órgano de contratación que valora las ofertas
+- El órgano que firma el contrato en nombre del ministerio
+- Un órgano jurisdiccional que resuelve recursos
+- La representación sindical en la contratación
+E La mesa examina la documentación, valora ofertas y propone la adjudicación; decide el órgano de contratación.
+R Ley 9/2017 art. 326
+
+Q Supuesto 7 (sigue). Un licitador excluido quiere impugnar la exclusión de un contrato de servicios de 150.000 euros. El recurso especial en materia de contratación cabe contra contratos de servicios con valor estimado superior a:
+= 100.000 euros
+- 15.000 euros
+- 40.000 euros
+- 500.000 euros
+E Recurso especial: obras de más de 3.000.000 y servicios/suministros de más de 100.000 euros de valor estimado.
+R Ley 9/2017 art. 44
+
+Q Supuesto 7 (sigue). El recurso especial en materia de contratación se interpone, con carácter general, en el plazo de:
+= Quince días hábiles desde la notificación o publicación del acto impugnado
+- Un mes desde la notificación del acto
+- Diez días naturales desde la adjudicación
+- Dos meses desde la publicación en el perfil
+E Plazo general del recurso especial: 15 días hábiles.
+R Ley 9/2017 art. 50
+
+Q Supuesto 7 (sigue). Adjudicado el contrato, antes de su formalización el adjudicatario debe constituir, con carácter general, una garantía definitiva del:
+= 5 % del precio final ofertado, excluido el IVA
+- 3 % del presupuesto base de licitación
+- 10 % del valor estimado del contrato
+- 1 % del precio final ofertado
+E Garantía definitiva general: 5 % del precio final ofertado sin IVA.
+R Ley 9/2017 art. 107
+
+Q Supuesto 7 (sigue). El contrato no puede empezar a ejecutarse, como regla general:
+= Antes de su formalización
+- Antes de la adjudicación definitiva
+- Antes de constituir la garantía provisional
+- Antes de publicarse en el perfil de contratante
+E La formalización perfecciona el contrato y es previa a la ejecución, salvo tramitación de emergencia.
+R Ley 9/2017 arts. 36 y 153
+
+Q Supuesto 7 (sigue). En el expediente de contratación, la aprobación del gasto corresponde a la fase contable:
+= A, de aprobación o autorización del gasto
+- D, de compromiso del gasto
+- O, de reconocimiento de la obligación
+- P, de propuesta de pago
+E Al aprobar el expediente se aprueba el gasto (A); al adjudicar se compromete (D).
+R Ley 47/2003 art. 73
+
+Q Supuesto 7 (sigue). La empresa presta el servicio mensualmente y presenta factura. La conformidad con la prestación da lugar a:
+= El reconocimiento de la obligación (O) por el importe de la factura
+- La aprobación de un nuevo gasto (A)
+- La ordenación inmediata del pago por la Tesorería
+- La generación de un crédito adicional
+E Prestación realizada y conformada: se reconoce la obligación exigible frente a la Administración.
+R Ley 47/2003 art. 73
+
+Q Supuesto 7 (sigue). La Administración tarda en pagar la factura conformada. El plazo general para pagar al contratista es de:
+= Treinta días desde la aprobación de la factura o documento equivalente
+- Sesenta días desde la presentación de la factura
+- Noventa días desde la prestación del servicio
+- No hay plazo legal de pago a contratistas
+E La LCSP fija 30 días para aprobar la factura y 30 para pagar desde su aprobación.
+R Ley 9/2017 art. 198
+
+Q Supuesto 7 (sigue). A mitad de ejercicio surge un gasto urgente e inaplazable para el que no existe crédito. Procede tramitar:
+= Un crédito extraordinario
+- Un suplemento de crédito
+- Una transferencia de crédito del capítulo 1
+- Una incorporación de remanentes
+E Sin crédito: crédito extraordinario; con crédito insuficiente y no ampliable: suplemento.
+R Ley 47/2003 art. 55
+
+Q Supuesto 7 (sigue). Mientras se tramita ese crédito extraordinario, para atender el gasto inaplazable pueden concederse:
+= Anticipos de tesorería, hasta el 1 % de los créditos iniciales de gasto
+- Pagos a justificar sin límite de importe
+- Anticipos de caja fija de la habilitación
+- Créditos ampliables automáticos
+E El anticipo de tesorería puentea la tramitación de la modificación presupuestaria.
+R Ley 47/2003 art. 60
+
+Q Supuesto 7 (sigue). La unidad compra material de oficina por 800 euros al mes de forma repetitiva. El sistema adecuado para pagarlo es:
+= El anticipo de caja fija de la habilitación
+- El pago a justificar mensual
+- Un contrato de suministro armonizado
+- La transferencia de crédito al proveedor
+E Gastos periódicos o repetitivos de pequeña cuantía: anticipo de caja fija.
+R Ley 47/2003 art. 78
+
+Q Supuesto 7 (sigue). Se concede una subvención en concurrencia competitiva a una asociación. La concesión exige, con carácter general:
+= Publicidad, concurrencia y objetividad en la selección de beneficiarios
+- Adjudicación directa al primer solicitante
+- Informe favorable del Tribunal de Cuentas
+- Autorización previa de las Cortes Generales
+E Principios de la Ley General de Subvenciones: publicidad, transparencia, concurrencia, objetividad, igualdad y no discriminación.
+R Ley 38/2003 art. 8
+
+Q Supuesto 7 (sigue). El beneficiario de la subvención debe justificar la actividad subvencionada:
+= En la forma y plazo que fijen las bases reguladoras y la convocatoria
+- Solo si la Administración se lo requiere expresamente
+- En el plazo de cinco años desde la concesión
+- Únicamente mediante declaración responsable
+E La justificación es obligación del beneficiario en los términos de las bases.
+R Ley 38/2003 arts. 14 y 30
+
+Q Supuesto 7 (sigue). Si el beneficiario no justifica la subvención, procede:
+= El reintegro de las cantidades percibidas, con intereses de demora
+- La pérdida del derecho a futuras subvenciones solamente
+- Una sanción sin devolución de lo percibido
+- Nada, si la actividad se realizó parcialmente
+E La falta de justificación es causa de reintegro total con intereses.
+R Ley 38/2003 art. 37
+
+Q Supuesto 7 (sigue). El control interno previo del expediente de gasto, antes de aprobarlo, lo realiza:
+= La Intervención Delegada, mediante la función interventora
+- El Tribunal de Cuentas, mediante fiscalización previa
+- La Abogacía del Estado del ministerio
+- La Inspección General de Servicios
+E La función interventora fiscaliza previamente actos con contenido económico.
+R Ley 47/2003 arts. 148 y ss.
+
+Q Supuesto 7 (sigue). El gasto de la limpieza se imputa presupuestariamente al capítulo:
+= 2, gastos corrientes en bienes y servicios
+- 1, gastos de personal
+- 6, inversiones reales
+- 4, transferencias corrientes
+E Servicios contratados a empresas: capítulo 2.
+R Clasificación económica del gasto
+
+Q Supuesto 7 (sigue). Al finalizar el ejercicio quedan obligaciones reconocidas pendientes de pago. Esas obligaciones:
+= Se pagan con cargo a la Tesorería en el ejercicio siguiente, sin necesidad de nuevo crédito
+- Se anulan automáticamente el 31 de diciembre
+- Necesitan un crédito extraordinario para pagarse
+- Se convierten en deuda pública
+E La obligación reconocida subsiste; lo que se anula es el crédito no comprometido, salvo incorporaciones.
+R Ley 47/2003 art. 49
+
+Q Supuesto 8 — Transparencia, datos y responsabilidad. Un ciudadano pide a tu ministerio el coste de un contrato ya adjudicado. Su petición se rige por:
+= La Ley 19/2013, como derecho de acceso a la información pública
+- La Ley 39/2015, como interesado en el procedimiento de contratación
+- La Ley de Contratos, solo para licitadores participantes
+- No existe derecho a conocer ese dato
+E Cualquier persona puede pedir información pública sin motivar la solicitud.
+R Ley 19/2013 arts. 12 y 17
+
+Q Supuesto 8 (sigue). El plazo general para resolver la solicitud de acceso a la información es de:
+= Un mes, ampliable por otro mes si el volumen o la complejidad lo justifican
+- Quince días hábiles improrrogables
+- Tres meses sin posibilidad de ampliación
+- Diez días hábiles desde la solicitud
+E Un mes, prorrogable otro con notificación al solicitante.
+R Ley 19/2013 art. 20
+
+Q Supuesto 8 (sigue). Si la Administración no resuelve en plazo la solicitud de acceso, se entiende:
+= Desestimada por silencio administrativo
+- Estimada por silencio administrativo
+- Caducada la solicitud
+- Admitida a trámite automáticamente
+E En acceso a la información el silencio es desestimatorio.
+R Ley 19/2013 art. 20
+
+Q Supuesto 8 (sigue). Contra la denegación del acceso, el ciudadano puede reclamar ante:
+= El Consejo de Transparencia y Buen Gobierno, en el plazo de un mes
+- El Defensor del Pueblo, en el plazo de un año
+- La Agencia Española de Protección de Datos
+- El Tribunal de Cuentas
+E La reclamación ante el Consejo de Transparencia es previa y sustitutiva de los recursos administrativos.
+R Ley 19/2013 art. 24
+
+Q Supuesto 8 (sigue). La información solicitada contiene datos personales de empleados públicos identificables. Debe:
+= Ponderarse el interés público en la divulgación y los derechos de los afectados
+- Denegarse siempre cualquier información con nombres
+- Entregarse íntegra sin ninguna ponderación
+- Pedirse autorización a cada empleado afectado
+E La Ley 19/2013 exige ponderación cuando hay datos personales no especialmente protegidos.
+R Ley 19/2013 art. 15
+
+Q Supuesto 8 (sigue). El ministerio publica de oficio en su portal de transparencia los contratos adjudicados. Eso es:
+= Publicidad activa, obligación de publicar información sin que nadie la pida
+- Derecho de acceso a la información pública
+- Gobierno abierto en sentido estricto solamente
+- Una obligación solo para las comunidades autónomas
+E Publicidad activa: publicar de oficio información institucional, organizativa, económica y de contratos.
+R Ley 19/2013 arts. 5 a 8
+
+Q Supuesto 8 (sigue). Una ciudadana ejerce su derecho de acceso a sus datos personales tratados por el ministerio. El plazo general para responderle es de:
+= Un mes, prorrogable dos meses más en casos complejos
+- Quince días hábiles improrrogables
+- Tres meses sin prórroga posible
+- Diez días naturales
+E El RGPD da un mes, prorrogable dos más informando al interesado.
+R RGPD art. 12
+
+Q Supuesto 8 (sigue). La ciudadana pide que se borren sus datos porque ya no son necesarios para la finalidad con que se recogieron. Ejerce el derecho de:
+= Supresión, o derecho al olvido
+- Portabilidad de los datos
+- Limitación del tratamiento
+- Oposición al tratamiento
+E Datos ya no necesarios: supresión, salvo obligación legal de conservarlos.
+R RGPD art. 17
+
+Q Supuesto 8 (sigue). El ministerio, como responsable del tratamiento, debe designar delegado de protección de datos porque:
+= Es una autoridad pública, y el RGPD lo exige en ese caso
+- Solo si trata datos de más de un millón de personas
+- Solo si lo pide la Agencia Española de Protección de Datos
+- Nunca: los delegados son solo para empresas privadas
+E Las autoridades y organismos públicos deben designar delegado de protección de datos.
+R RGPD art. 37
+
+Q Supuesto 8 (sigue). Se produce una brecha de seguridad con datos personales y riesgo para los derechos de los afectados. El responsable debe notificarla a la autoridad de control:
+= Sin dilación indebida y, a ser posible, en 72 horas desde que tenga constancia
+- En el plazo de un mes desde que la detecte
+- Solo si los afectados presentan reclamación
+- En 24 horas en todos los casos
+E Notificación a la autoridad de control en 72 horas si hay riesgo; si el riesgo es alto, también a los afectados.
+R RGPD arts. 33 y 34
+
+Q Supuesto 8 (sigue). Un ciudadano sufre daños por el mal funcionamiento de un servicio del ministerio y reclama responsabilidad patrimonial. El plazo para reclamar es de:
+= Un año desde que se produjo el hecho o se manifestó su efecto lesivo
+- Seis meses desde el hecho dañoso
+- Dos años desde la curación de las lesiones
+- Cuatro años, como las deudas tributarias
+E Prescripción de un año; en daños físicos o psíquicos, desde la curación o determinación del alcance.
+R Ley 39/2015 art. 67
+
+Q Supuesto 8 (sigue). Para que haya responsabilidad patrimonial de la Administración se requiere que el daño sea:
+= Efectivo, evaluable económicamente e individualizado, y que el reclamante no tenga deber jurídico de soportarlo
+- Solo moral, sin valoración económica posible
+- Causado intencionadamente por un funcionario identificado
+- Superior a 30.000 euros en todo caso
+E La responsabilidad es objetiva: basta el funcionamiento normal o anormal del servicio y un daño antijurídico.
+R Ley 40/2015 art. 32
+
+Q Supuesto 8 (sigue). El procedimiento de responsabilidad patrimonial debe resolverse en:
+= Seis meses; si no, se entiende desestimada la reclamación
+- Tres meses; si no, se entiende estimada
+- Un año; si no, caduca el procedimiento
+- Dos meses; si no, se entiende desestimada
+E Plazo de seis meses y silencio desestimatorio.
+R Ley 39/2015 art. 91
+
+Q Supuesto 8 (sigue). Si la reclamación de responsabilidad es de 60.000 euros, en el procedimiento es preceptivo:
+= El dictamen del Consejo de Estado u órgano consultivo equivalente
+- El informe del Tribunal de Cuentas
+- La autorización del Consejo de Ministros
+- El dictamen de la Abogacía del Estado
+E Dictamen consultivo preceptivo en reclamaciones de 50.000 euros o más.
+R Ley 39/2015 art. 81
+
+Q Supuesto 8 (sigue). Tras indemnizar al ciudadano, la Administración comprueba que un funcionario actuó con negligencia grave. Puede:
+= Exigirle de oficio la responsabilidad en vía de regreso
+- Descontarle la indemnización de la nómina sin procedimiento
+- Nada: la responsabilidad es siempre solo de la Administración
+- Presentar querella criminal en todo caso
+E La acción de regreso procede si hubo dolo o culpa o negligencia grave del personal.
+R Ley 40/2015 art. 36
+
+Q Supuesto 8 (sigue). Una empleada denuncia acoso sexual en la unidad. El acoso sexual se considera, según la Ley Orgánica 3/2007:
+= Un acto discriminatorio por razón de sexo
+- Una falta leve de convivencia laboral
+- Solo un delito si hay contacto físico
+- Una conducta ajena a la igualdad de trato
+E El acoso sexual y el acoso por razón de sexo son discriminatorios en todo caso.
+R LO 3/2007 art. 7
+
+Q Supuesto 8 (sigue). El plan de igualdad de la AGE debe negociarse con:
+= La representación legal de las personas trabajadoras
+- Solo con la dirección de cada ministerio
+- Con el Consejo de Transparencia y Buen Gobierno
+- Con las Cortes Generales
+E Los planes de igualdad se negocian con la representación del personal.
+R LO 3/2007 art. 45; EBEP art. 64
+
+Q Supuesto 8 (sigue). Una persona con discapacidad pide un ajuste razonable para participar en un proceso selectivo. La Administración debe:
+= Adoptar las adaptaciones de tiempo y medios que sean necesarias
+- Denegarlo para garantizar la igualdad formal entre aspirantes
+- Concederlo solo si la discapacidad supera el 65 %
+- Sustituir las pruebas por una entrevista personal
+E Acceso en igualdad: adaptaciones razonables de tiempo y medios.
+R EBEP art. 59; RD 2271/2004
+
+Q Supuesto 8 (sigue). En la Oferta de Empleo Público se reserva para personas con discapacidad, con carácter general, un cupo no inferior al:
+= 7 % de las vacantes
+- 2 % de las vacantes
+- 5 % de las vacantes
+- 10 % de las vacantes
+E Reserva mínima del 7 %, de la que al menos el 2 % es para discapacidad intelectual.
+R EBEP art. 59
+
+Q Supuesto 8 (sigue). Un ciudadano presenta una petición al amparo del derecho fundamental de petición. La Administración debe acusar recibo y contestar en:
+= Tres meses desde su presentación
+- Un mes desde su presentación
+- Veinte días hábiles
+- Seis meses desde su presentación
+E La LO 4/2001 regula el derecho de petición: contestación en tres meses.
+R LO 4/2001 art. 11
+
+Q Supuesto 9 — Nóminas y atención al ciudadano. Trabajas en la unidad de personal y nóminas de un organismo autónomo. Un funcionario C1 de nuevo ingreso pregunta qué conceptos forman sus retribuciones básicas. Son:
+= El sueldo, los trienios y las pagas extraordinarias en su parte básica
+- El sueldo, el complemento de destino y el específico
+- El sueldo y la productividad mensual
+- Los trienios y las gratificaciones por servicios extraordinarios
+E Básicas: sueldo, trienios y pagas extra; complementarias: destino, específico, productividad y gratificaciones.
+R EBEP arts. 22 a 24
+
+Q Supuesto 9 (sigue). El complemento de destino retribuye:
+= El nivel del puesto de trabajo desempeñado
+- La especial dificultad técnica del puesto
+- El rendimiento o la actividad extraordinaria
+- La antigüedad en el cuerpo o escala
+E Destino = nivel del puesto; específico = condiciones particulares del puesto; productividad = rendimiento.
+R Ley 30/1984 art. 23
+
+Q Supuesto 9 (sigue). Las pagas extraordinarias de los funcionarios son:
+= Dos al año, en junio y diciembre
+- Tres al año, en marzo, junio y diciembre
+- Una al año, en diciembre
+- Dos al año, en julio y enero
+E Dos pagas extraordinarias anuales, en los meses de junio y diciembre.
+R EBEP art. 22
+
+Q Supuesto 9 (sigue). Un funcionario cumple tres años de servicio. El trienio se devenga:
+= Desde el primer día del mes siguiente a su cumplimiento
+- El mismo día en que cumple los tres años
+- Al inicio del año siguiente
+- Solo tras solicitarlo expresamente
+E Los trienios se perciben desde el primer día del mes siguiente a cumplirlos.
+R Normativa de retribuciones AGE
+
+Q Supuesto 9 (sigue). Una funcionaria se traslada a otro organismo a mitad de mes. Su nómina de ese mes:
+= La paga el organismo de destino por todo el mes, con la regularización que proceda
+- La pagan ambos organismos a medias sin regularizar
+- No cobra ese mes hasta regularizar al siguiente
+- La paga siempre el organismo de origen
+E Las altas y bajas en nómina se justifican con la toma de posesión y el cese; se evita la duplicidad de pagos.
+R Instrucciones de nóminas AGE
+
+Q Supuesto 9 (sigue). El personal laboral del organismo cobra, además del salario base, un complemento de antigüedad previsto en:
+= El IV Convenio colectivo único para el personal laboral de la AGE
+- El Estatuto Básico del Empleado Público
+- La Ley de Presupuestos de cada año solamente
+- Su contrato individual en exclusiva
+E Las retribuciones del personal laboral se fijan en el convenio colectivo y la legislación laboral.
+R EBEP art. 27; IV Convenio único AGE
+
+Q Supuesto 9 (sigue). Para confeccionar la nómina mensual, la unidad debe tener en cuenta las variaciones de personal producidas:
+= Hasta la fecha de cierre de nómina que fijen las instrucciones aplicables
+- Hasta el último día del mes en todo caso
+- Solo las producidas en el mes anterior
+- Las que comunique verbalmente cada jefe de unidad
+E Las variaciones se incorporan según el calendario de cierre de nóminas y con justificación documental.
+R Instrucciones de nóminas AGE
+
+Q Supuesto 9 (sigue). Un funcionario percibe una indemnización por gastos de viaje oficial (dietas). Esas indemnizaciones:
+= No son retribuciones, sino compensación de gastos por razón del servicio
+- Forman parte del complemento específico
+- Cotizan como salario a todos los efectos
+- Se incluyen en la paga extraordinaria
+E Dietas y gastos de viaje compensan gastos; se regulan en el RD 462/2002.
+R RD 462/2002
+
+Q Supuesto 9 (sigue). El crédito para pagar las nóminas del organismo está en el capítulo:
+= 1, gastos de personal
+- 2, gastos corrientes en bienes y servicios
+- 4, transferencias corrientes
+- 6, inversiones reales
+E Retribuciones y cotizaciones sociales del personal: capítulo 1.
+R Clasificación económica del gasto
+
+Q Supuesto 9 (sigue). A mitad de año el crédito del capítulo 1 resulta insuficiente por una subida retributiva aprobada por ley. Ese crédito es:
+= Ampliable en los supuestos previstos legalmente, con la financiación que proceda
+- Nunca ampliable en ningún caso
+- Ampliable automáticamente sin trámite alguno
+- Sustituible por crédito del capítulo 6 sin autorización
+E Determinados créditos de personal son ampliables según la Ley de Presupuestos y la Ley 47/2003.
+R Ley 47/2003 art. 54
+
+Q Supuesto 9 (sigue). Un ciudadano acude a la oficina de atención y pide información general sobre los requisitos de una ayuda. Esa información:
+= Debe facilitársele sin necesidad de acreditar la condición de interesado
+- Solo se da a quien ya es interesado en el procedimiento
+- Requiere solicitud escrita y pago de tasa
+- Solo se facilita por vía electrónica
+E La información administrativa general es pública y gratuita; la particular exige ser interesado.
+R RD 208/1996; Ley 39/2015 art. 13
+
+Q Supuesto 9 (sigue). El ciudadano quiere consultar el estado de tramitación de su expediente por internet. Puede hacerlo a través de:
+= La sede electrónica del organismo o el Punto de Acceso General, identificándose
+- La página web informativa sin identificación alguna
+- El portal de transparencia del ministerio
+- La Plataforma de Contratación del Sector Público
+E El Punto de Acceso General (administracion.gob.es) y las sedes electrónicas permiten consultar expedientes con identificación.
+R Ley 39/2015 art. 53; RD 203/2021
+
+Q Supuesto 9 (sigue). Para identificarse electrónicamente ante la Administración, el ciudadano puede usar:
+= El DNI electrónico, un certificado reconocido o el sistema Cl@ve
+- Solo el DNI electrónico con lector de tarjetas
+- Su número de DNI y fecha de nacimiento
+- La tarjeta sanitaria de su comunidad autónoma
+E Sistemas de identificación admitidos: certificado electrónico, DNIe y Cl@ve, entre otros.
+R Ley 39/2015 art. 9
+
+Q Supuesto 9 (sigue). Una ciudadana con discapacidad visual pide la información en formato accesible. La Administración debe:
+= Facilitarle el acceso en condiciones de igualdad, con los ajustes razonables necesarios
+- Remitirla a una asociación de personas con discapacidad
+- Darle la información solo por teléfono
+- Cobrarle el coste de la adaptación del documento
+E Accesibilidad universal y ajustes razonables en la atención al público.
+R Ley 39/2015 art. 13; RD Legislativo 1/2013
+
+Q Supuesto 9 (sigue). El organismo quiere encargar un estudio técnico por 10.000 euros (IVA excluido). Puede hacerlo mediante:
+= Un contrato menor de servicios, al ser el valor estimado inferior a 15.000 euros
+- Un procedimiento abierto simplificado obligatorio
+- Una encomienda de gestión a una empresa privada
+- Un convenio de colaboración con la empresa
+E Menos de 15.000 euros en servicios: contrato menor, con informe justificativo y aprobación del gasto.
+R Ley 9/2017 art. 118
+
+Q Supuesto 9 (sigue). El contrato menor anterior no puede tener una duración superior a:
+= Un año, sin posibilidad de prórroga
+- Dos años, prorrogable por uno más
+- Seis meses improrrogables
+- Cuatro años en total
+E Los contratos menores no pueden durar más de un año ni prorrogarse.
+R Ley 9/2017 art. 29.8
+
+Q Supuesto 9 (sigue). La factura del estudio se paga con anticipo de caja fija porque el importe es pequeño. Para que el pago por caja fija sea posible, el gasto debe ser:
+= De los que pueden atenderse con anticipos de caja fija según la normativa y el límite autorizado
+- Cualquier gasto, sea cual sea su importe y naturaleza
+- Solo gastos de inversión de pequeña cuantía
+- Solo gastos de personal eventual
+E La caja fija atiende gastos corrientes periódicos o repetitivos dentro de los límites autorizados a la habilitación.
+R Ley 47/2003 art. 78; RD 725/1989
+
+Q Supuesto 9 (sigue). El habilitado de caja fija rinde cuentas de los pagos realizados:
+= Periódicamente, para reponer los fondos anticipados
+- Solo al finalizar el ejercicio presupuestario
+- Nunca, si los importes son pequeños
+- Ante el Tribunal de Cuentas directamente
+E La reposición de fondos exige la justificación previa de los pagos.
+R RD 725/1989
+
+Q Supuesto 9 (sigue). Un funcionario de la unidad comete una falta leve de puntualidad reiterada. La sanción por falta leve puede ser:
+= Apercibimiento
+- Suspensión de funciones de un año
+- Separación del servicio
+- Traslado forzoso sin cambio de residencia
+E Por faltas leves: apercibimiento; la suspensión y el traslado son para graves y muy graves.
+R EBEP art. 96
+
+Q Supuesto 9 (sigue). La unidad elabora su carta de servicios. Las cartas de servicios sirven para:
+= Informar a la ciudadanía de los servicios prestados y de los compromisos de calidad asumidos
+- Sustituir a las normas que regulan cada procedimiento
+- Fijar las tasas de los servicios públicos
+- Regular las condiciones laborales del personal
+E Cartas de servicios: compromisos de calidad medibles frente a la ciudadanía.
+R RD 951/2005

@@ -45,3 +45,51 @@ Q El cese de los funcionarios interinos se produce, entre otras causas:
 - Al aprobar una oposición de otro cuerpo
 E También por razones organizativas que supongan la supresión o amortización de la plaza, o al finalizar la causa que dio lugar al nombramiento.
 R EBEP art. 10.3
+
+Q Un funcionario interino es nombrado para sustituir transitoriamente al titular de un puesto. Su nombramiento dura:
+= El tiempo estrictamente necesario para la sustitución
+- Un máximo de tres años improrrogables
+- Nueve meses dentro de un periodo de dieciocho
+- Hasta que se convoque la Oferta de Empleo Público
+E La sustitución transitoria dura lo que dure la causa (baja, excedencia con reserva, etc.).
+R EBEP art. 10.1.b
+
+Q El nombramiento de interino para ejecutar un programa de carácter temporal no puede durar más de:
+= Tres años, ampliables hasta doce meses más por las leyes de Función Pública
+- Dos años, ampliables hasta seis meses más por el Gobierno
+- Cinco años, sin posibilidad de ampliación alguna
+- Nueve meses dentro de un periodo de dieciocho meses
+E Programas temporales: máximo tres años, ampliable doce meses por las leyes de Función Pública de desarrollo.
+R EBEP art. 10.1.c
+
+Q Si se incumple el plazo máximo de permanencia de un funcionario interino, este tiene derecho a:
+= Una compensación de veinte días de retribuciones fijas por año de servicio, hasta doce mensualidades
+- La condición de funcionario de carrera de forma automática
+- Una indemnización de cuarenta y cinco días por año trabajado
+- Ninguna compensación en ningún caso, sin excepciones
+E La regla general es cese sin compensación, pero el incumplimiento del plazo máximo genera esa compensación.
+R EBEP disposición adicional decimoséptima
+
+Q A los funcionarios interinos se les aplica el régimen general de los funcionarios de carrera:
+= En cuanto sea adecuado a la naturaleza de su condición temporal
+- Solo en materia de retribuciones básicas y trienios
+- Nunca; se rigen por la legislación laboral común
+- Solo si llevan más de dos años en el puesto
+E El EBEP les aplica el régimen de carrera en lo adecuado a su condición, salvo derechos inherentes a la condición de funcionario de carrera.
+R EBEP art. 10.5
+
+Q La plaza ocupada por un interino por vacante debe incluirse:
+= En la Oferta de Empleo Público del ejercicio en que se produce el nombramiento o en el siguiente
+- En la relación de puestos de trabajo como puesto a extinguir
+- En el Registro Central de Personal como plaza de libre designación
+- No hace falta incluirla en ningún instrumento de planificación
+E La vacante cubierta por interino se oferta; si la convocatoria se publica dentro del plazo, el interino puede permanecer hasta su resolución.
+R EBEP art. 10.4
+
+Q El nombramiento derivado de un procedimiento de selección de funcionarios interinos:
+= En ningún caso da lugar al reconocimiento de la condición de funcionario de carrera
+- Da lugar a esa condición si se supera un periodo de prácticas
+- Equivale a aprobar la fase de oposición del proceso selectivo
+- Permite consolidar el puesto a los tres años de servicio
+E La interinidad nunca convierte en funcionario de carrera: hace falta superar el proceso selectivo ordinario.
+R EBEP art. 10.2

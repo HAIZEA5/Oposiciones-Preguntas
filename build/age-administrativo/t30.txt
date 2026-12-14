@@ -45,3 +45,67 @@ Q Al personal laboral se le aplica en materia de incompatibilidades:
 - Solo el convenio colectivo
 E La Ley 53/1984 se aplica a todo el personal al servicio de las Administraciones públicas.
 R Ley 53/1984 art. 2
+
+Q El sistema de clasificación del IV Convenio único se estructura en:
+= Grupos profesionales, familias profesionales y especialidades
+- Cuerpos, escalas y especialidades funcionariales
+- Categorías, niveles y complementos de destino
+- Grupos de cotización y bases reguladoras
+E Cada puesto tiene grupo, familia y especialidad según la titulación y las funciones.
+R IV Convenio único AGE art. 7
+
+Q En el IV Convenio único, el grupo profesional M1 exige para ingresar:
+= Título de nivel 1 del Marco Español de Cualificaciones para la Educación Superior o equivalente
+- Título universitario de grado o equivalente
+- Título de Bachiller o de Técnico de grado medio
+- Título de Graduado en Educación Secundaria Obligatoria
+E M3 es nivel 3 (máster), M2 nivel 2 (grado) y M1 nivel 1 (técnico superior de FP).
+R IV Convenio único AGE art. 8
+
+Q En el IV Convenio único, el grupo profesional E2 exige:
+= Título de Bachiller o Técnico o equivalentes
+- Título de nivel 2 del Marco de Cualificaciones para la Educación Superior
+- Ninguna titulación prevista en el sistema educativo
+- Título de Graduado en Educación Secundaria Obligatoria
+E E2 es Bachiller/Técnico, E1 es ESO o Título Profesional Básico y E0 no exige titulación.
+R IV Convenio único AGE art. 8
+
+Q El personal laboral fijo de la AGE se selecciona, con carácter general, mediante:
+= Concurso-oposición, con pruebas que garantizan igualdad, mérito y capacidad
+- Libre designación por el titular del departamento
+- Concurso de méritos sin pruebas de conocimiento
+- Contratación directa tras entrevista personal
+E El EBEP exige procesos selectivos públicos para el personal laboral fijo; lo habitual en el Convenio es el concurso-oposición.
+R EBEP art. 61; IV Convenio único AGE
+
+Q El IV Convenio único se aplica al personal laboral de:
+= La Administración General del Estado y sus organismos públicos, con las exclusiones que prevé
+- Todas las administraciones públicas españolas sin excepción
+- Solo los ministerios, excluidos los organismos autónomos
+- Las empresas públicas mercantiles estatales
+E Es el convenio de la AGE; quedan fuera colectivos con convenio propio recogidos en sus anexos.
+R IV Convenio único AGE arts. 1 y 2
+
+Q La jornada ordinaria del personal laboral del IV Convenio único es, con carácter general, de:
+= 37,5 horas semanales de trabajo efectivo en cómputo anual
+- 40 horas semanales, como en el Estatuto de los Trabajadores
+- 35 horas semanales para todos los grupos profesionales
+- 37 horas semanales en jornada partida obligatoria
+E La jornada general en la AGE es de 37,5 horas semanales en cómputo anual.
+R IV Convenio único AGE; Resolución de jornada AGE
+
+Q El personal laboral al servicio de las Administraciones públicas se rige por:
+= La legislación laboral y el convenio colectivo, y por los preceptos del EBEP que les sean aplicables
+- Solo por el EBEP, igual que los funcionarios de carrera
+- Solo por su contrato individual de trabajo
+- Por el Estatuto de los Trabajadores, sin ninguna norma pública
+E Combinan régimen laboral (ET y convenio) con normas del EBEP declaradas aplicables (selección, incompatibilidades, etc.).
+R EBEP art. 7
+
+Q En el IV Convenio único, todo puesto de trabajo tiene asignada:
+= Una especialidad, que concreta su perfil profesional
+- Un nivel de complemento de destino entre el 11 y el 30
+- Una plaza en la relación de puestos de funcionarios
+- Un cuerpo de adscripción funcionarial
+E La especialidad define el perfil; en M3/M2 determina la titulación universitaria y en el resto el título de FP o cualificación.
+R IV Convenio único AGE art. 10

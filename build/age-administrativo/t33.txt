@@ -69,3 +69,43 @@ Q El fondo de contingencia se destina a:
 - Amortizar deuda
 E Se dota en el capítulo 5 del presupuesto de gastos.
 R Ley 47/2003 art. 50; LO 2/2012 art. 31
+
+Q La clasificación orgánica de los créditos presupuestarios agrupa el gasto por:
+= Secciones y servicios: quién gasta
+- Programas: para qué se gasta
+- Capítulos y artículos: en qué se gasta
+- Territorios: dónde se gasta
+E Orgánica = quién; por programas = para qué; económica = en qué.
+R Ley 47/2003 art. 40
+
+Q En la clasificación económica, el capítulo 4 del presupuesto de gastos recoge:
+= Las transferencias corrientes
+- Los gastos de personal
+- Las inversiones reales
+- Los pasivos financieros
+E Capítulo 1 personal, 2 bienes y servicios, 4 transferencias corrientes, 6 inversiones, 7 transferencias de capital.
+R Ley 47/2003 art. 40
+
+Q Un suplemento de crédito procede cuando el gasto no puede demorarse y:
+= El crédito existente es insuficiente y no ampliable
+- No existe crédito alguno para ese gasto
+- El crédito se ha incorporado del ejercicio anterior
+- Se ha generado un ingreso no previsto
+E Sin crédito: crédito extraordinario; con crédito insuficiente: suplemento.
+R Ley 47/2003 art. 55
+
+Q Las transferencias de crédito entre aplicaciones de distintos programas, en general:
+= Requieren autorización del Ministerio de Hacienda y tienen limitaciones legales
+- Las aprueba libremente cada centro gestor
+- Están prohibidas en todos los casos
+- Solo pueden hacerse en el último trimestre del año
+E La Ley 47/2003 fija competencias y límites (no minorar créditos ampliables, no crear créditos nuevos, etc.).
+R Ley 47/2003 arts. 52 y 53
+
+Q Los anticipos de tesorería para atender gastos inaplazables se conceden:
+= Cuando se ha iniciado la tramitación de un crédito extraordinario o suplemento, hasta el 1 % de los créditos iniciales
+- En cualquier momento, sin límite cuantitativo
+- Solo para pagar nóminas del personal funcionario
+- Por las Cortes Generales mediante ley específica
+E Son un anticipo mientras se tramita la modificación, con límite del 1 % de los créditos iniciales de gasto.
+R Ley 47/2003 art. 60
