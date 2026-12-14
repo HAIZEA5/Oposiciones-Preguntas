@@ -141,3 +141,99 @@ Q ¿Qué norma aprueba el Reglamento de Recaudación de la Hacienda General del 
 - El Decreto 91/2023
 E Regula los plazos de pago en voluntaria, los recargos y el procedimiento de apremio.
 R Decreto 1/2021
+
+Q Las fases de ejecución del presupuesto de ingresos son, en esencia:
+= El reconocimiento del derecho y el ingreso o cobro
+- La autorización, la disposición y el pago
+- La liquidación del presupuesto y la prórroga
+- El compromiso y la ordenación del pago
+E Primero nace el derecho a cobrar (por ejemplo, al liquidar una tasa) y después se recauda.
+R Ejecución del presupuesto de ingresos
+
+Q En una liquidación notificada a la persona deudora, como una tasa o una sanción, el reconocimiento del derecho es:
+= Contraído previo: el derecho se reconoce antes del cobro
+- Contraído simultáneo: derecho y cobro coinciden
+- Inexistente hasta que se paga
+- Posterior al cobro en todo caso
+E En las autoliquidaciones, en cambio, reconocimiento y cobro son simultáneos.
+R Ejecución del presupuesto de ingresos
+
+Q La anulación de un derecho reconocido se produce, por ejemplo, cuando:
+= Un recurso declara improcedente la liquidación originaria
+- La persona deudora es insolvente
+- El derecho prescribe por el paso del tiempo
+- Se cobra el derecho en período ejecutivo
+E La baja por insolvencia o prescripción es una cancelación, no una anulación.
+R Ejecución del presupuesto de ingresos
+
+Q Los ingresos corrientes del presupuesto se diferencian de los de capital en que:
+= Los corrientes son ordinarios; los de capital, como enajenar inversiones
+- Los corrientes solo pueden gastarse en inversiones
+- Los de capital son siempre impuestos
+- No hay diferencia: es una clasificación de gastos
+E Capítulos 1 a 5, ingresos corrientes; 6 y 7, de capital; 8 y 9, financieros.
+R Clasificación económica
+
+Q La venta de un inmueble propiedad de la Administración es un ingreso del capítulo:
+= 6, enajenación de inversiones reales
+- 3, tasas, precios públicos y otros ingresos
+- 5, ingresos patrimoniales
+- 9, pasivos financieros
+E Es un ingreso de capital, no corriente.
+R Clasificación económica
+
+Q La emisión de deuda pública para financiar el presupuesto se refleja como ingreso del capítulo:
+= 9, pasivos financieros
+- 3, tasas y otros ingresos
+- 4, transferencias corrientes
+- 6, enajenación de inversiones
+E Su amortización, en gastos, también va al capítulo 9; los intereses, al 3.
+R Clasificación económica
+
+Q Una transferencia corriente que la Administración General de la CAE recibe de otra Administración se imputa al capítulo de ingresos:
+= 4, transferencias corrientes
+- 1, impuestos directos
+- 7, transferencias de capital
+- 5, ingresos patrimoniales
+E Si la transferencia financia inversiones, va al capítulo 7.
+R Clasificación económica
+
+Q El aplazamiento o fraccionamiento del pago de una deuda con la Hacienda vasca:
+= Puede concederse a solicitud, con intereses y, en su caso, garantía
+- Es automático si no se paga en voluntaria
+- Condona la deuda si se pide en plazo
+- No existe en la Hacienda General del País Vasco
+E Lo regula el Reglamento de Recaudación de la Hacienda General del País Vasco.
+R Decreto 1/2021 (Reglamento de Recaudación)
+
+Q La compensación de deudas consiste en:
+= Extinguir una deuda con un crédito reconocido a favor del deudor
+- Pagar la deuda en dos plazos sin intereses
+- Anular la liquidación por un error material
+- Devolver un ingreso indebido con intereses
+E Por ejemplo, compensar una tasa debida con una subvención reconocida y pendiente de pago.
+R Decreto 1/2021 (Reglamento de Recaudación)
+
+Q Los documentos contables de ingresos sirven para registrar:
+= Reconocimientos de derechos, cobros, anulaciones y devoluciones
+- Solo el pago de las nóminas del personal
+- La autorización y disposición de los gastos
+- Los residuos de gastos a 31 de diciembre
+E Cada fase de la ejecución de ingresos deja su apunte contable.
+R Contabilidad de la CAE
+
+Q Un ingreso afectado o finalista es aquel que:
+= Por ley debe financiar un gasto concreto
+- Puede gastarse en cualquier finalidad sin límite alguno
+- Solo puede recaudarse en el último trimestre
+- Se devuelve siempre a quien lo pagó
+E La regla general es la no afectación: los ingresos financian el conjunto de los gastos.
+R Hacienda General del País Vasco
+
+Q Si la recaudación real supera la previsión inicial del presupuesto de ingresos:
+= No hay infracción: las previsiones de ingresos no son limitativas
+- Debe devolverse el exceso a las personas contribuyentes
+- El presupuesto queda automáticamente anulado
+- Solo puede gastarse lo previsto y el resto se pierde
+E Lo limitativo son los créditos de gastos, no las previsiones de ingresos.
+R Hacienda General del País Vasco

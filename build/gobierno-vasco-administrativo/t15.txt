@@ -157,3 +157,83 @@ Q Trasladar crédito de una aplicación presupuestaria a otra con distinta vincu
 - Un pago a justificar
 E La incorporación traslada al ejercicio siguiente créditos no utilizados.
 R TRRPE
+
+Q La vinculación de los créditos de gastos significa que:
+= El límite se controla en el nivel de vinculación fijado por la Ley de Presupuestos
+- Todo crédito puede gastarse en cualquier aplicación sin límite
+- Los créditos solo vinculan al Parlamento que los aprueba
+- Ningún gasto necesita crédito previo si es urgente
+E Por debajo del nivel de vinculación puede haber flexibilidad entre aplicaciones; por encima, hace falta modificar el crédito.
+R TRRPE (DL 1/2011)
+
+Q El capítulo 5 de la clasificación económica de gastos, el crédito global, sirve para:
+= Atender necesidades imprevistas o insuficiencias de crédito
+- Pagar los gastos de personal de todos los departamentos
+- Financiar las inversiones reales de cada ejercicio
+- Amortizar la deuda pública
+E Es una bolsa para imprevistos, distinta de los capítulos de gasto concreto.
+R Clasificación económica
+
+Q Una transferencia de crédito no puede, con carácter general:
+= Minorar créditos ya incrementados por otra transferencia
+- Trasladar crédito entre aplicaciones con distinta vinculación
+- Aprobarse antes de comprometer el gasto
+- Afectar a créditos de funcionamiento
+E Las transferencias tienen límites para que no se desvirtúe el presupuesto aprobado.
+R TRRPE (DL 1/2011)
+
+Q La incorporación de crédito consiste en:
+= Trasladar al ejercicio siguiente créditos no utilizados en los supuestos previstos
+- Pasar crédito de una aplicación a otra dentro del mismo ejercicio
+- Aumentar el presupuesto con ingresos nuevos sin más trámite
+- Pagar una factura sin justificar
+E Es una excepción al principio de anualidad presupuestaria.
+R TRRPE (DL 1/2011)
+
+Q La ordenación del pago (fase P) es el acto por el que:
+= Se ordena a Tesorería pagar una obligación reconocida
+- Se adjudica un contrato a una empresa
+- Se reserva crédito para un gasto futuro
+- Se conforma la factura del proveedor
+E Después viene el pago material; la O reconoce la obligación y la P ordena pagarla.
+R Fases del gasto
+
+Q El documento contable «AD» acumula en un solo acto:
+= La autorización y la disposición del gasto
+- La autorización y el pago material
+- La disposición y la devolución de ingresos
+- El reconocimiento de la obligación y el cobro
+E Se usa, por ejemplo, cuando al autorizar ya se conoce el tercero y el importe exacto.
+R Fases del gasto
+
+Q Según el principio de anualidad presupuestaria:
+= El presupuesto es para un ejercicio y el crédito se gasta en él
+- El presupuesto dura cuatro años, como una legislatura
+- Los créditos no utilizados se acumulan automáticamente al año siguiente
+- Se pueden comprometer gastos de cualquier ejercicio futuro sin límite
+E Los gastos plurianuales se articulan con créditos de compromiso y sus anualidades.
+R Principios presupuestarios
+
+Q La especialidad temporal de los créditos significa que:
+= Solo se imputan gastos del ejercicio, salvo excepciones
+- El crédito debe gastarse en el primer trimestre
+- Cada crédito tiene una fecha de caducidad mensual
+- Los gastos de diciembre se imputan siempre al año siguiente
+E Junto con la especialidad cualitativa (finalidad) y la cuantitativa (importe máximo).
+R Principios presupuestarios
+
+Q El control económico-fiscal previo de un gasto sirve para comprobar, antes de aprobarlo, que:
+= Hay crédito adecuado y suficiente y se cumplen los requisitos esenciales
+- El gasto es políticamente oportuno
+- El proveedor es el más barato del mercado en todo caso
+- La factura ya ha sido pagada
+E Lo ejerce la Oficina de Control Económico en la Administración de la CAE.
+R DL 2/2017 (control económico y contabilidad)
+
+Q Los pagos a justificar se diferencian de los fondos anticipados en que:
+= Los pagos a justificar son órdenes concretas; los fondos anticipados, provisiones permanentes
+- Son dos nombres de lo mismo
+- Los fondos anticipados nunca se justifican ni se reponen tras el gasto
+- Los pagos a justificar solo sirven para nóminas
+E En ambos casos hay que rendir cuenta justificativa y reintegrar lo no invertido.
+R TRRPE (DL 1/2011)
