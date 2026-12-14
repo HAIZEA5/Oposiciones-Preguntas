@@ -1,0 +1,111 @@
+Q Según el art. 5 del RD 203/2021, ¿qué es un portal de internet de una Administración Pública?
+= El punto de acceso electrónico cuya titularidad corresponde a una Administración, organismo o entidad.
+- La dirección electrónica disponible para la ciudadanía a través de redes de telecomunicaciones.
+- El registro electrónico en el que se presentan solicitudes, escritos y comunicaciones.
+- La carpeta donde cada persona consulta sus expedientes y notificaciones.
+E La sede electrónica es otra cosa: la dirección electrónica disponible para la ciudadanía cuya titularidad corresponde a una Administración (art. 9).
+R RD 203/2021 art. 5
+
+Q ¿Qué es el Punto de Acceso General electrónico según el art. 7 del RD 203/2021?
+= El portal de entrada de la Administración General del Estado a la información y servicios electrónicos.
+- El registro electrónico general común para la presentación de solicitudes en todas las administraciones públicas.
+- La sede electrónica común y obligatoria de los ayuntamientos de menos de 20.000 habitantes de todo el Estado.
+- El sistema estatal de identificación y firma electrónica de las personas interesadas en los procedimientos.
+E Facilita el acceso a los servicios, trámites e información de las administraciones públicas.
+R RD 203/2021 art. 7
+
+Q La Carpeta Ciudadana del sector público estatal, según el art. 8 del RD 203/2021, permite a cada persona:
+= Acceder a su información, expedientes, notificaciones y datos en poder de la Administración.
+- Presentar cualquier solicitud ante cualquier administración pública local.
+- Consultar el padrón municipal y obtener certificados de empadronamiento.
+- Inscribirse en procesos selectivos de todas las administraciones vascas.
+E Es un área personalizada vinculada al Punto de Acceso General electrónico.
+R RD 203/2021 art. 8
+
+Q Según el art. 9 del RD 203/2021, la sede electrónica es:
+= La dirección electrónica disponible para la ciudadanía cuya titularidad corresponde a una Administración.
+- El portal de internet general de información y noticias de una administración pública, sin valor jurídico alguno.
+- El conjunto de aplicaciones informáticas de gestión interna de expedientes y documentos de la administración.
+- La oficina de asistencia en materia de registros presencial de cada ayuntamiento o administración pública.
+E A través de ella se realizan actuaciones y trámites con valor jurídico; puede haber sedes asociadas.
+R RD 203/2021 art. 9
+
+Q ¿Quién responde de la integridad, veracidad y actualización de la información y servicios de una sede electrónica según el art. 12 del RD 203/2021?
+= La Administración, organismo o entidad titular de la sede.
+- La empresa que haya desarrollado tecnológicamente la sede.
+- Cada persona usuaria respecto de los datos que consulte.
+- El Punto de Acceso General electrónico en todo caso.
+E La titularidad de la sede lleva aparejada la responsabilidad sobre su contenido y servicios.
+R RD 203/2021 art. 12
+
+Q ¿Qué es la actuación administrativa automatizada según el art. 13 del RD 203/2021?
+= La producida íntegramente por medios electrónicos sin intervención directa de un empleado público.
+- La realizada por un empleado público usando aplicaciones informáticas de gestión.
+- La notificación electrónica practicada en la sede electrónica de la Administración.
+- El registro automático de documentos presentados en papel en una oficina.
+E Debe definirse previamente el órgano competente para su definición, programación y control, entre otras garantías.
+R RD 203/2021 art. 13
+
+Q La representación de una persona interesada ante las administraciones, según el RD 203/2021, puede acreditarse:
+= Mediante apoderamiento apud acta, presencial o electrónico, o inscripción en el registro de apoderamientos.
+- Solo mediante poder notarial otorgado en escritura pública y presentado en papel en la oficina de registro.
+- Únicamente con la firma electrónica del representante estampada en la propia solicitud presentada por registro.
+- Solo si el representante es abogado, procurador o gestor administrativo colegiado en ejercicio de su profesión.
+E También mediante certificado electrónico cualificado de representante u otros medios previstos en la Ley 39/2015.
+R RD 203/2021 arts. 32-36
+
+Q Según el art. 37 del RD 203/2021, el registro electrónico de cada Administración:
+= Admite la presentación de solicitudes, escritos y comunicaciones todos los días del año, las 24 horas.
+- Solo admite presentaciones en días hábiles y dentro del horario de oficina de la administración titular del registro.
+- Solo admite solicitudes, escritos y comunicaciones dirigidos a órganos de esa misma Administración pública titular.
+- No emite recibo alguno de la presentación realizada por medios electrónicos a través del registro electrónico.
+E La presentación genera un recibo con fecha, hora y número de entrada, entre otros datos.
+R RD 203/2021 art. 37
+
+Q La notificación electrónica en sede electrónica, según el art. 45 del RD 203/2021, se entiende practicada:
+= Cuando se accede a su contenido, o rechazada si pasan diez días naturales sin acceso.
+- En el momento en que la Administración la pone a disposición en la sede.
+- A los diez días hábiles de su puesta a disposición, se acceda o no.
+- Cuando la persona confirma por correo electrónico que la ha recibido.
+E Es la regla general de la Ley 39/2015 para las notificaciones electrónicas.
+R RD 203/2021 art. 45
+
+Q Según el art. 43 del RD 203/2021, el aviso de puesta a disposición de una notificación electrónica:
+= No sustituye a la notificación ni tiene efectos de práctica de la misma.
+- Tiene los mismos efectos jurídicos que la notificación practicada.
+- Debe enviarse siempre por correo postal certificado con acuse.
+- Solo puede enviarse si la persona lo solicita expresamente.
+E El aviso puede enviarse a un dispositivo electrónico o correo que la persona haya comunicado.
+R RD 203/2021 art. 43
+
+Q El expediente administrativo electrónico, según el art. 51 del RD 203/2021, se forma con:
+= El conjunto ordenado de documentos y actuaciones que sirven de antecedente y fundamento a la resolución.
+- Solo por la resolución final y las notificaciones practicadas a las personas interesadas.
+- Los documentos en papel digitalizados por la oficina de asistencia en registros.
+- Las copias auténticas de los documentos aportados por las personas interesadas.
+E Se forma mediante la agregación ordenada de documentos, datos, informes y demás actuaciones.
+R RD 203/2021 art. 51
+
+Q Según el art. 47 del RD 203/2021, las copias auténticas de documentos públicos administrativos o privados:
+= Tienen la misma validez y eficacia que los documentos originales.
+- Solo sirven a efectos informativos, sin valor probatorio alguno.
+- Necesitan compulsarse en papel para tener validez jurídica.
+- Solo son válidas ante la Administración que las expidió.
+E Pueden expedirse por actuación administrativa automatizada o por funcionarios habilitados.
+R RD 203/2021 art. 47
+
+Q El archivo electrónico único de cada Administración, según el art. 55 del RD 203/2021, es el conjunto de sistemas y servicios que sustenta:
+= La gestión, custodia y recuperación de documentos y expedientes electrónicos finalizados.
+- Solo la tramitación de los procedimientos administrativos aún en curso.
+- La impresión y compulsa en papel de los expedientes electrónicos.
+- Únicamente el registro de entrada de solicitudes, escritos y comunicaciones.
+E Su gestión garantiza autenticidad, conservación, integridad, confidencialidad, disponibilidad y cadena de custodia.
+R RD 203/2021 art. 55
+
+Q ¿Cómo se identifican las sedes electrónicas según el art. 18 del RD 203/2021?
+= Mediante certificado cualificado de autenticación de sitio web o medio equivalente.
+- Mediante el sello electrónico del órgano titular de la sede únicamente.
+- Con el número de registro electrónico general de la Administración.
+- No necesitan identificación electrónica si su dirección es oficial.
+E La identificación de la sede permite a la ciudadanía comprobar que está en la sede oficial de la Administración.
+R RD 203/2021 art. 18

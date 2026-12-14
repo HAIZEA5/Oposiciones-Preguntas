@@ -263,7 +263,6 @@ details.otras{margin:-4px 0 16px}details.otras summary{cursor:pointer;color:var(
 const SUB_ACTUALIZADO={
   "gobierno-vasco-administrativo":"Escala Administrativa (C1), OPE 2026, turno libre. BOPV nº 157, 19/08/2026. 34 temas. Examen confirmado: sábado 16/01/2027 en el BEC (Barakaldo), prueba 1 a las 10:00 y prueba 2 a las 16:00.",
   "getxo-kirolak-auxiliar":"3 plazas, C2, laboral fijo. BOB nº 143, 29/07/2026. 20 temas. Admitida en la lista definitiva; aún sin fecha de examen.",
-  "trapaga-auxiliar":"1 plaza de Registro de Entrada y Servicios Generales, C2, PL2. Bases BOB nº 136, 20/07/2026; BOE 02/12/2026. Solicitud enviada; esperando lista de admitidos. Prueba única: dos test (general y específico), de 0 a 20, aprobado con 10. 21 temas.",
   "age-administrativo":"Cuerpo General Administrativo (C1), turno libre. 2.300 plazas (unas 50 en Euskadi). BOE nº 294, 26/11/2026. 45 temas en 6 bloques. Inscripción pendiente: plazo hasta el 29/12/2026.",
   "barakaldo-conserje-escolar":"Cerrada para ti: excluida provisional y sin subsanar. El banco se conserva solo como fuente de reutilización (incluye) y queda oculto en la portada.",
   "ehu-administrativa":"Batería oficial: 494 preguntas cargadas. Examen hecho el 21/11/2026 en el BEC. 60 preguntas + 20 de reserva, 80 min, sin penalización."
@@ -276,8 +275,16 @@ const corto=o=>CORTO[o.id]||o.nombre;
    (Getxo Conserje, Biblioteca DFB, UPV/EHU) apuntaban a bancos cerrados/hechos y ocultos.
    Cada bloque por oposición añade aquí la suya con sus bases (Gobierno Vasco A/B, Getxo
    Kirolak dos pruebas, Trápaga 20/80, Estado C1 40+30+20); no inventar una genérica. */
-const REAL={};
-const SIM_DEF={"biblioteca-dfb":{n:40,min:90,pena:"0.3333333333"},"age-administrativo":{n:90,min:100,pena:"0.3333333333"},"age-auxiliar":{n:110,min:110,pena:"0.3333333333"},"age-tai":{n:100,min:120,pena:"0.3333333333"}};
+/* Trápaga (bases BOB nº 136, 20/07/2026): prueba única en dos cuestionarios, general
+   (temas 1-5) con peso de 1/5 y específico (temas 6-21) con 4/5, nota de 0 a 20,
+   aprobado con 10 y penalización de un tercio por fallo. El tribunal fija el número
+   de preguntas y la duración: el simulacro usa 50 por defecto (10 + 40) solo como
+   práctica, no como dato de las bases. */
+const REAL={"trapaga-auxiliar":{max:20,aprobado:10,pena:1/3,
+  partes:[{nombre:"Parte general (temas 1-5)",temas:["t01","t02","t03","t04","t05"],peso:1/5},
+          {nombre:"Parte específica (temas 6-21)",temas:["t06","t07","t08","t09","t10","t11","t12","t13","t14","t15","t16","t17","t18","t19","t20","t21"],peso:4/5}],
+  bases:"Bases de Trápaga: dos cuestionarios, general (temas 1-5) 1/5 y específico (temas 6-21) 4/5 de la nota, de 0 a 20, aprobado con 10 y cada fallo resta un tercio de acierto. El tribunal fija el número de preguntas y la duración; aquí se practica con 50 (10 general + 40 específica) por defecto."}};
+const SIM_DEF={"trapaga-auxiliar":{n:50,min:60,pena:"0.3333333333"},"biblioteca-dfb":{n:40,min:90,pena:"0.3333333333"},"age-administrativo":{n:90,min:100,pena:"0.3333333333"},"age-auxiliar":{n:110,min:110,pena:"0.3333333333"},"age-tai":{n:100,min:120,pena:"0.3333333333"}};
 /* Puntos flojos detectados en exámenes reales: esos temas salen primero en la tanda del día */
 /* FOCO: temas flojos de un examen real que salen primero en la tanda del día. Sin entradas
    por ahora: las que había (Biblioteca DFB, Getxo Conserje) eran de bancos cerrados/ocultos.
@@ -1481,7 +1488,7 @@ function configSimulacro(){
     <label class="ancho">Penalización<select id="pena">${PENAS.map(([v,t])=>`<option value="${v}" ${v===cfg.pena?"selected":""}>${t}</option>`).join("")}</select></label>
   </div>
   ${REAL[o.id]?`<p class="resumen">${esc(REAL[o.id].bases)} Al acabar verás también los puntos que sacarías en el examen real.</p>`:""}
-  <p class="resumen">Hay ${total} preguntas distintas en esta oposición. La nota se calcula sobre 10: (aciertos − fallos × penalización) ÷ preguntas × 10. Las que dejes en blanco no restan, pero pasarán a «Repasar falladas».</p>
+  <p class="resumen">Hay ${total} preguntas distintas en esta oposición. ${REAL[o.id]&&REAL[o.id].partes?`El simulacro reparte las preguntas por partes según su peso en las bases y la nota final es sobre ${REAL[o.id].max} (aprobado con ${REAL[o.id].aprobado}).`:"La nota se calcula sobre 10: (aciertos − fallos × penalización) ÷ preguntas × 10."} Las que dejes en blanco no restan, pero pasarán a «Repasar falladas».</p>
   <button class="btn siguiente" id="go">Empezar el simulacro</button>`+historial(o.id);
   app.innerHTML=h;
   document.getElementById("vol").onclick=()=>temas(o.id,OPOSICIONES.length===1);
@@ -1490,8 +1497,21 @@ function configSimulacro(){
     const min=Math.max(1,Math.min(300,parseInt(document.getElementById("min").value)||60));
     const pena=document.getElementById("pena").value;
     datos._cfg[cfgKey]={n,min,pena};guardar(datos);
-    const items=barajar(reunir(o.temas.map(t=>({o,t})))).slice(0,n).map(it=>Object.assign(it,{ops:opciones(it.p),resp:null}));
-    ses={tipo:"simulacro",oid:o.id,items,i:0,pena:+pena,fin:Date.now()+min*60000,min,inicio:Date.now()};
+    const R_=REAL[o.id];
+    let items;
+    if(R_&&R_.partes){
+      /* Cuotas por parte según su peso (Trápaga: 1/5 general, 4/5 específica),
+         sin repetir preguntas entre partes; primero la general, luego la específica. */
+      const usadas=new Set(); let resto=n; items=[];
+      R_.partes.forEach((parte,pi)=>{
+        const cuota=pi===R_.partes.length-1?resto:Math.round(n*parte.peso); resto-=cuota;
+        const pool=barajar(reunir(o.temas.filter(t=>parte.temas.includes(t.id)).map(t=>({o,t})))).filter(it=>!usadas.has(it.p.k));
+        pool.slice(0,cuota).forEach(it=>{usadas.add(it.p.k);items.push(Object.assign(it,{parte:pi,ops:opciones(it.p),resp:null}))});
+      });
+    }else{
+      items=barajar(reunir(o.temas.map(t=>({o,t})))).slice(0,n).map(it=>Object.assign(it,{ops:opciones(it.p),resp:null}));
+    }
+    ses={tipo:"simulacro",oid:o.id,items,i:0,pena:R_&&R_.pena!=null?R_.pena:+pena,fin:Date.now()+min*60000,min,inicio:Date.now()};
     pararReloj();
     reloj=setInterval(tic,1000);
     simPregunta();
@@ -1556,13 +1576,27 @@ function simResultado(){
   <div class="acciones"><button class="btn" id="rep">Otro simulacro</button><button class="btn sec" id="vol">Volver a los temas</button></div>`;
   const R_=REAL[ses.oid];
   if(R_){
-    const bruto=(A*R_.acierto-F*R_.fallo)*(R_.preguntas/n);
     const tope=R_.max||R_.preguntas*R_.acierto;
+    let bruto, desglose="";
+    if(R_.partes){
+      /* Cada parte puntúa según su peso sobre el total (general 4 de 20,
+         específica 16 de 20), con penalización de un tercio por fallo. */
+      bruto=0;
+      R_.partes.forEach((parte,pi)=>{
+        const itsP=its.filter(it=>it.parte===pi), nP=itsP.length;
+        const aP=itsP.filter(it=>it.ok).length, fP=itsP.filter(it=>it.resp!=null&&!it.ok).length;
+        const ptsP=nP?Math.max(0,(aP-fP*ses.pena)/nP)*tope*parte.peso:0;
+        bruto+=ptsP;
+        desglose+=`<p>${esc(parte.nombre)}: ${aP} bien, ${fP} mal, ${nP-aP-fP} en blanco de ${nP} → <b>${fmt(ptsP)} de ${fmt(tope*parte.peso)}</b>.</p>`;
+      });
+    }else{
+      bruto=(A*R_.acierto-F*R_.fallo)*(R_.preguntas/n);
+    }
     const pts=Math.max(0,Math.min(tope,bruto));
     let ver="";
     if(R_.aprobado!=null)ver=pts>=R_.aprobado?`<div class="veredicto si">Aprobarías: ${fmt(pts-R_.aprobado)} puntos por encima del mínimo (${fmt(R_.aprobado)}).</div>`:`<div class="veredicto no">No llegarías: te faltan ${fmt(R_.aprobado-pts)} puntos para el ${fmt(R_.aprobado)}.</div>`;
     ses.pts=pts;
-    h+=`<div class="real"><div>En el examen real sacarías</div><div class="pts">${fmt(pts)} <small style="font-size:1rem;color:var(--soft)">de ${fmt(tope)}</small></div>${ver}<p>${n===R_.preguntas?"":`Calculado a escala de ${R_.preguntas} preguntas, como el examen. `}${esc(R_.bases)}</p></div>`;
+    h+=`<div class="real"><div>En el examen real sacarías</div><div class="pts">${fmt(pts)} <small style="font-size:1rem;color:var(--soft)">de ${fmt(tope)}</small></div>${ver}<p>${R_.preguntas&&n!==R_.preguntas?`Calculado a escala de ${R_.preguntas} preguntas, como el examen. `:""}${esc(R_.bases)}</p>${desglose}</div>`;
   }
   datos._sims.push({o:ses.oid,f:hoyISO(),nota:+nota.toFixed(2),pts:ses.pts!=null?+ses.pts.toFixed(2):null,n,A,F,B});
   datos._sims=datos._sims.slice(-60);guardar(datos);
