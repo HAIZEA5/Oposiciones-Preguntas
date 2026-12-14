@@ -125,3 +125,99 @@ Q Para clasificar la correspondencia por destino, en España se usa:
 - El código de la provincia de dos letras
 E Las dos primeras cifras indican la provincia (48 corresponde a Bizkaia).
 R Correspondencia
+
+Q El franqueo de un envío postal es:
+= El pago previo del precio del servicio postal, acreditado con sellos, máquinas o sistemas autorizados
+- La entrega del envío en la oficina de Correos de destino
+- El comprobante que firma el destinatario al recibir el envío
+- La clasificación del envío según su peso y sus dimensiones
+E Franquear es pagar el envío por adelantado; sin franqueo suficiente puede devolverse o cobrarse al destinatario.
+R Servicios postales
+
+Q Una carta urgente se diferencia de la ordinaria en que:
+= Tiene prioridad en el tratamiento y la entrega, con un plazo más corto
+- Se entrega siempre en mano con acuse de recibo firmado
+- Solo puede enviarse dentro de la misma localidad
+- No necesita llevar franqueo para ser admitida
+E Lo urgente paga un recargo a cambio de prioridad y plazo reducido; no implica acuse de recibo.
+R Servicios postales
+
+Q El envío contra reembolso se caracteriza porque:
+= El destinatario paga el importe indicado al recibir el envío y Correos lo abona al remitente
+- El remitente paga el doble del franqueo ordinario del envío
+- Si no se entrega, el envío se devuelve sin coste al remitente
+- El destinatario puede abrirlo y devolverlo si no le interesa
+E Correos actúa de intermediario: cobra al entregar y entrega el dinero al remitente.
+R Servicios postales
+
+Q En la correspondencia de entrada, el registro de un escrito debe dejar constancia, entre otros datos, de:
+= La fecha y hora de presentación, la identidad del remitente y el asunto
+- El nombre de la persona que lo va a tramitar en la oficina
+- La fecha prevista de resolución del procedimiento iniciado
+- El importe de las tasas que deberá pagar el interesado
+E El asiento registral acredita quién presentó qué y cuándo; eso fija plazos.
+R Registro de documentos
+
+Q Si llega a la oficina un sobre dirigido a una persona que ya no trabaja allí, lo correcto es:
+= Devolverlo al remitente o reexpedirlo según proceda, sin abrirlo si es correspondencia personal
+- Abrirlo para comprobar si contiene algo urgente del servicio
+- Guardarlo en un cajón por si la persona vuelve algún día
+- Tirarlo a la papelera de reciclaje de papel de la oficina
+E La correspondencia personal no se abre: se devuelve o se reexpide; la oficial se deriva a quien corresponda.
+R Gestión de la correspondencia
+
+Q El burofax es un servicio que permite enviar documentos con:
+= Constancia fehaciente del envío, del contenido y de la entrega o intento de entrega
+- Entrega garantizada en la misma hora en cualquier destino
+- Pago del importe por parte de la persona destinataria
+- Anonimato completo de la persona que lo remite
+E Su valor es probatorio: acredita qué se envió, cuándo y si se entregó.
+R Servicios postales
+
+Q Para enviar un paquete frágil por mensajería conviene:
+= Protegerlo con embalaje adecuado e indicar su fragilidad en el exterior
+- Escribir «frágil» sin reforzar el embalaje interior
+- Enviarlo sin remitente para agilizar su tramitación
+- Usar una caja mucho mayor sin relleno de protección
+E La indicación de fragilidad no sustituye a un embalaje que proteja el contenido.
+R Paquetería
+
+Q La diferencia principal entre una notificación administrativa y una carta ordinaria es que la notificación:
+= Debe practicarse con constancia de su recepción, fecha, identidad y contenido
+- Siempre se entrega en mano por un funcionario público
+- No puede enviarse nunca por medios electrónicos
+- Solo puede dirigirse a personas jurídicas, no físicas
+E La notificación produce efectos jurídicos (plazos), por eso exige constancia fehaciente (arts. 40 a 44 de la Ley 39/2015).
+R Ley 39/2015 arts. 40-44
+
+Q Si la notificación en papel se intenta en el domicilio y nadie se hace cargo de ella, según la Ley 39/2015:
+= Se repite el intento una sola vez y en una hora distinta dentro de los tres días siguientes
+- Se deja el aviso en el buzón y se da por notificado ese día
+- Se publica directamente en el boletín oficial correspondiente
+- Se entrega a cualquier vecino del mismo portal o escalera
+E Art. 42.2: segundo intento en hora distinta en los tres días siguientes; si también falla, publicación en el BOE.
+R Ley 39/2015 art. 42.2
+
+Q La valija es un sistema de correspondencia que consiste en:
+= El envío periódico y agrupado de documentación entre dependencias de una misma organización
+- El reparto diario de cartas por parte del cartero del barrio
+- El envío de dinero en efectivo mediante giro postal
+- La entrega de paquetes voluminosos a domicilio
+E La valija interna mueve documentación entre oficinas de la misma Administración u organización.
+R Correspondencia interna
+
+Q Al preparar la correspondencia de salida, comprobar la dirección y el código postal sirve para:
+= Evitar devoluciones y retrasos en la entrega del envío
+- Reducir el importe del franqueo que hay que pagar
+- Que el envío tenga validez como notificación oficial
+- Sustituir al acuse de recibo cuando sea necesario
+E Una dirección incompleta o errónea es la causa más frecuente de devolución.
+R Gestión de la correspondencia
+
+Q El servicio postal universal garantiza, entre otras cosas:
+= La recogida y entrega de cartas y paquetes en todo el territorio a precios asequibles
+- La entrega gratuita de toda la correspondencia oficial
+- Que todos los envíos lleguen al día siguiente laborable
+- El envío sin coste de paquetes de hasta diez kilos
+E Es el servicio mínimo que el operador designado (Correos) debe prestar en todo el territorio.
+R Ley 43/2010 del servicio postal universal

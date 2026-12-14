@@ -252,7 +252,7 @@ details.otras{margin:-4px 0 16px}details.otras summary{cursor:pointer;color:var(
       const src=buscar(m[1],m[2]); if(!src)return;
       let ps=src.preguntas.slice();
       if(m[3]){const all=ps;ps=[];m[3].split("+").forEach(r=>{const [a,b]=r.split("-").map(Number);ps=ps.concat(all.slice(a-1,b||a))})}
-      ps.forEach(p=>{ if(ya.has(p.k))return; ya.add(p.k); extra.push(Object.assign({},p,{q:p.q.replace(/^Solo Ayudante\.\s*/,""),_inc:1})) });
+      ps.forEach(p=>{ if(ya.has(p.k))return; ya.add(p.k); const ren=(op.id==="getxo-kirolak-auxiliar"&&m[1]==="ehu-administrativa")?(p.r||"").replace("batería oficial,","batería oficial UPV/EHU,"):p.r; extra.push(Object.assign({},p,{q:p.q.replace(/^Solo Ayudante\.\s*/,""),r:ren,_inc:1})) });
     });
     t.preguntas=extra.concat(propias);
   }));
@@ -276,8 +276,11 @@ const corto=o=>CORTO[o.id]||o.nombre;
    (Getxo Conserje, Biblioteca DFB, UPV/EHU) apuntaban a bancos cerrados/hechos y ocultos.
    Cada bloque por oposición añade aquí la suya con sus bases (Gobierno Vasco A/B, Getxo
    Kirolak dos pruebas, Trápaga 20/80, Estado C1 40+30+20); no inventar una genérica. */
-const REAL={};
-const SIM_DEF={"biblioteca-dfb":{n:40,min:90,pena:"0.3333333333"},"age-administrativo":{n:90,min:100,pena:"0.3333333333"},"age-auxiliar":{n:110,min:110,pena:"0.3333333333"},"age-tai":{n:100,min:120,pena:"0.3333333333"}};
+const REAL={"getxo-kirolak-auxiliar":{max:50,aprobado:null,bases:"Bases BOB nº 143, 29/07/2026: 1ª prueba, test de la batería oficial (temas 1-6), de 0 a 20, mínimo 10; 2ª prueba, test de los temas 7-20, de 0 a 30, mínimo 15. El tribunal fija el nº de preguntas, el tiempo y la penalización."}};
+/* Batería oficial GK: las 205 preguntas propias de los temas 1-6 con referencia «batería oficial GK». Las heredadas UPV/EHU y las de Barakaldo no entran. */
+const esBateriaGK=p=>/batería oficial GK, pregunta \d+/.test(p.r||"");
+const bateriaGK=o=>reunir(o.temas.filter(t=>["t01","t02","t03","t04","t05","t06"].includes(t.id)).map(t=>({o,t}))).filter(it=>esBateriaGK(it.p));
+const SIM_DEF={"getxo-kirolak-auxiliar":{n1:50,n2:50,min:90,pena:"0.3333333333"},"biblioteca-dfb":{n:40,min:90,pena:"0.3333333333"},"age-administrativo":{n:90,min:100,pena:"0.3333333333"},"age-auxiliar":{n:110,min:110,pena:"0.3333333333"},"age-tai":{n:100,min:120,pena:"0.3333333333"}};
 /* Puntos flojos detectados en exámenes reales: esos temas salen primero en la tanda del día */
 /* FOCO: temas flojos de un examen real que salen primero en la tanda del día. Sin entradas
    por ahora: las que había (Biblioteca DFB, Getxo Conserje) eran de bancos cerrados/ocultos.
@@ -306,12 +309,14 @@ function textoFlojos(o){
 /* La UPV/EHU se oculta al acabar su examen (21/11, 12:00); sus preguntas siguen sirviendo en los temas de las demás (incluye). */
 /* Getxo Conserje y Conserje de escuela: no va al 2.º ejercicio (30/11). Biblioteca DFB se oculta al acabar el examen de Auxiliar (30/11, 19:00). */
 const OCULTAS=["abanto-administrativo","getxo-administrativo","getxo-conserje","barakaldo-conserje-escolar"].concat(Date.now()>=Date.parse("2026-11-21T12:00:00+01:00")?["ehu-administrativa"]:[]).concat(Date.now()>=Date.parse("2026-11-30T19:00:00+01:00")?["biblioteca-dfb"]:[]);
-const EXAMENES=[{id:"ehu-administrativa",fecha:"2026-11-21",txt:"sábado 21/11 a las 10:00, BEC"},{id:"biblioteca-dfb",fecha:"2026-11-30",txt:"lunes 30/11 a las 16:00, Auxiliar de biblioteca (Sala Luxua, BEC; presentarse a las 15:30)"},{id:"tolosa-administrativo",fecha:"2027-01-14",txt:"jueves 14/01/2027 a las 10:00, frontón Beotibar (Tolosa)"},{id:"gobierno-vasco-administrativo",fecha:"2027-01-16",txt:"sábado 16/01/2027, BEC de Barakaldo: prueba 1 a las 10:00 y prueba 2 a las 16:00 (fecha confirmada, BOPV 10/12/2026)"}];
+const EXAMENES=[{id:"ehu-administrativa",fecha:"2026-11-21",txt:"sábado 21/11 a las 10:00, BEC"},{id:"biblioteca-dfb",fecha:"2026-11-30",txt:"lunes 30/11 a las 16:00, Auxiliar de biblioteca (Sala Luxua, BEC; presentarse a las 15:30)"},{id:"gobierno-vasco-administrativo",fecha:"2027-01-16",txt:"sábado 16/01/2027, BEC de Barakaldo: prueba 1 a las 10:00 y prueba 2 a las 16:00 (fecha confirmada, BOPV 10/12/2026)"}];
 /* Oposiciones futuras reales: salen en «Mis oposiciones» aunque aún no tengan fecha de
    examen (antes Getxo Kirolak, Trápaga y Estado C1 caían en «Sin examen a la vista» junto
    al radar Estado C2/TAI). El orden es el de prioridad de estudio. */
-const FUTURAS=["tolosa-administrativo","gobierno-vasco-administrativo","getxo-kirolak-auxiliar","trapaga-auxiliar","age-administrativo"];
-const ESTADO_SIN_FECHA={"getxo-kirolak-auxiliar":"Admitida, sin fecha de examen","trapaga-auxiliar":"Solicitud enviada, esperando lista de admitidos","age-administrativo":"Inscripción pendiente hasta el 29/12/2026"};
+const FUTURAS=["gobierno-vasco-administrativo","getxo-kirolak-auxiliar","trapaga-auxiliar","age-administrativo"];
+/* Haizea no se presenta a Tolosa (14/12/2026): fuera de «Mis oposiciones», del foco y de la tanda del día, aunque su selección guardada la incluyera. Su banco no se toca y sigue accesible en «Escondidas». */
+const NO_SE_PRESENTA=["tolosa-administrativo"];
+const ESTADO_SIN_FECHA={"getxo-kirolak-auxiliar":"Admitida (lista definitiva), sin fecha de examen","trapaga-auxiliar":"Solicitud enviada, esperando lista de admitidos","age-administrativo":"Inscripción pendiente hasta el 29/12/2026"};
 function proximoExamen(){const h=hoyISO();return EXAMENES.filter(e=>e.fecha>=h&&OPOSICIONES.some(o=>o.id===e.id)).sort((a,b)=>a.fecha.localeCompare(b.fecha))[0]||null}
 const diasHasta=f=>{const [y,m,d]=f.split("-").map(Number);const a=new Date(y,m-1,d),n=new Date();n.setHours(0,0,0,0);return Math.round((a-n)/86400000)};
 /* Selección del día: primero lo que toca repasar, luego lo no visto de los temas más flojos, luego el resto no visto */
@@ -628,7 +633,7 @@ function resumenPool(pool){
    de repaso; 4) «Hecho por hoy». */
 const visiblesOpos=()=>OPOSICIONES.filter(o=>o.temas.some(t=>t.preguntas.length)&&!OCULTAS.includes(o.id));
 function activas(){
-  const vis=visiblesOpos(), a=datos._cfg.activas;
+  const vis=visiblesOpos().filter(o=>!NO_SE_PRESENTA.includes(o.id)), a=datos._cfg.activas;
   if(Array.isArray(a)){const r=vis.filter(o=>a.includes(o.id));if(r.length)return r}
   const h=hoyISO(), pas=o=>EXAMENES.some(e=>e.id===o.id)&&!EXAMENES.some(e=>e.id===o.id&&e.fecha>=h);
   const futuras=FUTURAS.map(id=>vis.find(o=>o.id===id)).filter(o=>o&&!pas(o));
@@ -642,7 +647,7 @@ function objetivoHoy(){
 }
 const secsDe=key=>new Set((datos._secs||{})[key]||[]);
 function temaHoy(o){
-  const conP=o.temas.filter(t=>t.preguntas.length);
+  const conP=o.temas.filter(t=>t.preguntas.length&&t.id!=="extra");
   const pend=t=>{const r=RESUMENES[o.id+"/"+t.id];if(!r)return false;return secsDe(o.id+"/"+t.id).size<partes(r).ps.length};
   const sig=(datos._cfg.hoyTema||{})[o.id], t0=sig&&conP.find(t=>t.id===sig);
   if(t0&&(pend(t0)||!RESUMENES[o.id+"/"+t0.id]&&t0.preguntas.some(p=>datos._q[p.k]===undefined)))return t0;
@@ -737,7 +742,7 @@ function fichaEstudiarHoy(){
   ${act.length>1?`<div class="chips mini-chips">${act.map(x=>`<button class="chip" data-obj="${x.id}" aria-pressed="${x.id===o.id}">${esc(corto(x))}</button>`).join("")}</div>`:""}</section>`;
 }
 function elegirActivas(){
-  const vis=visiblesOpos(), act=new Set(activas().map(o=>o.id));
+  const vis=visiblesOpos().filter(o=>!NO_SE_PRESENTA.includes(o.id)), act=new Set(activas().map(o=>o.id));
   app.innerHTML=`<button class="volver" id="vol">← Inicio</button><h1>Mis oposiciones</h1><p class="lead">Marca las que estás preparando. Las demás se esconden (no se borra nada y sus preguntas se siguen usando en los temas comunes).</p>
   <div class="lista-check">${vis.map(o=>`<label class="fila-check"><input type="checkbox" value="${o.id}" ${act.has(o.id)?"checked":""}> ${esc(o.nombre)}</label>`).join("")}</div>
   <button class="btn siguiente" id="gua">Guardar</button>`;
@@ -847,6 +852,9 @@ function temas(oid,unica){
    <div class="acciones"><button class="btn" id="phoy">Empezar</button><button class="btn sec" data-vid="${tH.id}">Vídeo + preguntas</button></div></section>`;
    h+=`<section class="ficha"><h2>Practicar</h2>${n?`<p>${pl(n,"pregunta toca","preguntas tocan")} repasar hoy: las flashcards las sacan primero.</p>`:""}
    <div class="acciones">${tSig?`<button class="btn sec" id="papr" data-apr="${tSig.id}">Aprender jugando · ${esc(tSig.sig||nombreTema(tSig))}</button>`:""}<button class="btn sec" id="pfc">Flashcards</button><button class="btn sec" id="psim">Simulacro</button></div></section>`;}
+  if(opo.id==="getxo-kirolak-auxiliar"){const bat=bateriaGK(opo);
+    h+=`<section class="ficha destaca"><span class="sig">1ª prueba</span><h2>Batería oficial GK (${bat.length} preguntas)</h2><p>La 1ª prueba sale solo de esta batería (temas 1-6, de 0 a 20, mínimo 10). Aquí la practicas aislada, sin las heredadas UPV/EHU de la ampliación ni las de Barakaldo.</p>
+    <div class="acciones"><button class="btn" id="pbat">Test de la batería (${bat.length})</button><button class="btn sec" id="pbatfc">Flashcards de la batería (20)</button></div></section>`;}
   const dud=reunir(opo.temas.map(t=>({o:opo,t}))).filter(it=>esDudosa(it.p));
   if(dud.length&&hoyISO()<="2026-11-21")h+=`<section class="ficha"><span class="sig">Revisar</span><h2>Preguntas dudosas</h2><p>${pl(dud.length,"pregunta no tiene","preguntas no tienen")} respuesta oficial. Hazlas con el temario delante.</p>
   <div class="acciones"><button class="btn sec" id="pdud">Practicar las dudosas (${dud.length})</button></div></section>`;
@@ -886,6 +894,8 @@ function temas(oid,unica){
   app.querySelectorAll("[data-fc]").forEach(b=>b.onclick=()=>{const t=opo.temas.find(x=>x.id===b.dataset.fc);const empezar=()=>flashcards(barajar(t.preguntas).map(p=>({p,o:opo,t})),(t.sig||"")+" · flashcards",empezar);empezar()});
   app.querySelectorAll("[data-fcf]").forEach(b=>b.onclick=()=>{const t=opo.temas.find(x=>x.id===b.dataset.fcf);const empezar=()=>{const s=estado(opo.id,t.id);const ps=t.preguntas.filter(p=>s.falladas.includes(fk(p)));if(!ps.length){temas(opo.id,OPOSICIONES.length===1);return}flashcards(barajar(ps).map(p=>({p,o:opo,t})),(t.sig||"")+" · falladas",empezar)};empezar()});
   document.getElementById("psim").onclick=()=>configSimulacro();
+  {const pb=document.getElementById("pbat"); if(pb)pb.onclick=()=>{const empezar=()=>{ses={tipo:"popurri",comun:false,items:barajar(bateriaGK(opo)),i:0,aciertos:0,fallos:[],repetir:empezar,ajustes:()=>temas(opo.id,OPOSICIONES.length===1)};pregunta()};empezar()};
+   const pf=document.getElementById("pbatfc"); if(pf)pf.onclick=()=>{const empezar=()=>flashcards(elegir(bateriaGK(opo),20),"Flashcards: batería oficial GK",empezar);empezar()};}
   const bd=document.getElementById("pdud");
   if(bd)bd.onclick=()=>{const oid=opo.id;const empezar=()=>{const it=barajar(reunir(opo.temas.map(t=>({o:opo,t}))).filter(x=>esDudosa(x.p)));ses={tipo:"popurri",comun:false,items:it,i:0,aciertos:0,fallos:[],repetir:empezar,ajustes:()=>temas(oid,OPOSICIONES.length===1)};pregunta()};empezar()};
   const bf=document.getElementById("pflo");
@@ -1467,10 +1477,46 @@ function resultado(){
 
 /* ---------- Simulacro ---------- */
 const PENAS=[["0","No restan"],["0.25","Cada fallo resta 1/4"],["0.3333333333","Cada fallo resta 1/3"],["0.5","Cada fallo resta 1/2"],["1","Cada fallo resta 1"]];
+/* Simulacro Getxo Kirolak según bases: dos pruebas eliminatorias. 1ª solo batería oficial
+   GK (temas 1-6), 0-20, mínimo 10. 2ª temas 7-20, 0-30, mínimo 15. El tribunal fija nº de
+   preguntas, tiempo y penalización: los valores por defecto son orientativos y ajustables. */
+function configSimulacroGK(o,cfgKey,cfg){
+  const bat=bateriaGK(o);
+  const esp=reunir(o.temas.filter(t=>/^t(0[7-9]|1\d|20)$/.test(t.id)).map(t=>({o,t})));
+  let h=`<button class="volver" id="vol">← ${esc(corto(o))}</button>
+  <h1>Simulacro de examen</h1><p class="lead">${esc(o.nombre)}. Dos pruebas, como en las bases: primero la batería oficial y después la parte específica. Con reloj; no verás si aciertas hasta entregar.</p>
+  <p class="resumen">${esc(REAL[o.id].bases)}</p>
+  <div class="campos">
+    <label>1ª prueba · preguntas de la batería (máx. ${bat.length})<input type="number" id="n1" min="5" max="${bat.length}" value="${Math.min(cfg.n1||50,bat.length)}" inputmode="numeric"></label>
+    <label>2ª prueba · preguntas temas 7-20 (máx. ${esp.length})<input type="number" id="n2" min="5" max="${esp.length}" value="${Math.min(cfg.n2||50,esp.length)}" inputmode="numeric"></label>
+    <label>Minutos en total<input type="number" id="min" min="1" max="300" value="${cfg.min}" inputmode="numeric"></label>
+    <label class="ancho">Penalización<select id="pena">${PENAS.map(([v,t])=>`<option value="${v}" ${v===cfg.pena?"selected":""}>${t}</option>`).join("")}</select></label>
+  </div>
+  <p class="resumen">Al acabar verás los puntos de cada prueba sobre 20 y 30 y si llegas a los mínimos (10 y 15). Las que dejes en blanco no restan, pero pasarán a «Repasar falladas».</p>
+  <button class="btn siguiente" id="go">Empezar el simulacro</button>`+historial(o.id);
+  app.innerHTML=h;
+  document.getElementById("vol").onclick=()=>temas(o.id,OPOSICIONES.length===1);
+  document.getElementById("go").onclick=()=>{
+    const n1=Math.max(1,Math.min(bat.length,parseInt(document.getElementById("n1").value)||50));
+    const n2=Math.max(1,Math.min(esp.length,parseInt(document.getElementById("n2").value)||50));
+    const min=Math.max(1,Math.min(300,parseInt(document.getElementById("min").value)||90));
+    const pena=document.getElementById("pena").value;
+    datos._cfg[cfgKey]={n1,n2,min,pena};guardar(datos);
+    const items=barajar(bat).slice(0,n1).map(it=>Object.assign({},it,{parte:0,ops:opciones(it.p),resp:null}))
+      .concat(barajar(esp).slice(0,n2).map(it=>Object.assign({},it,{parte:1,ops:opciones(it.p),resp:null})));
+    ses={tipo:"simulacro",oid:o.id,items,i:0,pena:+pena,fin:Date.now()+min*60000,min,inicio:Date.now(),
+      partes:[{nombre:"1ª prueba · batería oficial (temas 1-6)",max:20,minimo:10,n:n1},{nombre:"2ª prueba · específica (temas 7-20)",max:30,minimo:15,n:n2}]};
+    pararReloj();
+    reloj=setInterval(tic,1000);
+    simPregunta();
+  };
+  arriba();
+}
 function configSimulacro(){
   pararReloj();
   const o=opo, cfgKey="sim:"+o.id;
   const cfg=Object.assign({n:50,min:60,pena:"0.3333333333"},SIM_DEF[o.id]||{},o.sim||{},datos._cfg[cfgKey]);
+  if(o.id==="getxo-kirolak-auxiliar"){configSimulacroGK(o,cfgKey,cfg);return}
   const total=reunir(o.temas.map(t=>({o,t}))).length;
   let h=`<button class="volver" id="vol">← ${esc(corto(o))}</button>
   <h1>Simulacro de examen</h1><p class="lead">${esc(o.nombre)}. Preguntas al azar de todos los temas, con reloj. No verás si aciertas hasta entregar. Puedes dejar preguntas en blanco y cambiar respuestas.</p>
@@ -1519,7 +1565,7 @@ function tic(){
 }
 function simPregunta(){
   const it=ses.items[ses.i], n=ses.items.length, resp=ses.items.filter(x=>x.resp!=null).length;
-  let h=`<div class="barra"><button id="salir">Salir</button><span>Pregunta ${ses.i+1} de ${n}</span><span class="reloj" id="reloj">${mmss(ses.fin-Date.now())}</span></div>
+  let h=`<div class="barra"><button id="salir">Salir</button><span>Pregunta ${ses.i+1} de ${n}${ses.partes?" · "+esc(ses.partes[it.parte].nombre):""}</span><span class="reloj" id="reloj">${mmss(ses.fin-Date.now())}</span></div>
   <div class="progreso"><i style="width:${(resp/n)*100}%"></i></div>
   <p class="pregunta">${esc(it.p.q)}</p><div class="opciones">`;
   it.ops.forEach((o,k)=>{h+=`<button class="op${it.resp===k?" sel":""}" data-k="${k}" aria-pressed="${it.resp===k}"><b>${"abcd"[k]})</b><span>${esc(o.txt)}</span></button>`});
@@ -1555,7 +1601,20 @@ function simResultado(){
   <p class="lead">Sobre 10. ${pl(A,"acierto","aciertos")}, ${pl(F,"fallo","fallos")} y ${B} en blanco de ${n}. Tiempo: ${mmss(usado)} de ${ses.min}:00. ${penaTxt?penaTxt.charAt(0).toUpperCase()+penaTxt.slice(1)+".":""}</p>
   <div class="acciones"><button class="btn" id="rep">Otro simulacro</button><button class="btn sec" id="vol">Volver a los temas</button></div>`;
   const R_=REAL[ses.oid];
-  if(R_){
+  if(ses.partes){
+    const res=ses.partes.map((pa,k)=>{
+      const sub=its.filter(it=>it.parte===k);
+      const a=sub.filter(it=>it.ok).length, f=sub.filter(it=>it.resp!=null&&!it.ok).length;
+      const pts=Math.max(0,Math.min(pa.max,(a-f*ses.pena)/pa.n*pa.max));
+      return {...pa,a,f,b:sub.length-a-f,pts,ok:pts>=pa.minimo};
+    });
+    ses.pts=res.reduce((x,r)=>x+r.pts,0);
+    const todas=res.every(r=>r.ok);
+    h+=`<div class="real"><div>En el examen real sacarías</div><div class="pts">${fmt(ses.pts)} <small style="font-size:1rem;color:var(--soft)">de 50</small></div>`
+      +res.map(r=>`<p><b>${esc(r.nombre)}:</b> ${fmt(r.pts)} de ${r.max} (mínimo ${r.minimo}) · ${r.a} bien, ${r.f} mal, ${r.b} en blanco de ${r.n}. ${r.ok?"Superada.":"<b>No llegarías al mínimo.</b>"}</p>`).join("")
+      +`<div class="veredicto ${todas?"si":"no"}">${todas?"Superarías las dos pruebas.":"No superarías el proceso: cada prueba es eliminatoria y hay que llegar al mínimo en las dos."}</div>`
+      +`<p>${esc(R_.bases)}</p></div>`;
+  }else if(R_){
     const bruto=(A*R_.acierto-F*R_.fallo)*(R_.preguntas/n);
     const tope=R_.max||R_.preguntas*R_.acierto;
     const pts=Math.max(0,Math.min(tope,bruto));
