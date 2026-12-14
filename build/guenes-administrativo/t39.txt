@@ -1,0 +1,79 @@
+Q ¿Qué órgano conoce en Euskadi de las reclamaciones contra denegaciones de acceso a la información pública?
+= La Comisión Vasca de Acceso a la Información Pública
+- El Consejo de Transparencia y Buen Gobierno estatal
+- La Agencia Vasca de Protección de Datos personales
+- El Ararteko, como defensor del pueblo del País Vasco
+E Asume en la CAE las funciones de la disposición adicional cuarta de la Ley 19/2013, según el Decreto 128/2016.
+R Ley 19/2013 disp. adicional 4.ª; Decreto 128/2016
+
+Q ¿En qué plazo se interpone la reclamación ante la Comisión Vasca de Acceso a la Información Pública si la denegación es expresa?
+= Un mes desde el día siguiente a la notificación del acto impugnado
+- Quince días desde el día siguiente a la notificación del acto impugnado
+- Dos meses desde el día siguiente a la notificación del acto impugnado
+- Tres meses desde el día siguiente a la notificación del acto impugnado
+E Si la denegación es por silencio, la reclamación no está sujeta a plazo.
+R Ley 19/2013 art. 24.2
+
+Q ¿Cuál es el plazo máximo para resolver y notificar la reclamación ante la Comisión Vasca?
+= Tres meses; si pasa sin resolución, la reclamación se entiende desestimada
+- Un mes; si pasa sin resolución, la reclamación se entiende estimada
+- Dos meses; si pasa sin resolución, la reclamación se entiende desestimada
+- Seis meses; si pasa sin resolución, la reclamación se entiende estimada
+E Transcurridos tres meses sin notificación, se entiende desestimada y cabe recurso contencioso-administrativo.
+R Ley 19/2013 art. 24.4
+
+Q La reclamación ante la Comisión Vasca de Acceso a la Información Pública:
+= Sustituye a los recursos administrativos y es previa a la vía contencioso-administrativa
+- Es un recurso de alzada que se resuelve antes de poder acudir a la vía administrativa
+- Solo cabe contra actos de la Administración General de la Comunidad Autónoma del País Vasco
+- Debe interponerse ante el órgano que denegó el acceso, que la traslada a la Comisión Vasca
+E Tiene carácter potestativo y previo a la impugnación contencioso-administrativa; alcanza también a entidades locales vascas.
+R Ley 19/2013 art. 24.1; Ley 2/2016 art. 65
+
+Q ¿Cómo está compuesta la Comisión Vasca de Acceso a la Información Pública?
+= Tres miembros: la Presidencia, de la Dirección de Gobierno Abierto, y dos vocales funcionarios de la Administración general de la CAE
+- Cinco miembros: la Presidencia del Ararteko y cuatro vocales designados por el Parlamento Vasco a propuesta de los grupos
+- Tres miembros: la Presidencia de Emakunde y dos vocales designados por las diputaciones forales de los tres territorios
+- Un único miembro, la persona titular de la Dirección de Gobierno Abierto, que resuelve las reclamaciones en solitario
+E Es un órgano colegiado independiente creado por el Decreto 128/2016, de 13 de septiembre.
+R Decreto 128/2016, de la Comisión Vasca de Acceso a la Información Pública
+
+Q Según la Ley 19/2013, se entiende por información pública:
+= Los contenidos o documentos, en cualquier formato o soporte, que obren en poder de los sujetos obligados y hayan sido elaborados o adquiridos en el ejercicio de sus funciones
+- Solo los documentos publicados en el portal de transparencia de cada Administración, con independencia de quién los haya elaborado o adquirido en su actividad
+- Los datos estadísticos agregados que las Administraciones elaboran para su publicación periódica en los boletines oficiales y portales de datos abiertos
+- Los expedientes administrativos ya finalizados y archivados, una vez transcurrido el plazo para interponer recursos contra los actos que contienen
+E Es la definición del art. 13 de la Ley 19/2013.
+R Ley 19/2013 art. 13
+
+Q ¿En qué plazo debe resolverse y notificarse una solicitud de acceso a la información pública según la Ley 19/2013?
+= Un mes desde la recepción de la solicitud por el órgano competente para resolver
+- Quince días desde la recepción de la solicitud por el órgano competente para resolver
+- Dos meses desde la recepción de la solicitud por el órgano competente para resolver
+- Tres meses desde la recepción de la solicitud por el órgano competente para resolver
+E El plazo puede ampliarse otro mes si el volumen o la complejidad lo hacen necesario, notificándolo al solicitante.
+R Ley 19/2013 art. 20.1
+
+Q Si transcurre el plazo para resolver una solicitud de acceso sin que se dicte y notifique resolución:
+= La solicitud se entiende desestimada por silencio administrativo
+- La solicitud se entiende estimada por silencio administrativo positivo
+- El expediente caduca y debe presentarse una solicitud nueva
+- La competencia pasa automáticamente a la Comisión Vasca de Acceso
+E Contra la desestimación presunta cabe reclamación ante la Comisión Vasca, sin sujeción a plazo.
+R Ley 19/2013 art. 20.4
+
+Q ¿Debe motivar el solicitante su solicitud de acceso a la información pública?
+= No, no está obligado a motivarla, aunque puede exponer los motivos si lo desea
+- Sí, debe acreditar un interés legítimo y directo en la información que solicita
+- Sí, debe indicar la finalidad concreta para la que va a utilizar la información
+- Solo si la información solicitada contiene datos de carácter personal de terceros
+E La falta de motivación no es causa de rechazo de la solicitud.
+R Ley 19/2013 art. 17.3
+
+Q La publicidad activa de la Ley 19/2013 obliga a las Administraciones a publicar, entre otra información:
+= La institucional, organizativa y de planificación, la de relevancia jurídica y la económica, presupuestaria y estadística
+- Solo la información económica y presupuestaria, porque la organizativa se publica en los boletines oficiales correspondientes
+- Únicamente los actos administrativos que pongan fin a la vía administrativa y sean susceptibles de recurso contencioso
+- Los datos personales de todo el personal empleado público, incluidas sus retribuciones individuales y su domicilio
+E Son los tres bloques de los arts. 6, 7 y 8 de la Ley 19/2013.
+R Ley 19/2013 arts. 6 a 8
