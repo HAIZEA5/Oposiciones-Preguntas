@@ -276,11 +276,21 @@ const corto=o=>CORTO[o.id]||o.nombre;
    (Getxo Conserje, Biblioteca DFB, UPV/EHU) apuntaban a bancos cerrados/hechos y ocultos.
    Cada bloque por oposición añade aquí la suya con sus bases (Gobierno Vasco A/B, Getxo
    Kirolak dos pruebas, Trápaga 20/80, Estado C1 40+30+20); no inventar una genérica. */
-const REAL={"getxo-kirolak-auxiliar":{max:50,aprobado:null,bases:"Bases BOB nº 143, 29/07/2026: 1ª prueba, test de la batería oficial (temas 1-6), de 0 a 20, mínimo 10; 2ª prueba, test de los temas 7-20, de 0 a 30, mínimo 15. El tribunal fija el nº de preguntas, el tiempo y la penalización."}};
+const REAL={
+  "getxo-kirolak-auxiliar":{max:50,aprobado:null,bases:"Bases BOB nº 143, 29/07/2026: 1ª prueba, test de la batería oficial (temas 1-6), de 0 a 20, mínimo 10; 2ª prueba, test de los temas 7-20, de 0 a 30, mínimo 15. El tribunal fija el nº de preguntas, el tiempo y la penalización."},
+  /* Gobierno Vasco Administrativo C1, prueba 1 del 16/01/2027 (bases generales, Orden
+     23/04/2026, base 11.1): parte A test del temario 0-50 (mínimo transformado 25) y
+     parte B test de casos 0-45 (mínimo 22,5); error -1/3; el tribunal fija un corte
+     directo entre el 35 % y el 65 %. Las bases NO fijan nº de preguntas ni duración:
+     los valores de SIM_DEF son de práctica, configurables, no «el examen». La prueba 2
+     de competencias (16:00) es obligatoria, no eliminatoria y vale 5 puntos: no se
+     entrena aquí. Sin «aprobado» único: hay mínimo por parte, no una nota total. */
+  "gobierno-vasco-administrativo":{max:95,partes:[{id:"A",txt:"Parte A · Test del temario",max:50,minimo:25},{id:"B",txt:"Parte B · Test de casos",max:45,minimo:22.5}],corte:[35,65],bases:"Prueba 1: parte A (temario) de 0 a 50, mínimo transformado 25; parte B (casos) de 0 a 45, mínimo 22,5. Cada error resta 1/3 y el tribunal fija un corte directo entre el 35 % y el 65 %."}
+};
 /* Batería oficial GK: las 205 preguntas propias de los temas 1-6 con referencia «batería oficial GK». Las heredadas UPV/EHU y las de Barakaldo no entran. */
 const esBateriaGK=p=>/batería oficial GK, pregunta \d+/.test(p.r||"");
 const bateriaGK=o=>reunir(o.temas.filter(t=>["t01","t02","t03","t04","t05","t06"].includes(t.id)).map(t=>({o,t}))).filter(it=>esBateriaGK(it.p));
-const SIM_DEF={"getxo-kirolak-auxiliar":{n1:50,n2:50,min:90,pena:"0.3333333333"},"biblioteca-dfb":{n:40,min:90,pena:"0.3333333333"},"age-administrativo":{n:90,min:100,pena:"0.3333333333"},"age-auxiliar":{n:110,min:110,pena:"0.3333333333"},"age-tai":{n:100,min:120,pena:"0.3333333333"}};
+const SIM_DEF={"getxo-kirolak-auxiliar":{n1:50,n2:50,min:90,pena:"0.3333333333"},"gobierno-vasco-administrativo":{nA:40,nB:32,min:90,pena:"0.3333333333"},"biblioteca-dfb":{n:40,min:90,pena:"0.3333333333"},"age-administrativo":{n:90,min:100,pena:"0.3333333333"},"age-auxiliar":{n:110,min:110,pena:"0.3333333333"},"age-tai":{n:100,min:120,pena:"0.3333333333"}};
 /* Puntos flojos detectados en exámenes reales: esos temas salen primero en la tanda del día */
 /* FOCO: temas flojos de un examen real que salen primero en la tanda del día. Sin entradas
    por ahora: las que había (Biblioteca DFB, Getxo Conserje) eran de bancos cerrados/ocultos.
@@ -1512,31 +1522,87 @@ function configSimulacroGK(o,cfgKey,cfg){
   };
   arriba();
 }
+/* Gobierno Vasco, parte A: sorteo equilibrado por tema (rondas entre los 34 temas),
+   para que los temas con banco grande no salgan más de lo que pesan en el temario. */
+function itemsParteA(o,n){
+  const temas=barajar(o.temas.filter(t=>/^t\d\d$/.test(t.id)));
+  const colas=temas.map(t=>barajar(t.preguntas.map(p=>({p,o,t}))));
+  const vistos=new Set(), out=[];
+  let quedan=true;
+  while(out.length<n&&quedan){quedan=false;
+    for(const cola of colas){while(cola.length&&vistos.has(cola[0].p.k))cola.shift();
+      if(!cola.length)continue;quedan=true;const it=cola.shift();vistos.add(it.p.k);out.push(it);
+      if(out.length>=n)break;}
+  }
+  return out;
+}
+/* Gobierno Vasco, parte B: casos agrupados (preguntas «Caso N · …» de Supuestos, que
+   salen juntas y en orden) completados con supuestos sueltos y de Mezcla. */
+function itemsParteB(o,n){
+  const pool=reunir(o.temas.filter(t=>t.id==="sp"||t.id==="mx").map(t=>({o,t})));
+  const casos=new Map(), sueltas=[];
+  pool.forEach(it=>{const m=it.p.q.match(/^Caso (\d+) ·/);
+    if(m){if(!casos.has(m[1]))casos.set(m[1],[]);casos.get(m[1]).push(it)}else sueltas.push(it)});
+  const out=[], resto=[];
+  barajar([...casos.values()]).forEach(caso=>{
+    if(out.length+caso.length<=n)out.push(...caso);else resto.push(...caso)});
+  barajar(sueltas).forEach(it=>{if(out.length<n)out.push(it)});
+  resto.forEach(it=>{if(out.length<n)out.push(it)});
+  return out.slice(0,n);
+}
 function configSimulacro(){
   pararReloj();
   const o=opo, cfgKey="sim:"+o.id;
   const cfg=Object.assign({n:50,min:60,pena:"0.3333333333"},SIM_DEF[o.id]||{},o.sim||{},datos._cfg[cfgKey]);
   if(o.id==="getxo-kirolak-auxiliar"){configSimulacroGK(o,cfgKey,cfg);return}
   const total=reunir(o.temas.map(t=>({o,t}))).length;
+  const R_=REAL[o.id], porPartes=!!(R_&&R_.partes);
   let h=`<button class="volver" id="vol">← ${esc(corto(o))}</button>
-  <h1>Simulacro de examen</h1><p class="lead">${esc(o.nombre)}. Preguntas al azar de todos los temas, con reloj. No verás si aciertas hasta entregar. Puedes dejar preguntas en blanco y cambiar respuestas.</p>
-  <p class="aviso">Pon el número de preguntas, el tiempo y la penalización que digan las bases de tu convocatoria.</p>
+  <h1>Simulacro de examen</h1><p class="lead">${esc(o.nombre)}. Preguntas al azar de todos los temas, con reloj. No verás si aciertas hasta entregar. Puedes dejar preguntas en blanco y cambiar respuestas.</p>`;
+  if(porPartes){
+    const poolA=reunir(o.temas.filter(t=>/^t\d\d$/.test(t.id)).map(t=>({o,t}))).length;
+    const poolB=reunir(o.temas.filter(t=>t.id==="sp"||t.id==="mx").map(t=>({o,t}))).length;
+    h+=`<p class="resumen">${esc(R_.bases)}</p>
+  <p class="aviso">Las bases no fijan el número de preguntas ni la duración: los valores de abajo son de práctica, no «el examen». Ajústalos a lo que quieras entrenar. La parte A se sortea equilibrada entre los 34 temas; la parte B sale de Supuestos y Mezcla, con los casos agrupados. La prueba 2 de competencias (16:00, obligatoria, no eliminatoria, 5 puntos) no se entrena en este simulacro.</p>
+  <div class="campos">
+    <label>Preguntas parte A<input type="number" id="nA" min="1" max="${poolA}" value="${Math.min(cfg.nA||40,poolA)}" inputmode="numeric"></label>
+    <label>Preguntas parte B<input type="number" id="nB" min="1" max="${poolB}" value="${Math.min(cfg.nB||32,poolB)}" inputmode="numeric"></label>
+    <label>Minutos en total<input type="number" id="min" min="1" max="300" value="${cfg.min}" inputmode="numeric"></label>
+    <label class="ancho">Penalización<input type="text" value="Cada fallo resta 1/3 (bases)" disabled></label>
+  </div>
+  <p class="resumen">Banco disponible: ${poolA} preguntas distintas de temario para la parte A y ${poolB} de casos para la parte B. Al acabar verás los puntos de cada parte (A sobre 50, B sobre 45), si superas los mínimos de 25 y 22,5 y dónde queda tu porcentaje directo frente al corte del tribunal (entre el 35 % y el 65 %). Las que dejes en blanco no restan, pero pasarán a «Repasar falladas».</p>`;
+  }else{
+    h+=`<p class="aviso">Pon el número de preguntas, el tiempo y la penalización que digan las bases de tu convocatoria.</p>
   <div class="campos">
     <label>Preguntas<input type="number" id="n" min="5" max="${total}" value="${Math.min(cfg.n,total)}" inputmode="numeric"></label>
     <label>Minutos<input type="number" id="min" min="1" max="300" value="${cfg.min}" inputmode="numeric"></label>
     <label class="ancho">Penalización<select id="pena">${PENAS.map(([v,t])=>`<option value="${v}" ${v===cfg.pena?"selected":""}>${t}</option>`).join("")}</select></label>
   </div>
-  ${REAL[o.id]?`<p class="resumen">${esc(REAL[o.id].bases)} Al acabar verás también los puntos que sacarías en el examen real.</p>`:""}
-  <p class="resumen">Hay ${total} preguntas distintas en esta oposición. La nota se calcula sobre 10: (aciertos − fallos × penalización) ÷ preguntas × 10. Las que dejes en blanco no restan, pero pasarán a «Repasar falladas».</p>
-  <button class="btn siguiente" id="go">Empezar el simulacro</button>`+historial(o.id);
+  ${R_?`<p class="resumen">${esc(R_.bases)} Al acabar verás también los puntos que sacarías en el examen real.</p>`:""}
+  <p class="resumen">Hay ${total} preguntas distintas en esta oposición. La nota se calcula sobre 10: (aciertos − fallos × penalización) ÷ preguntas × 10. Las que dejes en blanco no restan, pero pasarán a «Repasar falladas».</p>`;
+  }
+  h+=`<button class="btn siguiente" id="go">Empezar el simulacro</button>`+historial(o.id);
   app.innerHTML=h;
   document.getElementById("vol").onclick=()=>temas(o.id,OPOSICIONES.length===1);
   document.getElementById("go").onclick=()=>{
-    const n=Math.max(1,Math.min(total,parseInt(document.getElementById("n").value)||50));
     const min=Math.max(1,Math.min(300,parseInt(document.getElementById("min").value)||60));
-    const pena=document.getElementById("pena").value;
-    datos._cfg[cfgKey]={n,min,pena};guardar(datos);
-    const items=barajar(reunir(o.temas.map(t=>({o,t})))).slice(0,n).map(it=>Object.assign(it,{ops:opciones(it.p),resp:null}));
+    let items,pena;
+    if(porPartes){
+      const poolA=reunir(o.temas.filter(t=>/^t\d\d$/.test(t.id)).map(t=>({o,t}))).length;
+      const poolB=reunir(o.temas.filter(t=>t.id==="sp"||t.id==="mx").map(t=>({o,t}))).length;
+      const nA=Math.max(1,Math.min(poolA,parseInt(document.getElementById("nA").value)||40));
+      const nB=Math.max(1,Math.min(poolB,parseInt(document.getElementById("nB").value)||32));
+      pena="0.3333333333";
+      datos._cfg[cfgKey]={nA,nB,min,pena};guardar(datos);
+      items=itemsParteA(o,nA).map(it=>Object.assign(it,{parte:"A"}))
+        .concat(itemsParteB(o,nB).map(it=>Object.assign(it,{parte:"B"})))
+        .map(it=>Object.assign(it,{ops:opciones(it.p),resp:null}));
+    }else{
+      const n=Math.max(1,Math.min(total,parseInt(document.getElementById("n").value)||50));
+      pena=document.getElementById("pena").value;
+      datos._cfg[cfgKey]={n,min,pena};guardar(datos);
+      items=barajar(reunir(o.temas.map(t=>({o,t})))).slice(0,n).map(it=>Object.assign(it,{ops:opciones(it.p),resp:null}));
+    }
     ses={tipo:"simulacro",oid:o.id,items,i:0,pena:+pena,fin:Date.now()+min*60000,min,inicio:Date.now()};
     pararReloj();
     reloj=setInterval(tic,1000);
@@ -1565,8 +1631,9 @@ function tic(){
 }
 function simPregunta(){
   const it=ses.items[ses.i], n=ses.items.length, resp=ses.items.filter(x=>x.resp!=null).length;
-  let h=`<div class="barra"><button id="salir">Salir</button><span>Pregunta ${ses.i+1} de ${n}${ses.partes?" · "+esc(ses.partes[it.parte].nombre):""}</span><span class="reloj" id="reloj">${mmss(ses.fin-Date.now())}</span></div>
+  let h=`<div class="barra"><button id="salir">Salir</button><span>Pregunta ${ses.i+1} de ${n}${ses.partes&&ses.partes[it.parte]?" · "+esc(ses.partes[it.parte].nombre):it.parte?" · Parte "+it.parte:""}</span><span class="reloj" id="reloj">${mmss(ses.fin-Date.now())}</span></div>
   <div class="progreso"><i style="width:${(resp/n)*100}%"></i></div>
+  ${(it.parte==="A"||it.parte==="B")?`<p class="resumen">${it.parte==="A"?"Parte A · Test del temario (0-50, mínimo 25)":"Parte B · Test de casos (0-45, mínimo 22,5)"}</p>`:""}
   <p class="pregunta">${esc(it.p.q)}</p><div class="opciones">`;
   it.ops.forEach((o,k)=>{h+=`<button class="op${it.resp===k?" sel":""}" data-k="${k}" aria-pressed="${it.resp===k}"><b>${"abcd"[k]})</b><span>${esc(o.txt)}</span></button>`});
   h+=`</div><p class="pista">${it.resp==null?"Sin responder.":"Toca otra vez tu respuesta para dejarla en blanco."}</p>
@@ -1601,7 +1668,7 @@ function simResultado(){
   <p class="lead">Sobre 10. ${pl(A,"acierto","aciertos")}, ${pl(F,"fallo","fallos")} y ${B} en blanco de ${n}. Tiempo: ${mmss(usado)} de ${ses.min}:00. ${penaTxt?penaTxt.charAt(0).toUpperCase()+penaTxt.slice(1)+".":""}</p>
   <div class="acciones"><button class="btn" id="rep">Otro simulacro</button><button class="btn sec" id="vol">Volver a los temas</button></div>`;
   const R_=REAL[ses.oid];
-  if(ses.partes){
+  if(ses.partes&&!(R_&&R_.partes)){
     const res=ses.partes.map((pa,k)=>{
       const sub=its.filter(it=>it.parte===k);
       const a=sub.filter(it=>it.ok).length, f=sub.filter(it=>it.resp!=null&&!it.ok).length;
@@ -1614,6 +1681,27 @@ function simResultado(){
       +res.map(r=>`<p><b>${esc(r.nombre)}:</b> ${fmt(r.pts)} de ${r.max} (mínimo ${r.minimo}) · ${r.a} bien, ${r.f} mal, ${r.b} en blanco de ${r.n}. ${r.ok?"Superada.":"<b>No llegarías al mínimo.</b>"}</p>`).join("")
       +`<div class="veredicto ${todas?"si":"no"}">${todas?"Superarías las dos pruebas.":"No superarías el proceso: cada prueba es eliminatoria y hay que llegar al mínimo en las dos."}</div>`
       +`<p>${esc(R_.bases)}</p></div>`;
+  }else if(R_&&R_.partes){
+    /* Puntos por parte a escala de las bases, con mínimo propio y aviso de corte:
+       superar el mínimo transformado no basta si el corte directo (35-65 %) queda
+       por encima del porcentaje directo de la parte. */
+    const partes=R_.partes.map(par=>{
+      const itsP=its.filter(it=>it.parte===par.id);
+      const a=itsP.filter(it=>it.ok).length, f=itsP.filter(it=>it.resp!=null&&!it.ok).length;
+      const directo=itsP.length?Math.max(0,(a-f*ses.pena)/itsP.length*100):0;
+      const pts=Math.max(0,Math.min(par.max,(a-f*ses.pena)/Math.max(1,itsP.length)*par.max));
+      return {...par,n:itsP.length,A:a,F:f,B:itsP.length-a-f,directo,pts,supera:pts>=par.minimo};
+    });
+    ses.pts=partes.reduce((s,p)=>s+p.pts,0); ses.partes=partes;
+    const [cMin,cMax]=R_.corte||[35,65];
+    const avisoCorte=p=>p.directo<cMin?`tu ${fmt(p.directo)} % directo queda por debajo incluso del corte más bajo posible (${cMin} %)`
+      :p.directo>cMax?`tu ${fmt(p.directo)} % directo supera incluso el corte más alto posible (${cMax} %)`
+      :`tu ${fmt(p.directo)} % directo está dentro de la banda de corte (${cMin}-${cMax} %): dependería del corte que fije el tribunal`;
+    h=h.replace(`<p class="nota">${nota.toFixed(2).replace(".",",")}</p>`,`<p class="nota">${fmt(ses.pts)}</p>`)
+       .replace("Sobre 10.",`Sobre ${fmt(R_.max)} de la prueba 1 (parte A sobre 50 y parte B sobre 45; la prueba 2 de competencias, 5 puntos, no va en este simulacro).`);
+    h+=`<div class="real"><div>En el examen real sacarías</div><div class="pts">${fmt(ses.pts)} <small style="font-size:1rem;color:var(--soft)">de ${fmt(R_.max)}</small></div>`
+      +partes.map(p=>`<div class="veredicto ${p.supera?"si":"no"}">${esc(p.txt)}: ${fmt(p.pts)} de ${fmt(p.max)} (${p.A} bien, ${p.F} mal, ${p.B} en blanco de ${p.n}) — ${p.supera?`superas el mínimo de ${fmt(p.minimo)}`:`no llegas al mínimo de ${fmt(p.minimo)} (te faltan ${fmt(p.minimo-p.pts)})`}; ${avisoCorte(p)}.</div>`).join("")
+      +`<p>${esc(R_.bases)} Ojo: el mínimo transformado y el corte directo son dos filtros distintos; hay que pasar los dos en cada parte.</p></div>`;
   }else if(R_){
     const bruto=(A*R_.acierto-F*R_.fallo)*(R_.preguntas/n);
     const tope=R_.max||R_.preguntas*R_.acierto;
@@ -1623,7 +1711,7 @@ function simResultado(){
     ses.pts=pts;
     h+=`<div class="real"><div>En el examen real sacarías</div><div class="pts">${fmt(pts)} <small style="font-size:1rem;color:var(--soft)">de ${fmt(tope)}</small></div>${ver}<p>${n===R_.preguntas?"":`Calculado a escala de ${R_.preguntas} preguntas, como el examen. `}${esc(R_.bases)}</p></div>`;
   }
-  datos._sims.push({o:ses.oid,f:hoyISO(),nota:+nota.toFixed(2),pts:ses.pts!=null?+ses.pts.toFixed(2):null,n,A,F,B});
+  datos._sims.push({o:ses.oid,f:hoyISO(),nota:+nota.toFixed(2),pts:ses.pts!=null?+ses.pts.toFixed(2):null,n,A,F,B,partes:ses.partes?ses.partes.map(p=>({id:p.id,pts:+p.pts.toFixed(2),n:p.n,A:p.A,F:p.F,B:p.B})):undefined});
   datos._sims=datos._sims.slice(-60);guardar(datos);
   h+=historial(ses.oid);
   h+=tablaTemas(its,false);

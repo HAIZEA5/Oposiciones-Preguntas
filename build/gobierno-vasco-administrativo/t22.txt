@@ -157,3 +157,83 @@ Q El Reglamento (UE) 2024/1183 (eIDAS 2) introduce:
 - El Registro Electrónico General
 E Permitirá identificarse y firmar en toda la UE desde el móvil.
 R Reglamento (UE) 2024/1183
+
+Q La legitimación de firma ante notario acredita que:
+= La firma se puso ante el notario por la persona identificada
+- El contenido del documento es verdadero
+- El documento puede usarse en cualquier país sin más trámite
+- La persona firmante tiene capacidad para el negocio jurídico
+E No acredita la veracidad del contenido; la legalización acredita la firma de una autoridad para su uso en el extranjero.
+R Doctrina notarial
+
+Q La apostilla del Convenio de La Haya de 1961 la expide:
+= La autoridad competente del país de origen del documento
+- El consulado del país de destino
+- La persona interesada, con su firma electrónica
+- El Ministerio de Asuntos Exteriores del país de destino
+E Sustituye a la cadena de legalizaciones diplomáticas entre países parte del convenio.
+R Convenio de La Haya de 1961
+
+Q Según el art. 9 de la Ley 39/2015, los sistemas de identificación electrónica admitidos incluyen:
+= Certificados cualificados y clave concertada con registro previo
+- Una fotocopia del DNI enviada por correo electrónico
+- El nombre y apellidos escritos en un formulario
+- Una llamada telefónica identificándose de viva voz
+E Ejemplos de clave concertada: B@kQ en las Administraciones vascas y Cl@ve en la del Estado.
+R Ley 39/2015 art. 9.2
+
+Q La firma electrónica cualificada se distingue de la avanzada en que:
+= Usa un dispositivo cualificado y un certificado cualificado
+- No necesita certificado de ningún tipo
+- Solo puede usarla el personal funcionario
+- No permite detectar cambios en el documento firmado
+E La cualificada tiene efecto jurídico equivalente a la firma manuscrita.
+R Reglamento (UE) 910/2014 arts. 25 y 26
+
+Q Al firmar electrónicamente con certificado, la clave privada debe estar:
+= Bajo el control exclusivo de la persona firmante
+- Depositada en la Administración destinataria
+- Publicada junto al certificado
+- Compartida con el prestador de servicios de confianza
+E Quien recibe el documento verifica la firma con la clave pública del certificado.
+R Reglamento (UE) 910/2014 art. 26
+
+Q El sello electrónico se utiliza para:
+= Garantizar origen e integridad de documentos de un órgano
+- Firmar en nombre de una persona física concreta
+- Acreditar que unos datos existían en un momento concreto
+- Identificar a una persona en la sede electrónica
+E El sello de tiempo es el que acredita el momento; el sello electrónico, el origen e integridad.
+R Reglamento (UE) 910/2014
+
+Q Un certificado cualificado puede extinguirse antes de su fecha de caducidad por:
+= Revocación, si se compromete la clave privada
+- Usarlo muchas veces en un mismo día para firmar documentos
+- Cambiar de domicilio la persona titular
+- Presentarlo ante otra Administración
+E El estado de un certificado puede consultarse por listas de revocación (CRL) o por OCSP.
+R Ley 6/2020
+
+Q En Euskadi, el prestador de servicios de confianza de las Administraciones vascas, que emite certificados como los de persona física y de empleado público, es:
+= Izenpe
+- La FNMT
+- EJIE, como empresa de informática
+- Zuzenean
+E Izenpe también gestiona el sistema de clave concertada B@kQ.
+R Izenpe
+
+Q El código seguro de verificación (CSV) de un documento administrativo permite:
+= Contrastar su integridad y autenticidad en la sede electrónica
+- Firmar el documento en nombre del interesado
+- Pagar las tasas asociadas al trámite
+- Sustituir al certificado electrónico en todos los trámites
+E Es uno de los sistemas de firma para la actuación administrativa automatizada.
+R Ley 40/2015 art. 42
+
+Q La cartera europea de identidad digital del Reglamento (UE) 2024/1183 (eIDAS 2) permitirá:
+= Identificarse y firmar en toda la UE desde el móvil
+- Suprimir los certificados electrónicos de las Administraciones
+- Presentar documentos en papel en cualquier registro europeo
+- Eliminar la apostilla para todos los documentos
+E Actualiza el marco eIDAS de identificación y servicios de confianza.
+R Reglamento (UE) 2024/1183

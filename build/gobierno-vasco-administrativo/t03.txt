@@ -181,3 +181,83 @@ Q La iniciativa ciudadana europea exige el apoyo de al menos:
 - Diez millones de ciudadanos
 E Invita a la Comisión a presentar una propuesta legislativa.
 R TUE art. 11.4
+
+Q El Consejo Europeo, formado por los jefes de Estado o de Gobierno, ¿ejerce función legislativa?
+= No: define las orientaciones políticas generales de la Unión
+- Sí: aprueba los reglamentos junto con el Parlamento
+- Sí: es la única institución que puede adoptar directivas
+- No: solo se encarga de ejecutar el presupuesto
+E Legislan el Parlamento Europeo y el Consejo de la Unión Europea; el Consejo Europeo da el impulso político.
+R TUE art. 15
+
+Q ¿Cuál es la duración del mandato del Parlamento Europeo y de la Comisión Europea?
+= Cinco años en ambos casos
+- Cuatro años el Parlamento y cinco la Comisión
+- Cinco años el Parlamento y cuatro la Comisión
+- Seis años en ambos casos
+E El Parlamento se elige cada cinco años y la Comisión tiene un mandato de cinco años.
+R TUE arts. 14 y 17
+
+Q El Tribunal de Justicia de la Unión Europea está compuesto por:
+= Un juez por cada Estado miembro, asistido por abogados generales
+- Dos jueces por cada Estado miembro, sin abogados generales
+- Un juez por cada institución de la Unión
+- Solo jueces de los Estados fundadores
+E Los abogados generales presentan conclusiones motivadas sobre los asuntos.
+R TUE art. 19
+
+Q Según el art. 288 TFUE, una decisión de la Unión:
+= Es obligatoria en todos sus elementos para sus destinatarios
+- Necesita siempre transposición por cada Estado miembro
+- Es una recomendación sin fuerza obligatoria
+- Solo obliga si la ratifican los parlamentos nacionales
+E Reglamento, directiva y decisión son actos vinculantes; recomendaciones y dictámenes no lo son.
+R TFUE art. 288
+
+Q Una directiva no transpuesta en plazo, clara, precisa e incondicional, puede invocarse por un particular:
+= Frente al Estado, pero no frente a otro particular
+- Frente a cualquier particular (efecto directo horizontal)
+- Frente a nadie hasta que se transponga
+- Solo ante el Tribunal Constitucional
+E El Estado no puede beneficiarse de su propio incumplimiento de transponer.
+R TFUE art. 288; jurisprudencia del TJUE
+
+Q La primacía del Derecho de la Unión sobre el Derecho nacional, incluso posterior, se afirmó en la sentencia:
+= Costa contra ENEL
+- Van Gend en Loos
+- Simmenthal es la única que la menciona por primera vez
+- Cassis de Dijon
+E Van Gend en Loos afirmó el efecto directo; Costa, la primacía.
+R Sentencia Costa/ENEL (1964)
+
+Q En el control de la subsidiariedad, los parlamentos nacionales pueden:
+= Emitir dictámenes motivados contra proyectos que lo vulneren
+- Vetar directamente cualquier reglamento de la Unión
+- Aprobar las directivas en lugar del Consejo
+- Nombrar a los comisarios europeos
+E Es el mecanismo de «tarjeta amarilla» del Protocolo sobre subsidiariedad y proporcionalidad.
+R TUE art. 5; Protocolo nº 2
+
+Q ¿Qué institución de la Unión tiene como cometido principal velar por la estabilidad de precios en la zona euro?
+= El Banco Central Europeo
+- La Comisión Europea
+- El Tribunal de Cuentas Europeo
+- El Comité Económico y Social
+E El BCE es una de las siete instituciones del art. 13 TUE y dirige la política monetaria del euro.
+R TUE art. 13; TFUE art. 127
+
+Q El Tribunal de Cuentas Europeo se encarga de:
+= Fiscalizar las cuentas y la gestión financiera de la Unión
+- Juzgar a los Estados que incumplen el Derecho de la Unión
+- Aprobar el presupuesto anual de la Unión
+- Recaudar los impuestos europeos
+E No es un órgano judicial: es el auditor externo de la Unión.
+R TFUE arts. 285 a 287
+
+Q El Defensor del Pueblo Europeo es elegido por:
+= El Parlamento Europeo
+- El Consejo Europeo
+- La Comisión Europea
+- Los parlamentos nacionales
+E Investiga casos de mala administración en las instituciones y órganos de la Unión.
+R TFUE art. 228

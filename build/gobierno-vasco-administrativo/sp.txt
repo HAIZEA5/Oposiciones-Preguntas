@@ -173,3 +173,387 @@ Q Interpones un recurso de reposición y pasa un mes sin respuesta. ¿Qué puede
 - Nada: hay que esperar tres meses
 E Contra la resolución de un recurso de reposición no puede interponerse de nuevo ese recurso.
 R Ley 39/2015 art. 124
+
+Q Caso 1 · Registro y plazos. Leire, persona física, presenta el último día del plazo su solicitud para el Gobierno Vasco en la oficina de asistencia en materia de registros de un ayuntamiento de otra comunidad autónoma y se queda el recibo sellado. ¿La presentación es válida?
+= Sí, y vale la fecha en que la presentó en ese registro
+- No, solo vale presentarla en un registro del Gobierno Vasco
+- Sí, pero vale la fecha en que llegue al Gobierno Vasco
+- No, porque una persona física debe presentarla por la sede electrónica
+E Los documentos pueden presentarse en el registro electrónico o en las oficinas de asistencia en materia de registros de cualquier Administración; la fecha que cuenta es la de presentación.
+R Ley 39/2015 arts. 14.1 y 16.4
+
+Q Caso 1 · Registro y plazos. Leire aporta en esa oficina varios documentos en papel para su expediente. ¿Qué hace la oficina con ellos?
+= Los digitaliza e incorpora al expediente electrónico, devolviendo los originales
+- Se queda siempre los originales en papel y no los digitaliza
+- Los envía por correo postal al órgano competente sin digitalizar
+- Le exige que los vuelva a presentar por la sede electrónica
+E Solo se custodian los originales cuando la norma lo exige o el documento no puede digitalizarse.
+R Ley 39/2015 art. 16.5
+
+Q Caso 1 · Registro y plazos. Si Leire hubiera presentado la solicitud un sábado a las 23:00 en el registro electrónico del Gobierno Vasco, ¿qué fecha de presentación se tendría en cuenta?
+= La primera hora del primer día hábil siguiente
+- El sábado a las 23:00, a todos los efectos
+- El viernes anterior a las 23:00
+- La fecha en que el órgano competente la lea
+E La presentación en día inhábil se entiende hecha en la primera hora del primer día hábil siguiente, salvo que una norma permita la recepción en día inhábil.
+R Ley 39/2015 art. 31.2.b
+
+Q Caso 1 · Registro y plazos. En el recibo de presentación de Leire consta el número de asiento, la fecha y hora y el órgano destinatario. ¿Cuál de estos datos NO forma parte del asiento de registro?
+= El sentido de la resolución que se dictará
+- La identificación de la interesada
+- La referencia al contenido del documento presentado
+- El epígrafe expresivo de la naturaleza del documento
+E El asiento recoge datos de la presentación, no anticipa la decisión sobre el fondo.
+R Ley 39/2015 art. 16.3
+
+Q Caso 2 · Notificación electrónica. A una sociedad limitada le ponen a disposición en la Dirección Electrónica Habilitada única una resolución el 3 de marzo y le llega el aviso por correo electrónico, pero no accede a ella. ¿Cuándo se entiende rechazada la notificación?
+= A los diez días naturales de la puesta a disposición sin acceder a ella
+- Cuando transcurran diez días hábiles desde el aviso por correo electrónico
+- Al día siguiente de la puesta a disposición
+- Nunca, porque sin acceso no hay notificación posible
+E Rechazada la notificación, el trámite se tiene por efectuado y el procedimiento sigue.
+R Ley 39/2015 art. 43.2
+
+Q Caso 2 · Notificación electrónica. La sociedad sostiene que el aviso de puesta a disposición nunca le llegó al correo. Si eso fuera cierto, ¿qué efecto tiene la falta de aviso?
+= No impide que la notificación sea plenamente válida
+- La notificación es nula de pleno derecho
+- El plazo para recurrir no empieza nunca a correr
+- Hay que repetir la notificación en papel
+E El aviso es una ayuda, no un requisito de validez de la notificación electrónica.
+R Ley 39/2015 art. 41.6
+
+Q Caso 2 · Notificación electrónica. En otro expediente, la sociedad accede al contenido de la notificación en la sede electrónica el quinto día desde su puesta a disposición. ¿Cuál es la fecha de la notificación?
+= La del acceso al contenido
+- La de la puesta a disposición
+- La del aviso por correo electrónico
+- La del décimo día natural
+E La notificación electrónica se entiende practicada en el momento en que se accede a su contenido.
+R Ley 39/2015 art. 43.2
+
+Q Caso 2 · Notificación electrónica. La sociedad pide que, en adelante, se le notifique todo en papel porque le resulta más cómodo. ¿Puede elegir ese medio?
+= No: las personas jurídicas deben relacionarse electrónicamente
+- Sí, porque cualquier interesado elige el medio de notificación
+- Sí, si lo pide por escrito en cada expediente
+- Solo si tiene menos de diez personas trabajadoras
+E La elección entre papel y vía electrónica es, con carácter general, de las personas físicas no obligadas.
+R Ley 39/2015 arts. 14.2 y 41.1
+
+Q Caso 3 · Subvención. Una asociación obtiene en concurrencia competitiva una subvención de 20.000 euros del Gobierno Vasco. La resolución de concesión, en la ejecución del presupuesto de gastos, corresponde a la fase de:
+= Disposición o compromiso (D)
+- Autorización (A)
+- Reconocimiento de la obligación (O)
+- Ordenación del pago (P)
+E La concesión compromete el gasto a favor de un tercero determinado y por un importe exacto.
+R Fases del gasto; TRRPE (DL 1/2011)
+
+Q Caso 3 · Subvención. La asociación gasta el dinero en una finalidad distinta de la subvencionada y no puede justificar parte del gasto. ¿Qué consecuencia tiene?
+= Debe reintegrar las cantidades no justificadas o desviadas, con intereses de demora
+- Ninguna, si el gasto era de interés social
+- Solo pierde el derecho a pedir subvenciones el año siguiente
+- La Administración convierte la subvención en un préstamo sin intereses
+E El incumplimiento de la finalidad o de la justificación obliga al reintegro de lo percibido indebidamente.
+R Normativa de subvenciones (reintegro)
+
+Q Caso 3 · Subvención. Otra asociación presentó su solicitud en la misma convocatoria y han pasado seis meses sin resolución ni notificación, sin que las bases digan otra cosa. ¿Qué puede entender?
+= Que su solicitud ha sido desestimada por silencio
+- Que la subvención le ha sido concedida por silencio positivo
+- Que el procedimiento ha caducado a su favor
+- Que debe volver a presentar la solicitud
+E En los procedimientos de concurrencia competitiva el silencio es desestimatorio, excepción a la regla general.
+R Ley 39/2015 art. 24.1
+
+Q Caso 3 · Subvención. Como regla general, ¿cuándo se paga una subvención a la entidad beneficiaria?
+= Tras justificar la actividad y el gasto, salvo anticipos previstos en las bases
+- Siempre por adelantado, sin justificación posterior de la actividad ni del gasto realizado
+- En el momento de presentar la solicitud
+- Solo cuando la entidad lo pide, sin comprobar nada
+E Los pagos anticipados o a cuenta deben estar previstos y pueden exigir garantías.
+R Normativa de subvenciones (pago y justificación)
+
+Q Caso 4 · Responsabilidad patrimonial. Una persona se cae por una tapa de registro en mal estado en un edificio del Gobierno Vasco el 1 de marzo de 2025, recibe el alta con las secuelas determinadas el 1 de octubre de 2025 y reclama 30.000 euros el 1 de septiembre de 2026. ¿Está en plazo?
+= Sí: el año corre desde la determinación del alcance de las secuelas
+- No, porque el año se cuenta desde el día de la caída
+- No, porque el plazo es de seis meses desde el alta
+- Sí, porque en responsabilidad patrimonial no hay plazo
+E En los daños físicos el plazo de un año corre desde la curación o la determinación de las secuelas.
+R Ley 39/2015 art. 67.1
+
+Q Caso 4 · Responsabilidad patrimonial. La reclamación es de 30.000 euros contra el Gobierno Vasco. ¿Es preceptivo el dictamen de la Comisión Jurídica Asesora de Euskadi?
+= Sí, porque la cuantía supera los 18.000 euros
+- No, porque no llega a los 50.000 euros de la regla general
+- No, el dictamen es siempre facultativo
+- Solo si lo solicita la persona reclamante
+E En Euskadi el límite del dictamen preceptivo es de 18.000 euros.
+R Ley 39/2015 art. 81.2; Ley 9/2004; Decreto 73/2011
+
+Q Caso 4 · Responsabilidad patrimonial. Pasan seis meses desde que se inició el procedimiento sin que se dicte ni notifique resolución ni se formalice acuerdo. ¿Qué puede entender la persona reclamante?
+= Que la resolución es contraria a la indemnización
+- Que la indemnización le ha sido concedida por silencio positivo
+- Que el procedimiento ha caducado y debe empezar de nuevo
+- Que la cuantía se duplica por la demora
+E En responsabilidad patrimonial el silencio es desestimatorio; queda abierta la vía contencioso-administrativa.
+R Ley 39/2015 art. 91.3
+
+Q Caso 4 · Responsabilidad patrimonial. La Administración paga la indemnización y se acredita que el daño lo causó un funcionario con negligencia grave. ¿Qué puede hacer la Administración?
+= Exigirle de oficio su responsabilidad, con audiencia previa
+- Nada, porque la responsabilidad es siempre solo de la Administración
+- Descontarle la indemnización de la nómina sin más trámite
+- Pedir a la persona reclamante que le devuelva el dinero
+E Es la acción de regreso: se valora, entre otros criterios, la intencionalidad o negligencia grave.
+R Ley 40/2015 art. 36
+
+Q Caso 5 · Datos y acceso a la información. Una periodista pide el expediente de una subvención a una empresa; dentro hay datos de salud de una trabajadora y secretos comerciales de la empresa. ¿Qué debe hacer la Administración?
+= Conceder acceso parcial, omitiendo la información protegida
+- Denegar todo el acceso por contener algún dato protegido
+- Entregar el expediente completo sin tachar nada
+- Pedir permiso a la periodista para tachar los datos
+E Cuando un límite afecta solo a parte de la información, se concede el acceso al resto.
+R Ley 19/2013 art. 16
+
+Q Caso 5 · Datos y acceso a la información. ¿En qué plazo debe resolverse y notificarse, con carácter general, una solicitud de acceso a la información pública?
+= En un mes, ampliable otro mes por volumen o complejidad
+- En diez días hábiles desde la solicitud, sin ampliación posible en ningún caso
+- En tres meses, ampliables a seis
+- No hay plazo máximo
+E Si pasa el plazo sin resolución expresa, la solicitud se entiende desestimada.
+R Ley 19/2013 art. 20
+
+Q Caso 5 · Datos y acceso a la información. Una persona ejerce ante un departamento su derecho de acceso a sus datos personales. ¿En qué plazo debe responderse, con carácter general?
+= En un mes, prorrogable dos meses en casos complejos
+- En diez días naturales, sin prórroga
+- En seis meses, sin necesidad de avisar
+- Cuando el departamento tenga tiempo, sin plazo legal
+E Es el plazo general para atender los derechos de las personas interesadas en protección de datos.
+R Reglamento (UE) 2016/679 art. 12.3
+
+Q Caso 5 · Datos y acceso a la información. Los datos de salud de la trabajadora son una categoría especial de datos. ¿Qué regla se les aplica?
+= Está prohibido salvo excepción prevista, como el consentimiento explícito
+- Pueden tratarse libremente si son de interés periodístico
+- Solo necesitan una base de legitimación ordinaria, como cualquier dato
+- Están prohibidos en todo caso, sin excepción alguna
+E Las categorías especiales exigen, además de una base de legitimación, una excepción específica.
+R Reglamento (UE) 2016/679 art. 9
+
+Q Caso 6 · Presupuesto de gastos. Un departamento quiere contratar un estudio por 60.000 euros, pero en la aplicación presupuestaria solo quedan 40.000 euros de crédito de pago. ¿Puede comprometer los 60.000 euros?
+= No: es nulo comprometer por encima del crédito; antes debe modificarlo
+- Sí, si el estudio es urgente y lo firma el consejero
+- Sí, porque las previsiones de ingresos no son limitativas
+- Sí, y la diferencia se paga con cargo al ejercicio siguiente sin más
+E Los créditos de pago son limitativos y vinculantes; el gasto necesita crédito adecuado y suficiente.
+R TRRPE (DL 1/2011)
+
+Q Caso 6 · Presupuesto de gastos. Resuelto el problema del crédito, se adjudica el contrato del estudio a una empresa por importe exacto. Esa adjudicación es la fase de:
+= Disposición o compromiso (D)
+- Autorización (A)
+- Reconocimiento de la obligación (O)
+- Pago material
+E La disposición vincula a la Administración frente al tercero adjudicatario.
+R Fases del gasto
+
+Q Caso 6 · Presupuesto de gastos. La empresa entrega el estudio, se comprueba que es conforme y se conforma la factura. ¿Qué fase sigue?
+= El reconocimiento de la obligación (O), que declara el crédito exigible
+- La autorización (A), que reserva el crédito para el gasto determinado
+- La disposición (D), que adjudica el contrato a la empresa elegida
+- La devolución de un ingreso indebido
+E Tras la O viene la ordenación del pago y el pago material.
+R Fases del gasto
+
+Q Caso 6 · Presupuesto de gastos. La obligación se reconoce en diciembre, pero a 31 de diciembre aún no se ha pagado. ¿Cómo se llama esa obligación y qué pasa con ella?
+= Es un residuo de gastos y se paga al ejercicio siguiente
+- Es un crédito no utilizado y se anula al cierre
+- Es un derecho pendiente de cobro y se condona
+- Es un pago a justificar y hay que devolverlo
+E Los créditos no utilizados se anulan al cierre, salvo incorporaciones; las obligaciones reconocidas subsisten.
+R TRRPE (DL 1/2011)
+
+Q Caso 7 · Presupuesto de ingresos. A una persona se le liquida una tasa y, por error, la paga dos veces. ¿Qué procede?
+= Devolver el ingreso indebido con intereses de demora
+- Quedarse el segundo pago como ingreso patrimonial
+- Devolverle solo la mitad, como sanción por el error
+- Compensarlo con futuras tasas sin que lo pida ni se le avise
+E El pago duplicado es un supuesto típico de ingreso indebido.
+R Hacienda General del País Vasco
+
+Q Caso 7 · Presupuesto de ingresos. Esa devolución del ingreso indebido, presupuestariamente:
+= Minora la recaudación del concepto en que se ingresó
+- Se imputa como un gasto más del presupuesto de gastos
+- No se contabiliza en ningún sitio
+- Se imputa al crédito global de gastos
+E No es un gasto: deshace un ingreso que no correspondía.
+R Contabilidad de la CAE
+
+Q Caso 7 · Presupuesto de ingresos. Otra persona no paga su tasa dentro del período voluntario. ¿Qué ocurre?
+= Empieza el período ejecutivo, con recargos, intereses y posible apremio
+- La deuda se extingue automáticamente al terminar el período voluntario de pago
+- Se le concede un aplazamiento sin que lo solicite
+- Se le devuelve el importe de la tasa
+E La vía de apremio puede terminar en el embargo de bienes y derechos.
+R Decreto 1/2021 (Reglamento de Recaudación)
+
+Q Caso 7 · Presupuesto de ingresos. A 31 de diciembre quedan tasas liquidadas y reconocidas que aún no se han cobrado. ¿Qué pasa con esos derechos?
+= Pasan a pendientes de cobro de ejercicios cerrados y se siguen gestionando
+- Se anulan automáticamente al cerrar el ejercicio presupuestario correspondiente
+- Se convierten en residuos de gastos
+- Se condonan a las personas deudoras
+E Forman parte del cálculo del remanente de tesorería.
+R Hacienda General del País Vasco
+
+Q Caso 8 · Atención en Zuzenean. Una persona mayor, sin certificado electrónico, quiere presentar un recurso que debe ir firmado. ¿Quién puede firmar por ella?
+= Un funcionario habilitado, con su consentimiento expreso
+- Cualquier persona de la cola, sin más requisitos
+- Nadie: sin certificado no puede recurrir
+- El órgano que va a resolver el recurso
+E La firma del interesado es obligatoria para interponer recursos; la asistencia del funcionario habilitado suple la falta de medios.
+R Ley 39/2015 arts. 11.2 y 12.2
+
+Q Caso 8 · Atención en Zuzenean. La misma persona pide información sobre el estado del expediente de su vecino. ¿Qué debes hacer?
+= No dársela: solo a la persona interesada o a su representante
+- Dársela, porque toda la información administrativa es pública
+- Dársela si se identifica con el DNI
+- Dársela resumida, sin datos personales
+E La información general sobre servicios y trámites sí puede darse a cualquier persona.
+R Ley 39/2015 art. 53.1.a; Decreto 91/2023
+
+Q Caso 8 · Atención en Zuzenean. Además, presenta una queja por el trato recibido y cree que con eso ya ha recurrido la denegación de su solicitud. ¿Qué le explicas?
+= Que la queja no es un recurso ni interrumpe su plazo: debe recurrir aparte
+- Que con la queja el recurso ya está interpuesto
+- Que la queja suspende el plazo del recurso hasta que se responda
+- Que no puede presentar queja y recurso a la vez
+E Queja y recurso son vías distintas, con plazos propios.
+R Decreto 91/2023
+
+Q Caso 8 · Atención en Zuzenean. La persona quiere ser atendida y tramitar su asunto en euskera. ¿Qué derecho tiene?
+= A usar el euskera en sus relaciones con la Administración y a ser atendida en esa lengua
+- Solo a usarlo si el expediente se inició en euskera
+- A usarlo únicamente por escrito, no en la atención presencial
+- Ninguno, porque la lengua de tramitación la elige siempre la Administración
+E El euskera y el castellano son lenguas oficiales y la ciudadanía puede elegir la lengua de relación.
+R Ley 10/1982; Decreto 19/2024
+
+Q Caso 9 · Acto y recursos. Se notifica una denegación con el texto íntegro, pero sin indicar si pone fin a la vía administrativa ni qué recurso cabe. ¿Qué efecto tiene esa notificación defectuosa?
+= Surte efecto desde que conoce su contenido o interpone el recurso procedente
+- Es plenamente válida desde el primer día, aunque no indique los recursos que caben
+- El acto es nulo de pleno derecho por ese solo defecto
+- La denegación se convierte en estimación por silencio
+E La notificación debe indicar los recursos, el órgano ante el que presentarlos y el plazo.
+R Ley 39/2015 art. 40.2 y 40.3
+
+Q Caso 9 · Acto y recursos. La denegación la dictó una directora y no pone fin a la vía administrativa. La interesada quiere recurrir en vía administrativa. ¿Qué recurso cabe y quién lo resuelve?
+= Recurso de alzada, que resuelve el órgano superior jerárquico de la directora
+- Recurso potestativo de reposición, que resuelve la propia directora
+- Recurso extraordinario de revisión, que resuelve el Lehendakari
+- Ninguno: debe ir directamente al juzgado
+E La alzada se interpone en un mes contra el acto expreso y se resuelve en tres meses.
+R Ley 39/2015 arts. 121 y 122
+
+Q Caso 9 · Acto y recursos. Interpone la alzada contra la denegación expresa y pasan tres meses sin que se resuelva. ¿Qué efecto tiene?
+= Se entiende desestimada y puede acudir a la vía contencioso-administrativa
+- Se entiende estimada, porque el silencio en alzada es siempre positivo
+- Debe interponer un recurso de reposición contra ese silencio
+- El procedimiento caduca y la denegación desaparece
+E La excepción es la alzada contra una desestimación por silencio de una solicitud, que sí puede entenderse estimada.
+R Ley 39/2015 art. 122.2
+
+Q Caso 9 · Acto y recursos. Al revisar la denegación se descubre que la Administración sumó mal dos importes. ¿Cómo puede corregirse?
+= Rectificando el error aritmético en cualquier momento
+- Solo mediante revisión de oficio con dictamen del órgano consultivo
+- Solo declarando la lesividad e impugnando el acto
+- No puede corregirse una vez notificado el acto
+E La rectificación de errores materiales, de hecho o aritméticos no altera el contenido sustancial del acto.
+R Ley 39/2015 art. 109.2
+
+Q Caso 10 · Firma y copias. Una persona presenta en papel el original de un título y la Administración necesita incorporarlo al expediente electrónico con plena validez. ¿Qué se expide?
+= Una copia auténtica, con la misma validez que el original
+- Una fotocopia simple, suficiente en todo caso
+- Un certificado de que el título es verdadero en su contenido
+- Una apostilla del título
+E Las copias auténticas las expiden los órganos competentes o el personal funcionario habilitado.
+R Ley 39/2015 art. 27
+
+Q Caso 10 · Firma y copias. Otra persona firma electrónicamente una solicitud con un certificado cualificado ya caducado en el momento de firmar. ¿Qué valor tiene esa firma?
+= No es válida: el certificado debe estar vigente al firmar
+- Vale igual, porque el certificado fue válido en su día
+- Vale como firma manuscrita si la persona lo declara
+- Solo falla si la Administración lo comprueba en diez días
+E Los certificados se extinguen, entre otras causas, por el transcurso de su período de vigencia.
+R Ley 6/2020; Reglamento (UE) 910/2014
+
+Q Caso 10 · Firma y copias. Una persona necesita presentar en Francia un certificado de nacimiento español. ¿Necesita apostilla?
+= No: en la UE la apostilla está suprimida para esos documentos
+- Sí, siempre que el documento salga de España
+- Sí, y además la legalización diplomática completa
+- No necesita ningún documento, basta su declaración
+E El Reglamento (UE) 2016/1191 suprime la apostilla para determinados documentos públicos y prevé formularios multilingües.
+R Reglamento (UE) 2016/1191
+
+Q Caso 10 · Firma y copias. La Administración entrega a una interesada una copia en papel de un documento electrónico con un código seguro de verificación (CSV). ¿Para qué sirve ese código?
+= Contrastar su integridad y autenticidad en la sede electrónica
+- Para pagar la tasa de expedición de copias
+- Para identificar a la funcionaria que atendió en ventanilla
+- Para sustituir a la firma del interesado en cualquier trámite
+E El CSV vincula la copia en papel con el documento electrónico original.
+R Ley 40/2015 art. 42
+
+Q Caso 11 · Expediente y archivo. Una interesada pide ver su expediente, que está en tramitación, y obtener copia de los documentos que contiene. ¿Qué derecho tiene?
+= A acceder al expediente y obtener copia, protegiendo datos de terceros
+- Solo a verlo cuando el procedimiento haya terminado
+- A verlo únicamente si lo autoriza el órgano que resuelve, sin límites
+- Ninguno hasta que se dicte la resolución final
+E Es un derecho de la persona interesada en el procedimiento.
+R Ley 39/2015 art. 53.1.a
+
+Q Caso 11 · Expediente y archivo. En el expediente electrónico hay documentos de varios trámites. ¿Cómo se garantiza su orden e integridad?
+= Con un índice foliado que relaciona los documentos del expediente
+- Grapando los documentos en papel en una carpeta
+- Numerando solo la primera página de cada documento
+- Guardando cada documento en el ordenador de quien lo tramita
+E El expediente electrónico se forma con documentos, pruebas, dictámenes e informes, y su índice foliado.
+R Ley 39/2015 art. 70
+
+Q Caso 11 · Expediente y archivo. La interesada necesita acreditar ante otra Administración el contenido de un documento que consta en su expediente. ¿Qué puede pedir?
+= Una certificación o copia auténtica expedida por el órgano competente
+- Que le entreguen el expediente original completo
+- Una nota verbal de la persona que tramita el asunto
+- Nada: los documentos del expediente no pueden acreditarse fuera
+E Las copias auténticas tienen la misma validez que los originales.
+R Ley 39/2015 arts. 27 y 53.1.a
+
+Q Caso 11 · Expediente y archivo. El procedimiento termina con resolución firme. ¿Dónde deben conservarse los documentos electrónicos del expediente?
+= En el archivo electrónico único de la Administración
+- En el correo electrónico de la persona que tramitó el asunto
+- Impresos en papel en la oficina de registro
+- Se borran al terminar el procedimiento
+E Cada Administración debe mantener un archivo electrónico único de los documentos de procedimientos finalizados.
+R Ley 39/2015 art. 17
+
+Q Caso 12 · Empleo público e igualdad. En una convocatoria de la Escala Administrativa se ofrece un puesto con perfil lingüístico preceptivo cuya fecha de preceptividad ya venció. ¿Qué significa para quien quiera ocuparlo?
+= Debe acreditar ese perfil lingüístico: es un requisito para el puesto
+- El perfil es solo un mérito que suma puntos
+- Basta comprometerse a aprender euskera en el futuro
+- El perfil solo se exige si el puesto es de atención al público
+E La RPT recoge el perfil lingüístico de cada puesto y su fecha de preceptividad.
+R Ley 11/2022; Decreto 19/2024
+
+Q Caso 12 · Empleo público e igualdad. En la oferta de empleo público vasca, ¿qué reserva mínima de vacantes hay para personas con discapacidad?
+= No inferior al 7 % de las vacantes
+- No inferior al 2 % de las vacantes
+- Exactamente el 10 % de las vacantes
+- No hay reserva obligatoria
+E La reserva busca que progresivamente se alcance el 2 % de los efectivos totales.
+R Ley 11/2022; TREBEP art. 59
+
+Q Caso 12 · Empleo público e igualdad. Al redactar las bases de la convocatoria, ¿qué exigencia de igualdad debe cuidarse en el órgano de selección?
+= Una composición equilibrada de mujeres y hombres, salvo razones motivadas
+- Que lo presida siempre una mujer
+- Que no haya ninguna persona del departamento convocante
+- Ninguna: la composición del órgano de selección es libre en todo caso y sin motivación
+E La representación equilibrada es un principio de la normativa de igualdad en los órganos de selección.
+R DL 1/2023 (igualdad); Ley 11/2022
+
+Q Caso 12 · Empleo público e igualdad. Una aspirante quiere saber el perfil lingüístico, la forma de provisión y el complemento de destino de un puesto concreto. ¿Dónde constan esos datos?
+= En la relación de puestos de trabajo (RPT)
+- En la plantilla presupuestaria
+- En la oferta de empleo público de cada año
+- En el registro de personal
+E La RPT ordena los puestos con sus características; la plantilla recoge las plazas dotadas y su coste.
+R Ley 11/2022
