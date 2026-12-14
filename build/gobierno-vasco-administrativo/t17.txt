@@ -141,3 +141,83 @@ Q Según la jurisprudencia actual del Tribunal Supremo, la RPT tiene naturaleza 
 - Contrato
 E Aunque se publica y puede impugnarse directamente.
 R Jurisprudencia del Tribunal Supremo
+
+Q En la clasificación del personal funcionario por grupos, el subgrupo A1 exige:
+= Título universitario de grado
+- Título de Bachiller o de Técnico
+- Título de Técnico Superior de formación profesional
+- Graduado en Educación Secundaria Obligatoria
+E A2 también exige grado; B, Técnico Superior; C1, Bachiller o Técnico; C2, ESO.
+R TREBEP art. 76; Ley 7/2021
+
+Q La Escala de Gestión de la Administración General de la CAE pertenece al:
+= Cuerpo de Gestión Administrativa, subgrupo A2
+- Cuerpo Administrativo, subgrupo C1
+- Cuerpo Superior de Administración, subgrupo A1
+- Cuerpo de Ayudantes Técnicos, grupo B
+E La Escala Administrativa es C1 y la de Administración, A1.
+R Ley 7/2021 arts. 13 a 15
+
+Q ¿Cuál de estos datos debe figurar en la RPT respecto al euskera de cada puesto?
+= El perfil lingüístico asignado y su fecha de preceptividad
+- El nivel de euskera de la persona que ocupa el puesto
+- El número de cursos de euskera del departamento
+- Nada: el perfil se decide al convocar cada proceso
+E El perfil es una característica del puesto, no de la persona.
+R Ley 11/2022; Decreto 19/2024
+
+Q La diferencia entre la RPT y la plantilla presupuestaria es que:
+= La RPT ordena puestos y características; la plantilla, plazas dotadas y coste
+- Son el mismo instrumento con dos nombres
+- La plantilla la aprueba el Parlamento y la RPT, cada consejero
+- La RPT solo recoge plazas vacantes
+E Sin dotación en plantilla no puede cubrirse un puesto, aunque exista en la RPT.
+R Ley 11/2022
+
+Q La oferta de empleo público obliga a la Administración a:
+= Convocar los procesos selectivos de las plazas ofertadas
+- Nombrar directamente a las personas de las bolsas de trabajo
+- Cubrir todas las plazas por libre designación
+- Publicar la RPT en el boletín oficial
+E La oferta se aprueba cada año con las vacantes dotadas que deben cubrirse con nuevo ingreso.
+R Ley 11/2022; TREBEP art. 70
+
+Q El registro de personal sirve para:
+= Inscribir los datos del personal y los actos que afectan a su vida administrativa
+- Inscribir las representaciones para actuar ante la Administración
+- Registrar la entrada y salida de documentos
+- Recoger los perfiles lingüísticos de los puestos
+E Ningún nombramiento ni retribución puede tramitarse sin la inscripción correspondiente.
+R Ley 11/2022
+
+Q Las agrupaciones de puestos o áreas funcionales sirven para organizar:
+= Carrera, movilidad y formación de puestos homogéneos
+- El presupuesto de cada departamento del Gobierno Vasco
+- Los perfiles lingüísticos preceptivos
+- Las elecciones sindicales del personal
+E Son un instrumento de ordenación del empleo público de la Ley 11/2022.
+R Ley 11/2022
+
+Q ¿Qué organismo gestiona los procesos selectivos y la formación del personal de la Administración vasca?
+= El IVAP (Instituto Vasco de Administración Pública)
+- Emakunde
+- La Oficina de Control Económico
+- La Comisión Jurídica Asesora de Euskadi, como órgano consultivo
+E También acredita los perfiles lingüísticos.
+R Ley 11/2022
+
+Q Un puesto de trabajo, como unidad básica de la organización del empleo público, se define por:
+= El conjunto de funciones y tareas que se le asignan
+- La persona que lo ocupa en cada momento
+- El despacho físico donde se ubica
+- El cuerpo al que pertenece su titular
+E A partir del puesto se ordenan la RPT, la plantilla y los demás instrumentos.
+R Ley 11/2022
+
+Q La forma de provisión de un puesto (concurso, libre designación…) consta en:
+= La relación de puestos de trabajo
+- La oferta de empleo público
+- El registro de apoderamientos
+- La plantilla presupuestaria, junto a su coste
+E La RPT recoge también naturaleza, cuerpo y escala, grupo, titulación, perfil lingüístico y complementos.
+R Ley 11/2022

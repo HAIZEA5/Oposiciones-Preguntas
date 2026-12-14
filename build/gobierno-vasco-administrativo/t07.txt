@@ -1,0 +1,79 @@
+Q Según el art. 14 de la Ley 39/2015, ¿quiénes están obligados a relacionarse electrónicamente con las Administraciones?
+= Las personas jurídicas y entidades sin personalidad jurídica
+- Todas las personas físicas, sin excepción
+- Solo las personas físicas mayores de edad
+- Nadie: la vía electrónica es siempre voluntaria
+E También están obligados quienes ejercen una actividad profesional con colegiación obligatoria, en ese ejercicio.
+R Ley 39/2015 art. 14.2
+
+Q Una persona física no obligada a relacionarse electrónicamente decide hacerlo en un procedimiento. ¿Puede cambiar después a la vía presencial?
+= Sí: puede cambiar de medio en todo momento
+- No: la elección electrónica es irreversible
+- Solo si el procedimiento aún no ha empezado
+- Solo con autorización previa del órgano que resuelve el procedimiento
+E La elección del medio por las personas físicas no obligadas puede modificarse en cualquier momento.
+R Ley 39/2015 art. 14.1; RD 203/2021
+
+Q La diferencia entre sede electrónica y portal de internet es que:
+= La sede es la dirección oficial de trámites; el portal, el acceso general a información y servicios
+- Son dos nombres de la misma página
+- El portal es solo para personas jurídicas y la sede para personas físicas
+- La sede es informativa y el portal es donde se resuelven los expedientes
+E La sede se identifica con certificado cualificado de autenticación de sitio web.
+R Ley 40/2015 arts. 38 y 39
+
+Q ¿Qué es la actuación administrativa automatizada?
+= La realizada por medios electrónicos sin intervención directa de personal
+- La que firma el consejero con firma electrónica
+- La tramitación urgente de un procedimiento
+- La atención telefónica automática con un contestador grabado
+E Debe establecerse previamente el órgano competente para definirla y para impugnarla.
+R Ley 40/2015 art. 41
+
+Q Para la actuación administrativa automatizada, la Administración puede utilizar como sistema de firma:
+= El sello electrónico de órgano o el CSV
+- La firma manuscrita escaneada de un funcionario
+- La clave concertada del interesado
+- El correo electrónico institucional sin firma
+E Son los sistemas previstos para garantizar autenticidad e integridad sin intervención personal.
+R Ley 40/2015 art. 42
+
+Q Cada Administración debe mantener un archivo electrónico único de:
+= Los documentos electrónicos de procedimientos finalizados
+- Todos los correos electrónicos de su personal
+- Solo los documentos en papel digitalizados
+- Los expedientes en tramitación de otras Administraciones
+E Debe garantizar autenticidad, integridad, conservación y acceso.
+R Ley 39/2015 art. 17
+
+Q El expediente administrativo electrónico se forma con los documentos y actuaciones del procedimiento y debe contener:
+= Un índice foliado de los documentos que lo integran
+- Solo la resolución final y su notificación
+- Las notas y borradores internos de apoyo
+- Una copia en papel de cada documento
+E Las notas, borradores y opiniones auxiliares no forman parte del expediente.
+R Ley 39/2015 art. 70
+
+Q Identificarse electrónicamente y firmar electrónicamente no es lo mismo porque:
+= Identificarse acredita quién eres; firmar manifiesta tu voluntad
+- La firma solo sirve para entrar en la sede electrónica
+- La identificación es obligatoria solo para personas jurídicas
+- Firmar es consultar el estado de un expediente
+E Para la mayoría de actuaciones basta identificarse; la firma se exige para solicitudes, recursos, desistimientos y renuncias, entre otros.
+R Ley 39/2015 arts. 9 a 11
+
+Q El Esquema Nacional de Interoperabilidad, que fija las condiciones para el intercambio de información entre Administraciones, se aprobó por:
+= El Real Decreto 4/2010
+- El Real Decreto 203/2021
+- La Ley 6/2020
+- El Decreto 91/2023
+E Lo desarrollan las Normas Técnicas de Interoperabilidad.
+R RD 4/2010; Ley 40/2015 art. 156
+
+Q El Esquema Nacional de Seguridad, que establece la política de seguridad en el uso de medios electrónicos en el sector público, se regula en:
+= El Real Decreto 311/2022
+- El Real Decreto 4/2010
+- La Ley 39/2015, en su artículo 14
+- El Reglamento (UE) 910/2014
+E Sustituyó al anterior ENS de 2010 y clasifica los sistemas por categorías de seguridad.
+R RD 311/2022

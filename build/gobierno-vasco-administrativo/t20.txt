@@ -149,3 +149,83 @@ Q Según el art. 28 de la Ley 39/2015, la ciudadanía:
 - Solo puede presentar fotocopias compulsadas
 E La Administración los consulta electrónicamente, salvo oposición expresa del interesado o ley que exija su consentimiento.
 R Ley 39/2015 art. 28.2
+
+Q ¿Cuál de estos es un lugar válido para presentar un documento dirigido al Gobierno Vasco?
+= El registro electrónico de cualquier otra Administración
+- La oficina de una entidad bancaria cualquiera
+- El correo electrónico personal de una funcionaria
+- Una red social de la Administración
+E También las oficinas de asistencia en materia de registros y las oficinas de Correos, entre otros.
+R Ley 39/2015 art. 16.4
+
+Q Al presentar un documento en una oficina de asistencia en materia de registros, la persona interesada tiene derecho a:
+= Un recibo o copia sellada con la fecha y hora de presentación
+- Que se resuelva su solicitud en el acto
+- Que se le devuelva el documento sin registrarlo
+- Que la oficina decida el sentido de la resolución
+E El recibo acredita la presentación a efectos de plazos.
+R Ley 39/2015 arts. 16 y 53.1.c
+
+Q Los organismos públicos vinculados a una Administración, respecto al registro electrónico:
+= Pueden tener registro electrónico propio, interconectado con el general
+- No pueden tener registro en ningún caso
+- Solo pueden registrar documentos en papel
+- Deben usar el registro de otra comunidad autónoma
+E La regla es un Registro Electrónico General por Administración, con registros propios interconectados.
+R Ley 39/2015 art. 16.1
+
+Q El Sistema de Interconexión de Registros (SIR) funciona gracias a que las oficinas de registro intercambian los asientos en un formato común llamado:
+= SICRES
+- PAdES
+- CSV
+- B@kQ
+E ORVE es una aplicación de registro certificada en SICRES.
+R NTI de modelo de datos para el intercambio de asientos
+
+Q Las dimensiones de la interoperabilidad que distingue el Esquema Nacional de Interoperabilidad son:
+= Organizativa, semántica y técnica
+- Jurídica, económica y política
+- Local, autonómica y estatal
+- Presencial, telefónica y electrónica
+E No basta conectar sistemas: hay que acordar procesos y el significado de los datos.
+R RD 4/2010
+
+Q La Plataforma de Intermediación de Datos permite a una Administración:
+= Consultar datos en poder de otras Administraciones sin pedir certificados
+- Firmar documentos electrónicos en nombre de la ciudadanía interesada
+- Registrar la entrada de solicitudes en papel
+- Publicar las normas en el boletín oficial
+E Es la vía para cumplir el derecho a no aportar documentos que ya obran en poder de la Administración.
+R Ley 39/2015 art. 28
+
+Q En Euskadi, el nodo que conecta a las Administraciones vascas entre sí y con la Red SARA es:
+= NISAE
+- Izenpe
+- Zuzenean
+- El Registro Electrónico General
+E NISAE es el Nodo de Interoperabilidad y Seguridad de las Administraciones de Euskadi.
+R euskadi.eus
+
+Q El calendario de días inhábiles a efectos del registro electrónico debe:
+= Publicarse en la sede electrónica, con su fecha y hora oficial
+- Guardarse en la oficina de registro sin publicar
+- Coincidir siempre con el calendario laboral del personal
+- Fijarlo cada persona usuaria en su ordenador
+E El cómputo se rige por la fecha y hora oficial de la sede electrónica.
+R Ley 39/2015 art. 31.2
+
+Q Un documento en papel presentado en Zuzenean que no puede devolverse en el momento, una vez digitalizado:
+= Se conserva a disposición de la interesada durante el plazo previsto
+- Se destruye en el acto sin avisar
+- Se envía al archivo histórico
+- Se devuelve por correo certificado en todo caso
+E La regla general es digitalizar, incorporar al expediente electrónico y devolver el original.
+R Ley 39/2015 art. 16.5; RD 203/2021
+
+Q El Registro Electrónico de Apoderamientos sirve para:
+= Inscribir representaciones para actuar en nombre de otra persona
+- Recoger a los funcionarios habilitados para firmar por otras personas
+- Registrar la entrada y salida de documentos
+- Inscribir los nombramientos del personal funcionario
+E No confundir con el Registro de Personal Funcionario Habilitado.
+R Ley 39/2015 art. 6
