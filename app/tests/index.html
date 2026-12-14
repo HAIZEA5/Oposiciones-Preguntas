@@ -240,32 +240,49 @@ details.otras{margin:-4px 0 16px}details.otras summary{cursor:pointer;color:var(
   OPOSICIONES.forEach(op=>op.temas.forEach(t=>t.preguntas.forEach(p=>{p.k=op.id+"/"+p.id})));
   const buscar=(o,t)=>{const op=OPOSICIONES.find(x=>x.id===o);return op&&op.temas.find(x=>x.id===t)};
   OPOSICIONES.forEach(op=>op.temas.forEach(t=>{
-    if(!t.incluye)return;
+    /* Clave global «ya vistas» por tema, compartida entre TODAS las referencias incluye
+       (antes se recreaba por referencia y la misma pregunta entraba 2-4 veces en un tema:
+       1.758 apariciones repetidas en 8 bancos). También se deduplican las propias. */
+    const ya=new Set(), propias=[];
+    t.preguntas.forEach(p=>{if(ya.has(p.k))return;ya.add(p.k);propias.push(p)});
+    if(!t.incluye){t.preguntas=propias;return}
     const extra=[];
     t.incluye.forEach(ref=>{
       const m=ref.match(/^([^/]+)\/([^:]+)(?::(.+))?$/); if(!m)return;
       const src=buscar(m[1],m[2]); if(!src)return;
       let ps=src.preguntas.slice();
       if(m[3]){const all=ps;ps=[];m[3].split("+").forEach(r=>{const [a,b]=r.split("-").map(Number);ps=ps.concat(all.slice(a-1,b||a))})}
-      const ya=new Set(t.preguntas.map(p=>p.k)); ps.forEach(p=>{ if(ya.has(p.k))return; ya.add(p.k); extra.push(Object.assign({},p,{q:p.q.replace(/^Solo Ayudante\.\s*/,""),_inc:1})) });
+      ps.forEach(p=>{ if(ya.has(p.k))return; ya.add(p.k); extra.push(Object.assign({},p,{q:p.q.replace(/^Solo Ayudante\.\s*/,""),_inc:1})) });
     });
-    t.preguntas=extra.concat(t.preguntas);
+    t.preguntas=extra.concat(propias);
   }));
 })();
+/* Textos de ficha actualizados (14/12/2026). Van aquí y no en data/*.js porque esos bancos
+   son generados (build/) y otros bloques trabajan en paralelo sobre ellos; al regenerar un
+   banco, pasar su texto a la fuente y borrar su línea de aquí. Tolosa no se toca en este bloque. */
+const SUB_ACTUALIZADO={
+  "gobierno-vasco-administrativo":"Escala Administrativa (C1), OPE 2026, turno libre. BOPV nº 157, 19/08/2026. 34 temas. Examen confirmado: sábado 16/01/2027 en el BEC (Barakaldo), prueba 1 a las 10:00 y prueba 2 a las 16:00.",
+  "getxo-kirolak-auxiliar":"3 plazas, C2, laboral fijo. BOB nº 143, 29/07/2026. 20 temas. Admitida en la lista definitiva; aún sin fecha de examen.",
+  "trapaga-auxiliar":"1 plaza de Registro de Entrada y Servicios Generales, C2, PL2. Bases BOB nº 136, 20/07/2026; BOE 02/12/2026. Solicitud enviada; esperando lista de admitidos. Prueba única: dos test (general y específico), de 0 a 20, aprobado con 10. 21 temas.",
+  "age-administrativo":"Cuerpo General Administrativo (C1), turno libre. 2.300 plazas (unas 50 en Euskadi). BOE nº 294, 26/11/2026. 45 temas en 6 bloques. Inscripción pendiente: plazo hasta el 29/12/2026.",
+  "barakaldo-conserje-escolar":"Cerrada para ti: excluida provisional y sin subsanar. El banco se conserva solo como fuente de reutilización (incluye) y queda oculto en la portada.",
+  "ehu-administrativa":"Batería oficial: 494 preguntas cargadas. Examen hecho el 21/11/2026 en el BEC. 60 preguntas + 20 de reserva, 80 min, sin penalización."
+};
+OPOSICIONES.forEach(o=>{if(SUB_ACTUALIZADO[o.id])o.sub=SUB_ACTUALIZADO[o.id]});
 const CORTO={"getxo-administrativo":"Getxo","abanto-administrativo":"Abanto","getxo-kirolak-auxiliar":"Getxo Kirolak","biblioteca-dfb":"Biblioteca DFB","ehu-administrativa":"UPV/EHU","getxo-conserje":"Getxo Conserje","barakaldo-conserje-escolar":"Barakaldo Conserje","gobierno-vasco-administrativo":"Gobierno Vasco","age-administrativo":"Estado C1","age-auxiliar":"Estado C2","age-tai":"Estado TAI","trapaga-auxiliar":"Trápaga","tolosa-administrativo":"Tolosa"};
 const corto=o=>CORTO[o.id]||o.nombre;
 /* Cómo puntúa el examen real según las bases (para traducir el simulacro a puntos de verdad) */
-const REAL={
-  "getxo-conserje":{preguntas:100,acierto:.35,fallo:.12,max:35,aprobado:17.5,bases:"Examen real: 100 preguntas, +0,35 por acierto, −0,12 por fallo; la tabla de resultados puntúa sobre 35 (el aprobado sería la mitad, 17,5)."},
-  "biblioteca-dfb":{preguntas:40,acierto:1,fallo:.33,bases:"Bases (parte teórica): 40 preguntas en 1 h 30 min, +1 por acierto, −0,33 por fallo. No indican nota mínima."},
-  "ehu-administrativa":{preguntas:60,acierto:1,fallo:0,bases:"Bases: 60 preguntas en 80 minutos y los fallos no restan."}
-};
+/* REAL traduce el simulacro a puntos del examen real. Sin entradas por ahora: las que había
+   (Getxo Conserje, Biblioteca DFB, UPV/EHU) apuntaban a bancos cerrados/hechos y ocultos.
+   Cada bloque por oposición añade aquí la suya con sus bases (Gobierno Vasco A/B, Getxo
+   Kirolak dos pruebas, Trápaga 20/80, Estado C1 40+30+20); no inventar una genérica. */
+const REAL={};
 const SIM_DEF={"biblioteca-dfb":{n:40,min:90,pena:"0.3333333333"},"age-administrativo":{n:90,min:100,pena:"0.3333333333"},"age-auxiliar":{n:110,min:110,pena:"0.3333333333"},"age-tai":{n:100,min:120,pena:"0.3333333333"}};
 /* Puntos flojos detectados en exámenes reales: esos temas salen primero en la tanda del día */
-const FOCO={
-  "biblioteca-dfb":{temas:["t01","t02","t08","t09","t10"],nombre:"Constitución, Estatuto, euskera, igualdad y protección de datos",txt:"En los dos exámenes de Getxo (27/10) acertaste solo 5 de 24 preguntas de Constitución y Estatuto: ahora esos temas salen primero en tu tanda diaria, con las preguntas reales de los dos exámenes."},
-  "getxo-conserje":{temas:["t01","t02","t05","t07c","t07e"],nombre:"Constitución, Estatuto, protección de datos y el tema 7 de Getxo",txt:"Es donde más fallaste o dejaste en blanco el 27/10 en los dos exámenes."}
-};
+/* FOCO: temas flojos de un examen real que salen primero en la tanda del día. Sin entradas
+   por ahora: las que había (Biblioteca DFB, Getxo Conserje) eran de bancos cerrados/ocultos.
+   flojos() sigue detectando puntos flojos solo, por estadísticas, en los bancos vivos. */
+const FOCO={};
 /* Puntos flojos: los temas de FOCO (fallos en exámenes reales) hasta que los domines (15+ respondidas con 75 % o más),
    más cualquier tema con 8+ respondidas y menos del 60 % de aciertos. Se recalcula con cada respuesta. */
 function flojos(o){
@@ -288,8 +305,13 @@ function textoFlojos(o){
 /* Oposiciones a las que no me presento: no salen en la lista, pero sus preguntas siguen cargadas y se reutilizan en otras (incluye) y en el popurrí común */
 /* La UPV/EHU se oculta al acabar su examen (21/11, 12:00); sus preguntas siguen sirviendo en los temas de las demás (incluye). */
 /* Getxo Conserje y Conserje de escuela: no va al 2.º ejercicio (30/11). Biblioteca DFB se oculta al acabar el examen de Auxiliar (30/11, 19:00). */
-const OCULTAS=["abanto-administrativo","getxo-administrativo","getxo-conserje"].concat(Date.now()>=Date.parse("2026-11-21T12:00:00+01:00")?["ehu-administrativa"]:[]).concat(Date.now()>=Date.parse("2026-11-30T19:00:00+01:00")?["biblioteca-dfb"]:[]);
-const EXAMENES=[{id:"ehu-administrativa",fecha:"2026-11-21",txt:"sábado 21/11 a las 10:00, BEC"},{id:"biblioteca-dfb",fecha:"2026-11-30",txt:"lunes 30/11 a las 16:00, Auxiliar de biblioteca (Sala Luxua, BEC; presentarse a las 15:30)"},{id:"tolosa-administrativo",fecha:"2027-01-14",txt:"jueves 14/01/2027 a las 10:00, frontón Beotibar (Tolosa)"},{id:"gobierno-vasco-administrativo",fecha:"2027-01-16",txt:"sábado 16/01/2027 (fecha prevista: 1.ª prueba por la mañana y 2.ª por la tarde)"}];
+const OCULTAS=["abanto-administrativo","getxo-administrativo","getxo-conserje","barakaldo-conserje-escolar"].concat(Date.now()>=Date.parse("2026-11-21T12:00:00+01:00")?["ehu-administrativa"]:[]).concat(Date.now()>=Date.parse("2026-11-30T19:00:00+01:00")?["biblioteca-dfb"]:[]);
+const EXAMENES=[{id:"ehu-administrativa",fecha:"2026-11-21",txt:"sábado 21/11 a las 10:00, BEC"},{id:"biblioteca-dfb",fecha:"2026-11-30",txt:"lunes 30/11 a las 16:00, Auxiliar de biblioteca (Sala Luxua, BEC; presentarse a las 15:30)"},{id:"tolosa-administrativo",fecha:"2027-01-14",txt:"jueves 14/01/2027 a las 10:00, frontón Beotibar (Tolosa)"},{id:"gobierno-vasco-administrativo",fecha:"2027-01-16",txt:"sábado 16/01/2027, BEC de Barakaldo: prueba 1 a las 10:00 y prueba 2 a las 16:00 (fecha confirmada, BOPV 10/12/2026)"}];
+/* Oposiciones futuras reales: salen en «Mis oposiciones» aunque aún no tengan fecha de
+   examen (antes Getxo Kirolak, Trápaga y Estado C1 caían en «Sin examen a la vista» junto
+   al radar Estado C2/TAI). El orden es el de prioridad de estudio. */
+const FUTURAS=["tolosa-administrativo","gobierno-vasco-administrativo","getxo-kirolak-auxiliar","trapaga-auxiliar","age-administrativo"];
+const ESTADO_SIN_FECHA={"getxo-kirolak-auxiliar":"Admitida, sin fecha de examen","trapaga-auxiliar":"Solicitud enviada, esperando lista de admitidos","age-administrativo":"Inscripción pendiente hasta el 29/12/2026"};
 function proximoExamen(){const h=hoyISO();return EXAMENES.filter(e=>e.fecha>=h&&OPOSICIONES.some(o=>o.id===e.id)).sort((a,b)=>a.fecha.localeCompare(b.fecha))[0]||null}
 const diasHasta=f=>{const [y,m,d]=f.split("-").map(Number);const a=new Date(y,m-1,d),n=new Date();n.setHours(0,0,0,0);return Math.round((a-n)/86400000)};
 /* Selección del día: primero lo que toca repasar, luego lo no visto de los temas más flojos, luego el resto no visto */
@@ -432,7 +454,7 @@ function evolucion(oid){
 const fmt=x=>(Math.round(x*100)/100).toLocaleString("es-ES",{maximumFractionDigits:2});
 const esDudosa=p=>/respuesta probable/i.test(p.e||"");
 /* Estadística de un conjunto de preguntas según la última respuesta guardada */
-function stats(ps){let v=0,b=0,su=0;ps.forEach(p=>{const r=datos._q[p.k];if(r!==undefined){v++;if(r===1){if(datos._conf[p.k]===0)su++;else b++}}});return {v,b,su,pct:v?b/v:null}}
+function stats(ps){let v=0,b=0,su=0;const ya=new Set();ps.forEach(p=>{if(ya.has(p.k))return;ya.add(p.k);const r=datos._q[p.k];if(r!==undefined){v++;if(r===1){if(datos._conf[p.k]===0)su++;else b++}}});return {v,b,su,pct:v?b/v:null}}
 const clasePct=x=>x<.5?"mal":x<.8?"medio":"bien";
 /* Dónde aparece cada pregunta: k → [{o,t,p}] */
 const DONDE=new Map();
@@ -558,7 +580,19 @@ const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",
 const pl=(n,a,b)=>n+" "+(n===1?a:b);
 const arriba=()=>window.scrollTo(0,0);
 const pararReloj=()=>{if(reloj){clearInterval(reloj);reloj=null}};
-const opciones=p=>p.c!==undefined?p.o.map((txt,k)=>({txt,ok:k===p.c})):barajar(p.o.map((txt,k)=>({txt,ok:k===0})));
+/* Opciones que se refieren a las demás («todas las anteriores»…): no se barajan, quedan
+   al final en su orden, para que sigan refiriéndose a las opciones de encima. Si una opción
+   cita letras («las respuestas a) y b)»), no se baraja ninguna: las letras dejarían de cuadrar. */
+const OPCION_META=/^(todas|todos|ninguna|ninguno|las tres|las dos)\b[^.]*\b(anteriores|respuestas|opciones)\b|^\s*(todas|todos|ninguna|ninguno)\.?\s*$/i;
+const OPCION_LETRAS=/\b[a-d]\)\s*(?:y|o|,)\s*[a-d]\)/i;
+/* Se barajan TODAS las preguntas, también las de batería con campo c (antes salían siempre
+   en el orden oficial y la correcta caía en su posición de la batería). */
+function opciones(p){
+  const ck=p.c||0, todas=p.o.map((txt,k)=>({txt,ok:k===ck}));
+  if(p.o.some(txt=>OPCION_LETRAS.test(txt)))return todas;
+  const fijas=todas.filter(o=>OPCION_META.test(o.txt)), resto=todas.filter(o=>!OPCION_META.test(o.txt));
+  return barajar(resto).concat(fijas);
+}
 const correcta=p=>p.o[p.c||0];
 
 /* Reúne preguntas sin repetir. temas: [{o,t}] */
@@ -597,7 +631,8 @@ function activas(){
   const vis=visiblesOpos(), a=datos._cfg.activas;
   if(Array.isArray(a)){const r=vis.filter(o=>a.includes(o.id));if(r.length)return r}
   const h=hoyISO(), pas=o=>EXAMENES.some(e=>e.id===o.id)&&!EXAMENES.some(e=>e.id===o.id&&e.fecha>=h);
-  return vis.filter(o=>!pas(o));
+  const futuras=FUTURAS.map(id=>vis.find(o=>o.id===id)).filter(o=>o&&!pas(o));
+  return futuras.length?futuras:vis.filter(o=>!pas(o));
 }
 function objetivoHoy(){
   const act=activas(), f=datos._cfg.objetivo;
@@ -774,9 +809,11 @@ function portada(){
   h+=`<details class="otras"><summary>Más formas de estudiar (tanda del día, progreso, plan)</summary>${fichaHoy()}${fichaProgreso()}${graficoEstudio()}${fichaPlan()}</details>`;
   const pasada=o=>EXAMENES.some(e=>e.id===o.id)&&!exDe(o);
   const fila=o=>{const n=nivel(o), ex=exDe(o), d=ex?diasHasta(ex.fecha):null;
-    return `<button class="fila-opo" data-o="${o.id}"><span class="nm">${esc(corto(o))}<small>${nivel(o).total} preguntas · ${o.temas.filter(x=>x.preguntas.length).length} temas · </small><small>${ex?(d===0?"Examen hoy":`Examen en ${d} días`):pasada(o)?"Examen hecho":"Sin examen a la vista"}</small></span><span class="pc"><b>${Math.round(n.pct*100)} %</b><small>dominado</small></span><span aria-hidden="true">›</span></button>`};
-  const conEx=orden.filter(exDe), sinEx=orden.filter(o=>!exDe(o)&&!pasada(o)), hechas=orden.filter(pasada);
-  h+='<h2 class="apartado">Mis oposiciones</h2><div class="lista-opos">'+conEx.map(fila).join("")+'</div>';
+    return `<button class="fila-opo" data-o="${o.id}"><span class="nm">${esc(corto(o))}<small>${nivel(o).total} preguntas · ${o.temas.filter(x=>x.preguntas.length).length} temas · </small><small>${ex?(d===0?"Examen hoy":`Examen en ${d} días`):pasada(o)?"Examen hecho":ESTADO_SIN_FECHA[o.id]||"Sin examen a la vista"}</small></span><span class="pc"><b>${Math.round(n.pct*100)} %</b><small>dominado</small></span><span aria-hidden="true">›</span></button>`};
+  const mias=FUTURAS.map(id=>orden.find(o=>o.id===id)).filter(Boolean);
+  const resto=orden.filter(o=>!mias.includes(o));
+  const sinEx=resto.filter(o=>!exDe(o)&&!pasada(o)), hechas=resto.filter(pasada);
+  h+='<h2 class="apartado">Mis oposiciones</h2><div class="lista-opos">'+mias.map(fila).join("")+'</div>';
   if(sinEx.length)h+=`<details class="otras"><summary>Otras, sin examen a la vista (${sinEx.length})</summary><div class="lista-opos">${sinEx.map(fila).join("")}</div></details>`;
   if(hechas.length)h+=`<details class="otras"><summary>Ya examinadas (${hechas.length})</summary><div class="lista-opos">${hechas.map(fila).join("")}</div></details>`;
   if(ocultas.length)h+=`<details class="otras"><summary>Escondidas (${ocultas.length})</summary><div class="lista-opos">${ocultas.map(fila).join("")}</div></details>`;
@@ -1180,7 +1217,7 @@ function aprFin(a){
 /* ---------- Test por tema ---------- */
 function empezarTema(tid,modo){
   const t=opo.temas.find(x=>x.id===tid), s=estado(opo.id,tid);
-  const ps=modo==="falladas"?t.preguntas.filter(p=>s.falladas.includes(fk(p))):t.preguntas;
+  const yaT=new Set(), ps=(modo==="falladas"?t.preguntas.filter(p=>s.falladas.includes(fk(p))):t.preguntas).filter(p=>yaT.has(p.k)?false:(yaT.add(p.k),true));
   ses={tipo:"tema",t,modo,items:barajar(ps).map(p=>({p,o:opo,t})),i:0,aciertos:0,fallos:[],
     repetir:()=>empezarTema(tid,"todo")};
   pregunta();
