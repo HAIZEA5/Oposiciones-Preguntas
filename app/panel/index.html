@@ -403,6 +403,7 @@ details.card summary{cursor:pointer;list-style:none} details.card summary::-webk
   <section data-tab="hoy" aria-labelledby="h-hoy" style="display:grid;gap:12px">
     <h2 id="h-hoy">Hoy</h2>
     <div class="hoy" id="hoy">
+      <div class="card"><h3>Foco de enero</h3><div id="hoy-foco" class="vacio">Preparando tu foco…</div></div>
       <div class="card"><h3>Agenda</h3><div id="hoy-agenda" class="vacio">Cargando tu calendario…</div></div>
       <div class="card"><h3>Tareas para hoy</h3><div id="hoy-tareas" class="vacio">Cargando tareas…</div></div>
       <div class="card"><h3>Próximo examen</h3><div id="hoy-examen" class="vacio">Cargando oposiciones…</div></div>
@@ -572,6 +573,7 @@ details.card summary{cursor:pointer;list-style:none} details.card summary::-webk
         <button type="button" data-f="activas" aria-pressed="true">Activas</button>
         <button type="button" data-f="todas" aria-pressed="false">Todas</button>
         <button type="button" data-f="hechas" aria-pressed="false">Hechas</button>
+        <button type="button" data-f="archivadas" aria-pressed="false">Archivadas</button>
       </div>
     </div>
     <form class="add" id="add">
@@ -580,6 +582,7 @@ details.card summary{cursor:pointer;list-style:none} details.card summary::-webk
       <button class="btn" type="submit" id="add-btn">Añadir</button>
     </form>
     <input type="search" class="search" id="task-q" placeholder="Buscar en tareas…" aria-label="Buscar en tareas" autocomplete="off">
+    <p class="hint"><button type="button" class="mini" id="archivar-vencidas">Archivar vencidas</button> <span id="archivar-nota">Archivar no borra: quedan en «Archivadas» y puedes desarchivarlas.</span></p>
     <p class="hint">Toca el estado de una tarea para pasarla de Pendiente a En curso y a Hecha. La fecha es opcional; las que vencen en 3 días o menos salen en ámbar.</p>
     <ul class="list" id="list">
       <li class="empty">Cargando tus tareas…</li>
@@ -591,8 +594,8 @@ details.card summary{cursor:pointer;list-style:none} details.card summary::-webk
 <script>
 (function(){
   const $ = s => document.querySelector(s);
-  const STATES = ["pendiente","encurso","hecha"];
-  const LABEL = {pendiente:"Pendiente", encurso:"En curso", hecha:"Hecha"};
+  const STATES = ["pendiente","encurso","hecha","archivada"];
+  const LABEL = {pendiente:"Pendiente", encurso:"En curso", hecha:"Hecha", archivada:"Archivada"};
   let tasks = [], filter = "activas", col = null, confirmId = null;
 
   try { const f = localStorage.getItem("panel-filter"); if (f) filter = f; } catch(e){}
@@ -622,12 +625,13 @@ details.card summary{cursor:pointer;list-style:none} details.card summary::-webk
   const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 
   function renderSummary(){
-    const act = tasks.filter(t=>t.status!=="hecha");
+    const act = tasks.filter(t=>t.status!=="hecha"&&t.status!=="archivada");
     const pend = tasks.filter(t=>t.status==="pendiente").length;
     const cur = tasks.filter(t=>t.status==="encurso").length;
     const soon = act.filter(t=>{const d=dayDiff(t.due);return d!==null&&d>=0&&d<=3}).length;
     const late = act.filter(t=>{const d=dayDiff(t.due);return d!==null&&d<0}).length;
-    const done = tasks.length - act.length;
+    const done = tasks.filter(t=>t.status==="hecha").length;
+    const arch = tasks.filter(t=>t.status==="archivada").length;
     const parts = [
       `<span class="chip pending"><span class="dot"></span>${pend} pendiente${pend===1?"":"s"}</span>`,
       `<span class="chip soon"><span class="dot"></span>${cur} en curso</span>`
@@ -635,6 +639,7 @@ details.card summary{cursor:pointer;list-style:none} details.card summary::-webk
     if (soon) parts.push(`<span class="chip soon"><span class="dot"></span>${soon} vence${soon===1?"":"n"} pronto</span>`);
     if (late) parts.push(`<span class="chip late"><span class="dot"></span>${late} vencida${late===1?"":"s"}</span>`);
     parts.push(`<span class="chip done"><span class="dot"></span>${done} hecha${done===1?"":"s"}</span>`);
+    if (arch) parts.push(`<span class="chip"><span class="dot"></span>${arch} archivada${arch===1?"":"s"}</span>`);
     $("#summary").innerHTML = parts.join("");
     const tl = document.getElementById("tab-late"); tl.textContent = late; tl.hidden = !late;
   }
@@ -643,22 +648,23 @@ details.card summary{cursor:pointer;list-style:none} details.card summary::-webk
     if (!col){ $("#list").innerHTML = `<li class="empty sin-conexion">Sin conexión: no se pueden ver tus tareas. Conecta tus datos y reintenta.<br><button type="button" class="mini" onclick="location.reload()">Reintentar</button></li>`; return; }
     document.querySelectorAll(".filters button").forEach(b=>b.setAttribute("aria-pressed", String(b.dataset.f===filter)));
     const q = (document.getElementById("task-q").value||"").trim().toLowerCase();
-    let rows = tasks.filter(t => filter==="todas" ? true : filter==="hechas" ? t.status==="hecha" : t.status!=="hecha");
+    let rows = tasks.filter(t => filter==="todas" ? true : filter==="hechas" ? t.status==="hecha" : filter==="archivadas" ? t.status==="archivada" : t.status!=="hecha"&&t.status!=="archivada");
     if (q) rows = rows.filter(t => t.title.toLowerCase().includes(q));
     rows.sort((a,b)=>{
       const ad = a.due || "9999-12-31", bd = b.due || "9999-12-31";
-      if (a.status==="hecha" !== (b.status==="hecha")) return a.status==="hecha"?1:-1;
+      const peso = t => t.status==="archivada" ? 2 : t.status==="hecha" ? 1 : 0;
+      if (peso(a) !== peso(b)) return peso(a)-peso(b);
       if (!a.due !== !b.due) return a.due ? -1 : 1;
       return ad.localeCompare(bd) || (a.createdAt||0)-(b.createdAt||0);
     });
     if (!rows.length){
       const msg = !tasks.length ? "Aún no hay tareas. Escribe la primera arriba y pulsa Añadir."
         : q ? "Ninguna tarea coincide con la búsqueda."
-        : filter==="hechas" ? "Todavía no has terminado ninguna." : "Nada pendiente. Bien hecho.";
+        : filter==="hechas" ? "Todavía no has terminado ninguna." : filter==="archivadas" ? "No hay tareas archivadas." : "Nada pendiente. Bien hecho.";
       $("#list").innerHTML = `<li class="empty">${msg}</li>`; return;
     }
-    const grupo = t => { if (t.status==="hecha") return 4; const d = dayDiff(t.due); return d===null ? 3 : d<0 ? 0 : d<=7 ? 1 : 2; };
-    const GN = [["Vencidas","late"],["Hoy y próximos 7 días","soon"],["Más adelante",""],["Algún día",""],["Hechas",""]];
+    const grupo = t => { if (t.status==="archivada") return 5; if (t.status==="hecha") return 4; const d = dayDiff(t.due); return d===null ? 3 : d<0 ? 0 : d<=7 ? 1 : 2; };
+    const GN = [["Vencidas","late"],["Hoy y próximos 7 días","soon"],["Más adelante",""],["Algún día",""],["Hechas",""],["Archivadas",""]];
     let last = -1;
     const plegar = g => g===3 && !q && !algunDiaAbierto;
     $("#list").innerHTML = rows.map(t=>{
@@ -668,7 +674,7 @@ details.card summary{cursor:pointer;list-style:none} details.card summary::-webk
       const di = dueInfo(t);
       const acts = confirmId===t.id
         ? `<span class="confirm">¿Borrar? <button type="button" class="yes" data-del="${t.id}">Sí</button><button type="button" class="no" data-cancel="1">No</button></span>`
-        : `<button type="button" class="icon-btn" data-ask="${t.id}" aria-label="Borrar tarea"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M10 11v6M14 11v6M6 7l1 13h10l1-13M9 7V4h6v3"/></svg></button>`;
+        : `<button type="button" class="mini" data-archivar="${t.id}">${t.status==="archivada"?"Desarchivar":"Archivar"}</button><button type="button" class="icon-btn" data-ask="${t.id}" aria-label="Borrar tarea"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M10 11v6M14 11v6M6 7l1 13h10l1-13M9 7V4h6v3"/></svg></button>`;
       return head + `<li class="task s-${t.status}">
         <button type="button" class="status ${t.status}" data-cycle="${t.id}" aria-label="Estado: ${LABEL[t.status]}. Cambiar">${LABEL[t.status]}</button>
         <div class="t-body"><span class="t-title">${esc(t.title)}${t.link?`<a class="t-link" href="${esc(t.link)}" target="_blank" rel="noopener">${esc(t.linkText||"Abrir")} ↗</a>`:""}</span><span class="t-meta ${di.cls}">${di.txt}</span></div>
@@ -690,15 +696,33 @@ details.card summary{cursor:pointer;list-style:none} details.card summary::-webk
     renderList();
   });
 
+  document.getElementById("archivar-vencidas").addEventListener("click", async ()=>{
+    if (!col){ showNote("Sin conexión: no se pueden archivar tareas."); return; }
+    const vencidas = tasks.filter(t=>t.status!=="hecha"&&t.status!=="archivada"&&dayDiff(t.due)!==null&&dayDiff(t.due)<0);
+    if (!vencidas.length){ showNote("No hay tareas vencidas para archivar."); return; }
+    const antes = vencidas.map(t=>[t,t.status]);
+    vencidas.forEach(t=>t.status="archivada"); render();
+    try{ await Promise.all(vencidas.map(t=>col.doc(t.id).update({status:"archivada", updatedAt:Date.now()}))); showNote(vencidas.length+" tarea(s) vencida(s) archivada(s). No se ha borrado nada."); }
+    catch(err){ antes.forEach(([t,st])=>t.status=st); render(); showNote("No se pudieron archivar todas. Vuelve a intentarlo."); }
+  });
   $("#list").addEventListener("click", async e=>{
     const c = e.target.closest("[data-cycle]"), a = e.target.closest("[data-ask]"),
           d = e.target.closest("[data-del]"), x = e.target.closest("[data-cancel]");
     if (a){ confirmId = a.dataset.ask; renderList(); return; }
     if (x){ confirmId = null; renderList(); return; }
     if (!col) return;
+    const ar = e.target.closest("[data-archivar]");
+    if (ar){
+      const t = tasks.find(t=>t.id===ar.dataset.archivar); if(!t) return;
+      const antes = t.status;
+      t.status = antes==="archivada" ? "pendiente" : "archivada"; render();
+      try{ await col.doc(t.id).update({status:t.status, updatedAt:Date.now()}); showNote(antes==="archivada"?"Tarea desarchivada.":"Tarea archivada. No se ha borrado."); }
+      catch(err){ t.status = antes; render(); showNote("No se pudo archivar. Vuelve a intentarlo."); }
+      return;
+    }
     if (c){
       const t = tasks.find(t=>t.id===c.dataset.cycle); if(!t) return;
-      const next = STATES[(STATES.indexOf(t.status)+1)%STATES.length];
+      const ciclo = ["pendiente","encurso","hecha"]; const next = ciclo[(ciclo.indexOf(t.status)+1)%ciclo.length];
       t.status = next; render();
       try{ await col.doc(t.id).update({status:next, updatedAt:Date.now()}); showNote(""); }
       catch(err){ showNote("No se pudo guardar el cambio. Revisa la conexión y vuelve a intentarlo."); }
@@ -1007,52 +1031,9 @@ details.card summary{cursor:pointer;list-style:none} details.card summary::-webk
   }
 
   /* ---------- Fondo monetario en directo ---------- */
-  const FONDO_ID = "1-RkNVOnYj92pVR6-uo5ZhGg5FcpRkUK1kZqy_pj8ynk";
-  const eur = v => { const m = String(v).replace(/\s/g,"").match(/-?[\d.]+(,\d+)?(?=€)/); return m ? parseFloat(m[0].replace(/\./g,"").replace(",", ".")) : null; };
-  const fmtEur = n => n.toLocaleString("es-ES",{style:"currency",currency:"EUR"});
-  function parseFondo(text){
-    const secs = String(text).split("### Sheet Name:");
-    const sec = secs.find(x => /^\s*RESUMEN/i.test(x)) || "";
-    let total = null, objetivo = null;
-    for (const line of sec.split("\n")){
-      if (!line.trim().startsWith("|")) continue;
-      const cells = line.split("|").slice(1,-1).map(c => c.replace(/\\/g,"").replace(/\[merged\]/g,"").trim());
-      if (!cells.length) continue;
-      const first = cells[0].toUpperCase();
-      const firstEur = cells.slice(1).map(eur).find(n => n !== null);
-      if (total === null && first === "TOTAL" && firstEur !== undefined) total = firstEur;
-      if (objetivo === null && first.startsWith("OBJETIVO") && firstEur !== undefined) objetivo = firstEur;
-    }
-    return (total === null) ? null : {total, objetivo};
-  }
   async function loadFondo(){
     const box = $("#fondo-live");
-    const m = mcp || (window.claude && window.claude.use ? await window.claude.use("mcp") : null);
-    if (!m){ box.textContent = "Sin conexión: no se puede ver el saldo. Recarga la página."; return; }
-    try{
-      const res = await m.callTool("Google Drive", "read_file_content", {fileId: FONDO_ID}, {cache:{staleTime:600000, gcTime:3600000}});
-      const p = res.payload;
-      const text = p && typeof p === "object" && "fileContent" in p ? p.fileContent : (typeof p === "string" ? p : "");
-      const f = parseFondo(text);
-      if (!f){ box.textContent = "No encuentro el total en la pestaña RESUMEN. Ábrela para verlo."; return; }
-      box.className = "live";
-      if (f.objetivo){
-        const pct = Math.max(0, Math.min(100, f.total / f.objetivo * 100));
-        box.innerHTML = `<span><span class="fig">${fmtEur(f.total)}</span> <span class="of">de ${fmtEur(f.objetivo)} · ${pct.toLocaleString("es-ES",{maximumFractionDigits:1})} %</span></span><span class="bar" role="img" aria-label="${pct.toFixed(1)} % del objetivo"><i style="width:${pct}%"></i></span>`;
-      } else {
-        box.innerHTML = `<span class="fig">${fmtEur(f.total)}</span>`;
-      }
-    }catch(err){
-      const c = err && err.code;
-      box.className = "live muted";
-      if (c==="approval_required"||c==="consent_required"){
-        box.innerHTML = ""; box.append("El panel necesita permiso para leer tu Google Drive. ");
-        const b=document.createElement("button"); b.type="button"; b.className="mini"; b.textContent="Dar permiso"; b.onclick=loadFondo; box.append(b);
-      } else if (c==="needs_reauth") box.textContent = "Vuelve a conectar Google Drive en Ajustes → Conectores.";
-      else if (c==="server_not_connected"||c==="server_not_found") box.textContent = "Conecta Google Drive en Ajustes → Conectores para ver el saldo.";
-      else if (c==="not_in_manifest") box.textContent = "Has desactivado Google Drive para este panel.";
-      else box.textContent = "No se ha podido leer la hoja ahora mismo.";
-    }
+    box.textContent = "Objetivo de ahorro: 2.000 €. Aquí no se enseña el saldo.";
   }
 
   /* ---------- Dinero (hoja HAIZEA FINANZAS, solo lectura) ---------- */
@@ -1072,18 +1053,15 @@ details.card summary{cursor:pointer;list-style:none} details.card summary::-webk
     const m = mcp || (window.claude && window.claude.use ? await window.claude.use("mcp") : null);
     if (!m){ dineroErr = "Sin conexión: no se puede ver tus finanzas. Recarga la página."; renderDinero(); return; }
     try{
-      const [pat, pre, cua] = await Promise.all([leerRango(m,"PATRIMONIO!A1:P45"), leerRango(m,"PRESUPUESTO!A1:I31"), leerRango(m,"CUADRE!A1:F12")]);
-      const head = pat.find(r => r && r[0]==="CUENTA") || [], iHoy = head.lastIndexOf("HOY"), iMes = iHoy-2;
-      const cuentas = ["KUTXABANK PERSONAL","REVOLUT PERSONAL","REVOLUT CONJUNTA","Cash","FM","CTV","BASQUEPENSIONES 60","Seguro de vida"].map(n=>{const r=fila(pat,n);return r?{n, v:num(r[iHoy])}:null}).filter(Boolean);
-      const tot = fila(pat,"PATRIMONIO TOTAL")||[], disp = fila(pat,"Disponible (cuentas")||[], vari = fila(pat,"Variación del mes")||[];
+      /* Sin saldos: no se lee PATRIMONIO ni ninguna cuenta; solo presupuesto y fecha de cuadre. */
+      const [pre, cua] = await Promise.all([leerRango(m,"PRESUPUESTO!A1:I31"), leerRango(m,"CUADRE!A1:F12")]);
       const ini = pre.findIndex(r=>r&&r[0]==="Grupo"), fin = pre.findIndex(r=>r&&r[0]==="Total");
       const grupos = (ini>=0&&fin>ini) ? pre.slice(ini+1, fin).map(r=>({g:r[0], tope:num(r[5]), gastado:num(r[6]), queda:num(r[7]), pct:pctN(r[8])})).filter(x=>x.tope>0) : [];
       const total = fin>=0 ? {tope:num(pre[fin][5]), gastado:num(pre[fin][6]), queda:num(pre[fin][7]), pct:pctN(pre[fin][8])} : null;
       const mesR = fila(pre,"Mes que quieres revisar"); const mes = mesR ? parseInt(mesR[1],10) : (new Date().getMonth()+1);
       const sobra = fila(pre,"Te sobra al mes ahora"), sobraT = fila(pre,"Te sobraría cumpliendo");
       const cuadre = cua.slice(1).filter(r=>r&&r[0]&&r[2]).map(r=>({n:r[0], dif:num(r[3]), f:r[4]||""}));
-      const fin31 = fila(pat,"A 31/12"), disp31 = fila(pat,"De eso, disponible");
-      dinero = {cuentas, total:num(tot[iHoy]), disp:num(disp[iHoy]), vari:num(vari[iMes]) , varTxt: vari[iMes], grupos, totalPres: total, mes, sobra: sobra?num(sobra[1]):null, sobraT: sobraT?num(sobraT[1]):null, cuadre, fin31: fin31?num(fin31[1]):null, disp31: disp31?num(disp31[1]):null, hora: new Date()};
+      dinero = {grupos, totalPres: total, mes, sobra: sobra?num(sobra[1]):null, sobraT: sobraT?num(sobraT[1]):null, cuadre, hora: new Date()};
       dineroErr = "";
     }catch(err){
       const c = err && err.code;
@@ -1113,21 +1091,17 @@ details.card summary{cursor:pointer;list-style:none} details.card summary::-webk
     const malCuadre = d.cuadre.filter(c=>Math.abs(c.dif)>=0.02);
     const fechaC = d.cuadre.map(c=>c.f).filter(Boolean).sort((a,b)=>b.split("/").reverse().join("").localeCompare(a.split("/").reverse().join("")))[0]||"";
     box.innerHTML = `
-      <div class="card"><h3>Ahora</h3><div class="big">${fmtEur(d.disp)}</div><div class="sub">disponible (cuentas + fondo monetario)</div>
-        <div class="sub">Patrimonio total: <b>${fmtEur(d.total)}</b> · este mes ${signo(d.vari)}</div>
-        <div class="sub act">${(() => { const fs = d.cuadre.map(c=>c.f).filter(Boolean).map(f=>f.split("/").reverse().join("")).sort(); const corta = s => s ? s.slice(6,8)+"/"+s.slice(4,6) : ""; const h = d.hora ? d.hora.toLocaleTimeString("es-ES",{hour:"2-digit",minute:"2-digit"}) : ""; return (fs.length ? `Actualizado con el banco: ${fs[0]===fs[fs.length-1] ? "el "+corta(fs[0]) : "entre el "+corta(fs[0])+" y el "+corta(fs[fs.length-1])}` : "Sin fecha de actualización en CUADRE") + (h ? ` · leído de la hoja a las ${h}` : ""); })()}</div>
-        <table>${d.cuentas.map(c=>{ const q = d.cuadre.find(x=>x.n===c.n); const f = q&&q.f ? q.f.slice(0,5) : ""; return `<tr><td>${esc(NOMBRE_CTA[c.n]||c.n)}${f?` <small class="fch">al ${esc(f)}</small>`:""}</td><td class="n">${fmtEur(c.v)}</td></tr>`; }).join("")}</table></div>
       <div class="card"><h3>Presupuesto de ${esc(mesN)}</h3>
         ${d.totalPres?`<div><span class="big" style="font-size:1.6rem">${fmtEur(d.totalPres.gastado)}</span> <span class="sub">de ${fmtEur(d.totalPres.tope)} · te quedan ${fmtEur(d.totalPres.queda)}</span></div><span class="bar"><i class="${barCls(d.totalPres.pct)}" style="width:${Math.min(100,d.totalPres.pct)}%"></i></span>`:""}
         <div class="pres">${d.grupos.map(g=>`<div class="fila"><div class="top"><span>${esc(g.g)}</span><span>${fmtEur(g.gastado)} / ${fmtEur(g.tope)}</span></div><span class="bar"><i class="${barCls(g.pct)}" style="width:${Math.min(100,g.pct)}%"></i></span></div>`).join("")}</div>
-        <div class="sub">El mes se cambia en la pestaña PRESUPUESTO de la hoja.</div></div>
+        <div class="sub">El mes se cambia en la pestaña PRESUPUESTO de la hoja.${fechaC?` Cuadre comprobado el ${esc(fechaC)}.`:" Sin fecha de cuadre en la hoja."} Leído a las ${d.hora.toLocaleTimeString("es-ES",{hour:"2-digit",minute:"2-digit"})}.</div></div>
       <div class="card"><h3>Ahorro y previsión</h3>
         ${d.sobra!=null?`<div class="sub">Te sobra al mes ahora: <b>${fmtEur(d.sobra)}</b>${d.sobraT!=null?` · cumpliendo los topes: <b>${fmtEur(d.sobraT)}</b>`:""}</div>`:""}
-        ${d.fin31!=null?`<div>A 31/12 tendrías <b>${fmtEur(d.fin31)}</b>${d.disp31!=null?`, de los que <b>${fmtEur(d.disp31)}</b> disponibles`:""}.</div>`:""}
-        <div class="${malCuadre.length?"mal":"ok"}">${malCuadre.length?`No cuadra: ${malCuadre.map(c=>esc(c.n)+" ("+fmtEur(c.dif)+")").join(", ")}`:`Todo cuadra con el banco`}${fechaC?` · comprobado el ${esc(fechaC)}`:""}</div>
+        <div class="${malCuadre.length?"mal":"ok"}">${malCuadre.length?`No cuadra en: ${malCuadre.map(c=>esc(c.n)).join(", ")}. Revisa esas filas en CUADRE.`:`Todo cuadra`}${fechaC?` · comprobado el ${esc(fechaC)}`:" · sin fecha de cuadre en la hoja"}</div>
+        <div class="sub">Aquí no se enseñan saldos de cuentas, solo presupuesto, topes y fecha de cuadre.</div>
         <div class="sub">Datos de tu hoja, leídos a las ${d.hora.toLocaleTimeString("es-ES",{hour:"2-digit",minute:"2-digit"})}. <button type="button" class="mini" data-din-ok>Actualizar</button></div></div>`;
     hoy.className = "";
-    hoy.innerHTML = `<div class="big" style="font-size:1.6rem">${fmtEur(d.disp)}</div><div style="color:var(--muted);font-size:.85rem">disponible</div>${d.totalPres?`<div style="font-size:.9rem">${esc(mesN.charAt(0).toUpperCase()+mesN.slice(1))}: ${fmtEur(d.totalPres.gastado)} de ${fmtEur(d.totalPres.tope)}</div><span class="bar"><i class="${barCls(d.totalPres.pct)}" style="width:${Math.min(100,d.totalPres.pct)}%"></i></span>`:""}<div class="acts"><button type="button" class="mini" data-go="dinero">Ver Dinero</button></div>`;
+    hoy.innerHTML = `${d.totalPres?`<div style="font-size:.9rem">${esc(mesN.charAt(0).toUpperCase()+mesN.slice(1))}: ${fmtEur(d.totalPres.gastado)} de ${fmtEur(d.totalPres.tope)}</div><span class="bar"><i class="${barCls(d.totalPres.pct)}" style="width:${Math.min(100,d.totalPres.pct)}%"></i></span>`:""}<div class="acts"><button type="button" class="mini" data-go="dinero">Ver Dinero</button></div>`;
   }
   document.addEventListener("click", ev=>{ if (ev.target.closest("[data-din-ok]")) loadDinero(); });
 
@@ -1410,6 +1384,28 @@ details.card summary{cursor:pointer;list-style:none} details.card summary::-webk
   function renderHoy(){
     if (typeof exams === "undefined") return;
     const ag = $("#hoy-agenda"), tk = $("#hoy-tareas"), ex = $("#hoy-examen");
+    // Foco de enero: examen, temas de la semana, clase de coche e IKEA/plazos cercanos
+    const foco = $("#hoy-foco");
+    if (foco){
+      const hoyIso = now.getFullYear()+"-"+String(now.getMonth()+1).padStart(2,"0")+"-"+String(now.getDate()).padStart(2,"0");
+      const temas = hoyIso<="2026-12-20" ? "Temas 1–12 de Gobierno Vasco + casos parte B"
+        : hoyIso<="2026-12-27" ? "Temas 13–24 (descanso 24–25) + casos parte B"
+        : hoyIso<="2027-01-03" ? "Temas 25–34 (descanso 31 y 1) + casos parte B"
+        : hoyIso<="2027-01-10" ? "Puntos flojos y simulacros A+B"
+        : hoyIso<="2027-01-16" ? "Repaso ligero hasta el examen"
+        : "";
+      const plazos = [["2026-12-17","IKEA cocina: llamada 10:45"],["2026-12-29","Último día: inscripción Estado C1"],["2026-12-31","Último día: aportación cuenta vivienda"],["2027-01-16","Examen Gobierno Vasco Administrativo, BEC 10:00 y 16:00"]]
+        .map(([f,t])=>[dayDiff(f),t]).filter(([d])=>d!==null&&d>=0&&d<=14);
+      const clase = (todayEvents||[]).find(e=>/autoescuela|clase práctica/i.test(e.title||""));
+      const dEx = dayDiff("2027-01-16");
+      const filas = [];
+      if (dEx!==null&&dEx>=0) filas.push(`<li><span class="w soon">${dEx} d</span><span><strong>Gobierno Vasco Administrativo</strong> · 16/01, BEC, 10:00 y 16:00</span></li>`);
+      if (temas) filas.push(`<li><span class="w">Estudio</span><span>${esc(temas)}</span></li>`);
+      if (clase) filas.push(`<li><span class="w">${esc(clase.time||"Hoy")}</span><span>Clase de coche hoy</span></li>`);
+      plazos.forEach(([d,t])=>{ if (!/Gobierno Vasco/.test(t)) filas.push(`<li><span class="w ${d<=2?"late":"soon"}">${d===0?"Hoy":d===1?"Mañana":d+" d"}</span><span>${esc(t)}</span></li>`); });
+      foco.className = filas.length ? "" : "vacio";
+      foco.innerHTML = filas.length ? `<ul>${filas.join("")}</ul><div class="acts"><a class="mini pri" href="../tests/" target="_blank" rel="noopener">Practicar ↗</a><button type="button" class="mini" data-go="practico">Práctico</button><button type="button" class="mini" data-go="casa">Cocina IKEA</button></div>` : "Sin foco de enero ahora mismo.";
+    }
     // Agenda
     if (todayEvents){
       const evs = todayEvents.slice().sort((a,b)=>(a.time||"00:00").localeCompare(b.time||"00:00"));
@@ -1418,7 +1414,7 @@ details.card summary{cursor:pointer;list-style:none} details.card summary::-webk
     } else if (calError){ ag.className = "vacio"; ag.textContent = calError; }
     // Tareas
     if (tasksLoaded || !col){
-      const act = tasks.filter(t=>t.status!=="hecha");
+      const act = tasks.filter(t=>t.status!=="hecha"&&t.status!=="archivada");
       const hoyT = act.filter(t=>{const d=dayDiff(t.due);return d!==null&&d<=1}).sort((a,b)=>a.due.localeCompare(b.due));
       const curso = act.filter(t=>t.status==="encurso"&&!hoyT.includes(t));
       const rows = hoyT.map(t=>{const d=dayDiff(t.due);return `<li><span class="w ${d<0?"late":"soon"}">${d<0?"Vencida":d===0?"Hoy":"Mañana"}</span><span>${esc(t.title)}</span></li>`})
@@ -1468,5 +1464,5 @@ details.card summary{cursor:pointer;list-style:none} details.card summary::-webk
   });
 })();
 </script>
-<script src="modulos.js?v=11"></script>
-<script src="casa.js"></script>
+<script src="modulos.js?v=12"></script>
+<script src="casa.js?v=2"></script>

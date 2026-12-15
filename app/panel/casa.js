@@ -77,7 +77,7 @@
     try { m = window.claude && window.claude.use ? await window.claude.use("mcp") : null; } catch (e) { m = null; }
     if (!m) { error = "Sin conexión con tu hoja. Recarga la página."; pintar(); return; }
     try {
-      const [ini, cas] = await Promise.all([leer(m, "INICIO!A1:F47"), leer(m, "'CASAS QUE MIRO'!A5:Z500")]);
+      const [ini, cas] = await Promise.all([leer(m, "INICIO!A1:F47"), leer(m, "'CASAS QUE MIRO'!A5:Z2000")]);
       const iOp = ini.findIndex(r => r && r[0] === "Oposición");
       const iFin = ini.findIndex(r => r && String(r[0] || "").startsWith("🏘"));
       const opos = [];
@@ -91,13 +91,13 @@
         n: String(r[0]).replace(/^⭐\s*/, ""), fav: String(r[0]).startsWith("⭐") || r[21] === "Favorita",
         link: (String(r[2] || "").match(/https?:\S+/) || [""])[0], precio: num(r[3]), m2: r[4], hab: r[6], est: r[7],
         reforma: num(r[8]), total: num(r[10]), ahorro: num(r[13]),
-        sola: si(r[14]), c2: si(r[15]), c1: si(r[16]), mejor: si(r[17]), min: r[18], ver: r[19], estado: r[21] || "", venta: si(r[22]), muni: r[23] || ""
+        sola: si(r[14]), c2: si(r[15]), c1: si(r[16]), mejor: si(r[17]), min: r[18], ver: r[19], estado: r[21] || "", venta: si(r[22]), hoySola: si(r[23]), muni: r[24] || ""
       })).filter(c => !/retirad|descartad/i.test(c.estado));
       const rango = g => { const xs = opos.filter(o => o.g === g).map(o => o.d2036); return xs.length ? [Math.min(...xs), Math.max(...xs)] : null; };
       const mejor = opos.slice().sort((a, b) => b.d2036 - a.d2036)[0];
       const parMax = num(par[3]);
       datos = {
-        ctv: num(fila(ini, "Tienes")[1]), desgrava: num(fila(ini, "Te desgravas")[1]),
+        desgrava: num(fila(ini, "Te desgravas")[1]),
         mete: num(mete[1]), plazo: plazo[1] || "", queda: plazo[2] || "",
         opos, casas,
         casos: [
@@ -126,7 +126,7 @@
     const fin = new Date().getMonth() === 11 || new Date().getMonth() === 10;
     el.innerHTML = `
       <div class="card"><h3>Cuenta vivienda</h3>
-        <div class="ctv"><b>${eur(d.ctv)}</b><span>ahorrado</span><b>${eur(d.desgrava)}</b><span>te desgravas este año</span><span>Límite para comprar: <strong>${esc(d.plazo)}</strong> (${esc(d.queda)})</span></div>
+        <div class="ctv"><b>${eur(d.desgrava)}</b><span>te desgravas este año</span><span>Límite para comprar: <strong>${esc(d.plazo)}</strong> (${esc(d.queda)})</span></div>
         ${d.mete > 0 && fin ? `<div class="accion">👉 Mete ${eur(d.mete)} antes del 31/12 para desgravarte lo máximo (cada 100 € = 23 € menos de impuestos)</div>` : ""}
       </div>
       <div class="card"><h3>¿Qué casa me puedo comprar?</h3><p class="note">Toca un caso para ver qué casas de las que miras entran.</p>
@@ -138,13 +138,14 @@
             <span class="cuando">${esc(c.cuando)}</span>
             <span class="n">${n ? "🏠 " + n + " casa" + (n === 1 ? "" : "s") + " de tu lista" : "Ninguna de tu lista"}</span></button>`;
         }).join("")}</div>
-        <p class="aviso">El sueldo de tu pareja está puesto como ejemplo (1.500 €). Pon el real en AJUSTES para que los casos «con tu pareja» salgan bien.</p>
+        <p class="aviso">El sueldo de tu pareja en AJUSTES es estimado hasta que pongas el real; los casos «con tu pareja» dependen de ese supuesto. Cada casa enseña siempre los tres escenarios: hoy sola, en 2036 y ya con tu pareja + venta.</p>
       </div>
       <div class="card" id="cc-lista" style="scroll-margin-top:60px"><h3>${esc(caso.q)} · ${entran.length} casa${entran.length === 1 ? "" : "s"}</h3>
         ${caso.aprox ? `<p class="note">Aproximado: entra si el total (compra + reforma + gastos) no pasa de ${eur(caso.max)}.</p>` : ""}
         ${entran.length ? `<ul class="casas">${entran.slice(0, 40).map(c => `<li>
             <span class="t">${c.fav ? '<span class="fav">★</span> ' : ""}${c.link ? `<a href="${esc(c.link)}" target="_blank" rel="noopener">${esc(c.n)}</a>` : esc(c.n)}</span>
-            <span class="d">${eur(c.precio)}${c.m2 ? " · " + esc(c.m2) + " m²" : ""}${c.hab ? " · " + esc(c.hab) + " hab." : ""}${c.min ? " · " + esc(c.min) + " min a Trápaga" : ""}${c.est ? " · " + esc(c.est) : ""}${c.reforma ? " · reforma " + eur(c.reforma) : ""}</span>
+            <span class="d">${eur(c.precio)}${c.m2 ? " · " + esc(c.m2) + " m²" : ""}${c.hab ? " · " + esc(c.hab) + " hab." : ""}${c.min ? " · " + esc(c.min) + " min a Trápaga" : ""}${c.est ? " · " + esc(c.est) : ""}</span>
+            <span class="d">Hoy, tú sola: ${c.hoySola ? "sí" : "no"} · En 2036: ${c.c2 ? "sí con plaza C2" : c.c1 ? "sí con plaza C1" : c.mejor ? "solo con la mejor plaza" : c.sola ? "sí con tu sueldo de hoy" : "no"} · Ya, con tu pareja y la venta de su casa: ${c.venta ? "sí" : "no"}</span>
             <span class="d">Necesitas ahorrado: <strong>${eur(c.ahorro)}</strong>${c.estado ? " · " + esc(c.estado) : ""}</span>
             ${c.ver ? `<details><summary class="v">Qué preguntar</summary><span class="v">${esc(c.ver)}</span></details>` : ""}
           </li>`).join("")}</ul>${entran.length > 40 ? `<p class="note">Y ${entran.length - 40} más en la hoja.</p>` : ""}` : `<p class="note">Con este caso no te entra ninguna de las casas que tienes apuntadas.</p>`}
