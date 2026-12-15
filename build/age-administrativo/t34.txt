@@ -69,3 +69,43 @@ Q Los compromisos de gasto para ejercicios posteriores:
 - Solo los puede adquirir el Consejo de Ministros
 E El Gobierno puede modificar los porcentajes y el número de anualidades en casos especiales.
 R Ley 47/2003 art. 47
+
+Q En la fase de compromiso del gasto (D):
+= Se acuerda la realización del gasto por un importe determinado o determinable
+- Se aprueba el gasto sin conocer aún el acreedor
+- Se reconoce la obligación frente al acreedor concreto
+- Se ordena el pago a la Tesorería del Estado
+E Aprobación (A) reserva; compromiso (D) vincula con tercero; reconocimiento (O) declara la obligación exigible.
+R Ley 47/2003 art. 73
+
+Q La ordenación del pago es el acto por el que:
+= Se ordena a la Tesorería que pague una obligación reconocida
+- El centro gestor reconoce la obligación de pagar
+- La Intervención fiscaliza el expediente de gasto
+- El acreedor presenta la factura conformada
+E Tras el reconocimiento (O) viene la propuesta y ordenación del pago, y luego el pago material.
+R Ley 47/2003 arts. 73 y 75
+
+Q El control financiero permanente lo ejerce:
+= La Intervención General de la Administración del Estado sobre órganos y organismos
+- El Tribunal de Cuentas sobre todas las administraciones
+- Cada ministerio sobre sus propios centros gestores
+- La Agencia Tributaria sobre los contribuyentes
+E Junto con la función interventora y la auditoría pública forma el control interno de la IGAE.
+R Ley 47/2003 art. 157
+
+Q El Tribunal de Cuentas remite a las Cortes Generales, entre otros documentos:
+= La Declaración sobre la Cuenta General del Estado de cada ejercicio
+- El proyecto de Ley de Presupuestos Generales
+- Los escenarios presupuestarios plurianuales
+- El informe de fiscalización previa de cada gasto
+E Su función fiscalizadora culmina con la Declaración sobre la Cuenta General.
+R Ley Orgánica 2/1982 art. 13
+
+Q Los actos administrativos que adquieren compromisos de gasto por encima de los créditos autorizados son:
+= Nulos de pleno derecho
+- Anulables a instancia del acreedor
+- Válidos si el gasto es urgente
+- Válidos si se convalidan al año siguiente
+E No se pueden comprometer gastos sin crédito: nulidad de pleno derecho.
+R Ley 47/2003 art. 46

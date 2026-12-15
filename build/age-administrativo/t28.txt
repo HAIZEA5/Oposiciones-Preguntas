@@ -77,3 +77,51 @@ Q Los funcionarios que encubran las faltas consumadas muy graves o graves:
 - Responden solo si son superiores jerárquicos
 E También incurren quienes induzcan a otros a cometer faltas.
 R EBEP art. 93.2 y 93.3
+
+Q Como regla general, un funcionario no puede desempeñar un segundo puesto de trabajo en el sector público, salvo:
+= La función docente universitaria como profesor asociado, con autorización de compatibilidad
+- Cualquier puesto en una empresa pública de la misma Administración
+- Un puesto en la Administración local de su municipio de residencia
+- La actividad de concejal en un ayuntamiento de menos de 5.000 habitantes
+E La Ley 53/1984 solo admite excepciones tasadas, como la docencia universitaria a tiempo parcial.
+R Ley 53/1984 arts. 1 y 4
+
+Q La autorización de compatibilidad para una actividad privada no puede:
+= Modificar la jornada ni el horario del puesto público
+- Concederse si la actividad es por cuenta propia
+- Durar más de un año en ningún caso
+- Solicitarse antes de tomar posesión del puesto
+E La compatibilidad nunca puede alterar jornada u horario ni suponer detrimento del servicio.
+R Ley 53/1984 art. 14
+
+Q ¿Cuál de estas actividades está exceptuada del régimen de incompatibilidades y no necesita autorización?
+= La producción y creación literaria, artística o científica
+- El ejercicio libre de la abogacía por cuenta propia
+- La gerencia de una empresa familiar con empleados
+- La representación en órganos de gobierno de una sociedad mercantil
+E El art. 19 de la Ley 53/1984 exceptúa, entre otras, la creación literaria o artística y la administración del patrimonio personal o familiar.
+R Ley 53/1984 art. 19
+
+Q Un funcionario quiere trabajar por las tardes en una empresa que tiene contratos con su propio departamento. La compatibilidad:
+= Debe denegarse: no puede relacionarse con asuntos en los que interviene en su puesto público
+- Debe concederse si la jornada total no supera las 40 horas semanales
+- Debe concederse si renuncia al complemento específico
+- Solo depende de que la empresa le pague menos que la Administración
+E Está prohibida la actividad privada relacionada con los asuntos del puesto o que comprometa la imparcialidad.
+R Ley 53/1984 art. 11
+
+Q Pertenecer a consejos de administración de empresas públicas en representación de la Administración:
+= Solo puede hacerse en un máximo de dos, salvo autorización expresa del Consejo de Ministros
+- Está prohibido en todos los casos sin excepción
+- No tiene límite si no se perciben dietas por asistencia
+- Requiere autorización del órgano de personal de cada empresa
+E La Ley 53/1984 limita a dos los consejos, salvo autorización expresa del Gobierno.
+R Ley 53/1984 art. 8
+
+Q La compatibilidad para una segunda actividad pública solo puede autorizarse si la suma de jornadas:
+= No supera la máxima legal y la retribución total no excede los límites del art. 7
+- Es inferior a 60 horas semanales en todo caso
+- Se compensa con días de asuntos propios
+- La autoriza el sindicato más representativo
+E Además de no superar la jornada máxima, la retribución total tiene topes según el grupo del puesto principal.
+R Ley 53/1984 art. 7
