@@ -85,3 +85,67 @@ Q ¿Quién resuelve las discrepancias en materia de empadronamiento entre Ayunta
 - Los tribunales contencioso-administrativos, siempre.
 E Art. 74.2 (gestión) y art. 80 (comprobación y control).
 R RD 1690/1986 arts. 74.2 y 80
+
+Q ¿Quién es competente para la formación, mantenimiento, revisión y custodia del padrón municipal?
+= El Ayuntamiento.
+- El Instituto Nacional de Estadística.
+- La Diputación Foral de Bizkaia.
+- La Oficina del Censo Electoral.
+E El INE coordina los padrones y comprueba los datos para corregir errores y duplicidades (LBRL art. 17).
+R LBRL art. 17.2
+
+Q ¿Qué datos obligatorios contiene la inscripción en el padrón municipal?
+= Nombre y apellidos, sexo, domicilio habitual, nacionalidad, lugar y fecha de nacimiento y documento de identidad.
+- Solo nombre, apellidos y domicilio habitual de la persona inscrita.
+- Nombre, profesión, nivel de estudios y situación laboral y familiar.
+- Únicamente los datos necesarios para elaborar el censo electoral.
+E Para extranjeros, el número de la tarjeta de residencia o documento que lo sustituya (LBRL art. 16.2).
+R LBRL art. 16.2
+
+Q La inscripción en el padrón municipal de una persona extranjera:
+= No constituye prueba de su residencia legal en España ni le atribuye derecho alguno que no le confiera la legislación vigente.
+- Prueba su residencia legal en España a todos los efectos administrativos.
+- Le atribuye automáticamente el derecho de sufragio en elecciones municipales.
+- Solo puede hacerse si tiene autorización de residencia de larga duración.
+E Los datos del padrón sí prueban la residencia en el municipio y el domicilio habitual en él.
+R RD 1690/1986 art. 53.2
+
+Q ¿Con qué periodicidad deben renovar su inscripción padronal las personas extranjeras no comunitarias sin autorización de residencia permanente?
+= Cada dos años.
+- Cada cinco años.
+- Cada año, con la revisión anual.
+- No necesitan renovarla nunca.
+E Si no renuevan en plazo, se declara la caducidad de la inscripción y se da de baja sin audiencia previa (LBRL art. 16.1).
+R LBRL art. 16.1
+
+Q Si una persona cambia de domicilio dentro del mismo municipio, ¿qué debe hacer según el Reglamento de Población?
+= Comunicarlo al Ayuntamiento para que actualice su inscripción en el padrón.
+- Inscribirse de nuevo como si fuera un alta en otro municipio.
+- Comunicarlo solo al INE a través de la sede electrónica estatal.
+- Esperar a la revisión anual del padrón para que se corrija de oficio.
+E Las variaciones de los datos padronales deben comunicarse al Ayuntamiento (art. 68).
+R RD 1690/1986 art. 68
+
+Q La baja en el padrón de quien se traslada a otro municipio se produce:
+= Al inscribirse en el padrón del nuevo municipio, que lo comunica al de origen.
+- Solo cuando la persona lo solicita expresamente en el municipio de origen.
+- De oficio cada cinco años si no se confirma la residencia.
+- Cuando el INE detecta la duplicidad y ordena la baja automática.
+E Nadie puede estar inscrito en más de un padrón; el alta en el nuevo municipio supone la baja en el anterior.
+R RD 1690/1986 arts. 54 y 70
+
+Q ¿Pueden los Ayuntamientos ceder datos del padrón a otras administraciones públicas?
+= Sí, cuando les sean necesarios para el ejercicio de sus competencias y con las garantías de la normativa de protección de datos.
+- No, los datos del padrón son secretos y no pueden cederse nunca.
+- Solo pueden cederse datos estadísticos anonimizados de población.
+- Solo con autorización previa del Consejo de Empadronamiento en cada caso.
+E La cesión debe respetar la legislación de protección de datos personales (LBRL art. 16.3).
+R LBRL art. 16.3
+
+Q El alta por omisión de una persona que vive en el municipio sin estar inscrita y no acepta el alta de oficio requiere:
+= Expediente con audiencia del interesado e informe favorable del Consejo de Empadronamiento.
+- Solo un acuerdo del Pleno aprobado por mayoría absoluta de sus miembros.
+- La autorización previa de la Presidencia del INE en todo caso.
+- No puede hacerse: el alta siempre necesita la solicitud del interesado.
+E Si acepta expresamente por escrito, su declaración supone la baja automática en el padrón anterior (art. 73).
+R RD 1690/1986 art. 73

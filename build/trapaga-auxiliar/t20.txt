@@ -69,3 +69,67 @@ Q ¿Pueden usarse los datos del padrón que tiene el INE para expedir certificad
 - Solo para extranjeros.
 E Art. 83.3 (redacción del RD 141/2024). Los Ayuntamientos sí pueden consultar telemáticamente sus datos en el INE (art. 83.2).
 R RD 1690/1986 art. 83.3
+
+Q La revisión anual del padrón municipal se refiere a la población existente a fecha de:
+= 1 de enero de cada año.
+- 31 de diciembre de cada año.
+- 1 de marzo de cada año.
+- La fecha que fije cada Ayuntamiento.
+E La cifra resultante y la copia de datos obligatorios se remiten al INE (art. 81).
+R RD 1690/1986 art. 81
+
+Q ¿Quién aprueba las cifras oficiales de población de los municipios?
+= El Gobierno, por Real Decreto, a propuesta de la Presidencia del INE con informe favorable del Consejo de Empadronamiento.
+- Cada Ayuntamiento, por acuerdo del Pleno tras la revisión anual.
+- La Diputación Foral, para todos los municipios de su territorio.
+- El INE directamente, sin intervención de ningún otro órgano.
+E Si hay discrepancias con el Ayuntamiento, el Consejo de Empadronamiento emite informe (art. 82).
+R RD 1690/1986 art. 82.2
+
+Q El Consejo de Empadronamiento es un órgano colegiado adscrito a:
+= El Instituto Nacional de Estadística.
+- El Ministerio de Política Territorial.
+- La Federación Española de Municipios y Provincias.
+- Cada diputación foral en su territorio histórico.
+E Lo preside el Presidente del INE y en él están representadas las entidades locales (LBRL art. 17.4).
+R LBRL art. 17.4
+
+Q ¿Qué función tiene el Consejo de Empadronamiento según la LBRL?
+= Informar en las discrepancias en materia de empadronamiento y proponer actuaciones de mejora.
+- Formar y custodiar el padrón de todos los municipios del Estado.
+- Expedir los certificados y volantes de empadronamiento a la ciudadanía.
+- Aprobar las ordenanzas municipales reguladoras del padrón.
+E La Presidencia del INE resuelve las discrepancias a propuesta del Consejo (art. 80).
+R LBRL art. 17.4
+
+Q ¿Para qué remiten los Ayuntamientos al INE una copia de los datos obligatorios del padrón completo tras la revisión anual?
+= Para que el INE coordine los padrones y compruebe errores y duplicidades entre municipios.
+- Para que el INE expida los certificados de empadronamiento de ese municipio.
+- Para que el INE apruebe las ordenanzas municipales de población.
+- Para elaborar únicamente las listas del censo electoral del municipio.
+E Los datos se refieren al 1 de enero; la gestión del padrón sigue siendo municipal (art. 81).
+R RD 1690/1986 art. 81
+
+Q Las operaciones de muestreo y control del padrón que realizan los Ayuntamientos tienen por objeto:
+= Comprobar la exactitud de los datos padronales y detectar inscripciones indebidas u omisiones.
+- Elaborar el censo de población y viviendas del municipio.
+- Actualizar las listas del censo electoral de cada sección.
+- Fijar las cifras oficiales de población del municipio.
+E Se intensifican en sectores de mayor movilidad y se informa de los resultados al INE (art. 77).
+R RD 1690/1986 art. 77
+
+Q En la formación del censo de población, los Ayuntamientos:
+= Colaboran con el INE cuando este se lo pide, sin que el censo sea competencia municipal.
+- Forman el censo de su municipio y lo remiten al INE para su aprobación.
+- Pueden negarse a colaborar por ser el padrón competencia municipal.
+- Solo colaboran los municipios de más de 20.000 habitantes.
+E La formación del censo corresponde en exclusiva al INE (art. 79).
+R RD 1690/1986 art. 79
+
+Q Los datos censales están sujetos a:
+= Secreto estadístico.
+- Publicidad activa en la sede electrónica.
+- Acceso libre de cualquier persona interesada.
+- Cesión obligatoria a los partidos políticos.
+E No pueden utilizarse para fines distintos de los estadísticos (art. 79).
+R RD 1690/1986 art. 79

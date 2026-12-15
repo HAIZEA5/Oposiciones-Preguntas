@@ -1,0 +1,103 @@
+Q ¿Qué órgano aprueba las ordenanzas y reglamentos municipales según el art. 22.2.d de la LBRL?
+= El Pleno de la corporación.
+- El Alcalde, mediante bando.
+- La Junta de Gobierno Local.
+- La Comisión Informativa competente.
+E Es una atribución indelegable del Pleno en los municipios de régimen común.
+R LBRL art. 22.2.d
+
+Q El procedimiento de aprobación de las ordenanzas locales, según el art. 49 de la LBRL, comienza con:
+= La aprobación inicial por el Pleno.
+- La aprobación definitiva por el Alcalde.
+- La información pública previa a cualquier acuerdo.
+- El informe favorable de la diputación foral.
+E Después hay información pública y audiencia por un mínimo de treinta días para reclamaciones y sugerencias.
+R LBRL art. 49
+
+Q El plazo de información pública y audiencia en la aprobación de una ordenanza, según el art. 49.b de la LBRL, es de:
+= Un mínimo de treinta días.
+- Quince días hábiles en todo caso.
+- Dos meses desde la aprobación inicial.
+- Diez días naturales improrrogables.
+E En ese plazo las personas interesadas pueden presentar reclamaciones y sugerencias.
+R LBRL art. 49.b
+
+Q Si no se presenta ninguna reclamación ni sugerencia en el plazo de información pública de una ordenanza:
+= Se entiende definitivamente adoptado el acuerdo provisional de aprobación inicial.
+- Debe aprobarse de nuevo por el Pleno por mayoría absoluta.
+- La ordenanza queda sin efecto y debe reiniciarse el procedimiento.
+- La aprueba definitivamente el Alcalde mediante resolución.
+E Si hay reclamaciones, el Pleno las resuelve y aprueba definitivamente el texto (art. 49.c).
+R LBRL art. 49
+
+Q Las ordenanzas locales, según el art. 70.2 de la LBRL, entran en vigor:
+= Cuando se ha publicado completamente su texto en el boletín oficial y ha transcurrido el plazo del art. 65.2.
+- Al día siguiente de su aprobación definitiva por el Pleno municipal, sin necesidad de publicación en boletín oficial.
+- Cuando se publican en el tablón de anuncios del Ayuntamiento y en la sede electrónica municipal correspondiente.
+- A los treinta días naturales de su aprobación inicial por el Pleno, tras la información pública y audiencia.
+E El plazo del art. 65.2 es de quince días hábiles desde la recepción del acuerdo por la Administración estatal y la autonómica.
+R LBRL art. 70.2
+
+Q ¿Qué diferencia hay entre una ordenanza y un reglamento local?
+= La ordenanza regula relaciones con la ciudadanía; el reglamento, la organización y funcionamiento interno.
+- La ordenanza la aprueba el Alcalde mediante resolución y el reglamento lo aprueba el Pleno de la corporación.
+- El reglamento tiene rango de ley formal y la ordenanza es un mero acto administrativo de aplicación general.
+- No hay diferencia alguna: son dos nombres equivalentes de la misma clase de norma aprobada por la entidad local.
+E Ambos son normas locales aprobadas por el Pleno; el reglamento orgánico regula la organización municipal.
+R LBRL arts. 22.2.d y 49
+
+Q El Reglamento Orgánico municipal regula principalmente:
+= La organización y funcionamiento de los órganos del Ayuntamiento.
+- Las tasas y precios públicos por los servicios municipales.
+- Las infracciones y sanciones en materia de convivencia ciudadana.
+- El régimen de licencias urbanísticas del municipio.
+E Su aprobación requiere mayoría absoluta del número legal de miembros del Pleno (LBRL art. 47.2.f).
+R LBRL art. 47.2.f
+
+Q Los bandos del Alcalde, según la LBRL y el ROF, sirven para:
+= Recordar el cumplimiento de normas y adoptar medidas de ordenación y policía en casos urgentes, entre otros fines.
+- Aprobar ordenanzas fiscales y modificar tributos locales sin intervención del Pleno de la corporación municipal.
+- Modificar el Reglamento Orgánico y las ordenanzas aprobadas por el Pleno cuando concurran razones de urgencia.
+- Crear tributos locales de nueva implantación y establecer bonificaciones fiscales en el término municipal.
+E El Alcalde puede dictar bandos en el ejercicio de sus atribuciones (LBRL art. 21.1.e).
+R LBRL art. 21.1.e
+
+Q Antes de elaborar un proyecto de ordenanza, según el art. 133.1 de la Ley 39/2015, la Administración debe:
+= Sustanciar una consulta pública previa sobre los problemas que se pretenden solucionar y la necesidad de la norma.
+- Aprobar inicialmente el texto por el órgano competente y someterlo después al trámite de información pública.
+- Pedir informe favorable y vinculante a la diputación foral correspondiente antes de iniciar su elaboración.
+- Publicar el proyecto completo en el boletín oficial del territorio histórico para conocimiento general previo.
+E La consulta previa puede omitirse en los supuestos del art. 133.4, como normas presupuestarias u organizativas.
+R Ley 39/2015 art. 133.1
+
+Q Los principios de buena regulación del art. 129 de la Ley 39/2015 incluyen:
+= Necesidad, eficacia, proporcionalidad, seguridad jurídica, transparencia y eficiencia.
+- Únicamente legalidad, jerarquía normativa y publicidad de las normas.
+- Solo proporcionalidad y seguridad jurídica en normas sancionadoras.
+- Necesidad, oportunidad política y conveniencia administrativa.
+E Se aplican también al ejercicio de la potestad reglamentaria de las entidades locales.
+R Ley 39/2015 art. 129
+
+Q Contra las disposiciones administrativas de carácter general, como una ordenanza, según el art. 112.3 de la Ley 39/2015:
+= No cabe recurso en vía administrativa.
+- Cabe recurso de alzada ante el Pleno de la corporación.
+- Cabe recurso potestativo de reposición ante el Alcalde.
+- Cabe recurso de alzada ante la diputación foral.
+E Solo cabe impugnarlas directamente ante la jurisdicción contencioso-administrativa.
+R Ley 39/2015 art. 112.3
+
+Q Las ordenanzas fiscales se rigen, en cuanto a su aprobación y publicación, por:
+= La normativa de haciendas locales, con las especialidades que esta establece.
+- Únicamente el procedimiento general del art. 49 de la LBRL.
+- El Reglamento Orgánico de cada Ayuntamiento en exclusiva.
+- La Ley 39/2015, sin especialidad alguna para tributos locales.
+E En Bizkaia, la Norma Foral 9/2005 de Haciendas Locales regula su procedimiento.
+R LBRL art. 49 y NF 9/2005
+
+Q ¿Puede una ordenanza municipal establecer infracciones y sanciones?
+= Sí, en el ámbito de las competencias locales y con los límites de la LBRL y la ley sectorial.
+- No, la potestad sancionadora en el ámbito local solo puede ejercerse mediante norma con rango de ley formal.
+- Solo si lo autoriza expresamente la diputación foral mediante acuerdo adoptado por su órgano competente.
+- Únicamente en las ordenanzas fiscales reguladoras de los tributos y demás ingresos de derecho público locales.
+E La LBRL fija límites a las multas por infracción de ordenanzas según la población del municipio (art. 141).
+R LBRL arts. 139-141
