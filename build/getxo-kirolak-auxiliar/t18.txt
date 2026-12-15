@@ -141,3 +141,99 @@ Q La caché del navegador sirve para:
 - Registrar las descargas
 E Borrar la caché puede ayudar cuando una página no se muestra actualizada.
 R Navegación
+
+Q En un buscador, escribir varias palabras sin operadores suele devolver páginas que:
+= Contienen esas palabras, ordenadas por relevancia según el buscador
+- Contienen exactamente esa frase en el mismo orden
+- Han sido revisadas y aprobadas por una Administración
+- Solo proceden de sitios web oficiales y verificados
+E Sin comillas no se busca la frase exacta: el buscador ordena por relevancia.
+R Búsqueda en internet
+
+Q La extensión de un dominio como «.gob.es» o «.eus» puede ayudar a valorar:
+= Quién es el titular del sitio y, con ello, su posible fiabilidad
+- La velocidad a la que se cargará la página en el navegador
+- El número de visitas que recibe la página cada día
+- Si la página contiene publicidad o no la contiene
+E El dominio orienta sobre la fuente: no es lo mismo un sitio oficial que uno desconocido.
+R Evaluación de la información
+
+Q Un marcador o favorito del navegador permite:
+= Guardar la dirección de una página para volver a ella sin teclearla
+- Bloquear la publicidad de las páginas que se visitan
+- Traducir automáticamente el contenido de una página
+- Descargar todos los documentos enlazados en una página
+E Los favoritos guardan direcciones de uso frecuente, organizables en carpetas.
+R Navegadores
+
+Q El historial del navegador es:
+= El registro de las páginas visitadas, que puede consultarse y borrarse
+- La lista de contraseñas guardadas en el navegador
+- El conjunto de archivos descargados desde internet
+- La copia de seguridad de los favoritos del usuario
+E El historial guarda las visitas; la navegación privada no lo registra en el equipo.
+R Navegadores
+
+Q Para afinar una búsqueda con demasiados resultados, una estrategia adecuada es:
+= Añadir términos más específicos o usar filtros y operadores de búsqueda
+- Escribir la búsqueda en mayúsculas para darle prioridad
+- Repetir la misma búsqueda varias veces seguidas
+- Usar una sola palabra muy general en la búsqueda
+E Más términos precisos y operadores (comillas, site:, filetype:, -) reducen el ruido.
+R Búsqueda en internet
+
+Q La fecha de publicación o actualización de una página es un criterio importante porque:
+= La información puede haber quedado desactualizada con el tiempo
+- Las páginas antiguas siempre contienen información falsa
+- Los buscadores solo muestran páginas de este año
+- La fecha indica quién es el autor de la información
+E En temas que cambian (normas, plazos, precios) hay que comprobar que la información sigue vigente.
+R Evaluación de la información
+
+Q Un motor de búsqueda o buscador funciona, en esencia:
+= Indexando páginas web y devolviendo las que coinciden con la consulta, ordenadas por relevancia
+- Creando en el momento una página nueva con la respuesta
+- Preguntando a otros usuarios conectados en ese momento
+- Descargando todas las páginas de internet en el ordenador
+E El buscador consulta su índice, no recorre internet en directo en cada búsqueda.
+R Búsqueda en internet
+
+Q Las pestañas del navegador permiten:
+= Tener varias páginas abiertas a la vez en una misma ventana
+- Aumentar la velocidad de la conexión a internet
+- Guardar contraseñas de forma segura y cifrada
+- Imprimir varias páginas en una sola hoja de papel
+E Cada pestaña es una página abierta; se puede cambiar entre ellas sin cerrar ninguna.
+R Navegadores
+
+Q Si una página web no carga, una primera comprobación razonable es:
+= Revisar la conexión y que la dirección esté bien escrita
+- Borrar todos los favoritos guardados en el navegador
+- Cambiar la contraseña del correo electrónico personal
+- Desinstalar el navegador y volver a instalarlo
+E Antes de soluciones drásticas: conexión, dirección correcta y recargar la página.
+R Navegación web
+
+Q El relleno automático de formularios del navegador:
+= Completa datos guardados, por lo que conviene usarlo con cuidado en equipos compartidos
+- Envía el formulario sin que la persona lo revise antes
+- Solo funciona en páginas de Administraciones públicas
+- Impide que se puedan cometer errores al teclear
+E Ahorra tiempo, pero en un equipo compartido puede exponer datos personales.
+R Navegadores y seguridad
+
+Q Comparar la misma información en varias fuentes antes de darla por buena se llama:
+= Contrastar o verificar la información
+- Filtrar la información por fecha de publicación
+- Indexar la información en el buscador utilizado
+- Suscribirse a las fuentes de información elegidas
+E Contrastar fuentes independientes es la forma básica de detectar errores o bulos.
+R Evaluación de la información
+
+Q En la barra de direcciones, el candado junto a la dirección indica que:
+= La conexión con el sitio está cifrada mediante HTTPS
+- El sitio web es oficial y su contenido es verdadero
+- La página no contiene virus ni programas dañinos
+- El acceso a la página requiere una contraseña
+E HTTPS cifra la comunicación; no garantiza que el contenido sea veraz ni que el sitio sea quien dice ser.
+R Navegación segura
