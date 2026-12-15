@@ -1,0 +1,119 @@
+Q Supuesto 2: el ayuntamiento de Güeñes tramita un expediente sancionador por vertidos. ¿Qué ley regula el procedimiento sancionador de las Administraciones Públicas vascas?
+= La Ley 1/2023, de 16 de marzo, de la potestad sancionadora de las Administraciones Públicas Vascas
+- La Ley 39/2015 únicamente, porque la potestad sancionadora es competencia exclusiva del Estado español
+- La Ley 40/2015 únicamente, porque regula los principios y también todo el procedimiento sancionador
+- El Reglamento Orgánico Municipal de Güeñes, que regula el procedimiento sancionador en el municipio
+E La Ley 40/2015 fija los principios; el procedimiento vasco lo regula la Ley 1/2023 (tema 33).
+R Ley 1/2023; Ley 40/2015 arts. 25 a 31
+
+Q Supuesto 2: en el expediente sancionador, la persona imputada pide acceso al expediente y copias. Con carácter general:
+= Tiene derecho a acceder al expediente y obtener copias, como interesada en el procedimiento
+- Solo puede acceder cuando el expediente esté finalizado y la sanción sea firme en vía administrativa
+- Puede acceder solo a la propuesta de resolución, pero no a las actuaciones de instrucción realizadas
+- No tiene derecho de acceso, porque los expedientes sancionadores son secretos hasta la resolución
+E Es el derecho de los interesados del art. 53.1.a) de la Ley 39/2015.
+R Ley 39/2015 art. 53.1.a)
+
+Q Supuesto 2: la resolución sancionadora se notifica electrónicamente y la persona no accede a la notificación en diez días naturales. ¿Qué ocurre?
+= La notificación se entiende rechazada y el trámite se tiene por efectuado, siguiéndose el procedimiento
+- La notificación caduca y el ayuntamiento debe repetirla en papel en el domicilio de la persona interesada
+- El plazo para recurrir queda suspendido hasta que la persona acceda efectivamente al contenido notificado
+- La sanción queda anulada automáticamente por falta de notificación válida a la persona interesada sancionada
+E Es la regla del art. 43.2 de la Ley 39/2015 para notificaciones electrónicas.
+R Ley 39/2015 art. 43.2
+
+Q Supuesto 2: contra la sanción, la persona interpone recurso de alzada. ¿Cuál es el plazo general si el acto es expreso?
+= Un mes desde el día siguiente a la notificación del acto impugnado
+- Quince días desde el día siguiente a la notificación del acto impugnado
+- Dos meses desde el día siguiente a la notificación del acto impugnado
+- Tres meses desde el día siguiente a la notificación del acto impugnado
+E Si el acto no es expreso, el recurso puede interponerse en cualquier momento desde el silencio.
+R Ley 39/2015 art. 122.1
+
+Q Supuesto 2: el ayuntamiento quiere contratar la limpieza de edificios municipales por 60.000 euros estimados. ¿Puede ser contrato menor?
+= No, porque en servicios el contrato menor exige un valor estimado inferior a 15.000 euros
+- Sí, porque el contrato menor de servicios puede llegar hasta 100.000 euros de valor estimado
+- Sí, si se divide en cuatro contratos de 15.000 euros adjudicados a la misma empresa de limpieza
+- No, porque los contratos de limpieza están excluidos del ámbito de la Ley de Contratos del Sector Público
+E No puede fraccionarse el objeto para eludir los umbrales del contrato menor.
+R Ley 9/2017 art. 118
+
+Q Supuesto 2: en esa contratación, ¿quién es el órgano de contratación en un municipio como Güeñes, con carácter general?
+= La Alcaldía, y el Pleno cuando el valor estimado supera el 10 % de los recursos ordinarios del presupuesto o el umbral legal
+- La Secretaría municipal, como órgano de asistencia jurídica y fe pública de la corporación local en materia de contratación
+- La Intervención municipal, porque fiscaliza el gasto y aprueba las facturas que presenta la empresa adjudicataria del servicio
+- La Junta de Gobierno Local en todo caso, porque la Alcaldía no tiene competencias de contratación en los municipios vascos
+E Es la disposición adicional segunda de la Ley 9/2017 para entidades locales.
+R Ley 9/2017, disposición adicional 2.ª
+
+Q Supuesto 2: una empresa licitadora pide ver las ofertas de las demás antes de la adjudicación. Con carácter general:
+= No procede dar acceso a las ofertas de otros licitadores antes de la adjudicación, por confidencialidad e igualdad
+- Debe entregársele copia íntegra de todas las ofertas presentadas, en aplicación del principio de transparencia
+- Solo puede ver las ofertas económicas, pero no la documentación técnica presentada por las demás empresas licitadoras
+- Puede verlas si firma un compromiso de confidencialidad y abona la tasa municipal por expedición de copias
+E La confidencialidad de las ofertas y el secreto de las proposiciones protegen la competencia.
+R Ley 9/2017 arts. 133 y 139
+
+Q Supuesto 2: un vecino solicita por la sede electrónica un certificado de empadronamiento. ¿Quién lo expide?
+= La Secretaría del ayuntamiento o el personal con habilitación nacional que la sustituya, también por actuación automatizada
+- La Alcaldía personalmente, porque las certificaciones padronales son actos de representación legal del municipio
+- El personal de la oficina de atención ciudadana, con su firma manuscrita y el sello del registro de entrada municipal
+- El INE, a partir de los datos del padrón que obran en su poder por la interconexión electrónica en tiempo real
+E Los volantes, en cambio, son documentos puramente informativos sin esas formalidades.
+R RD 1690/1986 art. 61
+
+Q Supuesto 2: ese vecino se ha mudado a otro municipio y se da de alta en su padrón. La baja en Güeñes:
+= Se produce sin más trámite cuando el alta se comunica a través del INE al municipio de procedencia
+- Debe solicitarla expresamente en Güeñes antes de poder darse de alta en el nuevo municipio de residencia
+- La acuerda el Consejo de Empadronamiento tras oír a los ayuntamientos de origen y de destino del vecino
+- Se produce automáticamente a los dos años si no renueva su inscripción en el padrón de Güeñes
+E Es el procedimiento del art. 70 tras el RD 141/2024.
+R RD 1690/1986 art. 70
+
+Q Supuesto 2: el ayuntamiento aprueba inicialmente el presupuesto general. ¿Qué trámite sigue?
+= Exposición pública, previo anuncio en el boletín oficial, para que las personas interesadas puedan presentar reclamaciones
+- Entrada en vigor inmediata, porque la aprobación inicial del Pleno ya es definitiva a todos los efectos presupuestarios
+- Remisión a la Diputación Foral para su aprobación definitiva, como administración tutelante de los municipios de Bizkaia
+- Publicación solo en la sede electrónica municipal, sin anuncio en el Boletín Oficial de Bizkaia ni plazo de reclamaciones
+E Después el Pleno resuelve las reclamaciones y aprueba definitivamente el presupuesto.
+R Norma Foral 10/2003 arts. 14 y 15
+
+Q Supuesto 2: contra la aprobación definitiva del presupuesto municipal cabe:
+= Recurso contencioso-administrativo
+- Recurso de reposición ante el Pleno
+- Recurso de alzada ante la Diputación Foral
+- Reclamación ante la Comisión Vasca de Acceso
+E Contra la aprobación definitiva del presupuesto solo cabe recurso contencioso-administrativo.
+R Norma Foral 10/2003 art. 18
+
+Q Supuesto 2: una vecina pide información sobre un contrato municipal y el ayuntamiento se la deniega expresamente. ¿Ante quién puede reclamar?
+= Ante la Comisión Vasca de Acceso a la Información Pública, en el plazo de un mes desde la notificación
+- Ante el Consejo de Transparencia y Buen Gobierno estatal, en el plazo de un mes desde la notificación
+- Ante la Agencia Vasca de Protección de Datos, en el plazo de tres meses desde la notificación recibida
+- Ante el Pleno de la corporación, mediante recurso de reposición en el plazo de un mes desde la denegación
+E La reclamación sustituye a los recursos administrativos y es previa a la vía contenciosa.
+R Ley 19/2013 art. 24; Decreto 128/2016
+
+Q Supuesto 2: el ayuntamiento quiere modificar su Reglamento Orgánico Municipal. ¿Qué mayoría necesita en el Pleno?
+= Mayoría absoluta del número legal de miembros de la corporación
+- Mayoría simple de los miembros presentes en la sesión plenaria
+- Dos tercios del número legal de miembros de la corporación
+- Mayoría absoluta de los miembros presentes en la sesión plenaria
+E Es uno de los supuestos del art. 47.2 LBRL.
+R LBRL art. 47.2.f)
+
+Q Supuesto 2: un empleado municipal quiere presentarse a un proceso selectivo interno y alega la Ley 11/2022. La selección y formación del personal empleado público vasco se regula en:
+= El Título VI de la Ley 11/2022, de Empleo Público Vasco
+- El Título V de la Ley 11/2022, de Empleo Público Vasco
+- El Título XI de la Ley 11/2022, de Empleo Público Vasco
+- El Título XII de la Ley 11/2022, de Empleo Público Vasco
+E El Título V es adquisición y pérdida de la condición; el XI, derechos y deberes; el XII, régimen disciplinario.
+R Ley 11/2022, Títulos V, VI, XI y XII
+
+Q Supuesto 2: en la tramitación electrónica de un expediente, el ayuntamiento dicta un acto mediante actuación administrativa automatizada. ¿Es válido?
+= Sí, si está previsto y se identifica el órgano responsable a efectos de impugnación, según la Ley 40/2015
+- No, todos los actos administrativos municipales deben firmarse manuscritamente por la Alcaldía o la Secretaría
+- Solo en materia de padrón municipal, porque el RD 141/2024 lo prevé expresamente para los certificados padronales
+- Solo si la persona interesada consiente expresamente que el acto se dicte sin intervención de personal funcionario
+E La actuación automatizada se regula en los arts. 41 y 42 de la Ley 40/2015.
+R Ley 40/2015 arts. 41 y 42

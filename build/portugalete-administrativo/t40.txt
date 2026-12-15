@@ -1,0 +1,63 @@
+Q ¿Qué es Absysnet?
+= Un sistema integrado de gestión bibliotecaria (SIGB) en entorno web, de la empresa Baratz
+- Un catálogo colectivo estatal de bibliotecas públicas gestionado por el Ministerio de Cultura
+- Un formato de intercambio de registros bibliográficos que sustituye al formato MARC 21
+- Una red social de lectura para recomendar libros entre personas usuarias de bibliotecas
+E Absysnet y AbsysCloud son las versiones del SIGB Absys de Baratz.
+R Absysnet (Baratz), SIGB
+
+Q ¿Qué módulos integran habitualmente un SIGB como Absysnet?
+= Catalogación, circulación o préstamo, lectores, adquisiciones, OPAC y administración
+- Solo el catálogo en línea, porque el préstamo se gestiona en una aplicación separada
+- Contabilidad, nóminas, registro de entrada y gestión de expedientes administrativos
+- Digitalización, preservación digital y repositorio institucional de acceso abierto
+E El SIGB centraliza los procesos bibliotecarios: fondos, lectores, circulación y catálogo.
+R Absysnet (Baratz), módulos
+
+Q En Absysnet, el OPAC permite a las personas usuarias:
+= Buscar en el catálogo en línea y, según la configuración, reservar, renovar préstamos y consultar su cuenta
+- Catalogar los fondos nuevos que ingresan en la biblioteca y asignarles signatura y tejuelo
+- Dar de alta a otras personas lectoras y modificar sus datos personales y sus sanciones de préstamo
+- Configurar los permisos del personal bibliotecario y los parámetros generales del sistema de gestión
+E El OPAC es el catálogo de acceso público en línea; la gestión interna se hace en el módulo profesional.
+R Absysnet, OPAC
+
+Q ¿Con qué formato de registros bibliográficos trabaja Absysnet?
+= Con el formato MARC 21
+- Con el formato Dublin Core simple
+- Con hojas de cálculo en formato CSV
+- Con el formato PDF/A de preservación
+E La catalogación en el SIGB se estructura en campos MARC 21 bibliográficos, de autoridad y de fondos.
+R Absysnet; MARC 21
+
+Q ¿Qué protocolos permiten a Absysnet compartir registros con redes y servicios externos?
+= Z39.50, SRU/SRW y el servidor OAI-PMH, entre otros
+- Solo el correo electrónico, mediante ficheros adjuntos en PDF
+- Únicamente la descarga manual de registros en formato texto
+- El protocolo SIP2, que sirve para compartir registros bibliográficos
+E SIP2 se usa para autopréstamo y devolución automatizada, no para compartir registros.
+R Absysnet (Baratz), interoperabilidad
+
+Q En un SIGB, el módulo de circulación gestiona principalmente:
+= Préstamos, devoluciones, renovaciones, reservas y sanciones o bloqueos de lectores
+- La selección y adquisición de fondos y la gestión de presupuestos de compra de libros
+- La catalogación descriptiva y la asignación de materias y clasificación CDU a los fondos
+- La digitalización de fondos antiguos y su preservación digital a largo plazo en repositorio
+E La circulación es el servicio de préstamo en sentido amplio.
+R SIGB, módulo de circulación
+
+Q ¿Qué diferencia hay entre el registro bibliográfico y el registro de ejemplar o fondo en un SIGB?
+= El bibliográfico describe la obra o edición y el de ejemplar identifica cada copia física, con su código de barras y localización
+- El bibliográfico es el que ve el público en el OPAC y el de ejemplar solo puede consultarlo la dirección de la biblioteca municipal
+- El bibliográfico se crea en MARC 21 y el de ejemplar en Dublin Core, porque son formatos pensados para usos completamente distintos
+- No hay diferencia: en un SIGB cada ejemplar tiene su propio registro bibliográfico completo, duplicado para cada copia que exista en la red
+E Varios ejemplares de distintas bibliotecas de la red pueden colgar del mismo registro bibliográfico.
+R SIGB; MARC 21, fondos
+
+Q En una red de bibliotecas que comparte SIGB, la catalogación compartida significa que:
+= Un registro creado por una biblioteca puede reutilizarse por las demás, evitando catalogar de nuevo la misma edición
+- Cada biblioteca debe catalogar sus fondos de forma independiente para mantener su propio catálogo local actualizado
+- Solo la biblioteca central puede catalogar y las demás se limitan a prestar los fondos que reciben ya catalogados
+- Los registros se comparten únicamente una vez al año, mediante un volcado completo de la base de datos de la red
+E Es una de las ventajas de trabajar en red con un mismo sistema integrado.
+R SIGB en red; catalogación compartida

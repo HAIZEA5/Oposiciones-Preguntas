@@ -1,0 +1,127 @@
+Q ¿Qué cuatro normas municipales integran el tema 40 del temario de Güeñes?
+= Reglamento Orgánico Municipal, Ordenanza General de subvenciones, Ordenanza de obras y servicios con comunicación previa y declaración responsable y Ordenanza de Administración Electrónica
+- Reglamento Orgánico Municipal, Ordenanzas Fiscales, Ordenanza de tráfico y circulación y Ordenanza reguladora de la tenencia de animales de compañía en el municipio
+- Ordenanza General de subvenciones, Ordenanza de Administración Electrónica, Plan General de Ordenación Urbana y Reglamento de participación ciudadana del concejo
+- Reglamento Orgánico Municipal, Ordenanza de obras y servicios, Ordenanza de mercados y mercadillos y Ordenanza de limpieza viaria y recogida de residuos sólidos
+E Son las cuatro «ordenanzas generales municipales» que enumera el anexo del temario.
+R Bases de Güeñes, temario, tema 40
+
+Q ¿Qué órgano aprueba el Reglamento Orgánico Municipal y las ordenanzas de Güeñes?
+= El Pleno de la corporación
+- La Alcaldía, mediante decreto
+- La Junta de Gobierno Local
+- La Secretaría municipal, previo informe
+E La aprobación de ordenanzas y del reglamento orgánico es atribución del Pleno.
+R LBRL art. 22.2.d)
+
+Q ¿Qué mayoría exige la aprobación y modificación del Reglamento Orgánico Municipal?
+= Mayoría absoluta del número legal de miembros de la corporación
+- Mayoría simple de los miembros presentes en la sesión plenaria
+- Dos tercios del número legal de miembros de la corporación
+- Unanimidad de los miembros presentes en la sesión plenaria
+E Es uno de los acuerdos del art. 47.2 LBRL que exigen mayoría absoluta.
+R LBRL art. 47.2.f)
+
+Q El Reglamento Orgánico Municipal regula principalmente:
+= La organización y el funcionamiento interno de los órganos municipales, dentro del marco de la LBRL y el ROF
+- Los tributos locales y las tasas por la prestación de servicios públicos y la realización de actividades municipales
+- Las condiciones urbanísticas de edificación y los usos del suelo en cada una de las zonas del término municipal
+- Las bases de cada convocatoria de subvenciones municipales y los criterios de valoración de las solicitudes presentadas
+E El ROF se aplica supletoriamente en lo no previsto por el reglamento orgánico.
+R LBRL arts. 20 y 47.2.f); ROF
+
+Q El procedimiento de aprobación de una ordenanza municipal incluye:
+= Aprobación inicial por el Pleno, información pública y audiencia por un mínimo de 30 días y resolución de reclamaciones
+- Aprobación inicial por la Alcaldía, exposición en el tablón durante 15 días y aprobación definitiva por la Junta de Gobierno
+- Consulta pública previa de 10 días, aprobación por la comisión informativa y publicación directa en el boletín oficial foral
+- Aprobación inicial por el Pleno y entrada en vigor inmediata, sin trámite de información pública ni audiencia a interesados
+E Si no hay reclamaciones ni sugerencias, el acuerdo inicial se entiende definitivamente adoptado.
+R LBRL art. 49
+
+Q Las ordenanzas municipales entran en vigor:
+= Cuando se ha publicado completamente su texto en el boletín oficial y ha transcurrido el plazo del art. 65.2 LBRL
+- Al día siguiente de su aprobación definitiva por el Pleno, aunque aún no se haya publicado su texto íntegro
+- Cuando la Alcaldía firma el decreto de promulgación y se expone en el tablón de anuncios del ayuntamiento
+- A los 30 días de su aprobación inicial, si durante la información pública no se han presentado reclamaciones
+E En Bizkaia, el texto íntegro se publica en el Boletín Oficial de Bizkaia.
+R LBRL art. 70.2
+
+Q Contra una ordenanza municipal, una vez aprobada definitivamente, cabe:
+= Recurso contencioso-administrativo, porque contra las disposiciones administrativas de carácter general no cabe recurso en vía administrativa
+- Recurso de reposición ante el Pleno en el plazo de un mes desde la publicación de su texto íntegro en el boletín oficial de la provincia
+- Recurso de alzada ante la Diputación Foral de Bizkaia en el plazo de un mes desde la publicación de su texto íntegro en el boletín oficial
+- Reclamación ante la Comisión Vasca de Acceso a la Información Pública en el plazo de un mes desde su publicación en el boletín oficial foral
+E Contra las disposiciones administrativas de carácter general no cabe recurso en vía administrativa.
+R Ley 39/2015 art. 112.3
+
+Q La Ordenanza General reguladora de la concesión de subvenciones municipales de Güeñes se relaciona con la Ley 38/2003 en que:
+= Fija el marco general municipal de las subvenciones, que luego desarrollan las bases reguladoras de cada convocatoria
+- Sustituye a la Ley General de Subvenciones en el ámbito municipal, que deja de aplicarse a las ayudas de Güeñes
+- Solo regula las subvenciones nominativas previstas en el presupuesto municipal de cada ejercicio económico
+- Regula únicamente las ayudas de emergencia social que concede el ayuntamiento a personas en situación de necesidad
+E La ordenanza general y las bases de cada convocatoria deben respetar la Ley 38/2003 y su reglamento.
+R Ley 38/2003 art. 17; tema 40 de Güeñes
+
+Q En materia de subvenciones municipales, la justificación por la persona beneficiaria sirve para:
+= Acreditar que se ha realizado la actividad y se han cumplido las condiciones que determinaron la concesión
+- Solicitar el pago anticipado de la subvención antes de realizar la actividad subvencionada por el ayuntamiento
+- Pedir la ampliación del plazo de ejecución de la actividad cuando concurran causas justificadas para ello
+- Renunciar a la subvención concedida sin que proceda el reintegro de las cantidades ya percibidas a cuenta
+E Si no se justifica, procede el reintegro en los supuestos del Título II de la Ley 38/2003.
+R Ley 38/2003 arts. 30 y 37
+
+Q La declaración responsable, según la Ley 39/2015, es el documento por el que una persona manifiesta:
+= Bajo su responsabilidad, que cumple los requisitos exigidos, que dispone de la documentación que lo acredita y que se compromete a mantener su cumplimiento
+- Que solicita al ayuntamiento que compruebe previamente si cumple los requisitos exigidos para realizar la obra o prestar el servicio de que se trate
+- Que ha pagado la tasa municipal correspondiente y que acepta las condiciones que el ayuntamiento fije en la licencia que se le conceda para la obra
+- Que renuncia a cualquier reclamación posterior contra el ayuntamiento por los daños que la obra o el servicio puedan causar a terceras personas
+E Permite, con carácter general, el reconocimiento o ejercicio del derecho o el inicio de la actividad desde el día de su presentación.
+R Ley 39/2015 art. 69.1
+
+Q La comunicación previa, según la Ley 39/2015, permite con carácter general:
+= Iniciar la actividad desde el día de su presentación, sin perjuicio de las facultades de comprobación de la Administración
+- Iniciar la actividad solo cuando el ayuntamiento dicte resolución expresa autorizándola dentro del plazo de tres meses
+- Iniciar la actividad a los 30 días de su presentación si el ayuntamiento no ha notificado ninguna resolución en contra
+- Realizar la obra sin cumplir la normativa urbanística, siempre que se comunique al ayuntamiento una vez terminada
+E La inexactitud o falsedad esencial puede impedir continuar con la actividad, previa audiencia.
+R Ley 39/2015 art. 69.3 y 69.4
+
+Q La Ordenanza Municipal de obras y servicios sometidas a comunicación previa y declaración responsable de Güeñes tiene por objeto:
+= Determinar qué obras y servicios pueden tramitarse por esas vías y con qué documentación y condiciones
+- Fijar las tasas por licencias urbanísticas y el impuesto sobre construcciones, instalaciones y obras del municipio
+- Aprobar el planeamiento urbanístico general y la clasificación y calificación del suelo del término municipal
+- Regular la contratación de las obras municipales y el procedimiento de adjudicación de los contratos de obras
+E Sustituye el control previo por licencia por la declaración o comunicación y el control posterior, en los supuestos que enumera.
+R Tema 40 de Güeñes; Ley 39/2015 art. 69
+
+Q Según la Ordenanza de Administración Electrónica de Güeñes, la sede electrónica municipal es:
+= La dirección electrónica disponible para la ciudadanía a través de redes de telecomunicaciones, en la que constan la información y los servicios ofrecidos
+- La oficina presencial de atención ciudadana situada en la casa consistorial, con horario de mañana de lunes a viernes laborables
+- El registro de entrada del ayuntamiento, donde se presentan en papel las solicitudes, escritos y comunicaciones de la ciudadanía
+- La página web informativa del ayuntamiento, sin efectos jurídicos para la presentación de solicitudes ni para las notificaciones
+E La modificación publicada en el BOB de 16/03/2018 fijó su sede en www.güeñes.eus.
+R Ordenanza de Administración Electrónica de Güeñes art. 1 (BOB 16/03/2018)
+
+Q El registro electrónico de una Administración permite presentar solicitudes, escritos y comunicaciones:
+= Todos los días del año durante las veinticuatro horas
+- Solo en días hábiles y en horario de oficina municipal
+- Solo de lunes a viernes, hasta las 14:00 horas
+- Únicamente cuando la sede electrónica lo autorice caso a caso
+E A efectos de cómputo de plazos, la presentación en día inhábil se entiende realizada en la primera hora del primer día hábil siguiente.
+R Ley 39/2015 art. 31.2
+
+Q ¿Quiénes están obligados a relacionarse electrónicamente con las Administraciones Públicas según la Ley 39/2015?
+= Las personas jurídicas, las entidades sin personalidad jurídica y quienes ejerzan una actividad profesional que requiera colegiación obligatoria, entre otros
+- Todas las personas físicas, sin excepción, desde la entrada en vigor de la Ley 39/2015 para todos los procedimientos administrativos comunes
+- Solo las personas físicas mayores de edad que dispongan de certificado electrónico expedido por una autoridad de certificación reconocida oficialmente
+- Únicamente el personal empleado público, en sus relaciones con la Administración en la que prestan servicios como funcionarios de carrera o interinos
+E Las personas físicas pueden elegir en todo momento si se comunican por medios electrónicos o no, salvo obligación reglamentaria.
+R Ley 39/2015 art. 14
+
+Q En defecto de normativa sectorial específica, las ordenanzas locales pueden tipificar infracciones y sanciones:
+= Para la adecuada ordenación de las relaciones de convivencia de interés local y del uso de sus servicios, equipamientos e infraestructuras
+- En cualquier materia, aunque exista una ley estatal o autonómica que regule la misma conducta con sanciones diferentes
+- Solo en materia tributaria, para sancionar el impago de los impuestos, tasas y precios públicos municipales establecidos
+- Únicamente si lo autoriza previamente la Diputación Foral, como administración competente en materia de régimen local
+E Las multas deben respetar los límites del art. 141 LBRL según la población del municipio.
+R LBRL arts. 139 a 141

@@ -1,0 +1,79 @@
+Q Supuesto Santurtzi: una usuaria de la biblioteca de Kabiezes pide un libro que solo está en la Central. ¿Qué servicio se le ofrece?
+= La reserva o el préstamo interbibliotecario dentro de la red, para que pueda recogerlo en su biblioteca
+- Que se desplace a la Central, porque los fondos de cada biblioteca no pueden salir de su edificio
+- Comprarle un ejemplar nuevo con cargo al presupuesto de adquisiciones de la biblioteca de Kabiezes
+- Darle los datos de contacto de la biblioteca central para que negocie directamente el traslado
+E La red municipal y la RLPE facilitan la circulación de fondos entre bibliotecas.
+R Préstamo interbibliotecario; RLPE
+
+Q Supuesto Santurtzi: llega a la biblioteca una novela escrita en euskera. ¿Qué número de la CDU le corresponde?
+= 821.361-31
+- 821.361-1
+- 821.134.2-31
+- 894.361
+E 821.361 es la literatura en euskera y -31 la novela.
+R CDU, clase 8
+
+Q Supuesto Santurtzi: un niño quiere llevarse en préstamo un libro de la sección infantil y no tiene carné. Lo procedente es:
+= Informar a su familia de cómo obtener el carné de la red y de las condiciones del préstamo infantil
+- Prestarle el libro sin registrarlo, porque el préstamo infantil no necesita control en el sistema
+- Negarle también la consulta en sala, porque sin carné no puede usar ningún servicio bibliotecario
+- Expedirle un carné de adulto con los datos de otro familiar sin su autorización expresa previa
+E La consulta en sala es libre; el préstamo requiere carné según las normas de la red.
+R Normas de uso y préstamo
+
+Q Supuesto Santurtzi: una persona usuaria devuelve un libro con la cubierta rota y páginas mojadas. ¿Qué se hace?
+= Se registra la incidencia y se aplica la normativa de préstamo: reposición o abono según el deterioro
+- Se devuelve el libro a la estantería sin más, porque el deterioro por el uso es siempre normal
+- Se le prohíbe la entrada a todas las bibliotecas de la red de forma permanente y sin audiencia
+- Se le cobra una multa penal y se publica su nombre en el tablón de la biblioteca municipal
+E Las normas de uso regulan la reposición por pérdida o deterioro.
+R Normas de uso y préstamo
+
+Q Supuesto Santurtzi: hay que catalogar en MARC 21 una obra con traductor que debe ser punto de acceso. ¿En qué campo va el traductor?
+= En un campo 700 de asiento secundario de nombre personal
+- En el campo 245, junto al título propiamente dicho de la obra
+- En el campo 020, junto al ISBN de la edición que se cataloga
+- En el campo 080, junto al número de la CDU asignado a la obra
+E Los asientos secundarios de nombre personal van en el bloque 7XX.
+R MARC 21, campo 700
+
+Q Supuesto Santurtzi: una revista local se publica en papel y en versión electrónica. ¿Cómo se identifica con el ISSN?
+= Cada versión, impresa y electrónica, tiene su propio ISSN
+- Ambas versiones comparten un único ISSN para la publicación
+- Solo la versión impresa lleva ISSN; la electrónica lleva ISBN
+- Ninguna lleva ISSN, porque es una publicación de ámbito local
+E El ISSN identifica cada medio de publicación de un recurso continuo.
+R ISSN
+
+Q Supuesto Santurtzi: una usuaria pide ayuda para buscar información sobre la historia de Santurtzi. El servicio de referencia debe:
+= Ayudarla a localizar fondos y recursos, en la biblioteca y en el catálogo colectivo de la red, y orientarla en la búsqueda
+- Hacerle el trabajo completo de investigación y entregárselo redactado, porque es función del personal de biblioteca
+- Decirle que busque en internet por su cuenta, porque la biblioteca solo presta libros y no ofrece información
+- Derivarla siempre al archivo municipal, porque la biblioteca pública no conserva fondos de historia local de Santurtzi
+E La información bibliográfica y de referencia es un servicio básico de la biblioteca pública.
+R Servicios de información y referencia
+
+Q Supuesto Santurtzi: se detecta en el OPAC un registro duplicado de la misma edición con ejemplares en dos bibliotecas de la red. Lo correcto es:
+= Comunicarlo para fusionar los registros y que los ejemplares cuelguen de un único registro bibliográfico
+- Borrar los ejemplares de una de las bibliotecas para que solo quede un registro en el catálogo colectivo
+- Dejarlo como está, porque cada biblioteca debe tener su propio registro aunque sea la misma edición
+- Cambiar el título de uno de los registros para que parezcan ediciones distintas en el catálogo en línea
+E La catalogación compartida evita duplicados en el catálogo colectivo.
+R Catalogación compartida; SIGB en red
+
+Q Supuesto Santurtzi: una persona quiere usar un ordenador de la biblioteca para un trámite y no sabe cómo. El personal debe:
+= Ayudarla en el uso básico y orientarla, sin realizar el trámite en su nombre ni conocer sus claves personales
+- Pedirle sus claves de acceso para completar el trámite en su nombre desde el ordenador de la biblioteca
+- Negarle el uso del ordenador, porque los equipos de la biblioteca son solo para consultar el catálogo
+- Cobrarle una tasa por la asistencia informática, porque no es un servicio gratuito de la biblioteca pública
+E La alfabetización digital y la ayuda básica forman parte del servicio; nunca se piden claves personales.
+R Servicios digitales; protección de datos
+
+Q Supuesto Santurtzi: llega una donación de libros antiguos en mal estado y sin interés para la colección. La biblioteca:
+= Puede no aceptarla o aceptarla para expurgo, según su política de colección y donaciones
+- Debe aceptarla e incorporarla toda a la colección, porque es una donación de una vecina del municipio
+- Debe venderla a una librería de viejo y destinar el importe a la compra de novedades editoriales
+- Debe enviarla a la Biblioteca Foral de Bizkaia, que es la competente para fondos antiguos en Bizkaia
+E Las donaciones se valoran con los mismos criterios de selección que las adquisiciones.
+R Política de colección; donaciones

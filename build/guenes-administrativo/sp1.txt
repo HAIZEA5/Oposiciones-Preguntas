@@ -1,0 +1,119 @@
+Q Supuesto 1: una asociación cultural de Güeñes pide una subvención municipal para un festival. ¿Qué norma general municipal regula la concesión de subvenciones en Güeñes?
+= La Ordenanza General reguladora de la concesión de subvenciones municipales, dentro del marco de la Ley 38/2003
+- El Reglamento Orgánico Municipal, que sustituye a la Ley General de Subvenciones en el ámbito del concejo de Güeñes
+- La Ordenanza de Administración Electrónica, porque la solicitud debe presentarse a través de la sede electrónica
+- La Norma Foral 9/2005, de Haciendas Locales, que regula los recursos tributarios y no tributarios del municipio
+E Es una de las cuatro ordenanzas del tema 40; las bases de la convocatoria desarrollan ese marco.
+R Tema 40 de Güeñes; Ley 38/2003
+
+Q Supuesto 1: la asociación presenta la solicitud el último día del plazo a las 23:40 por la sede electrónica. ¿Es válida la presentación?
+= Sí, el registro electrónico permite presentar todos los días del año durante las veinticuatro horas
+- No, el registro electrónico solo admite presentaciones en días hábiles y en horario de oficina municipal
+- Solo si al día siguiente presenta también la solicitud en papel en el registro de entrada del ayuntamiento
+- No, porque las personas jurídicas deben presentar sus solicitudes presencialmente en la casa consistorial
+E Las personas jurídicas están obligadas a relacionarse electrónicamente; el registro funciona 24/365.
+R Ley 39/2015 arts. 14.2 y 31.2
+
+Q Supuesto 1: la solicitud no adjunta el presupuesto del festival exigido en las bases. ¿Qué debe hacer el ayuntamiento?
+= Requerir a la asociación para que subsane en diez días, con indicación de que si no lo hace se la tendrá por desistida
+- Denegar directamente la subvención sin dar audiencia, porque el plazo de presentación de solicitudes ya ha terminado
+- Conceder la subvención y pedir el presupuesto solo en la fase de justificación, una vez celebrado el festival cultural
+- Archivar la solicitud sin notificar nada a la asociación, porque el defecto es imputable únicamente a la solicitante
+E Es la subsanación y mejora de la solicitud del art. 68 de la Ley 39/2015.
+R Ley 39/2015 art. 68
+
+Q Supuesto 1: concedida la subvención, la asociación gasta menos de lo presupuestado y no justifica una parte. ¿Qué procede?
+= El reintegro de la parte no justificada, en los supuestos y con el procedimiento de la Ley 38/2003
+- Nada, porque una vez concedida y pagada la subvención ya no puede exigirse su devolución total o parcial
+- La pérdida automática de la personalidad jurídica de la asociación y su baja en el registro municipal
+- Una sanción penal por malversación, que debe imponer directamente el Pleno de la corporación municipal
+E La falta de justificación es causa de reintegro; también lo es el incumplimiento de la finalidad.
+R Ley 38/2003 art. 37
+
+Q Supuesto 1: un vecino pide acceso al expediente de la subvención ya concedida. El ayuntamiento no resuelve en un mes. ¿Qué puede hacer?
+= Reclamar ante la Comisión Vasca de Acceso a la Información Pública, sin sujeción a plazo por tratarse de silencio
+- Nada, porque el silencio en materia de acceso a la información pública es positivo y ya tiene concedido el acceso
+- Interponer recurso de alzada ante la Diputación Foral de Bizkaia en el plazo de un mes desde el silencio producido
+- Pedir al Ararteko que anule la subvención concedida a la asociación por falta de transparencia en el procedimiento
+E La desestimación presunta se reclama ante la Comisión Vasca; si es expresa, el plazo es de un mes.
+R Ley 19/2013 arts. 20.4 y 24
+
+Q Supuesto 1: la presidenta de la asociación se empadrona en Güeñes y aporta su correo electrónico. Ese dato:
+= Es voluntario y no puede cederse a otras Administraciones salvo en los supuestos legalmente previstos
+- Es obligatorio y se cede sin consentimiento a cualquier Administración que lo solicite por escrito
+- Debe publicarse en el portal de transparencia municipal junto con el resto de datos de la inscripción
+- Solo puede recogerse si la vecina firma además una declaración responsable de veracidad del correo
+E Teléfono y correo electrónico son datos voluntarios del art. 57.2 tras el RD 141/2024.
+R RD 1690/1986 arts. 53.2 y 57.2
+
+Q Supuesto 1: la presidenta se muda a otra calle de Güeñes y no lo comunica. El ayuntamiento lo descubre. ¿Cómo puede actualizar el padrón?
+= Declarando de oficio el cambio de domicilio, con expediente en el que se le dé audiencia
+- Dándola de baja de oficio en el padrón, porque ya no reside en el domicilio que constaba
+- Solo si ella lo solicita expresamente, porque el cambio de domicilio nunca puede ser de oficio
+- Pidiendo informe vinculante al Consejo de Empadronamiento antes de modificar la inscripción
+E Es el nuevo art. 73 bis; no hace falta informe del Consejo aunque no acepte el cambio.
+R RD 1690/1986 art. 73 bis
+
+Q Supuesto 1: un músico extranjero sin residencia de larga duración, no perteneciente a la UE, se empadrona en Güeñes. Su inscripción:
+= Debe renovarla cada dos años; si no lo hace, caduca y puede declararse sin audiencia previa
+- Debe renovarla cada cinco años; si no lo hace, caduca previa audiencia del interesado
+- No necesita renovación mientras siga viviendo en el municipio y conste en el padrón municipal
+- Caduca al año si no acredita autorización de residencia de larga duración en España
+E Es el art. 54 bis añadido por el RD 141/2024.
+R RD 1690/1986 art. 54 bis
+
+Q Supuesto 1: la asociación quiere reformar su local con una obra menor sometida a comunicación previa según la ordenanza de Güeñes. Presentada la comunicación:
+= Puede iniciar la obra desde ese día, sin perjuicio de la comprobación posterior del ayuntamiento
+- Debe esperar a que el ayuntamiento le conceda licencia expresa en el plazo máximo de tres meses
+- Puede iniciar la obra a los treinta días si el ayuntamiento no ha notificado resolución en contra
+- Debe presentar además una declaración responsable y esperar diez días para poder empezar la obra
+E La comunicación previa habilita el inicio desde su presentación, con control posterior.
+R Ley 39/2015 art. 69.3; tema 40 de Güeñes
+
+Q Supuesto 1: en la comunicación previa de la obra se detecta una falsedad esencial en los datos aportados. ¿Qué puede ocurrir?
+= Previa audiencia, puede declararse la imposibilidad de continuar con la actividad, sin perjuicio de otras responsabilidades
+- Nada, porque presentada la comunicación previa el ayuntamiento ya no puede comprobar la veracidad de lo declarado
+- La obra queda legalizada automáticamente si ya está terminada cuando el ayuntamiento descubre la falsedad esencial
+- Solo puede imponerse una multa, pero la actividad debe continuar en todo caso hasta que lo decida un juzgado contencioso
+E La inexactitud, falsedad u omisión esencial tiene esos efectos según el art. 69.4.
+R Ley 39/2015 art. 69.4
+
+Q Supuesto 1: el festival se celebra en una plaza y el ayuntamiento quiere aprobar una ordenanza nueva de uso de espacios públicos. ¿Quién la aprueba inicialmente?
+= El Pleno de la corporación, con información pública y audiencia por un mínimo de treinta días
+- La Alcaldía por decreto, con exposición en el tablón de anuncios durante quince días naturales
+- La Junta de Gobierno Local, previo informe de la Secretaría y de la Intervención municipal
+- La comisión informativa competente, y el Pleno solo interviene si se presentan reclamaciones
+E Es el procedimiento del art. 49 LBRL.
+R LBRL arts. 22.2.d) y 49
+
+Q Supuesto 1: aprobada definitivamente esa ordenanza, ¿cuándo entra en vigor?
+= Cuando se publique completamente su texto en el Boletín Oficial de Bizkaia y transcurra el plazo del art. 65.2 LBRL
+- Al día siguiente de la aprobación definitiva por el Pleno, aunque no se haya publicado todavía su texto íntegro
+- Cuando se exponga en el tablón de anuncios del ayuntamiento y en la sede electrónica municipal de Güeñes
+- A los treinta días de la aprobación inicial si no se presentaron reclamaciones durante la información pública
+E Publicación íntegra y transcurso del plazo de quince días hábiles del art. 65.2.
+R LBRL art. 70.2
+
+Q Supuesto 1: la asociación recurre en reposición contra la ordenanza aprobada. ¿Es admisible?
+= No, contra las disposiciones administrativas de carácter general no cabe recurso en vía administrativa
+- Sí, el recurso de reposición ante el Pleno es la vía previa obligatoria antes del contencioso-administrativo
+- Sí, pero debe interponerlo ante la Alcaldía en el plazo de un mes desde la publicación de la ordenanza
+- No, porque las ordenanzas solo pueden impugnarse ante la Comisión Vasca de Acceso a la Información
+E Cabe recurso contencioso-administrativo directo contra la ordenanza.
+R Ley 39/2015 art. 112.3
+
+Q Supuesto 1: para el festival hay que contratar el sonido por 12.000 euros sin IVA. ¿Qué tipo de contrato es, por su objeto?
+= Un contrato de servicios, porque su objeto es una prestación de hacer distinta de obra y suministro
+- Un contrato de obras, porque se instala un escenario y equipos de sonido en la plaza del municipio
+- Un contrato de suministro, porque se adquieren equipos de sonido para el patrimonio municipal
+- Una concesión de servicios, porque la empresa explota el festival a su riesgo y ventura económica
+E Si el valor estimado es inferior a 15.000 euros en servicios, puede tramitarse como contrato menor.
+R Ley 9/2017 arts. 17 y 118
+
+Q Supuesto 1: el gasto del festival no tiene crédito suficiente en la partida. Antes de comprometer el gasto debe:
+= Tramitarse la modificación presupuestaria que proceda o dotarse crédito suficiente, porque no pueden adquirirse compromisos sin crédito
+- Firmarse el contrato igualmente, porque la falta de crédito solo afecta a la fase de pago y no a la de compromiso del gasto municipal
+- Pagarse con cargo a la partida de subvenciones, aunque el objeto del gasto sea un contrato de servicios de sonido para el festival
+- Aprobarse por decreto de Alcaldía una transferencia automática desde cualquier partida del presupuesto, sin informe de Intervención
+E Los créditos son limitativos; los compromisos sin crédito pueden ser nulos según la normativa presupuestaria local.
+R Norma Foral 10/2003, presupuestos locales

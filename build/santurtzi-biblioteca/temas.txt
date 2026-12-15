@@ -1,0 +1,33 @@
+# Santurtzi Ayudante de Biblioteca C1 (2 plazas). Bases BOB nº 194, 10/10/2025, sin anuncio en BOE ni plazo abierto.
+# ⚠ PROVISIONAL: el PDF del BOB devuelve captcha y no se pudo leer el temario íntegro; la numeración de aquí NO es la oficial.
+# Se reutiliza biblioteca-dfb (Ayudante) excluyendo lo foral: Biblioteca Foral, Lau Haizeetara, Norma Foral Presupuestaria,
+# Concierto, Instituciones Forales, Norma Foral 4/2018, transparencia foral y examen DFB 2018 quedan fuera.
+g01 | Prov. G1 | Constitución Española (provisional) | Parte general provisional. Reutiliza Biblioteca DFB tema 1. | biblioteca-dfb/t01
+g02 | Prov. G2 | Estatuto de Autonomía del País Vasco (provisional) | Parte general provisional. Reutiliza Biblioteca DFB tema 2. | biblioteca-dfb/t02
+g03 | Prov. G3 | Ley 27/1983, de Territorios Históricos (provisional) | Parte general provisional. Reutiliza Biblioteca DFB tema 3. | biblioteca-dfb/t03
+g04 | Prov. G4 | Ley 7/1985, de Bases de Régimen Local, y Ley 2/2016, de Instituciones Locales de Euskadi (provisional) | Parte general provisional, vertiente municipal. Reutiliza Biblioteca DFB Ayudante 7. | biblioteca-dfb/ay07
+g05 | Prov. G5 | Ley 39/2015, de Procedimiento Administrativo Común (provisional) | Parte general provisional. Reutiliza Biblioteca DFB temas 6 y Ayudante 9. | biblioteca-dfb/t06, biblioteca-dfb/ay09
+g06 | Prov. G6 | Ley 11/2022, de Empleo Público Vasco (provisional) | Parte general provisional. Reutiliza Biblioteca DFB tema 7. | biblioteca-dfb/t07
+g07 | Prov. G7 | Ley 10/1982, de normalización del uso del euskera (provisional) | Parte general provisional. Reutiliza Biblioteca DFB tema 8. | biblioteca-dfb/t08
+g08 | Prov. G8 | Igualdad de mujeres y hombres: Decreto Legislativo 1/2023 (provisional) | Parte general provisional, sin la Norma Foral 4/2018. Preguntas propias 1 a 12 de Biblioteca DFB tema 9. | biblioteca-dfb/t09:p1-12
+e01 | Prov. E1 | La biblioteca: concepto, función y tipos (provisional) | Parte específica provisional. Reutiliza Biblioteca DFB tema 11. | biblioteca-dfb/t11
+e02 | Prov. E2 | Las bibliotecas públicas y la biblioteca pública municipal (provisional) | Parte específica provisional. Reutiliza Biblioteca DFB Ayudante 16. | biblioteca-dfb/ay16
+e03 | Prov. E3 | Las bibliotecas nacionales, universitarias, escolares y especializadas (provisional) | Parte específica provisional. Reutiliza Biblioteca DFB Ayudante 15, 17 y 18. | biblioteca-dfb/ay15, biblioteca-dfb/ay17, biblioteca-dfb/ay18
+e04 | Prov. E4 | La colección: política, selección, adquisición, expurgo y gestión (provisional) | Parte específica provisional. Reutiliza Biblioteca DFB tema 12 y Ayudante 19. | biblioteca-dfb/t12, biblioteca-dfb/ay19
+e05 | Prov. E5 | Servicios bibliotecarios al público, presenciales y virtuales, y extensión cultural (provisional) | Parte específica provisional. Reutiliza Biblioteca DFB tema 13 y Ayudante 26. | biblioteca-dfb/t13, biblioteca-dfb/ay26
+e06 | Prov. E6 | La catalogación y los Principios Internacionales de Catalogación (provisional) | Parte específica provisional. Reutiliza Biblioteca DFB Ayudante 20. | biblioteca-dfb/ay20
+e07 | Prov. E7 | RDA, ISBD, FRBR/LRM y Reglas de catalogación españolas (provisional) | Parte específica provisional. Reutiliza Biblioteca DFB Ayudante 21. | biblioteca-dfb/ay21
+e08 | Prov. E8 | El formato MARC 21 (provisional) | Parte específica provisional. Reutiliza Biblioteca DFB Ayudante 22. | biblioteca-dfb/ay22
+e09 | Prov. E9 | Identificadores: ISBN, ISSN, DOI y Handle (provisional) | Parte específica provisional. Reutiliza Biblioteca DFB Ayudante 23. | biblioteca-dfb/ay23
+e10 | Prov. E10 | La clasificación bibliográfica y la CDU (provisional) | Parte específica provisional. Reutiliza Biblioteca DFB tema 14 y Ayudante 24. | biblioteca-dfb/t14, biblioteca-dfb/ay24
+e11 | Prov. E11 | Automatización de bibliotecas, SIGB y plataformas de servicios y descubrimiento (provisional) | Parte específica provisional. Reutiliza Biblioteca DFB tema 15 y Ayudante 25. | biblioteca-dfb/t15, biblioteca-dfb/ay25
+e12 | Prov. E12 | OPAC, portales, repositorios y recursos electrónicos (provisional) | Parte específica provisional. Reutiliza Biblioteca DFB Ayudante 31. | biblioteca-dfb/ay31
+e13 | Prov. E13 | Metadatos y Dublin Core; protocolos de búsqueda y OAI-PMH (provisional) | Parte específica provisional. Reutiliza Biblioteca DFB Ayudante 29 y 30. | biblioteca-dfb/ay29, biblioteca-dfb/ay30
+e14 | Prov. E14 | Digitalización, estándares y preservación digital (provisional) | Parte específica provisional. Reutiliza Biblioteca DFB tema 18 y Ayudante 27. | biblioteca-dfb/t18, biblioteca-dfb/ay27
+e15 | Prov. E15 | La bibliografía, las bibliografías nacionales y la bibliografía vasca (provisional) | Parte específica provisional. Reutiliza Biblioteca DFB Ayudante 28. | biblioteca-dfb/ay28
+e16 | Prov. E16 | Historia del libro y de las bibliotecas (provisional) | Parte específica provisional. Reutiliza Biblioteca DFB temas 19 y 20 y Ayudante 34 a 37 y 39. | biblioteca-dfb/t19, biblioteca-dfb/t20, biblioteca-dfb/ay34, biblioteca-dfb/ay35, biblioteca-dfb/ay36, biblioteca-dfb/ay37, biblioteca-dfb/ay39
+e17 | Prov. E17 | Ley 11/2007, de Bibliotecas de Euskadi, y Red de Lectura Pública de Euskadi (provisional) | Parte específica provisional. Reutiliza Biblioteca DFB Ayudante 40 más preguntas propias de la vertiente municipal y la RLPE. | biblioteca-dfb/ay40
+e18 | Prov. E18 | El depósito legal: Ley 23/2011 y Decreto 139/2019 (provisional) | Parte específica provisional. Reutiliza Biblioteca DFB Ayudante 41. | biblioteca-dfb/ay41
+m01 | Municipal | La red de bibliotecas municipales de Santurtzi y la biblioteca pública municipal | Tema municipal propio: red de Santurtzi (Central/Principal, Kabiezes, Mamariga, Donibane/San Juan y Mahastiak/Las Viñas) en la Red de Lectura Pública de Euskadi. Contrastar servicios y horarios antes del examen. |
+sp | Supuestos | Supuestos prácticos de biblioteca pública municipal | Casos de biblioteca pública: préstamo, reservas, catalogación, CDU y atención al público. Incluye los supuestos de Biblioteca DFB sin los de la Biblioteca Foral (propias 1 a 8, 11 a 13 y 15 a 17). | biblioteca-dfb/sp:p1-8+11-13+15-17
+tr | Trampas | Trampas típicas del test de biblioteca | Reutiliza Biblioteca DFB trampas sin Lau Haizeetara ni Biblioteca Foral (propias 1 a 10, 14 a 17 y 21). | biblioteca-dfb/tr:p1-10+14-17+21

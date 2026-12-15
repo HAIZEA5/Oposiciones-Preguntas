@@ -1,0 +1,199 @@
+Q Supuesto Portugalete: una empresa presenta por sede electrónica una solicitud de licencia. Como persona jurídica:
+= Está obligada a relacionarse electrónicamente con la Administración
+- Puede elegir entre papel y vía electrónica en cada trámite
+- Solo puede presentar en papel en el registro de entrada municipal
+- Debe actuar siempre mediante representante con certificado digital
+E Las personas jurídicas están obligadas a la relación electrónica.
+R Ley 39/2015 art. 14.2
+
+Q Supuesto Portugalete: la solicitud tiene un defecto subsanable. El ayuntamiento debe:
+= Requerir la subsanación en diez días, advirtiendo de que si no se hace se tendrá por desistida a la solicitante
+- Denegar la licencia sin más trámite, porque el defecto es imputable a la empresa que presentó la solicitud
+- Resolver concediendo la licencia y pedir la documentación que falta una vez terminada la obra autorizada
+- Archivar el expediente sin notificar nada, porque la empresa debió presentar la solicitud completa desde el inicio
+E Es la subsanación del art. 68 de la Ley 39/2015.
+R Ley 39/2015 art. 68
+
+Q Supuesto Portugalete: el plazo para resolver la licencia es de tres meses y vence en domingo. El plazo:
+= Se prorroga hasta el primer día hábil siguiente
+- Vence ese domingo aunque sea día inhábil a todos los efectos
+- Se prorroga automáticamente un mes más por caer en día inhábil
+- Queda suspendido hasta que la empresa presente nueva documentación
+E Si el último día es inhábil, se prorroga al primer día hábil siguiente.
+R Ley 39/2015 art. 30.5
+
+Q Supuesto Portugalete: transcurre el plazo máximo sin resolución expresa en un procedimiento iniciado a solicitud. Con carácter general:
+= La solicitud puede entenderse estimada por silencio positivo, salvo las excepciones legales
+- La solicitud se entiende siempre desestimada por silencio negativo en todo procedimiento
+- El expediente caduca y la empresa debe presentar una solicitud nueva para obtener la licencia
+- La competencia para resolver pasa automáticamente a la Diputación Foral de Bizkaia
+E El silencio es positivo con carácter general, con excepciones como las actividades que puedan dañar el medio ambiente.
+R Ley 39/2015 art. 24
+
+Q Supuesto Portugalete: se dicta resolución denegatoria y se notifica electrónicamente. La empresa no accede en diez días naturales:
+= La notificación se entiende rechazada y el trámite se tiene por efectuado
+- La notificación caduca y debe repetirse en papel en el domicilio social
+- El plazo para recurrir no empieza hasta que acceda al contenido notificado
+- La resolución queda anulada por falta de notificación válida a la empresa
+E Es la regla de las notificaciones electrónicas del art. 43.2.
+R Ley 39/2015 art. 43.2
+
+Q Supuesto Portugalete: contra la denegación, la empresa interpone recurso de reposición. El plazo si el acto es expreso es de:
+= Un mes desde el día siguiente a la notificación
+- Quince días desde el día siguiente a la notificación
+- Dos meses desde el día siguiente a la notificación
+- Tres meses desde el día siguiente a la notificación
+E Resuelto o desestimado por silencio, cabe recurso contencioso-administrativo.
+R Ley 39/2015 art. 124
+
+Q Supuesto Portugalete: el ayuntamiento quiere contratar la limpieza viaria por 200.000 euros estimados. ¿Puede ser contrato menor?
+= No, porque en servicios el contrato menor exige valor estimado inferior a 15.000 euros
+- Sí, porque el contrato menor de servicios puede llegar a 250.000 euros estimados
+- Sí, si se fracciona en contratos mensuales adjudicados a la misma empresa de limpieza
+- No, porque los servicios de limpieza están excluidos de la Ley de Contratos del Sector Público
+E Está prohibido fraccionar el objeto para eludir los umbrales.
+R Ley 9/2017 art. 118
+
+Q Supuesto Portugalete: en esa contratación, el expediente debe contener, entre otros documentos:
+= El pliego de cláusulas administrativas particulares y el de prescripciones técnicas que han de regir el contrato
+- Solo la factura proforma de la empresa que resulte adjudicataria y el certificado de existencia de crédito
+- Únicamente el acuerdo del Pleno aprobando el gasto, sin pliegos, por tratarse de un servicio municipal básico
+- El proyecto de obras visado por el colegio profesional correspondiente y el estudio de seguridad y salud laboral
+E Los pliegos forman parte del expediente de contratación.
+R Ley 9/2017 arts. 116, 121 a 124
+
+Q Supuesto Portugalete: una licitadora considera que los pliegos contienen cláusulas ilegales. El recurso especial en materia de contratación:
+= Puede interponerse contra los pliegos en los contratos que superen los umbrales del art. 44 de la Ley 9/2017
+- Solo cabe contra la adjudicación, nunca contra los pliegos que rigen la licitación del contrato público
+- Se interpone ante el Pleno de la corporación en el plazo de un mes desde la publicación de los pliegos
+- Sustituye al recurso de reposición en todos los contratos, incluidos los contratos menores de servicios
+E El recurso especial cabe contra pliegos, anuncios, adjudicaciones y otros actos en los contratos del art. 44.
+R Ley 9/2017 art. 44
+
+Q Supuesto Portugalete: el ayuntamiento concede una subvención a un club deportivo. La justificación sirve para:
+= Acreditar la realización de la actividad y el cumplimiento de las condiciones de la concesión
+- Solicitar el pago anticipado de la subvención antes de realizar la actividad subvencionada
+- Renunciar a la subvención sin devolver las cantidades percibidas a cuenta por el club
+- Pedir la prórroga del plazo de ejecución cuando concurran causas justificadas para ello
+E La falta de justificación es causa de reintegro.
+R Ley 38/2003 arts. 30 y 37
+
+Q Supuesto Portugalete: el club no justifica parte de la subvención. Procede:
+= El reintegro de la parte no justificada, con el procedimiento de la Ley General de Subvenciones
+- Nada, porque una vez pagada la subvención no puede exigirse su devolución total ni parcial
+- La disolución automática del club y su baja en el registro municipal de asociaciones deportivas
+- Una sanción penal impuesta directamente por el Pleno de la corporación en sesión extraordinaria
+E Es uno de los supuestos de reintegro del art. 37 de la Ley 38/2003.
+R Ley 38/2003 art. 37
+
+Q Supuesto Portugalete: un funcionario municipal quiere pedir la excedencia voluntaria por interés particular según la Ley 11/2022. Con carácter general debe:
+= Haber prestado servicios efectivos durante el período mínimo exigido y no estar incurso en expediente disciplinario
+- Llevar al menos diez años de servicio activo y contar con la autorización expresa del Pleno de la corporación
+- Haber superado el período de prácticas y estar en situación de servicio activo en un puesto de la relación de puestos
+- Acreditar el cuidado de un hijo menor de tres años o de un familiar dependiente a su cargo en el domicilio familiar
+E La excedencia por cuidado de hijos o familiares es otra modalidad distinta.
+R Ley 11/2022 art. 141
+
+Q Supuesto Portugalete: ese funcionario comete una falta disciplinaria grave. El régimen disciplinario del personal empleado público vasco se regula en:
+= El Título XII de la Ley 11/2022, de Empleo Público Vasco
+- El Título XI de la Ley 11/2022, de Empleo Público Vasco
+- El Título VI de la Ley 11/2022, de Empleo Público Vasco
+- El Título V de la Ley 11/2022, de Empleo Público Vasco
+E El Título XI regula derechos, deberes e incompatibilidades.
+R Ley 11/2022, Título XII
+
+Q Supuesto Portugalete: el Pleno aprueba inicialmente el presupuesto general. El trámite siguiente es:
+= Exposición pública, previo anuncio en el boletín oficial, para presentar reclamaciones
+- Entrada en vigor inmediata, porque la aprobación inicial ya es definitiva a todos los efectos
+- Remisión a la Diputación Foral para su aprobación definitiva como administración tutelante
+- Publicación solo en la sede electrónica, sin anuncio en el Boletín Oficial de Bizkaia
+E Después el Pleno resuelve reclamaciones y aprueba definitivamente.
+R Norma Foral 10/2003 arts. 14 y 15
+
+Q Supuesto Portugalete: contra la aprobación definitiva del presupuesto cabe:
+= Recurso contencioso-administrativo
+- Recurso de reposición ante el Pleno
+- Recurso de alzada ante la Diputación Foral
+- Reclamación ante la Comisión Vasca de Acceso
+E Solo cabe la vía contencioso-administrativa.
+R Norma Foral 10/2003 art. 18
+
+Q Supuesto Portugalete: un vecino pide información sobre un contrato y se le deniega expresamente. Puede reclamar ante:
+= La Comisión Vasca de Acceso a la Información Pública, en un mes desde la notificación
+- El Consejo de Transparencia y Buen Gobierno estatal, en un mes desde la notificación
+- La Agencia Vasca de Protección de Datos, en tres meses desde la notificación recibida
+- El Pleno, mediante recurso de reposición en un mes desde la denegación del acceso
+E La reclamación sustituye a los recursos administrativos.
+R Ley 19/2013 art. 24; Decreto 128/2016
+
+Q Supuesto Portugalete: la biblioteca municipal recibe una novela en euskera y debe clasificarla en la CDU. La notación correcta es:
+= 821.361-31
+- 821.361-1
+- 821.134.2-31
+- 894.361
+E 821.361 es la literatura en euskera y -31, la novela; -1 sería poesía.
+R CDU, clase 8
+
+Q Supuesto Portugalete: en Absysnet, una lectora quiere reservar un libro prestado. Esa operación pertenece al módulo de:
+= Circulación, que gestiona préstamos, devoluciones, renovaciones y reservas
+- Catalogación, que describe los fondos y les asigna signatura y tejuelo
+- Adquisiciones, que gestiona la selección y compra de fondos para la biblioteca
+- Administración, que configura los permisos del personal y los parámetros del sistema
+E La circulación es el préstamo en sentido amplio.
+R SIGB, módulo de circulación
+
+Q Supuesto Portugalete: al catalogar en MARC 21, el campo 245 recoge:
+= El título propiamente dicho y la mención de responsabilidad
+- El ISBN y las condiciones de adquisición del documento catalogado
+- La clasificación CDU y la signatura topográfica del ejemplar físico
+- Las materias y los encabezamientos de materia asignados al documento
+E El ISBN va en el 020 y la CDU, en el 080.
+R MARC 21, campo 245
+
+Q Supuesto Portugalete: el ayuntamiento tramita un expediente sancionador por ruidos. El procedimiento sancionador vasco se regula en:
+= La Ley 1/2023, de la potestad sancionadora de las Administraciones Públicas Vascas
+- Solo la Ley 39/2015, porque el procedimiento sancionador es competencia exclusiva estatal
+- Solo la Ley 40/2015, que regula los principios y todo el procedimiento sancionador común
+- El reglamento orgánico municipal, que regula el procedimiento sancionador en el municipio
+E La Ley 40/2015 fija los principios; el procedimiento, la Ley 1/2023.
+R Ley 1/2023
+
+Q Supuesto Portugalete: en ese expediente, la persona imputada tiene derecho a:
+= Acceder al expediente y obtener copias, como interesada en el procedimiento administrativo
+- Acceder solo cuando la sanción sea firme y el expediente esté definitivamente archivado
+- Ver únicamente la propuesta de resolución, pero no las actuaciones de instrucción realizadas
+- Ningún acceso, porque los expedientes sancionadores son secretos hasta su resolución final
+E Es el derecho del art. 53.1.a) de la Ley 39/2015.
+R Ley 39/2015 art. 53.1.a)
+
+Q Supuesto Portugalete: la Junta de Gobierno Local existe en los municipios de población superior a:
+= 5.000 habitantes, y en los de menos cuando lo disponga su reglamento orgánico o lo acuerde el Pleno
+- 20.000 habitantes, y en los de menos cuando lo acuerde el Pleno por mayoría absoluta de sus miembros
+- 50.000 habitantes, porque es un órgano propio de los municipios de gran población de la Ley 7/1985
+- Todos los municipios, porque es un órgano necesario junto al Alcalde, los Tenientes de Alcalde y el Pleno
+E En los de más de 5.000 habitantes es obligatoria.
+R LBRL art. 20.1.b)
+
+Q Supuesto Portugalete: ¿qué órgano aprueba las ordenanzas municipales?
+= El Pleno de la corporación
+- La Alcaldía, mediante decreto
+- La Junta de Gobierno Local
+- La Secretaría municipal, previo informe
+E Es atribución del Pleno según el art. 22.2.d) LBRL.
+R LBRL art. 22.2.d)
+
+Q Supuesto Portugalete: un bien municipal de dominio público, mientras conserve esa calificación, es:
+= Inalienable, imprescriptible e inembargable
+- Alienables con autorización de la Diputación Foral
+- Prescriptible a los treinta años de uso por particulares
+- Embargable por deudas tributarias del ayuntamiento
+E Son las notas de los bienes de dominio público y comunales.
+R LBRL art. 80.1
+
+Q Supuesto Portugalete: la biblioteca pública es servicio obligatorio en los municipios de población superior a:
+= 5.000 habitantes
+- 1.000 habitantes
+- 20.000 habitantes
+- 50.000 habitantes
+E El art. 26.1.b) LBRL incluye la biblioteca pública entre los servicios mínimos de más de 5.000 habitantes.
+R LBRL art. 26.1.b)
