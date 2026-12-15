@@ -147,9 +147,11 @@
   /* ---------- Práctico ---------- */
   function pintarPractico() {
     const p = ajuste("practico"), niveles = nivelesActuales();
-    const clases = st.clases.slice().sort((a, b) => (b.fecha || "").localeCompare(a.fecha || ""));
+    const clases = st.clases.slice().sort((a, b) => ((b.fecha || "") + (b.hora || "")).localeCompare((a.fecha || "") + (a.hora || "")));
     const minutos = clases.reduce((s, c) => s + (+c.minutos || 0), 0);
     const gasto = clases.length * (+p.precio || 0);
+    const pagadas = +p.pagadas || ((String(p.autoescuela || "").match(/(\d+)\s+clases pagadas/) || [])[1] ? +String(p.autoescuela).match(/(\d+)\s+clases pagadas/)[1] : 15);
+    const restantes = pagadas - clases.length;
     const dEx = dias(p.examen);
     const ed = st.editClase ? st.clases.find(c => c.id === st.editClase) : null;
     const flojas = MANIOBRAS.filter(([k]) => colorNivel(niveles[k] || 0) === 1).concat(MANIOBRAS.filter(([k]) => [0, 4].includes(niveles[k] || 0)));
@@ -160,14 +162,15 @@
           <div class="campos2"><label>Fecha<input type="date" data-pr="examen" value="${esc(p.examen || "")}"></label><label>Hora<input type="time" data-pr="hora" value="${esc(p.hora || "")}"></label></div>
         </div>
         <div class="card"><h3>Mis clases</h3>
-          <div class="cifras"><div><b>${clases.length}</b><span>clases</span></div><div><b>${(minutos / 60).toLocaleString("es-ES", { maximumFractionDigits: 1 })}</b><span>horas</span></div><div><b>${p.precio ? eur(gasto) : "—"}</b><span>gastado</span></div></div>
+          <div class="cifras"><div><b>${clases.length}</b><span>clases apuntadas</span></div><div><b>${pagadas}</b><span>pagadas</span></div><div><b>${restantes}</b><span>quedan pagadas</span></div><div><b>${(minutos / 60).toLocaleString("es-ES", { maximumFractionDigits: 1 })}</b><span>horas</span></div></div>
+          ${restantes <= 0 ? `<p class="note"><b>Sin clases pagadas restantes.</b> Habla con la autoescuela antes de la próxima.</p>` : restantes <= 2 ? `<p class="note"><b>Te quedan ${restantes} clase${restantes === 1 ? "" : "s"} pagada${restantes === 1 ? "" : "s"}.</b> Ve pensando si pagas más o pides fecha.</p>` : `<p class="note">Te quedan ${restantes} clases pagadas por usar.</p>`}
           ${(() => { const conF = clases.filter(veredicto); if (!conF.length) return ""; const u = conF.slice(0, 3); const aptos = u.filter(c => veredicto(c) === "Apto").length; return `<p class="note">Con las faltas de tus últimas ${u.length} clase${u.length > 1 ? "s" : ""} habrías sacado <b>apto en ${aptos} de ${u.length}</b>. Cuando salgas apta 3 seguidas, es buen momento para pedir fecha.</p>`; })()}
-          <div class="campos2"><label>Autoescuela<input type="text" data-pr="autoescuela" value="${esc(p.autoescuela || "")}" placeholder="Nombre"></label><label>€ por clase<input type="number" step="0.5" min="0" data-pr="precio" value="${esc(p.precio || "")}"></label></div>
+          <div class="campos2"><label>Autoescuela<input type="text" data-pr="autoescuela" value="${esc(p.autoescuela || "")}" placeholder="Nombre"></label><label>Clases pagadas<input type="number" step="1" min="0" data-pr="pagadas" value="${pagadas}"></label><label>€ por clase<input type="number" step="0.5" min="0" data-pr="precio" value="${esc(p.precio || "")}"></label></div>
         </div>
       </div>
       <div class="card" id="clase-card"><h3>${ed ? "Editar la clase del " + fCorta(ed.fecha) : "Apuntar una clase"}</h3>
         <form id="clase-nueva" class="clase-form"${ed ? ` data-editar="${esc(ed.id)}"` : ""}>
-          <div class="campos2"><label>Día<input type="date" name="f" value="${esc(ed ? ed.fecha : HOY)}" required></label><label>Duración<select name="m">${[[45, "45 min"], [60, "1 hora"], [90, "1 h 30"], [120, "2 horas"]].map(([m, tx]) => `<option value="${m}" ${(ed ? +ed.minutos : 60) === m ? "selected" : ""}>${tx}</option>`).join("")}</select></label></div>
+          <div class="campos2"><label>Día<input type="date" name="f" value="${esc(ed ? ed.fecha : HOY)}" required></label><label>Hora<input type="time" name="h" value="${esc(ed ? ed.hora || "" : "")}"></label><label>Duración<select name="m">${[[45, "45 min"], [60, "1 hora"], [90, "1 h 30"], [120, "2 horas"]].map(([m, tx]) => `<option value="${m}" ${(ed ? +ed.minutos : 60) === m ? "selected" : ""}>${tx}</option>`).join("")}</select></label></div>
           <fieldset><legend>Qué has practicado</legend><div class="chips">${MANIOBRAS.map(([k, t]) => `<label class="chip-c"><input type="checkbox" name="man" value="${k}" ${ed && (ed.maniobras || []).includes(k) ? "checked" : ""}><span>${esc(t)}</span></label>`).join("")}</div></fieldset>
           <label>Qué me ha dicho el profe / qué he fallado<textarea name="fallos" rows="2" maxlength="600" placeholder="p. ej. Miro poco el retrovisor antes de cambiar de carril">${esc(ed ? ed.fallos || "" : "")}</textarea></label>
           <fieldset><legend>Faltas que te ha marcado el profe (como en el examen)</legend><div class="campos2">${[["fE", "Eliminatorias"], ["fD", "Deficientes"], ["fL", "Leves"]].map(([k, tx]) => `<label>${tx}<input type="number" min="0" max="30" inputmode="numeric" name="${k}" value="${esc(ed && ed[k] !== undefined ? ed[k] : "")}" placeholder="0"></label>`).join("")}</div><p class="note">Suspendes con 1 eliminatoria, 2 deficientes, 1 deficiente y 5 leves, o 10 leves.</p></fieldset>
@@ -179,7 +182,7 @@
         <div class="niveles">${MANIOBRAS.map(([k, t]) => { const n = niveles[k] || 0; return `<label class="nivel n${colorNivel(n)}"><span>${esc(t)}</span><select data-man-sel="${k}">${NIVELES_OPC.map(([v, tx]) => `<option value="${v}" ${v === n ? "selected" : ""}>${tx}</option>`).join("")}</select></label>`; }).join("")}</div>
         ${flojas.length && clases.length ? `<p class="note">Para la próxima clase, pide practicar: ${flojas.slice(0, 3).map(([, t]) => esc(t.toLowerCase())).join(", ")}.</p>` : ""}
       </div>
-      <div class="card"><h3>Últimas clases</h3>${clases.length ? `<ul class="clases">${clases.slice(0, 40).map((c, i) => `<li><div><strong>${clases.length - i}.ª · ${fCorta(c.fecha)}</strong> · ${c.minutos} min${c.ido ? " · " + esc(c.ido) : ""}${veredicto(c) ? ` · <b class="${veredicto(c) === "Apto" ? "ok" : "ko"}">${veredicto(c)}</b> (${+c.fE || 0} E · ${+c.fD || 0} D · ${+c.fL || 0} L)` : ""}${!(c.maniobras || []).length && !c.fallos ? ` · <em>sin apuntar qué hiciste</em>` : ""}</div>${(c.maniobras || []).length ? `<small>${c.maniobras.map(k => esc((MANIOBRAS.find(m => m[0] === k) || [k, k])[1])).join(", ")}</small>` : ""}${c.fallos ? `<p>${esc(c.fallos)}</p>` : ""}<button type="button" class="mini" data-clase-editar="${esc(c.id)}">Editar</button> <button type="button" class="mini" data-clase-borrar="${esc(c.id)}">Borrar</button></li>`).join("")}</ul>` : `<p class="note">Todavía no has apuntado ninguna clase.</p>`}</div>
+      <div class="card"><h3>Últimas clases</h3>${clases.length ? `<ul class="clases">${clases.slice(0, 40).map((c, i) => `<li><div><strong>${clases.length - i}.ª · ${fCorta(c.fecha)}${c.hora ? " · " + esc(c.hora) : ""}</strong> · ${c.minutos} min${c.ido ? " · " + esc(c.ido) : ""}${veredicto(c) ? ` · <b class="${veredicto(c) === "Apto" ? "ok" : "ko"}">${veredicto(c)}</b> (${+c.fE || 0} E · ${+c.fD || 0} D · ${+c.fL || 0} L)` : ""}${!(c.maniobras || []).length && !c.fallos ? ` · <em>sin apuntar qué hiciste</em>` : ""}</div>${(c.maniobras || []).length ? `<small>${c.maniobras.map(k => esc((MANIOBRAS.find(m => m[0] === k) || [k, k])[1])).join(", ")}</small>` : ""}${c.fallos ? `<p>${esc(c.fallos)}</p>` : ""}<button type="button" class="mini" data-clase-editar="${esc(c.id)}">Editar</button> <button type="button" class="mini" data-clase-borrar="${esc(c.id)}">Borrar</button></li>`).join("")}</ul>` : `<p class="note">Todavía no has apuntado ninguna clase.</p>`}</div>
       <details class="card"><summary><h3 style="display:inline">Cómo se aprueba el práctico</h3></summary>
         <ul class="info"><li><b>Suspendes</b> con 1 falta eliminatoria, 2 deficientes o 10 leves.</li>
         <li><b>Eliminatorias típicas:</b> saltarte un stop o un semáforo en rojo, no ceder el paso, invadir el sentido contrario, subirte a la acera o que el examinador tenga que frenar.</li>
@@ -196,7 +199,14 @@
     const zonaFiltro = ajuste("casa").zona || "";
     const visibles = st.casa.filter(x => !zonaFiltro || x.zona === zonaFiltro);
     const foto = (x, k, texto) => `${fotoDe(x[k]) ? `<img src="${esc(fotoDe(x[k]))}" alt="${texto}" loading="lazy">` : ""}${assets ? `<label class="mini">${fotoDe(x[k]) ? "Cambiar" : "Añadir"} foto ${texto.toLowerCase()}<input type="file" accept="image/*" data-casa-foto="${k}" hidden></label>` : ""}`;
+    const ikeaHecho = ajuste("cocinaIkea").hecho || {};
+    const ikeaItems = [["techo","Medir alto del techo"],["ventana","Medir ventanal y alféizar"],["columna","Medir ancho y fondo de la columna junto a la lavadora"],["lavadora","Medir ancho de la lavadora"],["placa","Confirmar si placa y horno son 79 cm de ancho"],["agua","Apuntar agua, desagüe, gas y enchufes desde una esquina"],["fotos","Fotos de cocina y del azulejo bajo el revestimiento"],["revestimiento","Quitar revestimiento de madera antes de medir/montar IKEA"],["electro","Preguntar si IKEA reconecta tus electrodomésticos"],["presupuesto","Presupuesto orientativo gama media: 4.600–6.400 € todo incluido"]];
     $("#mod-casa").innerHTML = `
+      <div class="card"><h3>Cocina IKEA</h3>
+        <p class="note">${dias("2026-12-17") >= 0 ? "Llamada IKEA Barakaldo: jueves 17/12 a las 10:45, por teléfono. No ven la cocina ese día; el diseño se hace después en tienda." : "Checklist de la cocina nueva. Solo muebles, encimera y montaje; suelo y electrodomésticos se quedan."}</p>
+        <ul class="checks">${ikeaItems.map(([k,t])=>`<li><label><input type="checkbox" data-ikea="${k}" ${ikeaHecho[k]?"checked":""}> ${esc(t)}</label></li>`).join("")}</ul>
+        <p class="note">Medidas ya apuntadas: 217 cm de encimera de la puerta a la pared, 60 cm de fondo, 247 cm de la columna a la otra pared.</p>
+      </div>
       <div class="card"><h3>Resumen</h3><div class="cifras">${ESTADOS_CASA.map(([k, t]) => `<div><b>${st.casa.filter(x => (x.estado || "idea") === k).length}</b><span>${t}</span></div>`).join("")}</div>
         <div class="cifras"><div><b>${eur(previsto)}</b><span>previsto en lo pendiente</span></div><div><b>${eur(gastado)}</b><span>gastado en total</span></div></div></div>
       <div class="card"><h3>Nueva idea</h3><form class="mod-form casa-form" id="casa-nuevo"><input type="text" name="t" placeholder="Qué quieres hacer, p. ej. Estantería en el baño" maxlength="140" required><select name="z" aria-label="Zona">${ZONAS_CASA.map(z => `<option>${z}</option>`).join("")}</select><input type="number" name="c" min="0" step="1" placeholder="€ aprox." aria-label="Coste aproximado"><button class="btn">Añadir</button></form></div>
@@ -220,15 +230,24 @@
   }
 
   /* ---------- Canal ---------- */
+  const estadoCanal = c => {
+    const e = c.estado || "idea";
+    if (e === "hecho" && c.fecha && c.fecha < HOY) return "publicado";
+    if (e === "publicado" && c.fecha && c.fecha >= HOY) return "hecho";
+    return e;
+  };
+  const nombreCanal = c => (ESTADOS_CANAL.find(e => e[0] === estadoCanal(c)) || ["", ""])[1];
   function pintarCanal() {
     const lunes = lunesDe(HOY), domingo = iso(new Date(aFecha(lunes).getTime() + 6 * 86400000));
     const estaSemana = st.canal.filter(c => c.fecha && c.fecha >= lunes && c.fecha <= domingo);
     const orden = (a, b) => (a.fecha || "9999").localeCompare(b.fecha || "9999");
+    const conteoCanal = ESTADOS_CANAL.map(([k,t])=>t+": "+st.canal.filter(c=>estadoCanal(c)===k).length).join(" · ");
     $("#mod-canal").innerHTML = `
-      <div class="card"><h3>Sale esta semana (${fCorta(lunes)} – ${fCorta(domingo)})</h3>${estaSemana.length ? `<ul class="filas">${estaSemana.sort(orden).map(c => `<li><span>${fCorta(c.fecha)}</span><span>${esc(c.titulo)}</span><b>${esc((ESTADOS_CANAL.find(e => e[0] === c.estado) || ["", ""])[1])}</b></li>`).join("")}</ul>` : `<p class="note">No tienes nada con fecha esta semana. Pon fecha a una idea para no saltarte la publicación semanal.</p>`}</div>
-      <div class="card"><h3>Próximos 30 días</h3>${(() => { const fin = iso(new Date(aFecha(HOY).getTime() + 30 * 86400000)); const xs = st.canal.filter(c => c.fecha && c.fecha >= HOY && c.fecha <= fin).sort(orden); return xs.length ? `<ul class="filas">${xs.map(c => `<li><span>${fCorta(c.fecha)}</span><span>${esc(c.titulo)}</span><b>${c.estado === "hecho" ? "✓ Programado" : c.estado === "guion" ? "Por hacer" : esc((ESTADOS_CANAL.find(e => e[0] === c.estado) || ["", ""])[1])}</b></li>`).join("")}</ul>` : `<p class="note">Nada en los próximos 30 días.</p>`; })()}</div>
+      <div class="card"><h3>Resumen</h3><p class="note">${esc(conteoCanal)}. Si la fecha ya pasó y estaba programado, cuenta como publicado; si la fecha es futura, cuenta como programado aunque ponga publicado.</p></div>
+      <div class="card"><h3>Sale esta semana (${fCorta(lunes)} – ${fCorta(domingo)})</h3>${estaSemana.length ? `<ul class="filas">${estaSemana.sort(orden).map(c => `<li><span>${fCorta(c.fecha)}</span><span>${esc(c.titulo)}</span><b>${esc(nombreCanal(c))}</b></li>`).join("")}</ul>` : `<p class="note">No tienes nada con fecha esta semana. Pon fecha a una idea para no saltarte la publicación semanal.</p>`}</div>
+      <div class="card"><h3>Próximos 30 días</h3>${(() => { const fin = iso(new Date(aFecha(HOY).getTime() + 30 * 86400000)); const xs = st.canal.filter(c => c.fecha && c.fecha >= HOY && c.fecha <= fin).sort(orden); return xs.length ? `<ul class="filas">${xs.map(c => `<li><span>${fCorta(c.fecha)}</span><span>${esc(c.titulo)}</span><b>${estadoCanal(c) === "hecho" ? "✓ Programado" : estadoCanal(c) === "guion" ? "Por hacer" : esc(nombreCanal(c))}</b></li>`).join("")}</ul>` : `<p class="note">Nada en los próximos 30 días.</p>`; })()}</div>
       <div class="card"><h3>Nueva idea</h3><form class="mod-form" id="canal-nuevo"><input type="text" name="t" placeholder="Título del cuento o del vídeo" maxlength="120" required><select name="tipo" aria-label="Tipo">${TIPOS_CANAL.map(t => `<option>${t}</option>`).join("")}</select><button class="btn">Añadir</button></form></div>
-      <div class="cols">${ESTADOS_CANAL.map(([k, nombre]) => { const xs = st.canal.filter(c => (c.estado || "idea") === k).sort(orden); return `<div class="card"><h3>${nombre} · ${xs.length}</h3>${xs.length ? `<ul class="canal">${xs.map(c => `<li data-canal="${esc(c.id)}"><strong>${esc(c.titulo)}</strong><small>${esc(c.tipo || "")}</small><div class="campos2"><input type="date" value="${esc(c.fecha || "")}" data-canal-fecha aria-label="Fecha de publicación"><select data-canal-estado aria-label="Estado">${ESTADOS_CANAL.map(([v, t]) => `<option value="${v}" ${v === (c.estado || "idea") ? "selected" : ""}>${t}</option>`).join("")}</select></div><button type="button" class="mini" data-canal-borrar>Quitar</button></li>`).join("")}</ul>` : `<p class="note">Nada.</p>`}</div>`; }).join("")}</div>`;
+      <div class="cols">${ESTADOS_CANAL.map(([k, nombre]) => { const xs = st.canal.filter(c => estadoCanal(c) === k).sort(orden); return `<div class="card"><h3>${nombre} · ${xs.length}</h3>${xs.length ? `<ul class="canal">${xs.map(c => `<li data-canal="${esc(c.id)}"><strong>${esc(c.titulo)}</strong><small>${esc(c.tipo || "")}</small><div class="campos2"><input type="date" value="${esc(c.fecha || "")}" data-canal-fecha aria-label="Fecha de publicación"><select data-canal-estado aria-label="Estado">${ESTADOS_CANAL.map(([v, t]) => `<option value="${v}" ${v === estadoCanal(c) ? "selected" : ""}>${t}</option>`).join("")}</select></div><button type="button" class="mini" data-canal-borrar>Quitar</button></li>`).join("")}</ul>` : `<p class="note">Nada.</p>`}</div>`; }).join("")}</div>`;
   }
 
   /* ---------- Vacaciones (en Calendario) ---------- */
@@ -260,7 +279,11 @@
     const p = ajuste("practico"), dEx = dias(p.examen);
     if (dEx !== null && dEx >= 0 && dEx <= 30) out.push({ d: dEx, txt: `Examen práctico del carnet ${cuando(dEx)}`, ir: "practico" });
     const lunes = lunesDe(HOY), domingo = iso(new Date(aFecha(lunes).getTime() + 6 * 86400000));
-    st.canal.forEach(c => { const d = dias(c.fecha); if (d !== null && d >= 0 && d <= 2 && c.estado !== "publicado") out.push({ d, txt: `Canal: sale «${c.titulo}»${c.estado === "hecho" ? " (ya programado, 21:00)" : " (el ordenador aún lo está haciendo)"}`, ir: "canal" }); });
+    st.canal.forEach(c => { const d = dias(c.fecha); if (d !== null && d >= 0 && d <= 2 && estadoCanal(c) !== "publicado") out.push({ d, txt: `Canal: sale «${c.titulo}»${estadoCanal(c) === "hecho" ? " (ya programado, 21:00)" : " (el ordenador aún lo está haciendo)"}`, ir: "canal" }); });
+    const pagadasAv = +p.pagadas || 15, restantesAv = pagadasAv - st.clases.length;
+    if (st.cargado.has("clases") && restantesAv <= 2) out.push({ d: 3, txt: restantesAv <= 0 ? "Práctico: sin clases pagadas restantes" : `Práctico: te quedan ${restantesAv} clase(s) pagada(s)`, ir: "practico" });
+    const dIkea = dias("2026-12-17");
+    if (dIkea !== null && dIkea >= 0 && dIkea <= 7) out.push({ d: dIkea, txt: "IKEA cocina: llamada 17/12 10:45, mide lo que falta", ir: "casa" });
     if (st.cargado.has("canal") && !st.canal.some(c => c.fecha && c.fecha >= lunes && c.fecha <= domingo)) out.push({ d: 7, txt: "Canal: nada con fecha esta semana", ir: "canal" });
     out.sort((a, b) => a.d - b.d);
     el.className = out.length ? "" : "vacio";
@@ -277,6 +300,7 @@
     document.addEventListener("change", ev => {
       const t = ev.target;
       if (t.matches("[data-rec-fecha]")) { const r = st.rec.find(x => x.id === t.closest("[data-rec]").dataset.rec); if (r) { r.proxima = t.value; col("recordatorios").doc(r.id).update({ proxima: t.value }).catch(fallo); pintar(); } }
+      else if (t.matches("[data-ikea]")) { const h = Object.assign({}, ajuste("cocinaIkea").hecho); h[t.dataset.ikea] = t.checked; guardarAjuste("cocinaIkea", { hecho: h }); }
       else if (t.matches("[data-maletero]")) { const h = Object.assign({}, ajuste("maletero").hecho); h[t.dataset.maletero] = t.checked; guardarAjuste("maletero", { hecho: h }); }
       else if (t.matches("[data-man-sel]")) guardarNivel(t.dataset.manSel, +t.value);
       else if (t.matches("[data-pr]")) guardarAjuste("practico", { [t.dataset.pr]: t.value.trim() });
@@ -302,8 +326,8 @@
       const f = ev.target, v = n => (f.elements[n] ? f.elements[n].value.trim() : "");
       if (f.dataset.recNuevo) { ev.preventDefault(); añadir("recordatorios", "rec", { grupo: f.dataset.recNuevo, titulo: v("t"), cadaMeses: +v("m"), proxima: "", nota: "" }, v("t")); f.reset(); }
       else if (f.id === "gasto-nuevo") { ev.preventDefault(); añadir("coche_gastos", "gastos", { fecha: v("f"), tipo: v("t"), importe: +v("i") }, "gasto"); f.elements.i.value = ""; }
-      else if (f.id === "clase-nueva" && f.dataset.editar) { ev.preventDefault(); const c = st.clases.find(x => x.id === f.dataset.editar); if (!c) return; const d = { fecha: v("f"), minutos: +v("m"), maniobras: [...f.querySelectorAll("[name=man]:checked")].map(x => x.value), fallos: v("fallos"), ido: (f.querySelector("[name=ido]:checked") || {}).value || "" }; ["fE", "fD", "fL"].forEach(k => { if (v(k) !== "") d[k] = +v(k); else delete c[k]; }); Object.assign(c, d); st.editClase = null; pintar(); col("practico_clases").doc(c.id).set(d).catch(fallo); }
-      else if (f.id === "clase-nueva") { ev.preventDefault(); const nd = { fecha: v("f"), minutos: +v("m"), maniobras: [...f.querySelectorAll("[name=man]:checked")].map(x => x.value), fallos: v("fallos"), ido: (f.querySelector("[name=ido]:checked") || {}).value || "" }; ["fE", "fD", "fL"].forEach(k => { if (v(k) !== "") nd[k] = +v(k); }); añadir("practico_clases", "clases", nd, "clase"); }
+      else if (f.id === "clase-nueva" && f.dataset.editar) { ev.preventDefault(); const c = st.clases.find(x => x.id === f.dataset.editar); if (!c) return; const d = { fecha: v("f"), hora: v("h"), minutos: +v("m"), maniobras: [...f.querySelectorAll("[name=man]:checked")].map(x => x.value), fallos: v("fallos"), ido: (f.querySelector("[name=ido]:checked") || {}).value || "" }; ["fE", "fD", "fL"].forEach(k => { if (v(k) !== "") d[k] = +v(k); else delete c[k]; }); Object.assign(c, d); st.editClase = null; pintar(); col("practico_clases").doc(c.id).set(d).catch(fallo); }
+      else if (f.id === "clase-nueva") { ev.preventDefault(); const nd = { fecha: v("f"), hora: v("h"), minutos: +v("m"), maniobras: [...f.querySelectorAll("[name=man]:checked")].map(x => x.value), fallos: v("fallos"), ido: (f.querySelector("[name=ido]:checked") || {}).value || "" }; ["fE", "fD", "fL"].forEach(k => { if (v(k) !== "") nd[k] = +v(k); }); añadir("practico_clases", "clases", nd, "clase"); }
       else if (f.id === "casa-nuevo") { ev.preventDefault(); añadir("casa_proyectos", "casa", { titulo: v("t"), zona: v("z"), coste: +v("c") || 0, gastado: 0, estado: "idea", nota: "", t: Date.now() }, v("t")); f.reset(); }
       else if (f.id === "canal-nuevo") { ev.preventDefault(); añadir("canal", "canal", { titulo: v("t"), tipo: v("tipo"), estado: "idea", fecha: "" }, v("t")); f.reset(); }
       else if (f.id === "vac-nuevo") { ev.preventDefault(); const d = v("f"); if (d && !diasVacaciones().includes(d)) guardarAjuste("vacaciones", { dias: diasVacaciones().concat(d) }); }
