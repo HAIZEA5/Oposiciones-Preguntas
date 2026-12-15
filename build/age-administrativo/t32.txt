@@ -69,3 +69,43 @@ Q El ejercicio presupuestario coincide con:
 - La legislatura
 E Es el principio de anualidad.
 R Ley 47/2003 art. 34; CE art. 134.2
+
+Q El principio de anualidad presupuestaria significa que:
+= Los créditos para gastos se conceden para el ejercicio y, en general, no pueden gastarse después
+- El presupuesto debe aprobarse cada año antes del 1 de octubre
+- Los ingresos deben recaudarse dentro del año natural
+- Cada programa presupuestario dura un año como máximo
+E Los remanentes no gastados se anulan, salvo las incorporaciones de crédito previstas legalmente.
+R Ley 47/2003 art. 49
+
+Q El principio de unidad de caja implica que:
+= Todos los ingresos y pagos del Estado se centralizan en la Tesorería del Estado
+- Cada ministerio tiene su propia caja independiente
+- Solo puede haber una cuenta bancaria por organismo
+- Los pagos se hacen en efectivo desde una única caja
+E La Tesorería del Estado centraliza los fondos; los organismos tienen cuentas restringidas autorizadas.
+R Ley 47/2003 art. 90
+
+Q En el ciclo presupuestario, la fase de control corresponde a:
+= La Intervención General de la Administración del Estado y al Tribunal de Cuentas
+- El Ministerio de Hacienda en exclusiva
+- Las Cortes Generales al aprobar la ley
+- Cada centro gestor sobre su propio gasto
+E Control interno: IGAE; control externo: Tribunal de Cuentas, que depende de las Cortes.
+R Ley 47/2003 arts. 140 y ss.
+
+Q Los escenarios presupuestarios plurianuales que elabora el Gobierno abarcan:
+= Tres ejercicios, y fijan los límites de gasto de cada ministerio
+- Cinco ejercicios, coincidiendo con la legislatura
+- Dos ejercicios: el corriente y el siguiente
+- Un ejercicio, el de la Ley de Presupuestos
+E La programación plurianual se hace con escenarios de tres años y techo de gasto aprobado por las Cortes.
+R Ley 47/2003 arts. 28 y 29
+
+Q El límite máximo de gasto no financiero del Estado (techo de gasto) lo aprueban:
+= Las Cortes Generales, a propuesta del Gobierno, antes de elaborar los Presupuestos
+- El Consejo de Ministros, sin intervención parlamentaria
+- La Comisión Europea en el semestre europeo
+- El Banco de España junto con el Tesoro
+E El Gobierno propone el objetivo de estabilidad y el techo de gasto y las Cortes los aprueban.
+R LO 2/2012 art. 15

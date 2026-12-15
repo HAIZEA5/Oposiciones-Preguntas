@@ -281,6 +281,8 @@ const corto=o=>CORTO[o.id]||o.nombre;
    de preguntas y la duración: el simulacro usa 50 por defecto (10 + 40) solo como
    práctica, no como dato de las bases. */
 const REAL={
+  "age-administrativo":{preguntas:90,max:100,aprobado:50,partes:true,
+  bases:"Examen real (BOE 26/11/2026): 100 minutos, dos partes eliminatorias de 0 a 50 con mínimo de 25 en cada una. Primera parte: 70 preguntas (40 de los bloques I a V y 30 de informática). Segunda parte: un supuesto de 20 preguntas, a elegir entre dos, de los bloques II a V. Cada fallo resta un tercio de un acierto."},
   "trapaga-auxiliar":{max:20,aprobado:10,pena:1/3,
   partes:[{nombre:"Parte general (temas 1-5)",temas:["t01","t02","t03","t04","t05"],peso:1/5},
           {nombre:"Parte específica (temas 6-21)",temas:["t06","t07","t08","t09","t10","t11","t12","t13","t14","t15","t16","t17","t18","t19","t20","t21"],peso:4/5}],
@@ -1495,6 +1497,54 @@ function resultado(){
 
 /* ---------- Simulacro ---------- */
 const PENAS=[["0","No restan"],["0.25","Cada fallo resta 1/4"],["0.3333333333","Cada fallo resta 1/3"],["0.5","Cada fallo resta 1/2"],["1","Cada fallo resta 1"]];
+/* Estado C1: supuestos largos agrupados. En el tema «sp» cada caso son 20 preguntas seguidas
+   que empiezan por «Supuesto N»; los minicasos antiguos (menos de 20) no entran en el simulacro. */
+function casosSupuesto(o){
+  const sp=o.temas.find(t=>t.id==="sp"); if(!sp)return[];
+  const m=new Map();
+  sp.preguntas.forEach(p=>{const mm=p.q.match(/^Supuesto (\d+)\b/);if(!mm)return;const n=+mm[1];if(!m.has(n))m.set(n,[]);m.get(n).push(p)});
+  return [...m.entries()].filter(([,ps])=>ps.length>=20).map(([n,ps])=>({n,preguntas:ps.slice(0,20),titulo:ps[0].q.split(". ")[0].replace(/^Supuesto \d+ — /,"")}));
+}
+/* Muestreo repartido por temas (ronda a ronda), para que un tema enorme no acapare la cuota. */
+function muestreoTemas(o,temas,n,usadas){
+  const pools=barajar(temas.slice()).map(t=>({t,ps:barajar(t.preguntas.filter(p=>!usadas.has(p.k)))}));
+  const out=[]; let quedan=true;
+  while(out.length<n&&quedan){quedan=false;
+    for(const pool of pools){if(out.length>=n)break;
+      while(pool.ps.length&&usadas.has(pool.ps[0].k))pool.ps.shift();
+      if(pool.ps.length){const p=pool.ps.shift();usadas.add(p.k);out.push({p,o,t:pool.t});quedan=true}}}
+  return out;
+}
+/* Primera parte del Estado C1: 40 preguntas de los bloques I-V (repartidas por bloque según
+   su número de temas: I 12, II 4, III 8, IV 10, V 6) + 30 de informática (bloque VI). */
+function itemsEstado(o){
+  const usadas=new Set(), bloqueDe=t=>(t.sig||"").split(".")[0];
+  const porBloque=b=>o.temas.filter(t=>bloqueDe(t)===b);
+  let items=[];
+  [["I",12],["II",4],["III",8],["IV",10],["V",6]].forEach(([b,n])=>{
+    items=items.concat(muestreoTemas(o,porBloque(b),n,usadas).map(it=>Object.assign(it,{grupo:"Parte 1 · Bloques I a V",parte:1})))});
+  items=items.concat(muestreoTemas(o,porBloque("VI"),30,usadas).map(it=>Object.assign(it,{grupo:"Parte 1 · Informática (bloque VI)",parte:1})));
+  return items;
+}
+function completarSupuesto(caso){
+  const o=OPOSICIONES.find(x=>x.id===ses.oid), sp=o.temas.find(t=>t.id==="sp");
+  ses.items=ses.items.concat(caso.preguntas.map(p=>({p,o,t:sp,grupo:"Parte 2 · Supuesto "+caso.n+" — "+caso.titulo,parte:2,ops:opciones(p),resp:null})));
+  ses.pendientes=null; ses.i=0; simPregunta();
+}
+/* Segunda parte: elegir uno de dos supuestos, como en el examen. El reloj de 100 minutos
+   ya corre mientras eliges. */
+function elegirSupuesto(o,itemsParte1){
+  const casos=barajar(casosSupuesto(o)).slice(0,2);
+  ses={tipo:"simulacro",oid:o.id,items:itemsParte1,i:0,pena:1/3,fin:Date.now()+100*60000,min:100,inicio:Date.now(),pendientes:casos,parteReal:true};
+  pararReloj(); reloj=setInterval(tic,1000);
+  let h=`<div class="barra"><button id="salir">Salir</button><span>Segunda parte</span><span class="reloj" id="reloj">${mmss(ses.fin-Date.now())}</span></div>
+  <h1>Elige tu supuesto</h1><p class="lead">Como en el examen: dos supuestos de 20 preguntas (bloques II a V) y eliges uno. La primera parte ya está preparada: 40 preguntas de los bloques I a V y 30 de informática. El reloj de 100 minutos ya está corriendo.</p>`;
+  casos.forEach((c,k)=>{h+=`<button class="btn sec siguiente" data-caso="${k}">Supuesto ${c.n} — ${esc(c.titulo)}</button>`});
+  app.innerHTML=h;
+  document.getElementById("salir").onclick=()=>{pararReloj();configSimulacro()};
+  app.querySelectorAll("[data-caso]").forEach(b=>b.onclick=()=>completarSupuesto(casos[+b.dataset.caso]));
+  arriba();
+}
 /* Simulacro Getxo Kirolak según bases: dos pruebas eliminatorias. 1ª solo batería oficial
    GK (temas 1-6), 0-20, mínimo 10. 2ª temas 7-20, 0-30, mínimo 15. El tribunal fija nº de
    preguntas, tiempo y penalización: los valores por defecto son orientativos y ajustables. */
@@ -1563,6 +1613,20 @@ function configSimulacro(){
   const o=opo, cfgKey="sim:"+o.id;
   const cfg=Object.assign({n:50,min:60,pena:"0.3333333333"},SIM_DEF[o.id]||{},o.sim||{},datos._cfg[cfgKey]);
   if(o.id==="getxo-kirolak-auxiliar"){configSimulacroGK(o,cfgKey,cfg);return}
+  if(o.id==="age-administrativo"){
+    const casos=casosSupuesto(o).length;
+    app.innerHTML=`<button class="volver" id="vol">← ${esc(corto(o))}</button>
+    <h1>Simulacro de examen</h1><p class="lead">${esc(o.nombre)}. Como el examen real: 90 preguntas en 100 minutos, cada fallo resta un tercio y no verás si aciertas hasta entregar.</p>
+    <p class="resumen">${esc(REAL[o.id].bases)}</p>
+    <p class="resumen">Al empezar elegirás uno de dos supuestos (hay ${casos} supuestos largos de 20 preguntas para practicar). Cada parte se puntúa de 0 a 50 y hay que sacar al menos 25 en las dos: son eliminatorias.</p>
+    <button class="btn siguiente" id="go">Empezar el simulacro</button>`+historial(o.id);
+    document.getElementById("vol").onclick=()=>temas(o.id,OPOSICIONES.length===1);
+    document.getElementById("go").onclick=()=>{
+      const items=itemsEstado(o).map(it=>Object.assign(it,{ops:opciones(it.p),resp:null}));
+      elegirSupuesto(o,items);
+    };
+    arriba(); return;
+  }
   const total=reunir(o.temas.map(t=>({o,t}))).length;
   const R_=REAL[o.id], porPartes=!!(R_&&R_.partes&&R_.partes[0].id);
   let h=`<button class="volver" id="vol">← ${esc(corto(o))}</button>
@@ -1648,14 +1712,14 @@ function tic(){
   if(!ses||ses.tipo!=="simulacro"){pararReloj();return}
   const quedan=ses.fin-Date.now(), el=document.getElementById("reloj");
   if(el){el.textContent=mmss(quedan);el.classList.toggle("poco",quedan<5*60000)}
-  if(quedan<=0){pararReloj();ses.agotado=true;simResultado()}
+  if(quedan<=0){pararReloj();ses.agotado=true;if(ses.pendientes)completarSupuesto(ses.pendientes[0]);simResultado()}
 }
 function simPregunta(){
   const it=ses.items[ses.i], n=ses.items.length, resp=ses.items.filter(x=>x.resp!=null).length;
   let h=`<div class="barra"><button id="salir">Salir</button><span>Pregunta ${ses.i+1} de ${n}${ses.partes&&ses.partes[it.parte]?" · "+esc(ses.partes[it.parte].nombre):it.parte?" · Parte "+it.parte:""}</span><span class="reloj" id="reloj">${mmss(ses.fin-Date.now())}</span></div>
   <div class="progreso"><i style="width:${(resp/n)*100}%"></i></div>
   ${(it.parte==="A"||it.parte==="B")?`<p class="resumen">${it.parte==="A"?"Parte A · Test del temario (0-50, mínimo 25)":"Parte B · Test de casos (0-45, mínimo 22,5)"}</p>`:""}
-  <p class="pregunta">${esc(it.p.q)}</p><div class="opciones">`;
+  ${it.grupo?`<p class="pista">${esc(it.grupo)}</p>`:""}<p class="pregunta">${esc(it.p.q)}</p><div class="opciones">`;
   it.ops.forEach((o,k)=>{h+=`<button class="op${it.resp===k?" sel":""}" data-k="${k}" aria-pressed="${it.resp===k}"><b>${"abcd"[k]})</b><span>${esc(o.txt)}</span></button>`});
   h+=`</div><p class="pista">${it.resp==null?"Sin responder.":"Toca otra vez tu respuesta para dejarla en blanco."}</p>
   <div class="nav"><button class="btn sec" id="ant" ${ses.i?"":"disabled"}>← Anterior</button><button class="btn" id="sig">${ses.i===n-1?"Revisar":"Siguiente →"}</button></div>
@@ -1689,7 +1753,17 @@ function simResultado(){
   <p class="lead">Sobre 10. ${pl(A,"acierto","aciertos")}, ${pl(F,"fallo","fallos")} y ${B} en blanco de ${n}. Tiempo: ${mmss(usado)} de ${ses.min}:00. ${penaTxt?penaTxt.charAt(0).toUpperCase()+penaTxt.slice(1)+".":""}</p>
   <div class="acciones"><button class="btn" id="rep">Otro simulacro</button><button class="btn sec" id="vol">Volver a los temas</button></div>`;
   const R_=REAL[ses.oid];
-  if(ses.partes&&!(R_&&R_.partes)){
+  if(R_&&ses.parteReal){
+    const puntuar=parte=>{const xs=its.filter(it=>it.parte===parte);
+      const a=xs.filter(it=>it.ok).length, f=xs.filter(it=>it.resp!=null&&!it.ok).length;
+      return Math.max(0,(a-f/3)/xs.length*50)};
+    const p1=puntuar(1), p2=puntuar(2), pts=p1+p2;
+    ses.pts=pts; ses.p1=p1; ses.p2=p2;
+    const ok=p1>=25&&p2>=25;
+    const ver=ok?`<div class="veredicto si">Aprobarías: superas el mínimo de 25 en las dos partes.</div>`
+      :`<div class="veredicto no">No aprobarías: hay que sacar al menos 25 en cada parte${p1<25&&p2<25?" y te faltan en las dos":p1<25?" y te falta en la primera":" y te falta en la segunda"}.</div>`;
+    h+=`<div class="real"><div>En el examen real sacarías</div><div class="pts">${fmt(pts)} <small style="font-size:1rem;color:var(--soft)">de 100</small></div>${ver}<p>Primera parte (70 preguntas): <b>${fmt(p1)} de 50</b> · Segunda parte, supuesto (20 preguntas): <b>${fmt(p2)} de 50</b>. ${esc(R_.bases)}</p></div>`;
+  }else if(ses.partes&&!(R_&&R_.partes)){
     const res=ses.partes.map((pa,k)=>{
       const sub=its.filter(it=>it.parte===k);
       const a=sub.filter(it=>it.ok).length, f=sub.filter(it=>it.resp!=null&&!it.ok).length;
@@ -1746,7 +1820,7 @@ function simResultado(){
     ses.pts=pts;
     h+=`<div class="real"><div>En el examen real sacarías</div><div class="pts">${fmt(pts)} <small style="font-size:1rem;color:var(--soft)">de ${fmt(tope)}</small></div>${ver}<p>${R_.preguntas&&n!==R_.preguntas?`Calculado a escala de ${R_.preguntas} preguntas, como el examen. `:""}${esc(R_.bases)}</p>${desglose}</div>`;
   }
-  datos._sims.push({o:ses.oid,f:hoyISO(),nota:+nota.toFixed(2),pts:ses.pts!=null?+ses.pts.toFixed(2):null,n,A,F,B,partes:ses.partes?ses.partes.map(p=>({id:p.id,pts:+p.pts.toFixed(2),n:p.n,A:p.A,F:p.F,B:p.B})):undefined});
+  datos._sims.push({o:ses.oid,f:hoyISO(),nota:+nota.toFixed(2),pts:ses.pts!=null?+ses.pts.toFixed(2):null,p1:ses.p1!=null?+ses.p1.toFixed(2):null,p2:ses.p2!=null?+ses.p2.toFixed(2):null,n,A,F,B,partes:ses.partes?ses.partes.map(p=>({id:p.id,pts:+p.pts.toFixed(2),n:p.n,A:p.A,F:p.F,B:p.B})):undefined});
   datos._sims=datos._sims.slice(-60);guardar(datos);
   h+=historial(ses.oid);
   h+=tablaTemas(its,false);
