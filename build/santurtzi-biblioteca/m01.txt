@@ -1,0 +1,95 @@
+Q ¿En qué red de lectura pública se integran las bibliotecas municipales de Santurtzi?
+= En la Red de Lectura Pública de Euskadi (RLPE)
+- En la red de la Biblioteca Foral de Bizkaia, Lau Haizeetara
+- En la Red de Bibliotecas Públicas del Estado, gestionada por el Ministerio
+- En la red de bibliotecas universitarias REBIUN, como biblioteca asociada
+E Sus fondos aparecen en el catálogo colectivo de la RLPE (Liburubila).
+R Ley 11/2007; RLPE
+
+Q ¿Cuáles de estas son bibliotecas de la red municipal de Santurtzi?
+= La Central o Principal, Kabiezes, Mamariga, Donibane (San Juan) y Mahastiak (Las Viñas)
+- La Central, la Biblioteca Foral de Bizkaia, Kabiezes y la biblioteca de la Universidad del País Vasco
+- Solo la Biblioteca Central, porque Santurtzi no tiene bibliotecas de barrio ni salas de lectura municipales
+- Kabiezes, Mamariga y la Biblioteca de Bidebarrieta, que es la biblioteca central de la red de Bilbao
+E Son los puntos de servicio que figuran en el catálogo de la RLPE para Santurtzi.
+R Red de Bibliotecas Municipales de Santurtzi; RLPE
+
+Q La biblioteca pública es servicio municipal obligatorio, según la LBRL, en los municipios de más de:
+= 5.000 habitantes
+- 1.000 habitantes
+- 20.000 habitantes
+- 50.000 habitantes
+E Santurtzi supera ampliamente ese umbral; el servicio se presta en red con varias bibliotecas.
+R LBRL art. 26.1.b)
+
+Q ¿Qué servicios prestan en todo caso de forma gratuita las bibliotecas integradas en el Sistema Bibliotecario de Euskadi, según la Ley 11/2007?
+= La consulta en sala, el préstamo y la información bibliográfica, entre los servicios básicos gratuitos
+- Solo la consulta en sala, porque el préstamo domiciliario puede cobrarse mediante tasa municipal aprobada
+- Todos los servicios, incluida la reprografía y la impresión de documentos por cuenta de las personas usuarias
+- Ninguno necesariamente: cada ayuntamiento decide qué servicios son gratuitos y cuáles se cobran con precio público
+E El art. 12 de la Ley 11/2007 enumera los servicios gratuitos de las bibliotecas del Sistema.
+R Ley 11/2007 art. 12
+
+Q En una biblioteca pública municipal, el carné de persona usuaria de la red permite, con carácter general:
+= Utilizar los servicios de préstamo de las bibliotecas integradas en la misma red de lectura pública
+- Solo utilizar la biblioteca en la que se expidió el carné, sin validez en el resto de la red municipal
+- Acceder gratuitamente a todos los servicios culturales municipales, incluidos teatro y actividades deportivas
+- Consultar los fondos antiguos y reservados sin necesidad de identificación ni de petición previa del documento
+E La integración en red facilita el préstamo y la circulación de fondos entre bibliotecas.
+R Ley 11/2007; RLPE
+
+Q El préstamo interbibliotecario en una biblioteca municipal sirve para:
+= Obtener para una persona usuaria un documento que no está en su biblioteca pero sí en otra de la red o sistema
+- Prestar fondos de la biblioteca a otras instituciones para exposiciones temporales fuera del municipio
+- Intercambiar personal bibliotecario entre bibliotecas de la red en períodos de vacaciones y permisos
+- Comprar fondos en común entre varias bibliotecas municipales para reducir el coste de las adquisiciones
+E Es uno de los servicios que ofrecen las bibliotecas de Santurtzi según su ficha en Euskadi.eus.
+R Servicios bibliotecarios; préstamo interbibliotecario
+
+Q Una persona usuaria pide un libro que está prestado en otra biblioteca de la red de Santurtzi. Lo procedente es:
+= Ofrecerle la reserva del ejemplar o el préstamo interbibliotecario, según el caso y la disponibilidad
+- Decirle que debe comprarlo, porque la biblioteca solo presta los fondos que están en sus estanterías
+- Darle los datos personales de la persona que lo tiene prestado para que se lo pida directamente a ella
+- Retirar el libro de la otra biblioteca sin registrar el movimiento en el sistema integrado de gestión
+E Nunca se facilitan datos personales de otras personas usuarias; se protege su privacidad.
+R Servicios al público; protección de datos
+
+Q ¿Qué es Liburubila?
+= El catálogo colectivo en línea de la Red de Lectura Pública de Euskadi
+- El repositorio digital de la Biblioteca Foral de Bizkaia, Lau Haizeetara
+- El sistema integrado de gestión bibliotecaria que usa la red de Santurtzi
+- La bibliografía nacional vasca elaborada por la Biblioteca de Euskadi
+E En Liburubila se localizan los fondos de las bibliotecas de la RLPE, incluidas las de Santurtzi.
+R RLPE; Liburubila
+
+Q La animación a la lectura en una biblioteca pública municipal incluye actividades como:
+= La hora del cuento, los clubes de lectura y los encuentros con autoras y autores
+- La catalogación de fondos nuevos y la asignación de signaturas y tejuelos a los ejemplares
+- El expurgo periódico de fondos deteriorados y la revisión de la colección en los depósitos
+- La gestión de adquisiciones y la tramitación de las facturas de las librerías proveedoras
+E Son actividades de extensión bibliotecaria y cultural, habituales en la red de Santurtzi.
+R Extensión bibliotecaria y cultural
+
+Q Al atender a una persona usuaria que quiere ser atendida en euskera en una biblioteca municipal vasca:
+= Debe atendérsela en euskera, porque es lengua oficial y la ciudadanía tiene derecho a usarla con la Administración
+- Solo puede atendérsela en euskera si la biblioteca está en un municipio con perfil lingüístico preceptivo para todo el personal
+- Debe pedírsele que lo solicite por escrito con antelación para poder asignarle personal que conozca la lengua vasca
+- Puede atendérsela en castellano en todo caso, porque en las bibliotecas municipales no rigen los derechos lingüísticos
+E La Ley 10/1982 reconoce el derecho a relacionarse en euskera con los poderes públicos en la CAE.
+R Ley 10/1982 arts. 5 y 6
+
+Q ¿Qué debe hacerse si una persona usuaria pierde un libro prestado de la biblioteca municipal?
+= Aplicar la normativa de préstamo de la red: reposición del ejemplar o abono de su importe, según las normas de uso
+- Nada, porque los fondos de la biblioteca pública son de uso gratuito y su pérdida no tiene ninguna consecuencia
+- Denunciarla ante la Policía Local por apropiación indebida y prohibirle la entrada a todas las bibliotecas de la red
+- Cobrarle una multa penal fijada por la Alcaldía y publicar su nombre en el tablón de anuncios de la biblioteca
+E Las normas de uso regulan la reposición y las sanciones de préstamo, como la suspensión temporal del servicio.
+R Normas de uso y préstamo bibliotecario
+
+Q El expurgo en una biblioteca pública municipal consiste en:
+= Retirar de la colección los fondos deteriorados, obsoletos o sin uso, siguiendo criterios técnicos y el procedimiento establecido
+- Vender los fondos duplicados a las personas usuarias para financiar la adquisición de novedades editoriales para la biblioteca
+- Trasladar todos los fondos antiguos al depósito de la Biblioteca Foral de Bizkaia para su conservación definitiva
+- Eliminar del catálogo los registros bibliográficos de los libros que llevan más de un año prestados a personas usuarias
+E El expurgo forma parte de la gestión y evaluación de la colección.
+R Gestión de la colección; expurgo

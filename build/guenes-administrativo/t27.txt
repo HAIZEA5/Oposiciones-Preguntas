@@ -1,0 +1,119 @@
+Q ¿Cuál es el objetivo principal del Real Decreto 141/2024?
+= Que los ayuntamientos comuniquen al INE las variaciones del padrón en tiempo real, mediante interconexión electrónica
+- Que los ayuntamientos comuniquen al INE las variaciones del padrón una vez al año, con la revisión de 1 de enero
+- Que el INE forme directamente el padrón de todos los municipios, sustituyendo a los ayuntamientos en esa tarea
+- Que las diputaciones forales formen el padrón de los municipios de su territorio y lo remitan cada mes al INE
+E La reforma pasa de la comunicación mensual a la comunicación en tiempo real entre padrones municipales e INE.
+R RD 141/2024, preámbulo y art. 65 RD 1690/1986
+
+Q ¿Hasta qué fecha prevé el RD 141/2024 un período transitorio para poner en marcha el intercambio de datos en tiempo real?
+= Hasta el 31 de agosto de 2026
+- Hasta el 31 de diciembre de 2025
+- Hasta el 8 de febrero de 2025
+- Hasta el 1 de enero de 2027
+E La disposición transitoria única fija el período transitorio hasta el 31 de agosto de 2026.
+R RD 141/2024, disposición transitoria única
+
+Q Según el nuevo art. 57.1.c), el domicilio habitual que consta en el padrón debe especificar:
+= La referencia catastral, o el código equivalente en los territorios forales, si el domicilio cuenta con ella
+- El número de la finca registral y el tomo y folio del Registro de la Propiedad en que esté inscrita
+- El código postal y la sección censal, aunque el domicilio no tenga referencia catastral ni código equivalente
+- El título que legitime la ocupación de la vivienda, sea de propiedad, de alquiler o de cesión gratuita
+E Solo se especifica «siempre que el domicilio cuente con referencia catastral o código equivalente».
+R RD 1690/1986 art. 57.1.c), redacción RD 141/2024
+
+Q ¿Cuál de estos datos es de aportación voluntaria en la inscripción padronal tras la reforma de 2024?
+= El correo electrónico
+- La nacionalidad
+- El lugar y fecha de nacimiento
+- El certificado o título escolar o académico
+E Son voluntarios la designación de representantes a efectos padronales, el teléfono y el correo electrónico.
+R RD 1690/1986 art. 57.2, redacción RD 141/2024
+
+Q Los datos de aportación voluntaria del padrón:
+= No son susceptibles de cesión, salvo en los supuestos legalmente previstos
+- Se ceden a otras Administraciones siempre que los soliciten por escrito
+- Se ceden sin consentimiento si son necesarios para ejercer sus competencias
+- Pueden publicarse en el portal de transparencia municipal con fines estadísticos
+E La cesión sin consentimiento solo cabe para los datos obligatorios y en los términos del art. 53.2.
+R RD 1690/1986 art. 53.2, redacción RD 141/2024
+
+Q La inscripción de extranjeros sin autorización de residencia de larga duración, no pertenecientes a la UE o al EEE:
+= Debe renovarse periódicamente cada dos años y caduca si no se renueva
+- Debe renovarse periódicamente cada cinco años y caduca si no se renueva
+- No necesita renovación mientras sigan viviendo en el mismo municipio
+- Solo caduca si el ayuntamiento instruye expediente con audiencia previa
+E El nuevo art. 54 bis exige renovación cada dos años; la caducidad puede declararse sin audiencia previa.
+R RD 1690/1986 art. 54 bis, añadido por RD 141/2024
+
+Q ¿Cómo se gestionan todos los padrones municipales tras la reforma de 2024?
+= Por medios electrónicos, interconectados con el INE
+- En papel, con copia electrónica remitida cada mes al INE
+- Por medios electrónicos, interconectados con la diputación foral
+- En el sistema que elija cada ayuntamiento, papel o electrónico
+E El art. 60.2 impone la gestión electrónica y la interconexión con el INE para su coordinación.
+R RD 1690/1986 art. 60.2, redacción RD 141/2024
+
+Q Las certificaciones de datos del padrón las expide:
+= La Secretaría del ayuntamiento o el personal funcionario con habilitación nacional que la sustituya
+- La Alcaldía, como representante legal del ayuntamiento y jefe superior de todo el personal municipal
+- El personal del registro de entrada, con el visto bueno de la concejalía delegada de servicios generales
+- El INE, a partir de los datos de los padrones que obran en su poder por la interconexión en tiempo real
+E También pueden expedirse mediante actuación administrativa automatizada; los volantes son solo informativos.
+R RD 1690/1986 art. 61, redacción RD 141/2024
+
+Q Si una persona cambia de municipio de residencia, la baja en el padrón de procedencia:
+= Se produce sin más trámite cuando el municipio de destino comunica el alta a través del INE
+- Debe solicitarla expresamente en el ayuntamiento de procedencia antes de darse de alta en destino
+- La acuerda el Consejo de Empadronamiento tras oír a los dos ayuntamientos afectados por el traslado
+- Se produce a los dos años si la persona no renueva su inscripción en el municipio de procedencia
+E El municipio de destino inscribe y lo envía al INE, que lo comunica al de procedencia para la baja.
+R RD 1690/1986 art. 70, redacción RD 141/2024
+
+Q El cambio de domicilio de oficio dentro del mismo municipio (art. 73 bis) exige:
+= Instruir un expediente en el que se dé audiencia a la persona interesada
+- El consentimiento expreso y por escrito de la persona interesada afectada
+- Un informe previo y vinculante del Consejo de Empadronamiento estatal
+- Que la persona interesada lleve más de dos años sin comunicar el cambio
+E Aunque la persona no acepte expresamente el cambio, puede hacerse sin informe del Consejo de Empadronamiento.
+R RD 1690/1986 art. 73 bis, añadido por RD 141/2024
+
+Q Si en un expediente de baja de oficio el ayuntamiento descubre que la persona vive en otra dirección del mismo municipio:
+= Reconduce el expediente a uno de cambio de domicilio de oficio
+- Archiva el expediente y abre uno nuevo de alta de oficio en el padrón
+- Da de baja a la persona y le exige solicitar el alta en la nueva dirección
+- Traslada el expediente al INE para que resuelva la discrepancia padronal
+E Es la previsión expresa del art. 73 bis.3.
+R RD 1690/1986 art. 73 bis.3, añadido por RD 141/2024
+
+Q ¿Qué operaciones conjuntas INE-ayuntamientos prevé expresamente el nuevo art. 78?
+= La comprobación periódica de la residencia de los extranjeros que no deben renovar su inscripción cada dos años
+- La comprobación anual de la residencia de todos los vecinos inscritos en el padrón municipal de habitantes
+- La revisión de las referencias catastrales de los domicilios habituales que constan en la inscripción padronal
+- La actualización del censo electoral a partir de los datos obligatorios del padrón municipal de cada ayuntamiento
+E Además, el INE puede hacer operaciones de control de precisión y proponer operaciones conjuntas de actualización.
+R RD 1690/1986 art. 78, redacción RD 141/2024
+
+Q La revisión anual del padrón municipal se aprueba con referencia a:
+= El 1 de enero de cada año, formalizando las actuaciones del ejercicio anterior
+- El 31 de diciembre de cada año, formalizando las actuaciones del ejercicio en curso
+- La fecha de aprobación del presupuesto general del ayuntamiento para ese ejercicio
+- El día en que el INE comunica las discrepancias detectadas en el padrón municipal
+E La cifra de población resultante y una copia de los datos obligatorios se remiten al INE.
+R RD 1690/1986 art. 81, redacción RD 141/2024
+
+Q ¿Qué término sustituye el RD 141/2024 por «residencia de larga duración»?
+= «Residencia permanente»
+- «Residencia habitual»
+- «Vecindad administrativa»
+- «Domicilio habitual»
+E Es una de las adaptaciones terminológicas de la reforma, junto a la tarjeta de identidad de extranjero.
+R RD 141/2024, preámbulo
+
+Q Tras la reforma, ¿puede exigirse que la persona con discapacidad tenga la misma vecindad civil que quien ejerce las medidas de apoyo con funciones representativas?
+= No, esa exigencia se elimina por restrictiva de derechos
+- Sí, sigue siendo requisito para inscribirla en el padrón
+- Solo si la medida de apoyo la ejerce un familiar directo
+- Solo en los municipios de menos de 5.000 habitantes
+E Se respeta la voluntad, deseos y preferencias de la persona con discapacidad, en línea con la Ley 8/2021.
+R RD 141/2024, preámbulo
