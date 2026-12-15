@@ -133,3 +133,83 @@ Q ¿Cuál de estas es una barrera de la comunicación?
 - Escuchar activamente
 E Otras barreras: ruido, prejuicios, falta de atención o un canal inadecuado.
 R Barreras de la comunicación
+
+Q El documento administrativo por el que un órgano resuelve un procedimiento y lo comunica a la persona interesada es:
+= La resolución
+- La diligencia
+- El acta
+- La circular
+E La resolución decide el procedimiento; la diligencia deja constancia de un hecho o trámite.
+R Tipos de documentos administrativos
+
+Q Una diligencia es un documento que:
+= Deja constancia formal de un hecho, actuación o trámite realizado
+- Resuelve el fondo de un procedimiento administrativo
+- Comunica una orden a los órganos dependientes
+- Solicita un informe a otro órgano administrativo
+E Diligenciar es hacer constar algo en el expediente: una comparecencia, una entrega, un intento de notificación.
+R Tipos de documentos administrativos
+
+Q El oficio es el documento que se utiliza para:
+= Comunicarse formalmente con otros órganos o Administraciones y, en su caso, con particulares
+- Dejar constancia de lo acordado en una sesión colegiada
+- Acreditar hechos que constan en un expediente o registro
+- Publicar normas de carácter general en un boletín oficial
+E El oficio es la comunicación formal externa clásica; la nota o comunicación interna es para dentro de la organización.
+R Tipos de documentos administrativos
+
+Q Un certificado administrativo se caracteriza porque:
+= Acredita hechos o datos que constan en expedientes, registros o archivos
+- Crea derechos nuevos a favor de la persona solicitante
+- Resuelve un procedimiento iniciado de oficio
+- Sustituye a la resolución en los procedimientos sancionadores
+E Certificar es dar fe de lo que ya consta; no decide ni crea derechos.
+R Tipos de documentos administrativos
+
+Q La instancia o solicitud es el documento por el que la ciudadanía:
+= Pide a la Administración el reconocimiento de un derecho o el inicio de un procedimiento
+- Acredita el pago de una tasa o de un precio público
+- Recurre una resolución que le es desfavorable
+- Aporta documentos a un procedimiento ya iniciado
+E La solicitud inicia el procedimiento a instancia de parte (art. 66 de la Ley 39/2015).
+R Ley 39/2015 art. 66
+
+Q Un recurso administrativo es el documento por el que se:
+= Impugna un acto administrativo ante la propia Administración para que lo revise
+- Pide por primera vez el reconocimiento de un derecho
+- Aporta alegaciones dentro del trámite de audiencia
+- Solicita una copia de los documentos del expediente
+E Recurrir es pedir la revisión de un acto ya dictado (alzada, reposición, revisión).
+R Recursos administrativos
+
+Q La circular o instrucción interna sirve para:
+= Transmitir criterios u órdenes de actuación a los órganos o unidades dependientes
+- Comunicar una resolución a la persona interesada
+- Publicar una norma con rango de reglamento
+- Dejar constancia de una comparecencia personal
+E Las instrucciones y órdenes de servicio dirigen la actividad de los órganos dependientes (art. 6 de la Ley 40/2015).
+R Ley 40/2015 art. 6
+
+Q El encabezamiento de un documento administrativo suele incluir:
+= La identificación del órgano emisor, el asunto y, en su caso, la referencia del expediente
+- La firma manuscrita de la persona destinataria
+- El texto completo de la norma que se aplica al caso
+- La relación de documentos que obran en el expediente
+E Identificar emisor, asunto y expediente facilita registrar, tramitar y archivar el documento.
+R Estructura de los documentos
+
+Q En un escrito administrativo, la fecha y el lugar de firma son importantes porque:
+= Sitúan el documento en el tiempo y permiten computar plazos y acreditar su emisión
+- Sustituyen a la firma de la persona que lo emite
+- Determinan el órgano competente para resolver el asunto
+- Hacen innecesario registrar el documento de salida
+E La fecha acredita cuándo se dictó o firmó el documento, clave para plazos y notificaciones.
+R Estructura de los documentos
+
+Q La copia simple de un documento administrativo, frente a la copia auténtica:
+= No tiene por sí misma la misma validez que el original
+- Vale exactamente igual que el documento original
+- Solo puede expedirla un notario o un registrador
+- Debe llevar siempre el sello del órgano emisor
+E La copia auténtica sí equivale al original; la simple es una mera reproducción informativa.
+R Ley 39/2015 art. 27

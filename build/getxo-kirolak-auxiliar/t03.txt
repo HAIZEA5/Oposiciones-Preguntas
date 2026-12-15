@@ -5,7 +5,7 @@ F
 - En el orden contencioso-administrativo, a todas las instancias y grados cuando se trate de actos dictados por la Administración del País Vasco en las materias cuya legislación exclusiva corresponde a la Comunidad Autónoma, y, en primera instancia, cuando se trate de actos dictados por la Administración del Estado.
 - A las cuestiones de competencia entre órganos judiciales del País Vasco.
 E Art. 14.1.a del Estatuto: en el orden civil, en todas las instancias y grados, incluidos los recursos de casación y revisión en materias de Derecho Civil Foral propio.
-R EAPV art. 14 · batería oficial, pregunta 95
+R EAPV art. 14 · batería oficial GK, pregunta 95
 
 Q Según el artículo 10 de la Ley Orgánica 3/1979, de 18 de diciembre, de Estatuto de la Autonomía para el País Vasco, ¿cuál de las competencias indicadas es competencia exclusiva de la Comunidad Autónoma del País Vasco?:
 F
@@ -13,8 +13,8 @@ F
 - Medio Ambiente y ecología.
 - Ordenación del crédito, banca y seguros.
 - Ordenación del sector pesquero del País Vasco.
-E Es el texto literal del artículo.
-R EAPV art. 10 · batería oficial, pregunta 96
+E EAPV art. 10: ordenación del territorio y del litoral, urbanismo y vivienda.
+R EAPV art. 10 · batería oficial GK, pregunta 96
 
 Q De acuerdo con el artículo 12 de la Ley Orgánica 3/1979, de 18 de diciembre, de Estatuto de Autonomía para el País Vasco, corresponde a la Comunidad Autónoma del País Vasco la ejecución de la legislación del Estado en las materias siguientes:
 F
@@ -22,8 +22,8 @@ F
 - Medio ambiente y ecología.
 - Ordenación del crédito, banca y seguros.
 = Propiedad intelectual e industrial.
-E Es el texto literal del artículo.
-R EAPV art. 12 · batería oficial, pregunta 97
+E EAPV art. 12: propiedad intelectual e industrial.
+R EAPV art. 12 · batería oficial GK, pregunta 97
 
 Q De acuerdo con el artículo 11 de la Ley Orgánica 3/1979, de 18 de diciembre, de Estatuto de Autonomía para el País Vasco, es de competencia de la Comunidad Autónoma del País Vasco el desarrollo legislativo y la ejecución dentro de su territorio de la legislación básica del Estado, las siguientes materias:
 F
@@ -31,8 +31,8 @@ F
 = Ordenación del sector pesquero del País Vasco.
 - Turismo y deporte.
 - Casinos, juegos y apuestas, con excepción de las Apuestas Mutuas Deportivas Benéficas.
-E Es el texto literal del artículo.
-R EAPV art. 11 · batería oficial, pregunta 98
+E EAPV art. 11: ordenación del sector pesquero del País Vasco.
+R EAPV art. 11 · batería oficial GK, pregunta 98
 
 Q De conformidad con el artículo 11 de la Ley Orgánica 3/1979, de 18 de diciembre, de Estatuto de la Autonomía del País Vasco, es competencia de la Comunidad Autónoma del País Vasco el desarrollo legislativo y la ejecución dentro de su territorio de la legislación básica del Estado en las siguientes materias:
 F
@@ -40,8 +40,8 @@ F
 - Ferias internacionales celebradas en el País Vasco.
 - Salvamento marítimo y vertidos industriales y contaminantes en las aguas territoriales del Estado correspondientes al litoral vasco.
 = Expropiación forzosa, contratos y concesiones administrativas, en el ámbito de sus competencias y sistema de responsabilidad de la Administración del País Vasco.
-E Es el texto literal del artículo.
-R EAPV art. 11 · batería oficial, pregunta 99
+E EAPV art. 11: expropiación forzosa, contratos y concesiones administrativas, en el ámbito de sus competencias y sistema de responsabilidad de la Administración del País Vasco.
+R EAPV art. 11 · batería oficial GK, pregunta 99
 
 Q De conformidad con el artículo 10 de la Ley Orgánica 3/1979, de 18 de diciembre, de Estatuto de Autonomía para el País Vasco, la Comunidad Autónoma del País Vasco tiene competencia exclusiva en materias de:
 F
@@ -49,8 +49,8 @@ F
 - Normas procesales y de procedimientos administrativo y económicoadministrativo que se deriven de las especialidades del derecho sustantivo y de la organización propia del País Vasco.
 - Investigación científica y técnica en coordinación con el Estado.
 = Todas las respuestas anteriores son correctas.
-E Es el texto literal del artículo.
-R EAPV art. 10 · batería oficial, pregunta 100
+E EAPV art. 10: valen todas las opciones anteriores: Organización, régimen y funcionamiento de sus instituciones de autogobierno dentro de las normas del presente Estatuto; Normas procesales y de procedimientos administrativo y económicoadministrativo que se deriven de las especialidades del derecho sustantivo y de la organización propia del País Vasco; Investigación científica y técnica en coordinación con el Estado.
+R EAPV art. 10 · batería oficial GK, pregunta 100
 
 Q Siguiendo con el artículo 10.2 del estatuto de autonomía para el país vasco, la organización, régimen y funcionamiento de las instituciones de autogobierno, es una competencia:
 F
@@ -58,8 +58,8 @@ F
 = Exclusiva no compartida.
 - Compartida con los territorios históricos.
 - De desarrollo legislativo y ejecución.
-E Es el texto literal del artículo.
-R EAPV art. 10.2 · batería oficial, pregunta 101
+E EAPV art. 10.2: exclusiva no compartida.
+R EAPV art. 10.2 · batería oficial GK, pregunta 101
 
 Q El artículo 17 del Estatuto de Autonomía para el País Vasco NO establece como competencia exclusiva de los territorios históricos:
 F
@@ -68,7 +68,7 @@ F
 - Régimen de los bienes provinciales y municipales.
 - Las demarcaciones territoriales de ámbito supramunicipal que no excedan de los límites provinciales.
 E Ojo: la pregunta cita el art. 17, pero las competencias exclusivas de los Territorios Históricos están en el art. 37.3. El régimen electoral foral no figura entre ellas.
-R EAPV art. 17 · batería oficial, pregunta 102
+R EAPV art. 17 · batería oficial GK, pregunta 102
 
 Q En materia de Seguridad Social corresponderá al País Vasco conforme a lo dispuesto en el art. 18.2 del Estatuto de Autonomía del País Vasco:
 F
@@ -76,8 +76,8 @@ F
 - La gestión del régimen económico de la Seguridad Social.
 = Las dos respuestas anteriores son correctas.
 - Las respuestas a) y b) no son correctas.
-E Es el texto literal del artículo.
-R EAPV · batería oficial, pregunta 103
+E EAPV: valen todas las opciones anteriores: El desarrollo legislativo y la ejecución de la legislación básica del Estado, salvo las normas que configuran el régimen económico de la misma; La gestión del régimen económico de la Seguridad Social; Las respuestas a) y b) no son correctas.
+R EAPV · batería oficial GK, pregunta 103
 
 Q De acuerdo con el artículo 21 del Estatuto de Autonomía del País Vasco:
 F
@@ -85,8 +85,8 @@ F
 - El Derecho emanado del País Vasco en las materias de competencias compartidas es el aplicable con preferencia a cualquier otro y sólo en su defecto será de aplicación supletoria el Derecho del Estado.
 - El Derecho emanado del País Vasco en las materias de competencia estatal es el aplicable con preferencia a cualquier otro y sólo en su defecto será de aplicación supletoria el Derecho del Estado.
 - Ninguna de las respuestas anteriores es correcta.
-E Es el texto literal del artículo.
-R EAPV art. 21 · batería oficial, pregunta 104
+E EAPV art. 21: el Derecho emanado del País Vasco en las materias de su competencia exclusiva es el aplicable con preferencia a cualquier otro y sólo en su defecto será de aplicación supletoria el Derecho del Estado.
+R EAPV art. 21 · batería oficial GK, pregunta 104
 
 Q ¿Qué derecho tiene el País Vasco en cuanto a los medios de comunicación social de conformidad con el artículo 19 del Estatuto de Autonomía?
 F
@@ -94,8 +94,8 @@ F
 = Puede regular, crear y mantener su propia televisión, radio, prensa y otros medios de comunicación social, respetando lo dispuesto en el artículo 20 de la Constitución Española.
 - Solo puede ejecutar las normativas del Estado en materia de medios de comunicación sin capacidad para crear sus propios medios.
 - Solo puede coordinarse con el Estado en cuanto a la ejecución de medios de titularidad estatal, sin desarrollar legislación propia.
-E Es el texto literal del artículo.
-R EAPV art. 19 · batería oficial, pregunta 105
+E EAPV art. 19: puede regular, crear y mantener su propia televisión, radio, prensa y otros medios de comunicación social, respetando lo dispuesto en el artículo 20 de la Constitución Española.
+R EAPV art. 19 · batería oficial GK, pregunta 105
 
 Q Atendiendo al artículo 20 del Estatuto de Autonomía para el País Vasco, señale la respuesta INCORRECTA:
 F
@@ -104,7 +104,7 @@ F
 - El País Vasco ejecutará los tratados y convenios en todo lo que afecte a las materias atribuidas a su competencia en este Estatuto.
 = Cualquier tratado o convenio podrá afectar a las atribuciones y competencias del País Vasco, aun cuando no sea mediante el procedimiento del artículo 152.2 de la Constitución.
 E Art. 20.3: ningún tratado o convenio podrá afectar a las competencias del País Vasco si no es mediante el procedimiento del art. 152.2 de la Constitución.
-R EAPV art. 20 · batería oficial, pregunta 106
+R EAPV art. 20 · batería oficial GK, pregunta 106
 
 Q ¿Cómo se organiza la Administración Civil del Estado en el territorio del País Vasco? (art. 23 del Estatuto de Autonomía del País Vasco):
 F
@@ -112,8 +112,8 @@ F
 = La Administración Civil del Estado en el País Vasco se adecúa al ámbito geográfico de la Comunidad Autónoma y es dirigida por un/a Delegado/a del Gobierno, coordinada con la administración autonómica.
 - El Gobierno Vasco tiene la autoridad para organizar la Administración Civil del Estado sin intervención del Gobierno central.
 - La Administración Civil del Estado solo coordina sus acciones con el Gobierno Vasco en casos de emergencia.
-E Es el texto literal del artículo.
-R EAPV · batería oficial, pregunta 107
+E EAPV: la Administración Civil del Estado en el País Vasco se adecúa al ámbito geográfico de la Comunidad Autónoma y es dirigida por un/a Delegado/a del Gobierno, coordinada con la administración autonómica.
+R EAPV · batería oficial GK, pregunta 107
 
 Q Los poderes públicos vascos ejercerán las competencias en materia de Sanidad y Seguridad Social (art. 18.5 del Estatuto de Autonomía del País Vasco):
 F
@@ -121,8 +121,8 @@ F
 = Ajustándose a criterios de participación democrática, consultando a los/as interesados/as, sindicatos y asociaciones empresariales, según lo disponga la ley.
 - Exigiendo la participación solo de las autoridades sanitarias y de seguridad social del Gobierno Vasco.
 - Realizando consultas únicamente a las autoridades estatales y excluyendo la participación de sindicatos y asociaciones empresariales.
-E Es el texto literal del artículo.
-R EAPV · batería oficial, pregunta 108
+E EAPV: ajustándose a criterios de participación democrática, consultando a los/as interesados/as, sindicatos y asociaciones empresariales, según lo disponga la ley.
+R EAPV · batería oficial GK, pregunta 108
 
 Q Conforme al artículo 13 del Estatuto de Autonomía del País Vasco, la Comunidad Autónoma del País Vasco tiene las siguientes competencias en relación con la Administración de Justicia:
 F
@@ -130,8 +130,8 @@ F
 - Tiene competencia exclusiva en todos los ámbitos de la Administración de Justicia.
 - Solo puede intervenir en la organización del Ministerio Fiscal, pero no en la Administración de Justicia.
 = Ejercerá las facultades que las Leyes Orgánicas del Poder Judicial y del Consejo General del Poder Judicial reconozcan, reserven o atribuyan al Gobierno, excepto la jurisdicción militar.
-E Es el texto literal del artículo.
-R EAPV art. 13 · batería oficial, pregunta 109
+E EAPV art. 13: ejercerá las facultades que las Leyes Orgánicas del Poder Judicial y del Consejo General del Poder Judicial reconozcan, reserven o atribuyan al Gobierno, excepto la jurisdicción militar.
+R EAPV art. 13 · batería oficial GK, pregunta 109
 
 Q En relación a la creación y organización de su Parlamento, el País Vasco tiene la siguiente competencia conforme al artículo 15 del Estatuto de Autonomía del País Vasco:
 F
@@ -139,8 +139,8 @@ F
 = El País Vasco puede crear y organizar su Parlamento mediante Ley, y establecer un órgano similar al del artículo 54 de la Constitución Española para ejercer funciones específicas.
 - El Parlamento Vasco debe ser designado exclusivamente por el Gobierno central, sin intervención del País Vasco.
 - El País Vasco solo puede crear un Parlamento, pero no puede organizar un órgano similar al previsto en el artículo 54 de la Constitución.
-E Es el texto literal del artículo.
-R EAPV art. 15 · batería oficial, pregunta 110
+E EAPV art. 15: el País Vasco puede crear y organizar su Parlamento mediante Ley, y establecer un órgano similar al del artículo 54 de la Constitución Española para ejercer funciones específicas.
+R EAPV art. 15 · batería oficial GK, pregunta 110
 
 Q En caso de declaración del estado de alarma, excepción o sitio, según el artículo 17.7 del Estatuto de Autonomía del País Vasco:
 F
@@ -148,8 +148,8 @@ F
 = Las fuerzas policiales del País Vasco quedarán a las órdenes directas de la autoridad civil o militar correspondiente, según lo dispuesto en la legislación pertinente.
 - Las fuerzas policiales del País Vasco actuarán bajo las órdenes del Parlamento Vasco exclusivamente.
 - Las fuerzas policiales del País Vasco solo estarán bajo el control del Gobierno Vasco, independientemente de la situación.
-E Es el texto literal del artículo.
-R EAPV art. 17.7 · batería oficial, pregunta 111
+E EAPV art. 17.7: las fuerzas policiales del País Vasco quedarán a las órdenes directas de la autoridad civil o militar correspondiente, según lo dispuesto en la legislación pertinente.
+R EAPV art. 17.7 · batería oficial GK, pregunta 111
 
 Q Señale la respuesta INCORRECTA (artículo 22 del Estatuto de Autonomía del País Vasco):
 F
@@ -158,7 +158,7 @@ F
 = La Comunidad Autónoma podrá celebrar convenios con otro Territorio Histórico foral para la gestión y prestación de servicios propios correspondientes a las materias de su competencia, no siendo necesaria su comunicación a las Cortes Generales.
 - La Comunidad Autónoma podrá establecer también acuerdos de cooperación con otras Comunidades Autónomas previa autorización de las Cortes Generales.
 E Art. 22.3: los convenios con otro Territorio Histórico foral también deben comunicarse a las Cortes Generales y entran en vigor a los 20 días.
-R EAPV art. 22 · batería oficial, pregunta 112
+R EAPV art. 22 · batería oficial GK, pregunta 112
 
 Q De acuerdo con el artículo 20.5 del Estatuto de Autonomía del País Vasco, el Gobierno Vasco será informado en:
 F
@@ -166,8 +166,8 @@ F
 - La elaboración de los tratados y convenios, así como de los proyectos de legislación básica y régimen económico de la Seguridad Social, a pesar de que no afecten a materias de específico interés para el País Vasco.
 - La elaboración de los tratados y convenios, así como de los proyectos de legislación de productos farmacéuticos, a pesar de que no afecten a materias de específico interés para el País Vasco.
 - El precepto dispone que el Gobierno Vasco no será informado en la elaboración de los tratados y convenios.
-E Es el texto literal del artículo.
-R EAPV art. 20.5 · batería oficial, pregunta 113
+E EAPV art. 20.5: la elaboración de los tratados y convenios, así como de los proyectos de legislación aduanera, en cuanto afecten a materias de específico interés para el País Vasco.
+R EAPV art. 20.5 · batería oficial GK, pregunta 113
 
 Q De conformidad con el artículo 12 del Estatuto de Autonomía del País Vasco, a legislación en materia de salvamento marítimo y vertidos industriales y contaminantes en las aguas territoriales del Estado correspondientes al litoral vasco es:
 F
@@ -175,5 +175,5 @@ F
 - Una competencia exclusiva de la Comunidad Autónoma del País Vasco.
 = Una competencia del Estado, pero su ejecución corresponde a la Comunidad Autónoma del País Vasco.
 - Una competencia de la Comunidad Autónoma del País Vasco, pero su ejecución corresponde en exclusiva al Estado.
-E Es el texto literal del artículo.
-R EAPV art. 12 · batería oficial, pregunta 114
+E EAPV art. 12: una competencia del Estado, pero su ejecución corresponde a la Comunidad Autónoma del País Vasco.
+R EAPV art. 12 · batería oficial GK, pregunta 114

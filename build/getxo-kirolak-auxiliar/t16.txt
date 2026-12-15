@@ -133,3 +133,99 @@ Q Prestar un documento de archivo a una unidad administrativa exige normalmente:
 - La autorización del Pleno
 E Así se garantiza que el documento vuelve a su sitio.
 R Gestión de archivos
+
+Q El índice electrónico de un expediente administrativo sirve para:
+= Garantizar la integridad del expediente y permitir su recuperación, relacionando los documentos que lo componen
+- Sustituir a la firma electrónica de cada documento del expediente
+- Ordenar los expedientes de la oficina por orden alfabético de interesado
+- Registrar la entrada y salida de documentos en el registro general
+E El índice electrónico, firmado, relaciona los documentos del expediente y garantiza su integridad (art. 70.3 de la Ley 39/2015).
+R Ley 39/2015 art. 70.3
+
+Q La foliación de un expediente en papel consiste en:
+= Numerar correlativamente cada hoja o documento del expediente
+- Clasificar el expediente dentro del cuadro de clasificación
+- Coser los documentos para que no se puedan separar
+- Anotar en la portada el asunto y la fecha de inicio
+E Foliar es numerar las hojas en orden, para controlar que no falta ni sobra ninguna.
+R Gestión de expedientes
+
+Q La signatura o cota de un documento de archivo indica:
+= Su localización física o lógica dentro del archivo
+- La firma de la persona que lo ha producido
+- El plazo de conservación que le corresponde
+- La serie documental a la que pertenece el documento
+E La signatura es la referencia que permite encontrar el documento en su sitio.
+R Conceptos archivísticos
+
+Q La descripción archivística tiene por objeto:
+= Representar la unidad de descripción y su contexto para identificarla y localizarla
+- Eliminar los documentos que han perdido su valor administrativo
+- Ordenar físicamente los documentos dentro de cada caja
+- Digitalizar los documentos en papel para su conservación
+E Describir es elaborar instrumentos (guías, inventarios, catálogos) que identifican y localizan los fondos.
+R Descripción archivística
+
+Q El instrumento de descripción que describe las series de un fondo de forma general es:
+= El inventario
+- El catálogo
+- La guía
+- El índice onomástico
+E La guía describe fondos o archivos enteros; el inventario, las series; el catálogo, pieza a pieza.
+R Instrumentos de descripción
+
+Q La transferencia de documentos de un archivo de oficina al archivo central debe ir acompañada de:
+= Una relación de entrega que enumera la documentación transferida
+- La autorización expresa de cada persona interesada
+- Una copia auténtica de cada uno de los documentos
+- El visto bueno del órgano colegiado correspondiente
+E La relación de entrega deja constancia de qué se transfiere y sirve de control en ambos archivos.
+R Transferencias
+
+Q La valoración documental consiste en:
+= Determinar los valores de los documentos y fijar sus plazos de conservación o eliminación
+- Tasar económicamente los documentos para su posible venta
+- Ordenar los documentos por su importancia dentro de la serie
+- Comprobar que los documentos están firmados correctamente
+E De la valoración salen las tablas o calendarios de conservación: qué se guarda, cuánto y qué se elimina.
+R Valoración y selección
+
+Q El expurgo o eliminación de documentos de un archivo público:
+= Requiere autorización previa conforme al procedimiento establecido, no puede hacerse por decisión propia de la oficina
+- Puede hacerlo cualquier empleado cuando el archivo se llena
+- Solo está permitido para documentos de más de cien años
+- Está prohibido en todos los casos para la documentación pública
+E Los documentos públicos no se tiran sin más: la eliminación sigue un procedimiento y necesita autorización.
+R Valoración y selección
+
+Q Una copia auténtica de un documento administrativo electrónico se caracteriza porque:
+= Tiene la misma validez y eficacia que el original
+- Es una fotocopia compulsada por un notario
+- Solo vale para uso interno de la Administración
+- Debe imprimirse en papel para tener validez
+E Las copias auténticas, expedidas por el órgano competente, valen igual que el original (art. 27 de la Ley 39/2015).
+R Ley 39/2015 art. 27
+
+Q El código seguro de verificación (CSV) de un documento permite:
+= Comprobar su autenticidad e integridad accediendo a la sede electrónica
+- Cifrar el contenido del documento para que nadie lo lea
+- Firmar el documento en nombre de otra persona
+- Convertir el documento en un formato de larga duración
+E Con el CSV, quien recibe el documento puede verificar en la sede que es auténtico y no ha sido alterado.
+R Documentos electrónicos
+
+Q Para la conservación preventiva de documentos en papel, las condiciones ambientales recomendadas son:
+= Temperatura y humedad estables y moderadas, sin luz directa ni oscilaciones bruscas
+- Mucha luz natural para evitar la humedad del ambiente
+- Temperatura alta para que el papel se mantenga seco
+- Humedad elevada para que el papel no se reseque
+E Los cambios bruscos de temperatura y humedad, la luz y el polvo deterioran el papel.
+R Conservación preventiva
+
+Q Cuando un procedimiento finaliza, según el art. 17 de la Ley 39/2015, los documentos electrónicos que lo integran deben conservarse en:
+= Un archivo electrónico único de la Administración correspondiente
+- El ordenador de la persona que tramitó el procedimiento
+- Una carpeta compartida de la unidad tramitadora
+- El registro electrónico general de la Administración
+E Cada Administración mantiene un archivo electrónico único de los documentos de procedimientos finalizados.
+R Ley 39/2015 art. 17.1
