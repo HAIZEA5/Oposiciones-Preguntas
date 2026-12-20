@@ -366,6 +366,7 @@ details.card summary{cursor:pointer;list-style:none} details.card summary::-webk
 .docs .tick{font-weight:700;color:var(--pine)} .docs .falta{color:var(--warn);font-weight:700}
 .tabs{mask-image:linear-gradient(to right,#000 92%,transparent)}
 .tabs button,.mini,.nav-btn,.today-btn{min-height:40px}
+.subtabs{display:flex;gap:6px;flex-wrap:wrap;margin:8px 0 12px}.subtabs:empty{display:none}.subtabs button,.subtabs a{border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:999px;padding:6px 12px;cursor:pointer;text-decoration:none;font:inherit}.subtabs [aria-selected="true"]{background:var(--pine);color:#fff}
 .mini{display:inline-flex;align-items:center}
 .sin-conexion{border:1px dashed var(--warn);border-radius:10px;padding:12px;color:var(--muted)}
 @media (max-width:560px){.semana li{grid-template-columns:72px 1fr}input[type=date],input[type=time]{max-width:100%}}
@@ -379,11 +380,6 @@ details.card summary{cursor:pointer;list-style:none} details.card summary::-webk
     <div class="summary" id="summary" aria-live="polite">
       <span class="chip pending"><span class="dot"></span>Cargando tareas…</span>
     </div>
-    <form class="quick" id="quick" autocomplete="off">
-      <input type="text" id="quick-txt" placeholder="Apuntar algo rápido…" aria-label="Apuntar algo rápido" maxlength="160">
-      <button class="btn" type="submit">Apuntar</button>
-    </form>
-    <div class="quick-ok" id="quick-ok" role="status"></div>
     <nav class="atajos" aria-label="Lo que más uso">
       <a href="https://claude.ai/code/artifact/790360f7-59fe-49e3-837c-8eceaec48e51" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11l2 2 4-4"/><rect x="4" y="3" width="16" height="18" rx="2"/></svg><span>Tests</span></a>
       <a href="https://claude.ai/artifact/W5j3MvqeFmroz35Y9Vw6sS" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="14" r="6"/><path d="M6 12c2 1 6 1 8 0M5 16c3 1 7 1 10 0M14 10l7-7"/></svg><span>Mis labores</span></a>
@@ -392,13 +388,13 @@ details.card summary{cursor:pointer;list-style:none} details.card summary::-webk
   </header>
 
   <nav class="tabs" role="tablist" aria-label="Secciones del panel">
-    <button type="button" role="tab" data-go="hoy" aria-selected="true">Hoy</button>
-    <button type="button" role="tab" data-go="opos" aria-selected="false">Opos</button>
-    <button type="button" role="tab" data-go="tareas" aria-selected="false">Tareas <span class="n" id="tab-late" hidden></span></button>
-    <button type="button" role="tab" data-go="dinero" aria-selected="false">Dinero</button>
-    <button type="button" role="tab" data-go="cal" aria-selected="false">Calendario</button>
-    <button type="button" role="tab" data-go="accesos" aria-selected="false">Accesos</button>
+    <button type="button" role="tab" data-grupo="hoy" data-go="hoy" aria-selected="true">Hoy</button>
+    <button type="button" role="tab" data-grupo="oposiciones" data-go="opos" aria-selected="false">Oposiciones</button>
+    <button type="button" role="tab" data-grupo="dinero-casa" data-go="dinero" aria-selected="false">Dinero y casa</button>
+    <button type="button" role="tab" data-grupo="carnet" data-go="practico" aria-selected="false">Carnet y coche</button>
+    <button type="button" role="tab" data-grupo="mas" data-go="tareas" aria-selected="false">Más <span class="n" id="tab-late" hidden></span></button>
   </nav>
+  <nav class="subtabs" id="subtabs" aria-label="Apartados"></nav>
 
   <section data-tab="hoy" aria-labelledby="h-hoy" style="display:grid;gap:12px">
     <h2 id="h-hoy">Hoy</h2>
@@ -408,8 +404,10 @@ details.card summary{cursor:pointer;list-style:none} details.card summary::-webk
       <div class="card"><h3>Tareas para hoy</h3><div id="hoy-tareas" class="vacio">Cargando tareas…</div></div>
       <div class="card"><h3>Próximo examen</h3><div id="hoy-examen" class="vacio">Cargando oposiciones…</div></div>
       <div class="card"><h3>Dinero</h3><div id="hoy-dinero" class="vacio">Leyendo tu hoja de finanzas…</div></div>
+      <div class="card"><h3>Plazos con acción</h3><div id="hoy-plazos" class="vacio">Mirando plazos…</div></div>
+      <div id="hoy-cocina"></div>
     </div>
-    <p class="note" style="margin:0">Todo lo demás está en <button type="button" class="mini" data-go="accesos">Accesos</button>.</p>
+    <p class="note" style="margin:0">Todo lo demás está en <button type="button" class="mini" data-go="tareas">Más</button>.</p>
   </section>
 
   <section class="exams" data-tab="opos" hidden aria-labelledby="h-exams">
@@ -438,92 +436,21 @@ details.card summary{cursor:pointer;list-style:none} details.card summary::-webk
     <div id="din" class="din"><div class="empty">Leyendo tu hoja de finanzas…</div></div>
   </section>
 
-  <section data-tab="accesos" hidden aria-labelledby="h-accesos" style="display:grid;gap:14px">
-    <h2 id="h-accesos">Accesos</h2>
-    <input type="search" class="search" id="acc-q" placeholder="Buscar un acceso… (tests, crochet, DGT…)" aria-label="Buscar en accesos" autocomplete="off">
+  <section data-tab="enlaces" hidden aria-labelledby="h-enlaces" style="display:grid;gap:14px">
+    <h2 id="h-enlaces">Enlaces</h2>
     <div class="groups">
-      <div class="group">
-        <h3>Oposiciones</h3>
-        <a class="link" href="https://claude.ai/code/artifact/790360f7-59fe-49e3-837c-8eceaec48e51" target="_blank" rel="noopener">
-          <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11l2 2 4-4"/><rect x="4" y="3" width="16" height="18" rx="2"/></svg></span>
-          <span class="txt"><strong>Tests de oposiciones</strong><small>Todas tus oposiciones, con «Hoy toca», simulacros y «Aprender jugando»</small></span>
-          <span class="go">↗</span>
-        </a>
+      <div class="group"><h3>Crochet</h3>
+        <a class="link" href="https://claude.ai/artifact/W5j3MvqeFmroz35Y9Vw6sS" target="_blank" rel="noopener"><span class="txt"><strong>Mis labores</strong><small>Tus patrones paso a paso, lanas e ideas</small></span><span class="go">↗</span></a>
+        <a class="link" href="https://claude.ai/code/artifact/51fc22d0-f5b5-4e05-b52a-4355cc51fa3d" target="_blank" rel="noopener"><span class="txt"><strong>Patrones de YouTube</strong><small>302 patrones · tu lista de YouTube</small></span><span class="go">↗</span></a>
       </div>
-
-      <div class="group">
-        <h3>Crochet</h3>
-        <a class="link" href="https://claude.ai/artifact/W5j3MvqeFmroz35Y9Vw6sS" target="_blank" rel="noopener">
-          <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="14" r="6"/><path d="M6 12c2 1 6 1 8 0M5 16c3 1 7 1 10 0M14 10l7-7"/></svg></span>
-          <span class="txt"><strong>Mis labores</strong><small>Tus patrones paso a paso, lanas e ideas</small></span>
-          <span class="go">↗</span>
-        </a>
-        <a class="link" href="https://claude.ai/code/artifact/51fc22d0-f5b5-4e05-b52a-4355cc51fa3d" target="_blank" rel="noopener">
-          <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="14" r="6"/><path d="M6 12c2 1 6 1 8 0M5 16c3 1 7 1 10 0M14 10l7-7"/></svg></span>
-          <span class="txt"><strong>Patrones de YouTube</strong><small>302 patrones · tu lista de YouTube</small></span>
-          <span class="go">↗</span>
-        </a>
+      <div class="group"><h3>Aprender</h3>
+        <a class="link" href="https://claude.ai/artifact/2PksSy8Lma62fDQ29EjEu7" target="_blank" rel="noopener"><span class="txt"><strong>Plan de programación</strong><small>Fases, cursos e ideas para automatizar</small></span><span class="go">↗</span></a>
       </div>
-
-      <div class="group">
-        <h3>Dinero</h3>
-        <a class="link" href="#dinero" target="_blank" rel="noopener">
-          <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6" width="18" height="13" rx="2"/><path d="M3 10h18M7 15h3"/></svg></span>
-          <span class="txt"><strong>Economía</strong><small>Resumen en la pestaña Dinero</small></span>
-          <span class="go">↗</span>
-        </a>
-        <a class="link" href="#dinero" target="_blank" rel="noopener">
-          <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19V5M4 19h16"/><path d="M7 15l4-4 3 3 5-6"/></svg></span>
-          <span class="txt"><strong>Fondo monetario</strong><small>Revolut intereses</small></span>
-          <span class="go">↗</span>
-        </a>
-        <div class="live muted" id="fondo-live" aria-live="polite">Leyendo tu hoja del fondo…</div>
-      </div>
-
-      <div class="group">
-        <h3>Carnet de conducir</h3>
-        <a class="link" href="https://sede.dgt.gob.es/es/" target="_blank" rel="noopener">
-          <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="2"/><path d="M12 4v6M5 15l5-2M19 15l-5-2"/></svg></span>
-          <span class="txt"><strong>Sede DGT</strong><small>Cita y resultado del práctico</small></span>
-          <span class="go">↗</span>
-        </a>
-        <div class="link off" aria-disabled="true">
-          <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-5 9 5-9 5z"/><path d="M7 11v5c3 2 7 2 10 0v-5"/></svg></span>
-          <span class="txt"><strong>Autoescuela Almagro</strong><small>Repaso online</small></span>
-          <span class="tag">Falta enlace</span>
-        </div>
-      </div>
-
-      <div class="group">
-        <h3>Aprender</h3>
-        <a class="link" href="https://claude.ai/artifact/2PksSy8Lma62fDQ29EjEu7" target="_blank" rel="noopener">
-          <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 8l-4 4 4 4M16 8l4 4-4 4M13 6l-2 12"/></svg></span>
-          <span class="txt"><strong>Plan de programación</strong><small>Fases, cursos e ideas para automatizar</small></span>
-          <span class="go">↗</span>
-        </a>
-        <a class="link" href="https://www.lanbide.euskadi.eus/fundacion-vass-para-el-fomento-del-talento-digital/weblan00-content/es/" target="_blank" rel="noopener">
-          <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M5 19l2-2M17 7l2-2"/></svg></span>
-          <span class="txt"><strong>Developers from Euskadi</strong><small>Curso de IA · 10/11–24/12</small></span>
-          <span class="go">↗</span>
-        </a>
-      </div>
-
-      <div class="group">
-        <h3>Proyectos y ocio</h3>
-        <a class="link" href="https://claude.ai/code/artifact/6823ecb4-57ad-4241-b075-981739294c8f" target="_blank" rel="noopener">
-          <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21v-8"/><path d="M12 13c-4 0-7-3-7-7 4 0 7 3 7 7zM12 11c0-4 3-7 7-7 0 4-3 7-7 7z"/></svg></span>
-          <span class="txt"><strong>Savia</strong><small>Mi juego del árbol</small></span>
-          <span class="go">↗</span>
-        </a>
-        <div class="link off" aria-disabled="true">
-          <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l2.5 5 5.5.8-4 3.9.9 5.5L12 15.6 7.1 18.2 8 12.7 4 8.8 9.5 8z"/></svg></span>
-          <span class="txt"><strong>Tatxan!</strong><small>Web de eventos infantiles</small></span>
-          <span class="tag">Sin publicar</span>
-        </div>
+      <div class="group"><h3>Proyectos y ocio</h3>
+        <a class="link" href="https://claude.ai/code/artifact/6823ecb4-57ad-4241-b075-981739294c8f" target="_blank" rel="noopener"><span class="txt"><strong>Savia</strong><small>Mi juego del árbol</small></span><span class="go">↗</span></a>
       </div>
     </div>
   </section>
-
 
   <section class="cal" data-tab="cal" hidden aria-labelledby="h-cal">
     <div class="tasks-head">
@@ -775,7 +702,7 @@ details.card summary{cursor:pointer;list-style:none} details.card summary::-webk
     if (due && m) t = (t.slice(0, m.index) + t.slice(m.index + m[0].length)).replace(/\s{2,}/g," ").trim();
     return {title: t || txt, due: due ? iso(due) : null};
   }
-  $("#quick").addEventListener("submit", async e=>{
+  ($("#quick")||{addEventListener(){}}).addEventListener("submit", async e=>{
     e.preventDefault();
     const raw = $("#quick-txt").value.trim(); if (!raw){ $("#quick-txt").focus(); return; }
     const ok = $("#quick-ok");
@@ -812,11 +739,25 @@ details.card summary{cursor:pointer;list-style:none} details.card summary::-webk
 
   /* ---------- Pestañas ---------- */
   /* Una pestaña existe si hay una sección con su data-tab (modulos.js añade las suyas). */
-  const esPestana = id => !!id && /^[a-z]+$/.test(id) && !!document.querySelector(`section[data-tab="${id}"]`);
+  const GRUPOS = {
+    hoy: [["hoy","Hoy"]],
+    oposiciones: [["opos","Oposiciones"],["tests","Tests ↗"]],
+    "dinero-casa": [["dinero","Dinero"],["compra","Comprar casa"],["casa","Reformas"]],
+    carnet: [["practico","Carnet y coche"]],
+    mas: [["tareas","Tareas"],["canal","Canal"],["enlaces","Enlaces"]]
+  };
+  const GRUPO_DE = {}; Object.entries(GRUPOS).forEach(([g,subs])=>subs.forEach(([id])=>GRUPO_DE[id]=g));
+  const ALIAS = {cal:"hoy", accesos:"enlaces", coche:"practico"};
+  const esPestana = id => !!id && /^[a-z-]+$/.test(id) && (!!document.querySelector(`section[data-tab="${id}"]`) || id==="tests");
   function irA(id, push){
+    if (ALIAS[id]) id = ALIAS[id];
+    if (id==="tests"){ window.open("../tests/","_blank","noopener"); return; }
     if (!esPestana(id)) id = "hoy";
-    document.querySelectorAll("[data-tab]").forEach(s => s.hidden = s.dataset.tab !== id);
-    document.querySelectorAll(".tabs [data-go]").forEach(b => b.setAttribute("aria-selected", String(b.dataset.go===id)));
+    document.querySelectorAll("[data-tab]").forEach(sec => sec.hidden = sec.dataset.tab !== id);
+    const grupo = GRUPO_DE[id] || "hoy";
+    document.querySelectorAll(".tabs [data-grupo]").forEach(b => b.setAttribute("aria-selected", String(b.dataset.grupo===grupo)));
+    const sub = document.getElementById("subtabs");
+    if (sub) sub.innerHTML = GRUPOS[grupo].length>1 ? GRUPOS[grupo].map(([sid,nombre])=>`<button type="button" data-go="${sid}" aria-selected="${sid===id}">${nombre}</button>`).join("") : "";
     try{ localStorage.setItem("panel-tab", id); }catch(e){}
     if (push !== false && location.hash !== "#"+id) history.replaceState(null, "", "#"+id);
   }
@@ -829,9 +770,9 @@ details.card summary{cursor:pointer;list-style:none} details.card summary::-webk
   document.getElementById("summary").addEventListener("click", ()=>irA("tareas"));
   window.addEventListener("hashchange", ()=>irA(location.hash.slice(1), false));
   { let t0 = location.hash.slice(1); if (!esPestana(t0)) { try{ t0 = localStorage.getItem("panel-tab")||"hoy"; }catch(e){ t0 = "hoy"; } } irA(t0, false); }
-  document.getElementById("acc-q").addEventListener("input", e=>{
+  (document.getElementById("acc-q")||{addEventListener(){}}).addEventListener("input", e=>{
     const q = e.target.value.trim().toLowerCase();
-    document.querySelectorAll('[data-tab="accesos"] .group').forEach(g=>{
+    document.querySelectorAll('[data-tab="enlaces"] .group').forEach(g=>{
       let any = false;
       g.querySelectorAll(".link").forEach(l=>{ const ok = !q || l.textContent.toLowerCase().includes(q) || g.querySelector("h3").textContent.toLowerCase().includes(q); l.hidden = !ok; if (ok) any = true; });
       const live = g.querySelector(".live"); if (live) live.hidden = !!q && !any;
@@ -1032,7 +973,7 @@ details.card summary{cursor:pointer;list-style:none} details.card summary::-webk
 
   /* ---------- Fondo monetario en directo ---------- */
   async function loadFondo(){
-    const box = $("#fondo-live");
+    const box = $("#fondo-live"); if(!box) return;
     box.textContent = "Objetivo de ahorro: 2.000 €. Aquí no se enseña el saldo.";
   }
 
@@ -1114,7 +1055,7 @@ details.card summary{cursor:pointer;list-style:none} details.card summary::-webk
   const TEST_NOMBRE = [[/tolosa/i,"tolosa-administrativo"],[/tr[aá]paga/i,"trapaga-auxiliar"],[/barakaldo.*conserje|conserje.*barakaldo/i,"barakaldo-conserje-escolar"],[/getxo kirolak/i,"getxo-kirolak-auxiliar"],[/gobierno vasco|euskadi/i,"gobierno-vasco-administrativo"],[/estado.*(administrativo|c1)|administrativo.*estado/i,"age-administrativo"],[/estado.*(auxiliar|c2)|auxiliar.*estado/i,"age-auxiliar"]];
   const testId = e => TEST_DE[e.id] || (TEST_NOMBRE.find(([re])=>re.test((e.organismo||"")+" "+(e.puesto||""))) || [])[1] || null;
   const testUrl = e => { const id=testId(e); return id ? TESTS + "#" + id : null; };
-  const cerrada = e => /^\s*(cerrad|no me presento)/i.test(e.estado||"");
+  const cerrada = e => /^\s*(cerrad|no me presento)/i.test(e.estado||"") || /tolosa|dfb.*biblio|biblio.*dfb|upv|ehu|abanto|osakidetza|barakaldo.*conserje|conserje.*barakaldo/i.test((e.organismo||"")+" "+(e.puesto||"")) && !/getxo|kirolak|kultura|trapaga|gobierno vasco|estado/i.test((e.organismo||"")+" "+(e.puesto||""));
   /* Examen marcado como hecho: deja de salir como próximo hasta que su fecha cambie (p. ej., a la 2.ª parte) */
   const hecho = e => { const f=e.ficha||{}; return !!(f.res_estado && f.hecho_fecha && e.examen && f.hecho_fecha===e.examen); };
   const proximo = e => e.examen && dayDiff(e.examen)>=0 && !cerrada(e) && !hecho(e);
@@ -1168,12 +1109,7 @@ details.card summary{cursor:pointer;list-style:none} details.card summary::-webk
     const doc=(ok,txt)=>`<span class="doc"><span class="${ok?"tick":"falta"}">${ok?"✓":"○"}</span>${txt}</span>`;
     return `<div class="docs">${doc(!!f.justificante,"Justificante de inscripción")}${doc(!!f.tasa_pagada,"Tasa pagada")}${doc(!!f.meritos_aportados,"Méritos aportados")}</div>`;
   }
-  function verEnCalendario(iso){
-    selected = iso; const [y,m] = iso.split("-").map(Number); viewY = y; viewM = m-1;
-    renderCal(); loadEvents(false);
-    irA("cal");
-    document.getElementById("h-cal").scrollIntoView({behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block:"start"});
-  }
+  function verEnCalendario(iso){ window.open("https://calendar.google.com/calendar/u/0/r/day/"+iso.replace(/-/g,"/"),"_blank","noopener"); }
   /* Solo la primera frase de un texto largo (lo completo está en la ficha) */
   const corta = (t, max=70) => { t = String(t||"").trim(); if (!t) return ""; let c = t.split(/[.;]\s|\s\(/)[0].replace(/[.;]$/,""); if (c.length>max) c = c.slice(0,max).replace(/\s+\S*$/,"")+"…"; return c; };
   const resLinea = e => { const f=e.ficha||{}; const p=[f.res_nota&&("Nota: "+f.res_nota), f.res_posicion&&("puesto "+f.res_posicion)].filter(Boolean); return p.length?`<span class="res-line">${esc(p.join(" · "))}</span>`:""; };
@@ -1404,7 +1340,15 @@ details.card summary{cursor:pointer;list-style:none} details.card summary::-webk
       if (clase) filas.push(`<li><span class="w">${esc(clase.time||"Hoy")}</span><span>Clase de coche hoy</span></li>`);
       plazos.forEach(([d,t])=>{ if (!/Gobierno Vasco/.test(t)) filas.push(`<li><span class="w ${d<=2?"late":"soon"}">${d===0?"Hoy":d===1?"Mañana":d+" d"}</span><span>${esc(t)}</span></li>`); });
       foco.className = filas.length ? "" : "vacio";
-      foco.innerHTML = filas.length ? `<ul>${filas.join("")}</ul><div class="acts"><a class="mini pri" href="../tests/" target="_blank" rel="noopener">Practicar ↗</a><button type="button" class="mini" data-go="practico">Práctico</button><button type="button" class="mini" data-go="casa">Cocina IKEA</button></div>` : "Sin foco de enero ahora mismo.";
+      foco.innerHTML = filas.length ? `<ul>${filas.join("")}</ul><div class="acts"><a class="mini pri" href="../tests/" target="_blank" rel="noopener">Practicar ↗</a><button type="button" class="mini" data-go="practico">Carnet y coche</button><button type="button" class="mini" data-go="casa">Cocina IKEA</button></div>` : "Sin foco de enero ahora mismo.";
+    }
+    // Plazos con acción
+    const pl = $("#hoy-plazos");
+    if (pl){
+      const acciones = [["2026-12-29","Inscribirte en Administrativo C1 del Estado"],["2027-01-04","Pagar tasa Trápaga y aportar justificante"],["2027-01-07","Decidir/inscribirte UPV/EHU Almacén"]]
+        .map(([f,t])=>[dayDiff(f),f,t]).filter(([d])=>d!==null&&d>=-7);
+      pl.className = acciones.length ? "" : "vacio";
+      pl.innerHTML = acciones.length ? `<ul>${acciones.map(([d,f,t])=>`<li><span class="w ${d<0?"late":d<=2?"late":"soon"}">${d<0?"Pasado":d===0?"Hoy":d===1?"Mañana":d+" d"}</span><span><strong>${f.slice(8)}/${f.slice(5,7)}</strong> · ${esc(t)}</span></li>`).join("")}</ul>` : "Sin plazos con acción próximos.";
     }
     // Agenda
     if (todayEvents){
@@ -1464,5 +1408,5 @@ details.card summary{cursor:pointer;list-style:none} details.card summary::-webk
   });
 })();
 </script>
-<script src="modulos.js?v=12"></script>
-<script src="casa.js?v=2"></script>
+<script src="modulos.js?v=13"></script>
+<script src="casa.js?v=3"></script>

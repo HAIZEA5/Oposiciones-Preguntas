@@ -15,11 +15,7 @@
   function montar() {
     const nav = $(".tabs");
     if (!nav || $('[data-go="compra"]')) return;
-    const b = document.createElement("button");
-    b.type = "button"; b.setAttribute("role", "tab"); b.dataset.go = "compra"; b.setAttribute("aria-selected", "false");
-    b.textContent = "Comprar casa";
-    const din = nav.querySelector('[data-go="dinero"]');
-    nav.insertBefore(b, din ? din.nextSibling : null);
+    /* sin botón propio: se llega por Dinero y casa */
     const s = document.createElement("section");
     s.dataset.tab = "compra"; s.hidden = true; s.setAttribute("aria-labelledby", "h-compra");
     s.style.cssText = "display:grid;gap:14px";

@@ -842,8 +842,6 @@ function portada(){
   const orden=visibles.slice().sort((a,b)=>{const ea=exDe(a),eb=exDe(b);return ea&&eb?ea.fecha.localeCompare(eb.fecha):ea?-1:eb?1:0});
   let h='<h1>Tests de oposiciones</h1>';
   h+=fichaEstudiarHoy();
-  h+=fichaArbol();
-  h+=`<details class="otras"><summary>Más formas de estudiar (tanda del día, progreso, plan)</summary>${fichaHoy()}${fichaProgreso()}${graficoEstudio()}${fichaPlan()}</details>`;
   const pasada=o=>EXAMENES.some(e=>e.id===o.id)&&!exDe(o);
   const fila=o=>{const n=nivel(o), ex=exDe(o), d=ex?diasHasta(ex.fecha):null;
     return `<button class="fila-opo" data-o="${o.id}"><span class="nm">${esc(corto(o))}<small>${nivel(o).total} preguntas · ${o.temas.filter(x=>x.preguntas.length).length} temas · </small><small>${ex?(d===0?"Examen hoy":`Examen en ${d} días`):pasada(o)?"Examen hecho":ESTADO_SIN_FECHA[o.id]||"Sin examen a la vista"}</small></span><span class="pc"><b>${Math.round(n.pct*100)} %</b><small>dominado</small></span><span aria-hidden="true">›</span></button>`};
@@ -854,6 +852,8 @@ function portada(){
   if(sinEx.length)h+=`<details class="otras"><summary>Otras, sin examen a la vista (${sinEx.length})</summary><div class="lista-opos">${sinEx.map(fila).join("")}</div></details>`;
   if(hechas.length)h+=`<details class="otras"><summary>Ya examinadas (${hechas.length})</summary><div class="lista-opos">${hechas.map(fila).join("")}</div></details>`;
   if(ocultas.length)h+=`<details class="otras"><summary>Escondidas (${ocultas.length})</summary><div class="lista-opos">${ocultas.map(fila).join("")}</div></details>`;
+  h+=fichaArbol();
+  h+=`<details class="otras"><summary>Más formas de estudiar (tanda del día, progreso, plan)</summary>${fichaHoy()}${fichaProgreso()}${graficoEstudio()}${fichaPlan()}</details>`;
   h+=`<div class="acciones" style="margin-top:12px"><button class="btn sec" id="misopos">Elegir mis oposiciones</button></div>`;
   app.innerHTML=h;
   app.querySelectorAll("[data-o]").forEach(b=>b.onclick=()=>temas(b.dataset.o));
@@ -915,7 +915,8 @@ function temas(oid,unica){
     const st=stats(t.preguntas), ap=Object.keys((datos._apr||{})[opo.id+"/"+t.id]||{}).length, nl=Math.ceil(n/POR_LECCION);
     const sem=!st.v?"⚪ sin empezar":st.pct<.5?"🔴 flojo":st.pct<.8?"🟠 en marcha":"🟢 bien"; const info=[pl(n,"pregunta","preguntas"), sem+(st.v?` · ${Math.round(st.pct*100)} %`:""), ap?`${ap}/${nl} lecciones`:""].filter(Boolean).join(" · ");
     h+=`<details class="tema"><summary><span class="ts">${esc(t.sig||"")}</span><span class="tt">${esc(nombreTema(t))}<small>${info}</small></span></summary>
-    <div class="acciones"><button class="btn" data-vid="${t.id}">Vídeo + preguntas</button><button class="btn sec" data-apr="${t.id}">Aprender jugando</button><button class="btn sec" data-fc="${t.id}">Flashcards</button><button class="btn sec" data-a="todo" data-t="${t.id}">Test</button><button class="btn sec" data-leer="${t.id}">Leer</button>${f?`<button class="btn sec" data-fcf="${t.id}">Flashcards de falladas (${f})</button>`:""}</div></details>`;
+    <div class="acciones"><button class="btn" data-a="todo" data-t="${t.id}">Test</button><button class="btn sec" data-fc="${t.id}">Flashcards</button></div>
+    <details class="otras"><summary>Más</summary><div class="acciones"><button class="btn sec" data-vid="${t.id}">Vídeo + preguntas</button><button class="btn sec" data-apr="${t.id}">Aprender jugando</button><button class="btn sec" data-leer="${t.id}">Leer</button>${f?`<button class="btn sec" data-fcf="${t.id}">Flashcards de falladas (${f})</button>`:""}</div></details></details>`;
   });
   h+='</div>';
   h+=evolucion(opo.id);
@@ -1594,30 +1595,33 @@ function configSimulacroGK(o,cfgKey,cfg){
 }
 /* Gobierno Vasco, parte A: sorteo equilibrado por tema (rondas entre los 34 temas),
    para que los temas con banco grande no salgan más de lo que pesan en el temario. */
-function itemsParteA(o,n){
-  const temas=barajar(o.temas.filter(t=>/^t\d\d$/.test(t.id)));
+const clavePregunta=p=>String(p.q||"").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/[^a-z0-9]+/g," ").trim();
+function itemsParteA(o,n,usadasTexto){
+  const temas=barajar(o.temas.filter(t=>/^t(0[1-9]|[12]\d|3[0-4])$/.test(t.id)));
   const colas=temas.map(t=>barajar(t.preguntas.map(p=>({p,o,t}))));
-  const vistos=new Set(), out=[];
+  const vistos=usadasTexto||new Set(), out=[];
   let quedan=true;
   while(out.length<n&&quedan){quedan=false;
-    for(const cola of colas){while(cola.length&&vistos.has(cola[0].p.k))cola.shift();
-      if(!cola.length)continue;quedan=true;const it=cola.shift();vistos.add(it.p.k);out.push(it);
+    for(const cola of colas){while(cola.length&&(vistos.has(cola[0].p.k)||vistos.has(clavePregunta(cola[0].p))))cola.shift();
+      if(!cola.length)continue;quedan=true;const it=cola.shift();vistos.add(it.p.k);vistos.add(clavePregunta(it.p));out.push(it);
       if(out.length>=n)break;}
   }
   return out;
 }
 /* Gobierno Vasco, parte B: casos agrupados (preguntas «Caso N · …» de Supuestos, que
    salen juntas y en orden) completados con supuestos sueltos y de Mezcla. */
-function itemsParteB(o,n){
+function itemsParteB(o,n,usadasTexto){
   const pool=reunir(o.temas.filter(t=>t.id==="sp"||t.id==="mx").map(t=>({o,t})));
   const casos=new Map(), sueltas=[];
   pool.forEach(it=>{const m=it.p.q.match(/^Caso (\d+) ·/);
     if(m){if(!casos.has(m[1]))casos.set(m[1],[]);casos.get(m[1]).push(it)}else sueltas.push(it)});
-  const out=[], resto=[];
+  const out=[], resto=[], vistos=usadasTexto||new Set();
+  const meter=it=>{const c=clavePregunta(it.p);if(vistos.has(it.p.k)||vistos.has(c))return false;vistos.add(it.p.k);vistos.add(c);out.push(it);return true};
   barajar([...casos.values()]).forEach(caso=>{
-    if(out.length+caso.length<=n)out.push(...caso);else resto.push(...caso)});
-  barajar(sueltas).forEach(it=>{if(out.length<n)out.push(it)});
-  resto.forEach(it=>{if(out.length<n)out.push(it)});
+    const limpios=caso.filter(it=>!vistos.has(it.p.k)&&!vistos.has(clavePregunta(it.p)));
+    if(out.length+limpios.length<=n)limpios.forEach(meter);else resto.push(...limpios)});
+  barajar(sueltas).forEach(it=>{if(out.length<n)meter(it)});
+  resto.forEach(it=>{if(out.length<n)meter(it)});
   return out.slice(0,n);
 }
 function configSimulacro(){
@@ -1644,7 +1648,7 @@ function configSimulacro(){
   let h=`<button class="volver" id="vol">← ${esc(corto(o))}</button>
   <h1>Simulacro de examen</h1><p class="lead">${esc(o.nombre)}. Preguntas al azar de todos los temas, con reloj. No verás si aciertas hasta entregar. Puedes dejar preguntas en blanco y cambiar respuestas.</p>`;
   if(porPartes){
-    const poolA=reunir(o.temas.filter(t=>/^t\d\d$/.test(t.id)).map(t=>({o,t}))).length;
+    const poolA=reunir(o.temas.filter(t=>/^t(0[1-9]|[12]\d|3[0-4])$/.test(t.id)).map(t=>({o,t}))).length;
     const poolB=reunir(o.temas.filter(t=>t.id==="sp"||t.id==="mx").map(t=>({o,t}))).length;
     h+=`<p class="resumen">${esc(R_.bases)}</p>
   <p class="aviso">Las bases no fijan el número de preguntas ni la duración: los valores de abajo son de práctica, no «el examen». Ajústalos a lo que quieras entrenar. La parte A se sortea equilibrada entre los 34 temas; la parte B sale de Supuestos y Mezcla, con los casos agrupados. La prueba 2 de competencias (16:00, obligatoria, no eliminatoria, 5 puntos) no se entrena en este simulacro.</p>
@@ -1672,14 +1676,15 @@ function configSimulacro(){
     const min=Math.max(1,Math.min(300,parseInt(document.getElementById("min").value)||60));
     let items,pena;
     if(porPartes){
-      const poolA=reunir(o.temas.filter(t=>/^t\d\d$/.test(t.id)).map(t=>({o,t}))).length;
+      const poolA=reunir(o.temas.filter(t=>/^t(0[1-9]|[12]\d|3[0-4])$/.test(t.id)).map(t=>({o,t}))).length;
       const poolB=reunir(o.temas.filter(t=>t.id==="sp"||t.id==="mx").map(t=>({o,t}))).length;
       const nA=Math.max(1,Math.min(poolA,parseInt(document.getElementById("nA").value)||40));
       const nB=Math.max(1,Math.min(poolB,parseInt(document.getElementById("nB").value)||32));
       pena="0.3333333333";
       datos._cfg[cfgKey]={nA,nB,min,pena};guardar(datos);
-      items=itemsParteA(o,nA).map(it=>Object.assign(it,{parte:"A"}))
-        .concat(itemsParteB(o,nB).map(it=>Object.assign(it,{parte:"B"})))
+      const usadasTexto=new Set();
+      items=itemsParteA(o,nA,usadasTexto).map(it=>Object.assign(it,{parte:"A"}))
+        .concat(itemsParteB(o,nB,usadasTexto).map(it=>Object.assign(it,{parte:"B"})))
         .map(it=>Object.assign(it,{ops:opciones(it.p),resp:null}));
     }else if(R_&&R_.partes){
       const n=Math.max(1,Math.min(total,parseInt(document.getElementById("n").value)||50));
