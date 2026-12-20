@@ -189,7 +189,11 @@ form.quick:focus-within{box-shadow:0 0 0 3px var(--pine-soft)}
 .hoy .card{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:14px 16px;display:grid;gap:8px;align-content:start}
 .hoy h3{font-size:.8rem;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);font-family:var(--f-body);font-weight:600}
 .hoy ul{list-style:none;margin:0;padding:0;display:grid;gap:6px}
-.hoy li{display:grid;grid-template-columns:56px 1fr;gap:8px;font-size:.92rem}
+.hoy li:has(>.w){display:grid;grid-template-columns:56px minmax(0,1fr);gap:8px;font-size:.92rem}
+.hoy .card,.hoy #hoy-cocina{min-width:0}
+.hoy .checks li{display:block}
+.hoy .checks label{width:100%;min-width:0;overflow-wrap:break-word}
+@media (max-width:560px){.hoy{grid-template-columns:minmax(0,1fr)}.hoy .card{padding:14px}}
 .hoy li .w{color:var(--muted);font-variant-numeric:tabular-nums;font-size:.82rem;padding-top:1px}
 .hoy li .w.late{color:var(--late);font-weight:600} .hoy li .w.soon{color:var(--warn);font-weight:600}
 .hoy .big{font-family:var(--f-display);font-weight:700;font-size:2rem;line-height:1;color:var(--pine);font-variant-numeric:tabular-nums}
