@@ -72,8 +72,8 @@
   const ESTADOS_CASA = [["idea", "Idea"], ["presupuesto", "Mirando precios"], ["marcha", "En marcha"], ["hecho", "Hecho"]];
   const ESTADOS_CANAL = [["idea", "Idea"], ["guion", "Por hacer (el ordenador)"], ["hecho", "Subido y programado"], ["publicado", "Publicado"]];
   const SECCIONES = [
-    { id: "coche", nombre: "Coche" }, { id: "practico", nombre: "Práctico" },
-    { id: "casa", nombre: "Casa" }, { id: "canal", nombre: "Canal" }
+    { id: "practico", nombre: "Carnet y coche" },
+    { id: "casa", nombre: "Reformas" }, { id: "canal", nombre: "Canal" }
   ];
 
   /* ---------- Estado ---------- */
@@ -86,24 +86,25 @@
 
   /* ---------- Montaje en la página ---------- */
   function montar() {
-    const nav = $(".tabs"), antes = nav.querySelector('[data-go="accesos"]');
-    const secAccesos = $('[data-tab="accesos"]');
+    const nav = $(".tabs");
+    const secAccesos = $('[data-tab="enlaces"]') || $('[data-tab="tareas"]');
     SECCIONES.forEach(s => {
       const b = document.createElement("button");
       Object.assign(b, { type: "button", textContent: s.nombre });
       b.setAttribute("role", "tab"); b.dataset.go = s.id; b.setAttribute("aria-selected", "false");
-      nav.insertBefore(b, antes);
+      /* sin botón propio: se llega por los 5 grupos */
       const sec = document.createElement("section");
       sec.dataset.tab = s.id; sec.hidden = true; sec.className = "mod";
       sec.innerHTML = `<h2>${s.nombre}</h2><div id="mod-${s.id}" class="mod-cuerpo"></div>`;
       secAccesos.parentNode.insertBefore(sec, secAccesos);
     });
+    if (HOY <= "2026-12-23") { const slot = $("#hoy-cocina"); if (slot) slot.innerHTML = `<div class="card"><h3>Cocina IKEA · cita 23/12 18:00</h3><div id="hoy-cocina-check"></div></div>`; }
     const tarjeta = document.createElement("div");
     tarjeta.className = "card avisos"; tarjeta.innerHTML = `<h3>Avisos</h3><div id="hoy-avisos" class="vacio">Mirando plazos…</div>`;
     $("#hoy").prepend(tarjeta);
     const vac = document.createElement("div");
     vac.className = "panel"; vac.id = "mod-vacaciones";
-    $(".cal").appendChild(vac);
+    const calSec=$(".cal"); if(calSec) calSec.appendChild(vac);
     const din = document.createElement("div");
     din.id = "mod-din-coche"; din.className = "mod-cuerpo";
     $('[data-tab="dinero"]').appendChild(din);
@@ -132,16 +133,10 @@
   }
 
   /* ---------- Coche ---------- */
-  function pintarCoche() {
-    const mes = mesDe(HOY), delMes = st.gastos.filter(g => mesDe(g.fecha || "") === mes).sort((a, b) => b.fecha.localeCompare(a.fecha));
-    const total = delMes.reduce((s, g) => s + (+g.importe || 0), 0);
-    $("#mod-coche").innerHTML = `
-      <div class="card"><h3>Fechas del coche</h3>${listaRecordatorios("coche")}</div>
+  function htmlCoche() {
+    return `<div class="card"><h3>Fechas del coche</h3>${listaRecordatorios("coche")}</div>
       <div class="cols">${checklist(EN_EL_COCHE)}</div>
-      <div class="card"><h3>Gastos de este mes · ${eur(total)}</h3>
-        <form class="mod-form" id="gasto-nuevo"><input type="date" name="f" value="${HOY}" aria-label="Fecha" required><select name="t" aria-label="Tipo">${TIPOS_GASTO.map(t => `<option>${t}</option>`).join("")}</select><input type="number" name="i" step="0.01" min="0" placeholder="€" aria-label="Importe" required><button class="btn">Apuntar</button></form>
-        ${delMes.length ? `<ul class="filas">${delMes.map(g => `<li><span>${fCorta(g.fecha)}</span><span>${esc(g.tipo)}</span><b>${eur(+g.importe || 0)}</b><button type="button" class="mini" data-gasto-borrar="${esc(g.id)}" aria-label="Borrar gasto">✕</button></li>`).join("")}</ul>` : `<p class="note">Nada apuntado este mes.</p>`}
-      </div>`;
+      <p class="note">Los gastos del coche se ven solo en Dinero.</p>`;
   }
 
   /* ---------- Práctico ---------- */
@@ -188,7 +183,7 @@
         <li><b>Eliminatorias típicas:</b> saltarte un stop o un semáforo en rojo, no ceder el paso, invadir el sentido contrario, subirte a la acera o que el examinador tenga que frenar.</li>
         <li><b>Deficientes típicas:</b> no mirar los retrovisores o no señalizar antes de un cambio de carril o de dirección, ir demasiado despacio sin motivo, no respetar la distancia de seguridad.</li>
         <li><b>Leves típicas:</b> calarse, titubear en una maniobra, colocarse mal en el carril, no quitar el intermitente.</li>
-        <li>El teórico lo tienes aprobado; si quieres repasar señales y prioridades, tienes la tarea de volver a Almagro.</li></ul></details>`;
+        <li>El teórico lo tienes aprobado; si quieres repasar señales y prioridades, tienes la tarea de volver a Almagro.</li></ul></details>` + htmlCoche();
   }
 
   /* ---------- Casa ---------- */
@@ -201,6 +196,8 @@
     const foto = (x, k, texto) => `${fotoDe(x[k]) ? `<img src="${esc(fotoDe(x[k]))}" alt="${texto}" loading="lazy">` : ""}${assets ? `<label class="mini">${fotoDe(x[k]) ? "Cambiar" : "Añadir"} foto ${texto.toLowerCase()}<input type="file" accept="image/*" data-casa-foto="${k}" hidden></label>` : ""}`;
     const ikeaHecho = ajuste("cocinaIkea").hecho || {};
     const ikeaItems = [["techo","Medir alto del techo"],["ventana","Medir ventanal y alféizar"],["columna","Medir ancho y fondo de la columna junto a la lavadora"],["lavadora","Medir ancho de la lavadora"],["placa","Confirmar si placa y horno son 79 cm de ancho"],["agua","Apuntar agua, desagüe, gas y enchufes desde una esquina"],["fotos","Fotos de cocina y del azulejo bajo el revestimiento"],["revestimiento","Quitar revestimiento de madera antes de medir/montar IKEA"],["electro","Preguntar si IKEA reconecta tus electrodomésticos"],["presupuesto","Presupuesto orientativo gama media: 4.600–6.400 € todo incluido"]];
+    const hoyCheck = $("#hoy-cocina-check");
+    if (hoyCheck) hoyCheck.innerHTML = `<ul class="checks">${ikeaItems.map(([k,t])=>`<li><label><input type="checkbox" data-ikea="${k}" ${ikeaHecho[k]?"checked":""}> ${esc(t)}</label></li>`).join("")}</ul><button type="button" class="mini" data-go="casa">Ver Reformas</button>`;
     $("#mod-casa").innerHTML = `
       <div class="card"><h3>Cocina IKEA</h3>
         <p class="note">${dias("2026-12-17") >= 0 ? "Llamada IKEA Barakaldo: jueves 17/12 a las 10:45, por teléfono. No ven la cocina ese día; el diseño se hace después en tienda." : "Checklist de la cocina nueva. Solo muebles, encimera y montaje; suelo y electrodomésticos se quedan."}</p>
@@ -267,7 +264,7 @@
     const mes = mesDe(HOY), p = ajuste("practico");
     const coche = st.gastos.filter(g => mesDe(g.fecha || "") === mes).reduce((s, g) => s + (+g.importe || 0), 0);
     const clases = st.clases.filter(c => mesDe(c.fecha || "") === mes).length * (+p.precio || 0);
-    $("#mod-din-coche").innerHTML = `<div class="card"><h3>Coche este mes</h3><div class="cifras"><div><b>${eur(coche)}</b><span>gastos del coche</span></div><div><b>${p.precio ? eur(clases) : "—"}</b><span>clases del práctico</span></div></div><button type="button" class="mini" data-go="coche">Ver Coche</button></div>`;
+    $("#mod-din-coche").innerHTML = `<div class="card"><h3>Coche este mes</h3><div class="cifras"><div><b>${eur(coche)}</b><span>gastos del coche</span></div><div><b>${p.precio ? eur(clases) : "—"}</b><span>clases del práctico</span></div></div><button type="button" class="mini" data-go="practico">Ver Carnet y coche</button></div>`;
   }
 
   /* ---------- Avisos de Hoy ---------- */
@@ -291,7 +288,7 @@
   }
 
   function pintar() {
-    pintarCoche(); pintarPractico(); pintarCasa(); pintarCanal(); pintarVacaciones(); pintarDinero(); pintarAvisos();
+    pintarPractico(); pintarCasa(); pintarCanal(); pintarVacaciones(); pintarDinero(); pintarAvisos();
   }
 
   /* ---------- Acciones ---------- */
