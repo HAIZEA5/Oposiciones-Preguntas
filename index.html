@@ -239,16 +239,16 @@ details.otras{margin:-4px 0 16px}details.otras summary{cursor:pointer;color:var(
   OPOSICIONES.forEach(op=>op.temas.forEach(t=>t.preguntas.forEach(p=>{p.k=op.id+"/"+p.id})));
   const buscar=(o,t)=>{const op=OPOSICIONES.find(x=>x.id===o);return op&&op.temas.find(x=>x.id===t)};
   OPOSICIONES.forEach(op=>op.temas.forEach(t=>{
-    if(!t.incluye)return;
+    if(!t.incluye){t.preguntas=t.preguntas.map(p=>{const aj=op.ajustes&&op.ajustes[p.k];return aj?Object.assign({},p,{o:aj,_oOrig:p.o}):p});return}
     const extra=[];
     t.incluye.forEach(ref=>{
       const m=ref.match(/^([^/]+)\/([^:]+)(?::(.+))?$/); if(!m)return;
       const src=buscar(m[1],m[2]); if(!src)return;
       let ps=src.preguntas.filter(p=>!p._inc);
       if(m[3]){const all=ps;ps=[];m[3].split("+").forEach(r=>{const [a,b]=r.split("-").map(Number);ps=ps.concat(all.slice(a-1,b||a))})}
-      ps.forEach(p=>extra.push(Object.assign({},p,{q:p.q.replace(/^Solo Ayudante\.\s*/,""),_inc:1})));
+      ps.forEach(p=>extra.push(Object.assign({},p,{q:p.q.replace(/^Solo Ayudante\.\s*/,""),o:(op.ajustes&&op.ajustes[p.k])||p._oOrig||p.o,_oOrig:((op.ajustes&&op.ajustes[p.k])?(p._oOrig||p.o):p._oOrig),_inc:1})));
     });
-    t.preguntas=extra.concat(t.preguntas);
+    t.preguntas=extra.concat(t.preguntas.map(p=>{const aj=op.ajustes&&op.ajustes[p.k];return aj?Object.assign({},p,{o:aj,_oOrig:p.o}):p}));
   }));
 })();
 const CORTO={"getxo-administrativo":"Getxo","abanto-administrativo":"Abanto","getxo-kirolak-auxiliar":"Getxo Kirolak","biblioteca-dfb":"Biblioteca DFB","ehu-administrativa":"UPV/EHU","getxo-conserje":"Getxo Conserje","barakaldo-conserje-escolar":"Barakaldo Conserje","gobierno-vasco-administrativo":"Gobierno Vasco","age-administrativo":"Estado C1","age-auxiliar":"Estado C2","age-tai":"Estado TAI","trapaga-auxiliar":"Trápaga"};

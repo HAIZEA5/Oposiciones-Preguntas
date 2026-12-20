@@ -70,6 +70,11 @@ def build(opo, nombre, sub):
             t["incluye"] = incl
         temas.append(t)
     o = {"id": opo, "nombre": nombre, "sub": sub, "temas": temas}
+    # ajustes.json (opcional): opciones reescritas solo para esta oposición de preguntas
+    # reutilizadas vía incluye, clave "opo-origen/id"; no toca el banco fuente.
+    aj = os.path.join(d, "ajustes.json")
+    if os.path.exists(aj):
+        o["ajustes"] = json.load(open(aj, encoding="utf-8"))
     js = "/* Generado por build/build.py. No editar a mano. */\nOPOSICIONES.push(" + json.dumps(o, ensure_ascii=False) + ");\n"
     # Una sola versión: los tests de Google (app/tests) y la copia de GitHub Pages (raíz) usan el mismo archivo
     for carpeta in (os.path.join(ROOT, "app", "tests", "data"), os.path.join(ROOT, "data")):

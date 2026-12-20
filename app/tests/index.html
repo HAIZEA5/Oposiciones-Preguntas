@@ -249,7 +249,7 @@ details.otras{margin:-4px 0 16px}details.otras summary{cursor:pointer;color:var(
        (antes se recreaba por referencia y la misma pregunta entraba 2-4 veces en un tema:
        1.758 apariciones repetidas en 8 bancos). También se deduplican las propias. */
     const ya=new Set(), propias=[];
-    t.preguntas.forEach(p=>{if(ya.has(p.k))return;ya.add(p.k);propias.push(p)});
+    t.preguntas.forEach(p=>{if(ya.has(p.k))return;ya.add(p.k);const aj=op.ajustes&&op.ajustes[p.k];propias.push(aj?Object.assign({},p,{o:aj,_oOrig:p.o}):p)});
     if(!t.incluye){t.preguntas=propias;return}
     const extra=[];
     t.incluye.forEach(ref=>{
@@ -257,7 +257,7 @@ details.otras{margin:-4px 0 16px}details.otras summary{cursor:pointer;color:var(
       const src=buscar(m[1],m[2]); if(!src)return;
       let ps=src.preguntas.slice();
       if(m[3]){let rango=m[3];if(rango.startsWith("p")){ps=ps.filter(p=>!p._inc);rango=rango.slice(1)}const all=ps;ps=[];rango.split("+").forEach(r=>{const [a,b]=r.split("-").map(Number);ps=ps.concat(all.slice(a-1,b||a))})}
-      ps.forEach(p=>{ if(ya.has(p.k))return; ya.add(p.k); const ren=(op.id==="getxo-kirolak-auxiliar"&&m[1]==="ehu-administrativa")?(p.r||"").replace("batería oficial,","batería oficial UPV/EHU,"):p.r; extra.push(Object.assign({},p,{q:p.q.replace(/^Solo Ayudante\.\s*/,""),r:ren,_inc:1})) });
+      ps.forEach(p=>{ if(ya.has(p.k))return; ya.add(p.k); const ren=(op.id==="getxo-kirolak-auxiliar"&&m[1]==="ehu-administrativa")?(p.r||"").replace("batería oficial,","batería oficial UPV/EHU,"):p.r; extra.push(Object.assign({},p,{q:p.q.replace(/^Solo Ayudante\.\s*/,""),r:ren,o:(op.ajustes&&op.ajustes[p.k])||p._oOrig||p.o,_oOrig:((op.ajustes&&op.ajustes[p.k])?(p._oOrig||p.o):p._oOrig),_inc:1})) });
     });
     t.preguntas=extra.concat(propias);
   }));
