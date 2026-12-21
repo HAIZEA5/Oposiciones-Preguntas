@@ -1,0 +1,143 @@
+Q ¿Qué permite el préstamo interbibliotecario (PIB) de la RLPE?
+= Disponer de libros de otras bibliotecas de la red
+- Disponer de libros de librerías privadas cercanas
+- Disponer de libros solo de la biblioteca propia
+- Disponer de libros digitales sin límite de tiempo
+E Permite obtener libros no presentes en la biblioteca propia pero disponibles en otra de la red adscrita.
+R Servicio PIB de la RLPE
+
+Q ¿Quién puede solicitar un préstamo interbibliotecario en la RLPE?
+= Personas usuarias dadas de alta en la red
+- Personas sin carné de biblioteca de la red
+- Solo el personal técnico de cada biblioteca
+- Solo instituciones privadas con convenio propio
+E Pueden pedirlo usuarios de la RLPE e instituciones o bibliotecas adscritas al servicio.
+R Servicio PIB de la RLPE
+
+Q ¿Qué requisito documental exige el PIB de la RLPE?
+= Disponer del carné de alguna biblioteca de la red
+- Disponer del carné de una biblioteca universitaria
+- Disponer de un certificado de empadronamiento local
+- Disponer de una tarjeta bancaria en vigor actual
+E Es necesario tener carné de alguna biblioteca de la Red de Lectura Pública de Euskadi.
+R Condiciones del PIB en la RLPE
+
+Q ¿Dónde se hace la petición de un préstamo interbibliotecario?
+= Presencialmente en la biblioteca donde se recogerá
+- Por teléfono en la biblioteca que posee actualmente el libro
+- Por correo en la sede del Gobierno Vasco central
+- En línea en cualquier portal comercial de libros
+E La petición se hace a través de la biblioteca en la que se desea recibir y retirar el libro.
+R Condiciones del PIB en la RLPE
+
+Q ¿Cómo se denomina la biblioteca donde se pide y recoge el PIB?
+= Biblioteca receptora o peticionaria del préstamo
+- Biblioteca proveedora o titular del ejemplar
+- Biblioteca cabecera o central de la red vasca
+- Biblioteca depositaria del fondo local propio
+E La receptora tramita la petición y entrega el ejemplar a la persona solicitante.
+R Servicio PIB de la RLPE
+
+Q ¿Cómo se denomina la biblioteca que envía el libro en el PIB?
+= Biblioteca proveedora o titular del ejemplar
+- Biblioteca receptora o peticionaria del préstamo
+- Biblioteca cabecera o central de la red vasca
+- Biblioteca depositaria del fondo local propio
+E La proveedora es la titular del ejemplar solicitado y lo remite a la receptora.
+R Servicio PIB de la RLPE
+
+Q ¿Cuántas peticiones simultáneas de PIB pueden mantenerse según el servicio?
+= Tres peticiones simultáneas como máximo vigente
+- Una petición simultánea como máximo vigente
+- Seis peticiones simultáneas como máximo vigente
+- Diez peticiones simultáneas como máximo vigente
+E El servicio admite solicitar tres peticiones de préstamo interbibliotecario a la vez.
+R Condiciones del PIB en la RLPE
+
+Q ¿Qué materiales quedan fuera del préstamo interbibliotecario de la RLPE?
+= Materiales especiales como DVD, CD y CD-ROM
+- Libros de narrativa, ensayo y poesía general
+- Libros infantiles, juveniles y de adultos varios
+- Libros en euskera, castellano y otras lenguas
+E Quedan excluidos los materiales especiales; el PIB se centra en libros.
+R Condiciones del PIB en la RLPE
+
+Q ¿Quién debe recoger el libro llegado por préstamo interbibliotecario?
+= La misma persona que solicitó el préstamo
+- Cualquier familiar con el carné del titular
+- Cualquier persona usuaria de la biblioteca
+- El personal de otra biblioteca de la red
+E La persona que solicita el PIB deberá ser la persona que lo recoja.
+R Condiciones del PIB en la RLPE
+
+Q ¿A qué condiciones se somete el préstamo de un libro traído por PIB?
+= A las del préstamo a domicilio de la red
+- A las del préstamo en sala de la proveedora
+- A las del préstamo digital de eLiburutegia
+- A condiciones libres fijadas por el lector
+E Plazo, reservas y demás reglas son las del préstamo a domicilio, salvo razón objetiva contraria.
+R Condiciones del PIB en la RLPE
+
+Q ¿Quién puede marcar condiciones distintas en un préstamo interbibliotecario?
+= La biblioteca proveedora por razón objetiva
+- La persona usuaria por preferencia personal
+- La biblioteca receptora sin motivo alguno
+- La empresa de mensajería que traslada libros
+E La proveedora puede fijar otros plazos o disponibilidad si existe una razón objetiva.
+R Condiciones del PIB en la RLPE
+
+Q ¿Pueden denegarse peticiones de préstamo interbibliotecario?
+= Sí, por motivos justificados de ambas bibliotecas
+- No, toda petición debe atenderse siempre en igualdad
+- Solo si el libro es de reciente publicación
+- Solo si la persona usuaria es menor de edad
+E Tanto la peticionaria como la titular pueden denegar el PIB por motivos justificados.
+R Condiciones del PIB en la RLPE
+
+Q ¿Qué bibliotecas pueden intervenir en el PIB de la RLPE?
+= Las de la red adscritas a este servicio concreto
+- Todas las bibliotecas privadas de Euskadi entera
+- Solo las bibliotecas universitarias de Bizkaia
+- Solo las bibliotecas escolares de cada municipio
+E El libro debe estar disponible en una biblioteca de la RLPE adscrita al servicio de PIB.
+R Servicio PIB de la RLPE
+
+Q Si un libro no está en tu biblioteca pero sí en otra de la red, ¿qué procede?
+= Pedirlo por préstamo interbibliotecario en la tuya
+- Comprarlo en una librería cercana y donarlo después a la red
+- Esperar a que la otra biblioteca lo expurgue
+- Reservarlo en eLiburutegia en formato digital
+E El PIB está pensado para disponer de libros de interés ausentes del fondo propio.
+R Servicio PIB de la RLPE
+
+Q ¿Qué ocurre con la reserva y renovación de un libro obtenido por PIB?
+= Se rigen por las reglas del préstamo a domicilio
+- Quedan prohibidas en todos los casos posibles
+- Dependen solo de la empresa de mensajería
+- Se rigen por las normas de eLiburutegia digital
+E El PIB se somete a las mismas condiciones que el préstamo a domicilio, incluidas reservas.
+R Condiciones del PIB en la RLPE
+
+Q ¿Es el préstamo interbibliotecario un servicio básico según la Ley 11/2007?
+= Sí, figura entre los servicios básicos de la red
+- No, es un servicio comercial totalmente ajeno a la ley vasca
+- No, solo lo prestan bibliotecas universitarias
+- Sí, pero solo para fondos de valor histórico
+E El art. 17 incluye el préstamo interbibliotecario entre los servicios básicos.
+R Ley 11/2007, art. 17
+
+Q ¿Puede el PIB implicar un coste para la persona usuaria según la ley vasca?
+= Sí, es servicio de coste singularizado posible
+- No, la ley lo declara siempre gratuito total
+- Solo si el libro procede de otro territorio
+- Solo si la petición se hace por segunda vez
+E El art. 14.2 lo exceptúa de la gratuidad general junto a reprografía y bases de datos.
+R Ley 11/2007, art. 14.2
+
+Q ¿Qué debe comprobar el personal antes de tramitar una petición de PIB?
+= Carné, límite de peticiones y tipo de material
+- Edad, domicilio y situación laboral del lector
+- Precio, editorial y año de edición del libro
+- Idioma, número de páginas y encuadernación
+E Hay que verificar carné RLPE, no superar tres simultáneas y que no sea material especial.
+R Condiciones del PIB en la RLPE

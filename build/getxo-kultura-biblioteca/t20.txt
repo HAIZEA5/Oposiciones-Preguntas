@@ -1,0 +1,79 @@
+Q En una entrevista de referencia, ¿cuál es el primer paso más adecuado ante una consulta difusa?
+- Ofrecer directamente el documento más reciente sobre el tema
+= Reformular la necesidad y concretar tema, nivel y plazo
+- Derivar a la persona al catálogo sin más aclaraciones
+- Preguntar solo si dispone de carné de la biblioteca
+E La entrevista de referencia aclara la necesidad real antes de buscar, para no entregar información irrelevante.
+R Servicio de referencia bibliotecaria; IFLA, Directrices para bibliotecas públicas
+
+Q ¿Qué competencia resume mejor la alfabetización informacional de una persona usuaria?
+- Utilizar únicamente buscadores generales de internet
+= Localizar, evaluar y usar información con criterio propio
+- Conocer de memoria los horarios de todos los servicios
+- Memorizar la signatura de los fondos más consultados de la sala general
+E La alfabetización informacional incluye buscar, valorar la fiabilidad y aplicar la información a un fin.
+R UNESCO/IFLA, Declaración de Alejandría sobre alfabetización informacional (2005)
+
+Q Una persona nueva quiere usar el préstamo a domicilio. ¿Qué actuación es más correcta?
+- Pedirle que vuelva otro día con una persona que ya sea usuaria
+- Mostrarle únicamente la sala de estudio y los puestos informáticos
+- Entregarle solo el reglamento impreso y dar por terminada la visita de acogida
+= Explicarle carné, plazos, renovaciones y reservas con un ejemplo práctico
+E La formación inicial debe ser breve, práctica y centrada en las operaciones que la persona va a realizar.
+R IFLA, Directrices para bibliotecas públicas, atención y formación de usuarios
+
+Q Al enseñar el catálogo en línea (OPAC), ¿qué aprendizaje debe comprobarse al final?
+- Que conoce el número total de documentos de la colección
+- Que la persona recuerda el nombre del programa informático usado
+- Que ha localizado la biblioteca en un plano de la planta
+= Que sabe buscar por autor o título y leer la disponibilidad
+E La sesión es útil si la persona puede repetir la búsqueda y interpretar estado y ubicación del ejemplar.
+R Formación de usuarios en catálogos en línea; práctica bibliotecaria
+
+Q Si un documento no está en la biblioteca, ¿qué servicio puede ofrecerse según la red disponible?
+- La compra inmediata del ejemplar por cuenta de la persona usuaria interesada
+= El préstamo interbibliotecario o la reserva en otra biblioteca de la red
+- La fotocopia completa de un ejemplar localizado en otra localidad
+- La sustitución automática por cualquier título de temática parecida
+E La cooperación entre bibliotecas permite obtener documentos no disponibles en el centro propio.
+R Ley 11/2007, de Bibliotecas de Euskadi; cooperación bibliotecaria
+
+Q ¿Para qué sirve recoger desideratas o sugerencias de compra de las personas usuarias?
+- Para conocer solo los títulos que ya figuran en el catálogo
+= Para detectar demandas e intereses no cubiertos por la colección
+- Para decidir el horario de apertura de las salas de lectura
+- Para sustituir por completo los criterios de selección del personal
+E Las desideratas aportan información sobre necesidades reales, aunque la selección sigue criterios profesionales.
+R Desarrollo de colecciones en bibliotecas públicas; IFLA
+
+Q Ante una queja sobre ruido en la sala, ¿cuál es la respuesta profesional más adecuada?
+= Escuchar, comprobar la situación y aplicar la norma de convivencia
+- Trasladar la queja a otras personas usuarias para que la resuelvan
+- Ignorarla si procede de una persona que visita poco la biblioteca municipal
+- Expulsar de inmediato a todas las personas presentes en la sala
+E La atención debe ser escucha activa, verificación de hechos y aplicación proporcional de las normas.
+R Carta de servicios y normas de uso de bibliotecas públicas
+
+Q ¿Qué debe protegerse especialmente en los datos de préstamo de una persona usuaria?
+- El horario general de apertura del servicio de préstamo
+- El número de documentos que la biblioteca presta cada mes en la red municipal
+= Su identidad vinculada a los documentos que ha consultado o prestado
+- La lista pública de novedades incorporadas a la colección
+E Los hábitos de lectura son datos personales y no deben revelarse a terceros sin base legal.
+R Reglamento (UE) 2016/679, de protección de datos; Ley Orgánica 3/2018
+
+Q En una visita escolar a la biblioteca, ¿qué objetivo formativo es prioritario?
+- Que el alumnado copie la clasificación completa de los fondos
+= Que aprenda a orientarse, buscar y pedir ayuda con autonomía
+- Que permanezca en silencio durante toda la visita sin actividades
+- Que memorice los nombres de todo el personal de la biblioteca
+E Las visitas escolares buscan autonomía en el uso de espacios, catálogo y servicios, no memorización.
+R Colaboración biblioteca pública-biblioteca escolar; fomento de la lectura
+
+Q ¿Qué indicador ayuda a evaluar si la formación de usuarios está funcionando?
+= La capacidad posterior para realizar búsquedas sin ayuda constante
+- La cantidad de carteles colocados en el tablón de anuncios
+- El total de documentos antiguos retirados de las estanterías
+- El número de sillas disponibles en la sala de actividades infantiles y juveniles
+E La evaluación debe medir resultados de aprendizaje y autonomía, no solo asistencia o recursos.
+R Evaluación de servicios bibliotecarios; indicadores de uso y satisfacción

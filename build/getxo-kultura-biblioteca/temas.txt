@@ -1,0 +1,35 @@
+# Getxo Kultura, Administrativo/a de Biblioteca C1 (6 plazas, laboral fijo, PL2). Bases BOB nº 73, 21/04/2026.
+# Temario oficial de 30 temas (1-5 general, 6-30 biblioteca) + supuestos prácticos para el 2.º ejercicio.
+# Examen teórico 11/01/2027 11:30, Polideportivo Gobela. Teórico 0-35 (mín. 17,5; si es test, error -0,33),
+# práctico 0-35 (mín. 17,5), euskera PL2 eliminatorio (exenta con B2 acreditado).
+t01 | Tema 1 | Normativa básica: Ley 7/1985 de Bases del Régimen Local, organización y competencias municipales, organismos autónomos y estatutos de Getxo Kultura | Parte general. Reutiliza Getxo Administrativo temas 25 y 26, con preguntas propias de organismos autónomos y Getxo Kultura. | getxo-administrativo/t25, getxo-administrativo/t26
+t02 | Tema 2 | El procedimiento administrativo común: sus fases | Parte general. Reutiliza Getxo Administrativo temas 9, 13, 14 y 15 (interesados, iniciación, ordenación, instrucción, finalización y tramitación simplificada). | getxo-administrativo/t09, getxo-administrativo/t13, getxo-administrativo/t14, getxo-administrativo/t15
+t03 | Tema 3 | Ley 40/2015 de Régimen Jurídico del Sector Público: sector público, principios, órganos, competencia, órganos colegiados, abstención y recusación | Parte general. Reutiliza Getxo Administrativo tema 17, con preguntas propias de abstención y recusación. | getxo-administrativo/t17
+t04 | Tema 4 | Normativa transversal: igualdad (Decreto Legislativo 1/2023, Título Preliminar y Título II), protección de datos (LO 3/2018, Títulos I a IV) y transparencia (Ley 19/2013) | Parte general. Reutiliza Getxo Administrativo temas 7 y 8 y Gobierno Vasco tema 14, con preguntas propias. | getxo-administrativo/t08, getxo-administrativo/t07, gobierno-vasco-administrativo/t14
+t05 | Tema 5 | Subvenciones administrativas y Ordenanza general de subvenciones del Ayuntamiento de Getxo y sus organismos autónomos | Parte general. Reutiliza Getxo Administrativo temas 36 y 37, con preguntas propias de la ordenanza de Getxo. | getxo-administrativo/t36, getxo-administrativo/t37
+t06 | Tema 6 | Instrucciones y manifiesto de la IFLA/Unesco para el desarrollo del servicio de bibliotecas públicas | Preguntas propias del manifiesto IFLA/Unesco y las directrices IFLA, con reutilización de bibliotecas públicas DFB. | biblioteca-dfb/ay16
+t07 | Tema 7 | Organización bibliotecaria en la Comunidad Autónoma Vasca. Ley 11/2007, de bibliotecas de Euskadi | Reutiliza Biblioteca DFB Ayudante 40 y Santurtzi e17, con preguntas propias. | biblioteca-dfb/ay40, santurtzi-biblioteca/e17
+t08 | Tema 8 | Bibliotecas públicas: concepto y funciones | Reutiliza Biblioteca DFB tema 11 y Ayudante 16. | biblioteca-dfb/t11, biblioteca-dfb/ay16
+t09 | Tema 9 | Los catálogos de las bibliotecas: conceptos, clases y fines. Los OPAC | Reutiliza Biblioteca DFB Ayudante 31, con preguntas propias. | biblioteca-dfb/ay31
+t10 | Tema 10 | El servicio de préstamo. El autopréstamo y la tecnología RFID | Reutiliza Biblioteca DFB tema 13 y Ayudante 26, con preguntas propias de autopréstamo y RFID. | biblioteca-dfb/t13, biblioteca-dfb/ay26
+t11 | Tema 11 | Servicio de referencia e información bibliográfica | Reutiliza Biblioteca DFB tema 13 y Ayudante 26, con preguntas propias. | biblioteca-dfb/t13, biblioteca-dfb/ay26
+t12 | Tema 12 | Servicios presenciales y en línea para personas adultas, niños, niñas y jóvenes | Reutiliza Biblioteca DFB Ayudante 26 y tema 13, con preguntas propias. | biblioteca-dfb/ay26, biblioteca-dfb/t13
+t13 | Tema 13 | Gestión del fondo bibliotecario: clasificación, catalogación básica con Absysnet según la RLPE, formación, organización, ordenación, mantenimiento y expurgo | Reutiliza Biblioteca DFB tema 12 y Ayudante 19, con preguntas propias de Absysnet y RLPE. | biblioteca-dfb/t12, biblioteca-dfb/ay19
+t14 | Tema 14 | Lenguajes documentales. Sistemas de clasificación: CDU, lista de encabezamientos de materia y lista de autoridades | Reutiliza Biblioteca DFB tema 14 y Ayudante 24, con preguntas propias. | biblioteca-dfb/t14, biblioteca-dfb/ay24
+t15 | Tema 15 | El formato MARC 21 en las bibliotecas: definición, estructura y uso | Reutiliza Biblioteca DFB Ayudante 22. | biblioteca-dfb/ay22
+t16 | Tema 16 | Números de identificación bibliográfica: ISBN, ISSN, NIPO | Reutiliza Biblioteca DFB Ayudante 23, con preguntas propias de NIPO. | biblioteca-dfb/ay23
+t17 | Tema 17 | Redes de bibliotecas a nivel estatal, modelos y tipologías. Cooperación bibliotecaria estatal, autonómica y local. La Red de Bibliotecas de Getxo | Preguntas propias, con reutilización de Ley de Bibliotecas de Euskadi DFB. | biblioteca-dfb/ay40
+t18 | Tema 18 | Red de Lectura Pública de Euskadi: servicios, normativas y procedimientos | Reutiliza Biblioteca DFB Ayudante 40 y Santurtzi e17, con preguntas propias de la RLPE. | biblioteca-dfb/ay40, santurtzi-biblioteca/e17
+t19 | Tema 19 | El préstamo interbibliotecario en la Red de Lectura Pública de Euskadi | Preguntas propias del préstamo interbibliotecario en la RLPE.
+t20 | Tema 20 | Atención y formación de las personas usuarias | Reutiliza Biblioteca DFB tema 13 y Ayudante 26, con preguntas propias. | biblioteca-dfb/t13, biblioteca-dfb/ay26
+t21 | Tema 21 | Fomento de la lectura | Reutiliza Biblioteca DFB Ayudante 26, con preguntas propias. | biblioteca-dfb/ay26
+t22 | Tema 22 | Interculturalidad e igualdad en la biblioteca pública | Preguntas propias, con reutilización de igualdad DFB. | biblioteca-dfb/t09:p1-12
+t23 | Tema 23 | Accesibilidad universal en las bibliotecas públicas. Atención a personas con discapacidad | Preguntas propias de accesibilidad universal.
+t24 | Tema 24 | La propiedad intelectual y los derechos de autor/a | Preguntas propias de propiedad intelectual y límites bibliotecarios.
+t25 | Tema 25 | Las TIC en la biblioteca municipal: Internet, Absysnet, catálogos en línea, sitios web, blogs, redes sociales, Office y libros electrónicos | Reutiliza Biblioteca DFB tema 15 y Ayudante 25, con preguntas propias. | biblioteca-dfb/t15, biblioteca-dfb/ay25
+t26 | Tema 26 | Principales bibliotecas digitales: eLiburutegia, Euskariana y Europeana | Preguntas propias de eLiburutegia, Euskariana y Europeana.
+t27 | Tema 27 | Bibliotecas públicas y Objetivos de Desarrollo Sostenible (ODS) de la Agenda 2030 | Preguntas propias de ODS y bibliotecas.
+t28 | Tema 28 | Literatura vasca y universal, para personas adultas y para niños y niñas | Preguntas propias de literatura vasca y universal, adulta e infantil/juvenil.
+t29 | Tema 29 | Marketing de la biblioteca: promoción, comunicación y difusión de los servicios bibliotecarios | Preguntas propias de marketing bibliotecario.
+t30 | Tema 30 | La colección local en las bibliotecas públicas: concepto, objetivos y gestión | Preguntas propias de colección local, con reutilización de bibliografía vasca DFB. | biblioteca-dfb/ay28
+sp | Supuestos | Supuestos prácticos de biblioteca municipal (2.º ejercicio) | Casos tipo test para el ejercicio práctico (0-35, mínimo 17,5), con reutilización de supuestos DFB y Santurtzi. | biblioteca-dfb/sp, santurtzi-biblioteca/sp

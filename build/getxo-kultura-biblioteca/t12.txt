@@ -1,0 +1,95 @@
+Q Según la Ley 11/2007, las bibliotecas de la red prestarán servicios diferenciados para:
+- Personas socias y no socias
+= Adultos y niños de la comunidad
+- Estudiantes y personas jubiladas
+- Residentes y visitantes ocasionales
+E La diferenciación por edad es requisito de la red de lectura pública.
+R Ley 11/2007 de Bibliotecas de Euskadi, art. 14.3.
+
+Q Un servicio presencial básico para población adulta es:
+= Lectura en sala y préstamo domiciliario
+- Cuenta cuentos con bebés en familia
+- Talleres escolares en horario lectivo matinal
+- Bebeteca con juegos de estimulación
+E Se suma a información, referencia, acceso a internet y actividades culturales.
+R Directrices IFLA/UNESCO de biblioteca pública, cap. 3.
+
+Q La sección infantil de una biblioteca pública debe ofrecer:
+- Solo libros de texto escolares
+= Fondos y espacio adaptados a la edad
+- Solo actividades en periodo vacacional
+- Fondos iguales a la sección adulta
+E Mobiliario, colección y actividades se ajustan a infancia y familias.
+R Directrices IFLA para servicios infantiles; Ley 11/2007, art. 14.
+
+Q La hora del cuento es una actividad de animación dirigida a:
+- Personas adultas en club de lectura
+= Infancia, para fomentar la lectura
+- Jóvenes en preparación de exámenes
+- Docentes de centros de la zona
+E La narración oral acerca los libros antes y durante el aprendizaje lector.
+R Animación a la lectura infantil en bibliotecas públicas.
+
+Q Para la juventud, un servicio específico habitual es:
+- Bebeteca para menores de tres años
+= Espacio joven con cómic y multimedia
+- Sala de estudio solo para personas opositoras
+- Préstamo colectivo para residencias
+E Colecciones y actividades responden a intereses y formatos juveniles.
+R Directrices IFLA para servicios a jóvenes adultos.
+
+Q El club de lectura para adultos consiste en:
+- Leer en silencio en la sala común
+= Comentar en grupo una obra común
+- Prestar libros solo a sus miembros
+- Escuchar audiolibros de forma colectiva
+E La lectura compartida y el debate fomentan hábito lector y socialización.
+R Animación a la lectura para adultos.
+
+Q Un servicio en línea habitual de la biblioteca pública es:
+- La lectura en sala de referencia
+= La renovación y reserva desde el OPAC
+- El préstamo presencial en el mostrador central
+- La consulta presencial de hemeroteca
+E La cuenta personal en línea permite gestionar préstamos sin acudir.
+R Servicios en línea y OPAC en bibliotecas públicas.
+
+Q El préstamo de libro electrónico en bibliotecas públicas se realiza:
+- Entregando un lector sin plazo alguno
+= Con descarga temporal y caducidad
+- Mediante venta del archivo digital
+- Solo dentro de la sala de lectura
+E La licencia limita copias simultáneas y el archivo caduca al vencer el plazo.
+R Préstamo digital en bibliotecas públicas, eBiblio.
+
+Q La alfabetización digital para adultos en la biblioteca incluye:
+- Reparación de equipos informáticos
+= Uso básico de internet y trámites en línea
+- Programación avanzada de aplicaciones informáticas
+- Diseño gráfico profesional asistido
+E Reduce la brecha digital con formación práctica y acceso gratuito.
+R Manifiesto IFLA-UNESCO 2022, misiones de alfabetización.
+
+Q Las visitas escolares a la biblioteca buscan principalmente:
+- Sustituir la biblioteca del centro escolar
+= Enseñar a usar fondos y servicios
+- Examinar al alumnado sobre lectura
+- Prestar libros de texto al centro
+E La formación de usuarios infantiles crea autonomía y hábito de visita.
+R Cooperación biblioteca pública y escuela, Directrices IFLA.
+
+Q Para personas que no pueden acudir a la biblioteca, un servicio adecuado es:
+- Ampliar el horario de la sala infantil
+= Préstamo a domicilio o extensión
+- Crear una sección de novedades en sala
+- Ofrecer actividades solo presenciales
+E Atiende a enfermedad, discapacidad, edad o privación de libertad.
+R Ley 11/2007 de Bibliotecas de Euskadi, art. 14.5.
+
+Q La información local o comunitaria en la biblioteca ofrece datos sobre:
+- Fondos antiguos de otras provincias
+= Servicios, asociaciones y vida del municipio
+- Publicaciones oficiales del Estado
+- Novedades editoriales nacionales e internacionales
+E Conecta a la comunidad con recursos y actividades de su entorno.
+R Manifiesto IFLA-UNESCO 2022, misiones; servicio de información local.

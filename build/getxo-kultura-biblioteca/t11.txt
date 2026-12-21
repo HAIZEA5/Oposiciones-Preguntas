@@ -1,0 +1,79 @@
+Q El servicio de referencia bibliográfica tiene como fin principal:
+- Prestar documentos a domicilio
+= Ayudar a localizar información y fuentes
+- Catalogar fondos de nuevo ingreso
+- Organizar actividades de animación a la lectura
+E Orienta sobre fuentes, catálogos y estrategias de búsqueda.
+R Directrices IFLA/UNESCO de biblioteca pública, cap. 3.
+
+Q La entrevista de referencia sirve para:
+- Comprobar la identidad de la persona
+= Precisar la información buscada
+- Registrar el préstamo de documentos
+- Evaluar el nivel lector infantil
+E Aclara tema, finalidad, nivel, plazo y formato antes de buscar.
+R Servicio de referencia, entrevista de referencia.
+
+Q Una obra de referencia típica en sala es:
+- Una novela histórica reciente
+= Un diccionario o una enciclopedia
+- Un álbum ilustrado infantil
+- Una revista de actualidad semanal o mensual
+E Son obras de consulta puntual, no de lectura continuada ni préstamo.
+R Colección de referencia en bibliotecas públicas.
+
+Q La información bibliográfica sobre un autor puede obtenerse en:
+- El registro de préstamo personal
+= Catálogos, bibliografías y bases de datos
+- El tablón de actividades mensuales programadas
+- La signatura de sus obras en sala
+E Esas fuentes recogen producción, ediciones y localización de obras.
+R Fuentes de información bibliográfica.
+
+Q Ante una consulta factual breve, como una fecha o un dato, se acude a:
+- Una monografía especializada extensa
+= Una obra de consulta rápida y fiable
+- Una bibliografía retrospectiva amplia
+- Un fondo antiguo de acceso restringido
+E Anuarios, diccionarios y enciclopedias resuelven datos puntuales verificables.
+R Tipología de consultas de referencia.
+
+Q La formación de personas usuarias en información busca que aprendan a:
+- Memorizar la clasificación decimal universal
+= Buscar, evaluar y usar información
+- Catalogar documentos en el sistema
+- Ordenar fondos en libre acceso
+E Es la alfabetización informacional promovida por IFLA.
+R Manifiesto IFLA-UNESCO 2022, misiones; ALFIN.
+
+Q Evaluar la fiabilidad de una fuente en línea exige atender a:
+- Su diseño visual y número de visitas
+= Autoría, fecha y exactitud
+- Su posición en el buscador general
+- Su extensión y cantidad de imágenes
+E Esos criterios permiten contrastar origen y vigencia de la información.
+R Evaluación de fuentes de información.
+
+Q El servicio de referencia virtual puede prestarse mediante:
+- Solo atención en el mostrador
+= Correo, chat o formulario en línea
+- Solo teléfono en horario de sala
+- Solo redes sociales de la biblioteca
+E La atención remota amplía el acceso más allá del espacio físico.
+R Referencia virtual en bibliotecas públicas.
+
+Q Cuando la biblioteca no tiene la fuente pedida, la referencia debe:
+- Cerrar la consulta sin alternativa
+= Derivar a otra biblioteca o recurso
+- Ofrecer un documento parecido cualquiera
+- Encargar su compra de forma inmediata
+E La derivación y el préstamo interbibliotecario completan la respuesta.
+R Directrices IFLA/UNESCO, cap. 3; Ley 11/2007, art. 15.4.
+
+Q La confidencialidad en referencia implica no revelar:
+- Los horarios de atención al público
+= Las consultas y lecturas de cada persona
+- Las novedades incorporadas recientemente al fondo
+- Las normas de uso de la sala
+E La privacidad lectora protege consultas, préstamos y búsquedas.
+R Ética profesional bibliotecaria, confidencialidad.

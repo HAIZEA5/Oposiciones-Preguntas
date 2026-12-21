@@ -1055,7 +1055,7 @@ details.card summary{cursor:pointer;list-style:none} details.card summary::-webk
   const fmtShort = iso => { if(!iso) return "—"; const [y,m,d]=iso.split("-"); return `${+d}/${+m}/${y.slice(2)}`; };
   const opoName = e => e.organismo + " · " + e.puesto;
   const TESTS = "../tests/";
-  const TEST_DE = {"getxo-conserje":"getxo-conserje","getxo-conserje-escuela":"getxo-conserje","ehu-admin":"ehu-administrativa","dfb-aux-biblio":"biblioteca-dfb","dfb-ayud-tec-biblio":"biblioteca-dfb","getxo-kirolak-aux-admin":"getxo-kirolak-auxiliar","abanto-admin":"abanto-administrativo","getxo-admin":"getxo-administrativo","gv-admin":"gobierno-vasco-administrativo"};
+  const TEST_DE = {"getxo-conserje":"getxo-conserje","getxo-conserje-escuela":"getxo-conserje","ehu-admin":"ehu-administrativa","dfb-aux-biblio":"biblioteca-dfb","dfb-ayud-tec-biblio":"biblioteca-dfb","getxo-kirolak-aux-admin":"getxo-kirolak-auxiliar","abanto-admin":"abanto-administrativo","getxo-admin":"getxo-administrativo","gv-admin":"gobierno-vasco-administrativo","getxo-kultura-biblioteca":"getxo-kultura-biblioteca"};
   const TEST_NOMBRE = [[/tolosa/i,"tolosa-administrativo"],[/tr[aá]paga/i,"trapaga-auxiliar"],[/barakaldo.*conserje|conserje.*barakaldo/i,"barakaldo-conserje-escolar"],[/getxo kirolak/i,"getxo-kirolak-auxiliar"],[/gobierno vasco|euskadi/i,"gobierno-vasco-administrativo"],[/estado.*(administrativo|c1)|administrativo.*estado/i,"age-administrativo"],[/estado.*(auxiliar|c2)|auxiliar.*estado/i,"age-auxiliar"]];
   const testId = e => TEST_DE[e.id] || (TEST_NOMBRE.find(([re])=>re.test((e.organismo||"")+" "+(e.puesto||""))) || [])[1] || null;
   const testUrl = e => { const id=testId(e); return id ? TESTS + "#" + id : null; };

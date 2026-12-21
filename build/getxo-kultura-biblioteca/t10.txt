@@ -1,0 +1,119 @@
+Q El préstamo domiciliario permite a la persona usuaria:
+- Consultar fondos solo en la sala de lectura
+= Llevarse documentos fuera de la biblioteca
+- Reservar puestos de estudio diarios
+- Acceder a bases de datos remotas
+E Es el servicio básico de salida temporal de documentos con carné y plazo.
+R Ley 11/2007 de Bibliotecas de Euskadi, arts. 12 y 14.
+
+Q La reserva de un documento en préstamo sirve para:
+- Ampliar el plazo de quien lo tiene
+= Quedar en espera para su devolución
+- Bloquear su consulta en la sala de lectura
+- Evitar su renovación automática
+E Al devolverse, se aparta para la primera persona en la cola de reservas.
+R Gestión de circulación, reservas en OPAC.
+
+Q La renovación de un préstamo suele denegarse cuando:
+- El documento es una novedad editorial
+= Otra persona lo tiene reservado
+- La persona usuaria es menor de edad
+- El plazo inicial fue de tres semanas
+E La reserva de otra persona prevalece sobre la prolongación del préstamo.
+R Reglamentos de préstamo de bibliotecas públicas.
+
+Q El préstamo interbibliotecario consiste en obtener un documento:
+- De otra sala de la misma biblioteca
+= De otra biblioteca para la persona usuaria
+- De una librería mediante compra directa en línea
+- De un fondo privado en depósito
+E Facilita acceso a materiales no presentes en la colección propia.
+R Ley 11/2007 de Bibliotecas de Euskadi, art. 15.4.
+
+Q ¿Qué documentos suelen excluirse del préstamo domiciliario?
+- Novelas de ficción en libre acceso
+= Obras de referencia y consulta en sala
+- Cómics y álbumes ilustrados infantiles y juveniles
+- Películas y discos de la mediateca
+E Diccionarios, enciclopedias y atlas se consultan en sala por uso continuo.
+R Reglamentos de préstamo; Directrices IFLA/UNESCO, cap. 3.
+
+Q El carné de biblioteca identifica a la persona usuaria para:
+- Entrar en actividades con aforo limitado
+= Prestar, reservar y renovar documentos
+- Usar ordenadores sin límite horario
+- Acceder a zonas internas del personal
+E Vincula cada transacción de circulación con una cuenta personal.
+R Gestión de personas usuarias en bibliotecas públicas.
+
+Q Una sanción habitual por devolución tardía es:
+- La retirada definitiva del carné
+= La suspensión temporal del préstamo
+- La multa equivalente al precio
+- La prohibición temporal de entrar en la sala
+E Muchos reglamentos aplican días de suspensión proporcionales al retraso.
+R Reglamentos municipales de bibliotecas públicas.
+
+Q El autopréstamo permite a la persona usuaria:
+- Catalogar documentos de nuevo ingreso
+= Registrarse el préstamo sin mostrador
+- Devolver fondos procedentes de otra biblioteca
+- Pagar adquisiciones de la colección
+E Con carné y lector de código o RFID, la transacción se registra en el sistema.
+R Autopréstamo en bibliotecas públicas, sistemas RFID/código de barras.
+
+Q La tecnología RFID en bibliotecas se basa en:
+- Códigos impresos leídos por láser
+= Etiquetas con chip por radiofrecuencia
+- Tarjetas magnéticas de banda oscura
+- Cámaras de reconocimiento facial
+E La etiqueta responde a la antena sin necesidad de contacto visual directo.
+R RFID en bibliotecas, identificación por radiofrecuencia.
+
+Q Frente al código de barras, una ventaja del RFID es:
+- Su coste unitario mucho menor
+= Leer varios documentos a la vez
+- No necesitar ningún equipamiento
+- Funcionar sin sistema informático
+E La lectura simultánea agiliza préstamo, devolución e inventario.
+R RFID en bibliotecas, lectura múltiple.
+
+Q El arco antihurto RFID detecta al salir:
+- Documentos con préstamo vencido
+= Etiquetas no desactivadas en préstamo
+- Carnés caducados de personas socias de la red
+- Reservas listas para recoger
+E Si el préstamo no se registró, la etiqueta sigue activa y salta la alarma.
+R Sistemas antihurto RFID en bibliotecas.
+
+Q En la devolución automática con RFID, el buzón inteligente puede:
+- Reparar documentos deteriorados
+= Registrar la devolución y clasificar
+- Renovar préstamos de forma automática
+- Imprimir carnés nuevos al instante
+E Lee la etiqueta, descarga el préstamo y deriva el documento por categorías.
+R Devolución automatizada y clasificación RFID.
+
+Q El inventario con lector RFID portátil se realiza:
+- Retirando cada libro de la estantería
+= Pasando el lector junto a los lomos
+- Escaneando solo códigos de portada
+- Contando manualmente cada ejemplar
+E La lectura sin contacto permite comprobar presencia y orden en estantería.
+R Inventario RFID en bibliotecas públicas.
+
+Q Antes de prestar un documento con RFID, la etiqueta debe:
+- Retirarse para evitar interferencias
+= Desactivarse su función antihurto
+- Cubrirse con una pegatina opaca
+- Programarse con datos personales
+E El sistema cambia el bit de seguridad; los datos personales no van en la etiqueta.
+R RFID en bibliotecas, privacidad y seguridad.
+
+Q Si el autopréstamo rechaza un documento, la actuación correcta es:
+- Forzar su salida por el arco antihurto
+= Derivar a la persona al mostrador
+- Borrar el préstamo del sistema
+- Entregarlo sin registrar la salida
+E Puede haber reserva, sanción o error de etiqueta que debe resolver el personal.
+R Protocolos de autopréstamo en bibliotecas públicas.

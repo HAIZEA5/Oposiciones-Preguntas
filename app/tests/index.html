@@ -231,6 +231,7 @@ details.otras{margin:-4px 0 16px}details.otras summary{cursor:pointer;color:var(
 <script src="data/guenes-administrativo.js"></script>
 <script src="data/santurtzi-biblioteca.js"></script>
 <script src="data/portugalete-administrativo.js"></script>
+<script src="data/getxo-kultura-biblioteca.js"></script>
 <script>const RESUMENES = {};</script>
 <script src="data/resumenes-biblioteca.js"></script>
 <script src="data/resumenes-age.js"></script>
@@ -273,7 +274,7 @@ const SUB_ACTUALIZADO={
   "ehu-administrativa":"Batería oficial: 494 preguntas cargadas. Examen hecho el 21/11/2026 en el BEC. 60 preguntas + 20 de reserva, 80 min, sin penalización."
 };
 OPOSICIONES.forEach(o=>{if(SUB_ACTUALIZADO[o.id])o.sub=SUB_ACTUALIZADO[o.id]});
-const CORTO={"getxo-administrativo":"Getxo","abanto-administrativo":"Abanto","getxo-kirolak-auxiliar":"Getxo Kirolak","biblioteca-dfb":"Biblioteca DFB","ehu-administrativa":"UPV/EHU","getxo-conserje":"Getxo Conserje","barakaldo-conserje-escolar":"Barakaldo Conserje","gobierno-vasco-administrativo":"Gobierno Vasco","age-administrativo":"Estado C1","age-auxiliar":"Estado C2","age-tai":"Estado TAI","trapaga-auxiliar":"Trápaga","tolosa-administrativo":"Tolosa","guenes-administrativo":"Güeñes","santurtzi-biblioteca":"Santurtzi Biblioteca","portugalete-administrativo":"Portugalete"};
+const CORTO={"getxo-administrativo":"Getxo","abanto-administrativo":"Abanto","getxo-kirolak-auxiliar":"Getxo Kirolak","biblioteca-dfb":"Biblioteca DFB","ehu-administrativa":"UPV/EHU","getxo-conserje":"Getxo Conserje","barakaldo-conserje-escolar":"Barakaldo Conserje","gobierno-vasco-administrativo":"Gobierno Vasco","age-administrativo":"Estado C1","age-auxiliar":"Estado C2","age-tai":"Estado TAI","trapaga-auxiliar":"Trápaga","tolosa-administrativo":"Tolosa","guenes-administrativo":"Güeñes","santurtzi-biblioteca":"Santurtzi Biblioteca","portugalete-administrativo":"Portugalete","getxo-kultura-biblioteca":"Getxo Kultura Biblioteca"};
 const corto=o=>CORTO[o.id]||o.nombre;
 /* Cómo puntúa el examen real según las bases (para traducir el simulacro a puntos de verdad) */
 /* REAL traduce el simulacro a puntos del examen real. Sin entradas por ahora: las que había
@@ -307,12 +308,18 @@ const REAL={
      los valores de SIM_DEF son de práctica, configurables, no «el examen». La prueba 2
      de competencias (16:00) es obligatoria, no eliminatoria y vale 5 puntos: no se
      entrena aquí. Sin «aprobado» único: hay mínimo por parte, no una nota total. */
+  /* Getxo Kultura Biblioteca (bases BOB nº 73, 21/04/2026): teórico eliminatorio 0-35,
+     mínimo 17,5; puede ser test o preguntas cortas, y si es test cada error resta 0,33
+     puntos. Práctico 0-35, mínimo 17,5 (supuestos/informes/proyectos): se practica en
+     el tema «Supuestos». Euskera PL2 eliminatorio, exenta con B2 acreditado. El simulacro
+     usa 35 preguntas a 1 punto como práctica; las bases no fijan nº ni duración. */
+  "getxo-kultura-biblioteca":{preguntas:35,acierto:1,fallo:0.33,max:35,aprobado:17.5,bases:"Examen teórico de Getxo Kultura Biblioteca: de 0 a 35, mínimo 17,5; puede ser test o preguntas cortas, y si es test cada error resta 0,33 puntos. El práctico vale 0-35 con mínimo 17,5 (supuestos, informes o proyectos): practícalo en el tema «Supuestos». Euskera PL2 eliminatorio, exenta con tu B2."},
   "gobierno-vasco-administrativo":{max:95,partes:[{id:"A",txt:"Parte A · Test del temario",max:50,minimo:25},{id:"B",txt:"Parte B · Test de casos",max:45,minimo:22.5}],corte:[35,65],bases:"Prueba 1: parte A (temario) de 0 a 50, mínimo transformado 25; parte B (casos) de 0 a 45, mínimo 22,5. Cada error resta 1/3 y el tribunal fija un corte directo entre el 35 % y el 65 %."}
 };
 /* Batería oficial GK: las 205 preguntas propias de los temas 1-6 con referencia «batería oficial GK». Las heredadas UPV/EHU y las de Barakaldo no entran. */
 const esBateriaGK=p=>/batería oficial GK, pregunta \d+/.test(p.r||"");
 const bateriaGK=o=>reunir(o.temas.filter(t=>["t01","t02","t03","t04","t05","t06"].includes(t.id)).map(t=>({o,t}))).filter(it=>esBateriaGK(it.p));
-const SIM_DEF={"guenes-administrativo":{n:30,min:60,pena:"0.3333333333",cuotas:[[15,["sp1"]],[15,["sp2"]]]},"portugalete-administrativo":{n:110,min:110,pena:"0.3",cuotas:[[20,["t01","t02","t03","t04","t05","t06","t07","t08"]],[80,["t09","t10","t11","t12","t13","t14","t15","t16","t17","t18","t19","t20","t21","t22","t23","t24","t25","t26","t27","t28","t29","t30","t31","t32","t33","t34","t35","t36","t37","t38","t39","t40"]],[10,null]]},"trapaga-auxiliar":{n:50,min:60,pena:"0.3333333333"},"getxo-kirolak-auxiliar":{n1:50,n2:50,min:90,pena:"0.3333333333"},"gobierno-vasco-administrativo":{nA:40,nB:32,min:90,pena:"0.3333333333"},"biblioteca-dfb":{n:40,min:90,pena:"0.3333333333"},"age-administrativo":{n:90,min:100,pena:"0.3333333333"},"age-auxiliar":{n:110,min:110,pena:"0.3333333333"},"age-tai":{n:100,min:120,pena:"0.3333333333"}};
+const SIM_DEF={"guenes-administrativo":{n:30,min:60,pena:"0.3333333333",cuotas:[[15,["sp1"]],[15,["sp2"]]]},"portugalete-administrativo":{n:110,min:110,pena:"0.3",cuotas:[[20,["t01","t02","t03","t04","t05","t06","t07","t08"]],[80,["t09","t10","t11","t12","t13","t14","t15","t16","t17","t18","t19","t20","t21","t22","t23","t24","t25","t26","t27","t28","t29","t30","t31","t32","t33","t34","t35","t36","t37","t38","t39","t40"]],[10,null]]},"trapaga-auxiliar":{n:50,min:60,pena:"0.3333333333"},"getxo-kirolak-auxiliar":{n1:50,n2:50,min:90,pena:"0.3333333333"},"gobierno-vasco-administrativo":{nA:40,nB:32,min:90,pena:"0.3333333333"},"biblioteca-dfb":{n:40,min:90,pena:"0.3333333333"},"age-administrativo":{n:90,min:100,pena:"0.3333333333"},"age-auxiliar":{n:110,min:110,pena:"0.3333333333"},"age-tai":{n:100,min:120,pena:"0.3333333333"},"getxo-kultura-biblioteca":{n:35,min:60,pena:"0.3333333333",cuotas:[[35,["t01","t02","t03","t04","t05","t06","t07","t08","t09","t10","t11","t12","t13","t14","t15","t16","t17","t18","t19","t20","t21","t22","t23","t24","t25","t26","t27","t28","t29","t30"]]}};
 /* Puntos flojos detectados en exámenes reales: esos temas salen primero en la tanda del día */
 /* FOCO: temas flojos de un examen real que salen primero en la tanda del día. Sin entradas
    por ahora: las que había (Biblioteca DFB, Getxo Conserje) eran de bancos cerrados/ocultos.
@@ -341,11 +348,11 @@ function textoFlojos(o){
 /* La UPV/EHU se oculta al acabar su examen (21/11, 12:00); sus preguntas siguen sirviendo en los temas de las demás (incluye). */
 /* Getxo Conserje y Conserje de escuela: no va al 2.º ejercicio (30/11). Biblioteca DFB se oculta al acabar el examen de Auxiliar (30/11, 19:00). */
 const OCULTAS=["abanto-administrativo","getxo-administrativo","getxo-conserje","barakaldo-conserje-escolar"].concat(Date.now()>=Date.parse("2026-11-21T12:00:00+01:00")?["ehu-administrativa"]:[]).concat(Date.now()>=Date.parse("2026-11-30T19:00:00+01:00")?["biblioteca-dfb"]:[]);
-const EXAMENES=[{id:"ehu-administrativa",fecha:"2026-11-21",txt:"sábado 21/11 a las 10:00, BEC"},{id:"biblioteca-dfb",fecha:"2026-11-30",txt:"lunes 30/11 a las 16:00, Auxiliar de biblioteca (Sala Luxua, BEC; presentarse a las 15:30)"},{id:"gobierno-vasco-administrativo",fecha:"2027-01-16",txt:"sábado 16/01/2027, BEC de Barakaldo: prueba 1 a las 10:00 y prueba 2 a las 16:00 (fecha confirmada, BOPV 10/12/2026)"}];
+const EXAMENES=[{id:"getxo-kultura-biblioteca",fecha:"2027-01-11",txt:"lunes 11/01/2027 a las 11:30, Polideportivo Gobela (Luis López Osés 1, Areeta, Getxo). Admitida definitiva nº 216"},{id:"ehu-administrativa",fecha:"2026-11-21",txt:"sábado 21/11 a las 10:00, BEC"},{id:"biblioteca-dfb",fecha:"2026-11-30",txt:"lunes 30/11 a las 16:00, Auxiliar de biblioteca (Sala Luxua, BEC; presentarse a las 15:30)"},{id:"gobierno-vasco-administrativo",fecha:"2027-01-16",txt:"sábado 16/01/2027, BEC de Barakaldo: prueba 1 a las 10:00 y prueba 2 a las 16:00 (fecha confirmada, BOPV 10/12/2026)"}];
 /* Oposiciones futuras reales: salen en «Mis oposiciones» aunque aún no tengan fecha de
    examen (antes Getxo Kirolak, Trápaga y Estado C1 caían en «Sin examen a la vista» junto
    al radar Estado C2/TAI). El orden es el de prioridad de estudio. */
-const FUTURAS=["gobierno-vasco-administrativo","getxo-kirolak-auxiliar","trapaga-auxiliar","age-administrativo","guenes-administrativo","portugalete-administrativo","santurtzi-biblioteca"];
+const FUTURAS=["getxo-kultura-biblioteca","gobierno-vasco-administrativo","getxo-kirolak-auxiliar","trapaga-auxiliar","age-administrativo","guenes-administrativo","portugalete-administrativo","santurtzi-biblioteca"];
 /* Haizea no se presenta a Tolosa (14/12/2026): fuera de «Mis oposiciones», del foco y de la tanda del día, aunque su selección guardada la incluyera. Su banco no se toca y sigue accesible en «Escondidas». */
 const NO_SE_PRESENTA=["tolosa-administrativo"];
 const ESTADO_SIN_FECHA={"getxo-kirolak-auxiliar":"Admitida (lista definitiva), sin fecha de examen","trapaga-auxiliar":"Solicitud enviada, esperando lista de admitidos","age-administrativo":"Inscripción pendiente hasta el 29/12/2026","guenes-administrativo":"Teoría hecha, práctico pendiente sin fecha","portugalete-administrativo":"Apuntada, esperando lista provisional","santurtzi-biblioteca":"Bases publicadas, plazo sin abrir · banco provisional"};

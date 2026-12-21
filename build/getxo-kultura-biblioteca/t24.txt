@@ -1,0 +1,159 @@
+Q ¿Qué protege principalmente la Ley de Propiedad Intelectual española?
+- Las ideas generales aunque no estén expresadas en obra alguna
+= Las obras originales literarias, artísticas o científicas
+- Los títulos comerciales de cualquier producto del mercado
+- Los datos estadísticos publicados por organismos públicos
+E La protección recae sobre creaciones originales expresadas en cualquier medio o soporte.
+R Real Decreto Legislativo 1/1996, Ley de Propiedad Intelectual, art. 10
+
+Q Con carácter general, se considera autor o autora de una obra a:
+= La persona natural que crea la obra intelectual
+- La imprenta que reproduce los ejemplares de la obra
+- La biblioteca que adquiere un ejemplar de la obra
+- La entidad que financia la publicación de la obra
+E La autoría corresponde a la persona física creadora, sin perjuicio de supuestos especiales previstos en la ley.
+R Ley de Propiedad Intelectual, art. 5
+
+Q Los derechos morales de autor o autora se caracterizan por ser:
+- Limitados a los diez primeros años de la obra
+- Aplicables solo a obras publicadas en papel
+- Transmisibles libremente a cualquier empresa editorial
+= Irrenunciables e inalienables para la persona autora
+E Incluyen decidir la divulgación y exigir el reconocimiento de la autoría e integridad de la obra.
+R Ley de Propiedad Intelectual, art. 14
+
+Q ¿Cuál de estos es un derecho patrimonial de explotación?
+- El derecho a retirar la obra del comercio
+- El derecho a exigir el respeto a la integridad
+= El derecho de reproducción de la obra protegida
+- El derecho a decidir la divulgación de la obra
+E Reproducción, distribución, comunicación pública y transformación son derechos de explotación.
+R Ley de Propiedad Intelectual, art. 17
+
+Q Con carácter general, los derechos de explotación duran:
+- Cincuenta años desde la primera publicación de la obra
+= Toda la vida del autor y setenta años tras su muerte
+- Veinticinco años desde el registro de la obra
+- Hasta que se agota la primera edición impresa
+E El plazo se computa desde el 1 de enero del año siguiente al fallecimiento.
+R Ley de Propiedad Intelectual, art. 26
+
+Q Cuando una obra entra en dominio público:
+= Puede usarse respetando autoría e integridad de la obra
+- Sigue necesitando licencia para cualquier uso posible
+- Solo puede consultarse dentro de una biblioteca pública
+- Puede usarse atribuyéndola a cualquier otra persona
+E Se extinguen los derechos de explotación, pero deben respetarse la autoría y la integridad.
+R Ley de Propiedad Intelectual, art. 41
+
+Q El límite de cita permite incluir fragmentos de obras ajenas cuando:
+- Se omite el nombre del autor y la procedencia
+- Se vende el texto resultante sin autorización alguna
+- Se copia la obra completa con fines comerciales directos
+= Se hace con fines docentes o de investigación, citando la fuente
+E La cita exige finalidad docente o de investigación e indicar fuente y autoría.
+R Ley de Propiedad Intelectual, art. 32.1
+
+Q La copia privada, en los términos legales, se refiere a:
+- Copias destinadas a una utilización comercial posterior
+- Copias hechas por una empresa para venderlas al público
+= Copias de una persona física para su uso privado
+- Copias de programas de ordenador para uso colectivo
+E Debe realizarse sin fines comerciales y genera, en su caso, compensación equitativa.
+R Ley de Propiedad Intelectual, art. 31.2
+
+Q El límite del artículo 37.1 permite a una biblioteca pública reproducir obras:
+- Con finalidad lucrativa para vender copias al público
+= Sin ánimo de lucro, para investigación o conservación
+- Para subirlas íntegras a su página web abierta
+- Para sustituir la compra de ejemplares nuevos
+E La reproducción amparada es sin finalidad lucrativa y exclusivamente para investigación o conservación.
+R Ley de Propiedad Intelectual, art. 37.1
+
+Q Según el artículo 37.2, las bibliotecas públicas, para prestar obras:
+= No precisan autorización, pero deben remunerar a los autores
+- Solo pueden prestar obras en dominio público
+- Deben cobrar al usuario el importe de la remuneración
+- Necesitan autorización individual de cada autor prestado en sala
+E El préstamo está permitido sin autorización, con remuneración a través de entidades de gestión.
+R Ley de Propiedad Intelectual, art. 37.2
+
+Q Quedan eximidos de la remuneración por préstamo, entre otros:
+- Los museos y archivos de titularidad estatal
+- Las bibliotecas pertenecientes a entidades sin ánimo de lucro
+- Las bibliotecas de municipios de más de 100.000 habitantes censados
+= Los establecimientos públicos de municipios de menos de 5.000 habitantes
+E También están eximidas las bibliotecas de instituciones docentes del sistema educativo español.
+R Ley de Propiedad Intelectual, art. 37.2
+
+Q Cuando la titular del establecimiento que presta es un municipio, la remuneración la satisface:
+- La librería que vendió el ejemplar prestado
+- La persona usuaria que recibe el préstamo
+= La Diputación Provincial correspondiente
+- La editorial que publicó la obra prestada
+E La ley atribuye el pago a las Diputaciones Provinciales cuando el titular es el municipio.
+R Ley de Propiedad Intelectual, art. 37.2
+
+Q La consulta de obras en terminales especializados de la biblioteca exige:
+- Que las obras se ofrezcan en internet abierto al público general
+= Red cerrada e interna y obras de la propia colección
+- Autorización escrita de cada persona usuaria
+- Que las obras estén en dominio público
+E Además, las obras no deben estar sometidas a condiciones de adquisición o licencia que lo impidan.
+R Ley de Propiedad Intelectual, art. 37.3
+
+Q Una obra huérfana es aquella cuyos titulares de derechos:
+= No están identificados o localizados tras búsqueda diligente
+- Han fallecido sin dejar ninguna obra publicada
+- Residen fuera del territorio de la Unión Europea
+- Han cedido la obra a una biblioteca pública municipal
+E Determinadas instituciones pueden usarla sin ánimo de lucro tras la búsqueda diligente previa.
+R Ley de Propiedad Intelectual, art. 37 bis
+
+Q La cuantía de la remuneración por préstamo se calcula sumando:
+- 4 euros por obra y 5 euros por usuario
+- 0,04 euros por obra y 0,005 por usuario
+- 0,40 euros por obra y 0,50 euros por usuario efectivo del servicio
+= 0,004 euros por obra prestada y 0,05 por usuario efectivo
+E Son los dos parámetros anuales fijados reglamentariamente para obras protegidas prestadas.
+R Real Decreto 624/2014, art. 7
+
+Q La remuneración anual por préstamo bibliotecario se hace efectiva:
+- Cada cinco años, junto al inventario general
+- En el momento de cada préstamo realizado
+= Durante el primer semestre del año siguiente
+- Al adquirir cada ejemplar para la colección
+E Se calcula con datos del ejercicio anterior y se paga en el primer semestre del siguiente.
+R Real Decreto 624/2014, art. 7.2
+
+Q ¿Qué operación no se considera préstamo a efectos de remuneración?
+- El préstamo a domicilio de una novela protegida a persona usuaria
+= El préstamo entre establecimientos accesibles al público
+- El préstamo de un audiolibro a una persona usuaria
+- El préstamo de una película a una persona usuaria
+E La ley excluye del concepto de préstamo las operaciones entre establecimientos accesibles al público.
+R Ley de Propiedad Intelectual, art. 19.4
+
+Q Proyectar en la biblioteca una película de la colección para público general:
+= Es comunicación pública y requiere autorización o licencia
+- Solo necesita avisar a las personas asistentes
+- Está permitido si la entrada es gratuita
+- Está siempre amparado por el límite de préstamo bibliotecario
+E La gratuidad no convierte la proyección pública en préstamo; es un acto de comunicación pública.
+R Ley de Propiedad Intelectual, arts. 20 y 37
+
+Q El préstamo de libros electrónicos en biblioteca depende normalmente de:
+- El límite general de copia privada del artículo 31
+- La autorización verbal de la persona usuaria
+- La propiedad del archivo como si fuera papel impreso
+= Las licencias y condiciones pactadas con editores o plataformas
+E El ebook se ofrece bajo licencia, con límites de usos simultáneos, plazo y plataforma.
+R Ley de Propiedad Intelectual; licencias de uso de obras digitales
+
+Q Digitalizar una novela protegida y subirla íntegra a la web abierta de la biblioteca:
+- Está permitido si la biblioteca no cobra nada
+- Está amparado siempre por el artículo 37.1 de la ley
+= No está amparado con carácter general por ese límite
+- Está permitido si se cita el nombre del autor
+E La puesta a disposición en abierto excede la reproducción para investigación o conservación.
+R Ley de Propiedad Intelectual, arts. 20.2.i y 37

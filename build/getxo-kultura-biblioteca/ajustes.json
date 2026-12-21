@@ -1,0 +1,872 @@
+{
+ "biblioteca-dfb/ay23q11": [
+  "8, en dos grupos de cuatro",
+  "13, en los términos establecidos para este caso específico",
+  "10",
+  "16"
+ ],
+ "getxo-kirolak-auxiliar/gett12q19": [
+  "Un mes, ampliable otro mes por el volumen o la complejidad de la información",
+  "Quince días, en los supuestos y condiciones previstos para esta actuación, según el régimen aplicable a esta materia concreta",
+  "Tres meses",
+  "Diez días"
+ ],
+ "biblioteca-dfb/ay23q15": [
+  "ISMN, que empieza por 979-0",
+  "ISRC, en el ámbito competencial que corresponda en cada caso",
+  "ISWC",
+  "ISAN"
+ ],
+ "biblioteca-dfb/ay24q08": [
+  "Tres, con un punto después de la tercera",
+  "Una",
+  "Dos",
+  "Cuatro, con arreglo a la normativa vigente en este ámbito concreto"
+ ],
+ "biblioteca-dfb/ay09q11": [
+  "Diez días, con indicación de que si no lo hace se le tendrá por desistido",
+  "Quince días, en los supuestos y condiciones previstos para esta actuación, según el régimen aplicable a esta materia concreta",
+  "Cinco días",
+  "Un mes"
+ ],
+ "getxo-administrativo/gett36q15": [
+  "Cuatro años, con prórroga posible sin superar en total seis",
+  "Dos años",
+  "Un año",
+  "Diez años, de acuerdo con el procedimiento previsto al efecto"
+ ],
+ "biblioteca-dfb/ay24q17": [
+  "La Bibliographic Classification de Henry E. Bliss",
+  "La Dewey, en los supuestos y condiciones previstos para esta actuación",
+  "La LCC",
+  "La CDU"
+ ],
+ "biblioteca-dfb/ay24q13": [
+  "La clasificación expansiva de Charles A. Cutter",
+  "La Dewey, en la forma que determine el órgano competente en cada caso",
+  "La CDU",
+  "La Colon"
+ ],
+ "getxo-administrativo/gett09q02": [
+  "Quienes promuevan el procedimiento como titulares de derechos o intereses legítimos, quienes tengan derechos que puedan resultar afectados y aquellos cuyos intereses legítimos puedan resultar afectados si se personan antes de la resolución definitiva",
+  "Cualquier ciudadano que presente un escrito, con arreglo a la normativa vigente en este ámbito concreto, en los supuestos y condiciones previstos para esta actuación, según el régimen aplicable a esta materia concreta, atendiendo a las reglas generales aplicables a esta institución",
+  "Solo quien inicia el procedimiento",
+  "Solo quien recibe la notificación"
+ ],
+ "getxo-administrativo/gett26q21": [
+  "Al Presidente de la Entidad local, y cesa automáticamente cuando cesa o expira el mandato de la autoridad a la que presta su función",
+  "Al Pleno por concurso",
+  "Al Secretario municipal, conforme a lo previsto para este supuesto concreto, de acuerdo con el procedimiento previsto al efecto, con arreglo a la normativa vigente en este ámbito concreto",
+  "A la Comunidad Autónoma"
+ ],
+ "biblioteca-dfb/ay09q32": [
+  "Treinta días desde el siguiente a la notificación del acuerdo",
+  "Diez días",
+  "Tres meses",
+  "Quince días, en los supuestos y condiciones previstos para esta actuación"
+ ],
+ "getxo-administrativo/gett13q03": [
+  "Cualquier órgano administrativo que no tiene competencia para iniciarlo y que ha tenido conocimiento de las circunstancias, conductas o hechos objeto del procedimiento",
+  "El interesado",
+  "Un órgano jerárquicamente superior, en la forma que determine el órgano competente en cada caso, conforme a lo previsto para este supuesto concreto, de acuerdo con el procedimiento previsto al efecto",
+  "Cualquier ciudadano"
+ ],
+ "biblioteca-dfb/ay25q14": [
+  "EDS (EBSCO Discovery Service)",
+  "Primo",
+  "Summon, atendiendo a las reglas generales aplicables a esta institución",
+  "VuFind"
+ ],
+ "biblioteca-dfb/ay19q12": [
+  "Adquisición dirigida por el usuario o a demanda (PDA)",
+  "Canje",
+  "Suscripción, conforme a los criterios generales establecidos para este servicio",
+  "Conspectus"
+ ],
+ "biblioteca-dfb/ay22q11": [
+  "Los que contienen un 9 (9XX, X9X)",
+  "Los 00X, en los términos establecidos para este caso específico",
+  "Los 5XX",
+  "Los 8XX"
+ ],
+ "getxo-administrativo/gett37q06": [
+  "Seis meses, salvo previsión legal o comunitaria",
+  "Tres meses, en los términos establecidos para este caso específico",
+  "Un año",
+  "Dos meses"
+ ],
+ "getxo-administrativo/gett17q07": [
+  "Las unidades administrativas a las que se atribuyan funciones con efectos jurídicos frente a terceros o cuya actuación tenga carácter preceptivo",
+  "Cualquier unidad administrativa, en los términos establecidos para este caso específico, en el ámbito competencial que corresponda en cada caso, en la forma que determine el órgano competente en cada caso",
+  "Solo los órganos colegiados",
+  "Solo los órganos superiores"
+ ],
+ "getxo-administrativo/gett17q17": [
+  "Por quien designe el órgano competente para el nombramiento o, en su defecto, por quien designe el órgano administrativo inmediato superior",
+  "Por el funcionario más antiguo, en los términos establecidos para este caso específico, en el ámbito competencial que corresponda en cada caso",
+  "Por el interesado",
+  "No pueden ser suplidos"
+ ],
+ "getxo-administrativo/gett25q15": [
+  "Al Alcalde, que los nombra libremente entre los miembros de la Junta de Gobierno Local o, donde no exista, entre los concejales",
+  "Al Pleno por mayoría absoluta, según el régimen aplicable a esta materia concreta, atendiendo a las reglas generales aplicables a esta institución",
+  "A los vecinos",
+  "Al Secretario"
+ ],
+ "getxo-administrativo/gett25q21": [
+  "Determinar su alcance, contenido, condiciones y duración (mínimo cinco años) e ir acompañada de la correspondiente financiación",
+  "Hacerse por tiempo indefinido, en el ámbito competencial que corresponda en cada caso, en la forma que determine el órgano competente en cada caso",
+  "Ser aceptada tácitamente",
+  "No tiene requisitos"
+ ],
+ "getxo-administrativo/gett09q11": [
+  "Certificados electrónicos reconocidos o cualificados de firma o sello, sistemas de clave concertada y cualquier otro que se considere válido",
+  "Solo el DNI electrónico",
+  "Solo los certificados de la FNMT, en el ámbito competencial que corresponda en cada caso, en la forma que determine el órgano competente en cada caso",
+  "Solo el sistema Cl@ve"
+ ],
+ "getxo-administrativo/gett26q07": [
+  "Cuando se haya publicado completamente su texto en el Boletín Oficial de la Provincia y haya transcurrido el plazo de quince días hábiles del art. 65.2",
+  "Al día siguiente de su aprobación",
+  "A los veinte días de su publicación, en los supuestos y condiciones previstos para esta actuación, según el régimen aplicable a esta materia concreta, atendiendo a las reglas generales aplicables a esta institución",
+  "Cuando lo decida el Alcalde"
+ ],
+ "getxo-administrativo/gett09q18": [
+  "Representante, que puede ser cualquier persona física con capacidad de obrar o persona jurídica si lo prevén sus estatutos",
+  "Solo un abogado colegiado",
+  "Solo un familiar directo",
+  "Solo un gestor administrativo, en los términos establecidos para este caso específico, en el ámbito competencial que corresponda en cada caso"
+ ],
+ "getxo-administrativo/gett09q01": [
+  "Las personas físicas o jurídicas con capacidad de obrar según el Derecho civil, y también los menores en los derechos que el ordenamiento les permita ejercer sin asistencia",
+  "Solo las personas mayores de edad",
+  "Solo las personas físicas",
+  "Solo quienes estén inscritos en el padrón, en los términos establecidos para este caso específico, en el ámbito competencial que corresponda en cada caso, en la forma que determine el órgano competente en cada caso"
+ ],
+ "biblioteca-dfb/ay09q16": [
+  "Diez días desde el siguiente a la notificación",
+  "Quince días, en los términos establecidos para este caso específico",
+  "Cinco días",
+  "Un mes"
+ ],
+ "getxo-administrativo/gett37q18": [
+  "Doce meses desde el acuerdo de iniciación",
+  "Seis meses, conforme a lo previsto para este supuesto concreto",
+  "Tres meses",
+  "Dos años"
+ ],
+ "getxo-administrativo/gett13q04": [
+  "El acto por el que cualquier persona, en cumplimiento o no de una obligación legal, pone en conocimiento de un órgano administrativo un hecho que pudiera justificar la iniciación de oficio",
+  "Una solicitud de iniciación por el interesado",
+  "Una petición razonada de otro órgano",
+  "Una reclamación de responsabilidad patrimonial, en los supuestos y condiciones previstos para esta actuación, según el régimen aplicable a esta materia concreta, atendiendo a las reglas generales aplicables a esta institución"
+ ],
+ "getxo-administrativo/gett25q19": [
+  "Los municipios que tradicional y voluntariamente cuenten con ese singular régimen de gobierno y administración, y aquellos en que su localización geográfica u otras circunstancias lo hagan aconsejable",
+  "Todos los municipios de menos de 1.000 habitantes, según el régimen aplicable a esta materia concreta, atendiendo a las reglas generales aplicables a esta institución, conforme a los criterios generales establecidos para este servicio",
+  "Los municipios de más de 100 habitantes",
+  "Las capitales de provincia"
+ ],
+ "gobierno-vasco-administrativo/gobt14q08": [
+  "100.000 euros al año, o cuando suponen al menos el 40 % de sus ingresos (con un mínimo de 5.000 euros)",
+  "10.000 euros al año",
+  "1.000.000 de euros al año, en la forma que determine el órgano competente en cada caso, conforme a lo previsto para este supuesto concreto",
+  "Cualquier importe"
+ ],
+ "gobierno-vasco-administrativo/gobt14q01": [
+  "La Ley 3/2026, de 14 de mayo, de Transparencia de Euskadi",
+  "La Ley 19/2013, atendiendo a las reglas generales aplicables a esta institución",
+  "La Ley 3/2022",
+  "La Ley 2/2016"
+ ],
+ "getxo-administrativo/gett15q03": [
+  "Cuando sea necesario entrar en el domicilio del afectado o en los restantes lugares que requieran su autorización",
+  "Siempre",
+  "Cuando se trate de una multa, según el régimen aplicable a esta materia concreta, atendiendo a las reglas generales aplicables a esta institución",
+  "Nunca"
+ ],
+ "biblioteca-dfb/ay23q17": [
+  "ISNI (ISO 27729)",
+  "ISAN, atendiendo a las reglas generales aplicables a esta institución",
+  "NIPO",
+  "ISTC"
+ ],
+ "getxo-kirolak-auxiliar/gett12q05": [
+  "En las sedes electrónicas o páginas web, de forma clara, estructurada y entendible, preferiblemente en formatos reutilizables",
+  "Solo en el boletín oficial",
+  "En el tablón de anuncios físico",
+  "Solo cuando la pida un ciudadano, conforme a lo previsto para este supuesto concreto, de acuerdo con el procedimiento previsto al efecto"
+ ],
+ "biblioteca-dfb/ay19q08": [
+  "DILVE (y la base de datos del ISBN)",
+  "Dialnet",
+  "Bilgunea",
+  "Europeana, en los términos establecidos para este caso específico"
+ ],
+ "getxo-administrativo/gett26q03": [
+  "Un tercio del número legal de miembros, que nunca podrá ser inferior a tres, con asistencia del Presidente y del Secretario",
+  "La mitad más uno de los miembros, en los términos establecidos para este caso específico, en el ámbito competencial que corresponda en cada caso",
+  "Dos tercios de los miembros",
+  "La totalidad de los miembros"
+ ],
+ "getxo-administrativo/gett13q02": [
+  "Un periodo de información o actuaciones previas para conocer las circunstancias del caso y la conveniencia de iniciar el procedimiento",
+  "Un trámite de audiencia",
+  "Un periodo de prueba",
+  "Una información pública obligatoria, conforme a lo previsto para este supuesto concreto, de acuerdo con el procedimiento previsto al efecto"
+ ],
+ "getxo-administrativo/gett17q21": [
+  "Solo si asisten todos los miembros del órgano y se declara la urgencia del asunto por el voto favorable de la mayoría",
+  "Sí, siempre",
+  "No, nunca",
+  "Solo si lo decide el Presidente, en los términos establecidos para este caso específico, en el ámbito competencial que corresponda en cada caso"
+ ],
+ "biblioteca-dfb/ay09q10": [
+  "Al año de producido el hecho o de manifestarse su efecto lesivo",
+  "A los cuatro años, conforme a los criterios generales establecidos para este servicio",
+  "A los seis meses",
+  "A los dos años"
+ ],
+ "getxo-kirolak-auxiliar/gett12q03": [
+  "100.000 euros, o cuando al menos el 40 % de sus ingresos anuales sean ayuda pública, siempre que alcancen como mínimo 5.000 euros",
+  "50.000 euros en todo caso",
+  "10.000 euros",
+  "100.000 euros, sin otra alternativa, conforme a lo previsto para este supuesto concreto, de acuerdo con el procedimiento previsto al efecto"
+ ],
+ "getxo-administrativo/gett09q05": [
+  "Por cualquier medio válido en Derecho que deje constancia fidedigna, como el apoderamiento apud acta o la inscripción en el registro electrónico de apoderamientos",
+  "Solo mediante escritura notarial",
+  "Solo con una declaración jurada",
+  "Solo de forma presencial ante el funcionario, atendiendo a las reglas generales aplicables a esta institución, conforme a los criterios generales establecidos para este servicio"
+ ],
+ "getxo-kirolak-auxiliar/gett12q04": [
+  "Suministrar a la Administración a la que estén vinculadas, previo requerimiento, toda la información necesaria para que cumpla sus obligaciones",
+  "Publicar toda su información en su web",
+  "Crear su propio portal de transparencia, conforme a los criterios generales establecidos para este servicio, en los términos establecidos para este caso específico",
+  "Nada; la ley no les afecta"
+ ],
+ "getxo-administrativo/gett17q08": [
+  "Supongan duplicación de otros ya existentes si al mismo tiempo no se suprime o restringe debidamente la competencia de estos",
+  "Tengan más de diez miembros",
+  "Dependan de una Comunidad Autónoma, con arreglo a la normativa vigente en este ámbito concreto, en los supuestos y condiciones previstos para esta actuación",
+  "Tengan funciones de asesoramiento"
+ ],
+ "getxo-kirolak-auxiliar/gett12q07": [
+  "Las funciones, la normativa aplicable y la estructura organizativa, con un organigrama actualizado",
+  "Los contratos y convenios",
+  "Los presupuestos",
+  "Las subvenciones concedidas, con arreglo a la normativa vigente en este ámbito concreto, en los supuestos y condiciones previstos para esta actuación"
+ ],
+ "getxo-kirolak-auxiliar/gett12q01": [
+  "Ampliar y reforzar la transparencia de la actividad pública, regular y garantizar el derecho de acceso a la información y establecer las obligaciones de buen gobierno",
+  "Regular el procedimiento administrativo común",
+  "Proteger los datos personales",
+  "Regular el régimen jurídico del sector público, en los supuestos y condiciones previstos para esta actuación, según el régimen aplicable a esta materia concreta, atendiendo a las reglas generales aplicables a esta institución"
+ ],
+ "getxo-administrativo/gett36q11": [
+  "El objeto, los requisitos de los beneficiarios, los criterios objetivos de otorgamiento y la cuantía o criterios para determinarla, entre otros",
+  "Solo el importe total",
+  "La lista de beneficiarios",
+  "El nombre de los miembros de la comisión, según el régimen aplicable a esta materia concreta, atendiendo a las reglas generales aplicables a esta institución"
+ ],
+ "getxo-administrativo/gett36q12": [
+  "En el marco de las bases de ejecución del presupuesto, mediante una ordenanza general de subvenciones o mediante una ordenanza específica",
+  "Por decreto de Alcaldía en todo caso",
+  "Por la Junta de Gobierno exclusivamente, en la forma que determine el órgano competente en cada caso, conforme a lo previsto para este supuesto concreto",
+  "Por ley autonómica"
+ ],
+ "getxo-administrativo/gett13q07": [
+  "Todos los trámites que, por su naturaleza, admitan un impulso simultáneo y no sea obligado su cumplimiento sucesivo",
+  "Todos los actos del procedimiento, en el ámbito competencial que corresponda en cada caso, en la forma que determine el órgano competente en cada caso",
+  "La iniciación y la resolución",
+  "La audiencia y la prueba"
+ ],
+ "getxo-kirolak-auxiliar/gett12q17": [
+  "Que sean manifiestamente repetitivas o tengan un carácter abusivo no justificado con la finalidad de transparencia",
+  "Que el solicitante no sea español, atendiendo a las reglas generales aplicables a esta institución, conforme a los criterios generales establecidos para este servicio",
+  "Que no se indique el motivo",
+  "Que la información sea antigua"
+ ],
+ "getxo-administrativo/gett25q07": [
+  "El registro administrativo donde constan los vecinos de un municipio; sus datos constituyen prueba de la residencia y del domicilio habitual",
+  "Un registro público de acceso libre",
+  "El censo electoral",
+  "El registro de la propiedad del municipio, en la forma que determine el órgano competente en cada caso, conforme a lo previsto para este supuesto concreto"
+ ],
+ "getxo-kirolak-auxiliar/gett05q46": [
+  "Es el proceso mediante el cual las mujeres acceden a los mismos recursos y espacios que los hombres para alcanzar la igualdad de oportunidades, de acuerdo con el procedimiento previsto al efecto, con arreglo a la normativa vigente en este ámbito concreto, en los supuestos y condiciones previstos para esta actuación, según el régimen aplicable a esta materia concreta, atendiendo a las reglas generales aplicables a esta institución, conforme a los criterios generales establecidos para este servicio.",
+  "Es la toma de conciencia individual de su situación y su implicación en el cambio institucional.",
+  "Es el proceso que estas llevan a cabo para la toma de conciencia individual y colectiva de la situación estructural de desigualdad y discriminación que sufren por el hecho de ser mujeres, y para la adquisición de la competencia, el poder y el control que les permitan tomar decisiones estratégicas sobre sus propias vidas y transformar las estructuras e instituciones que refuerzan y perpetúan la desigualdad y discriminación por razón de género en los distintos ámbitos de la vida.",
+  "Es la facultad que adquieren las mujeres para decidir en todos los ámbitos políticos y económicos sin limitación alguna."
+ ],
+ "getxo-administrativo/gett09q12": [
+  "Será suficiente con que los interesados acrediten previamente su identidad por cualquiera de los medios del art. 9",
+  "Siempre se exige firma electrónica, conforme a los criterios generales establecidos para este servicio, en los términos establecidos para este caso específico",
+  "Se exige comparecencia personal",
+  "Se exige firma manuscrita"
+ ],
+ "biblioteca-dfb/ay16q07": [
+  "Foral, por la competencia exclusiva del art. 7.a.12 de la Ley de Territorios Históricos",
+  "Estatal, con gestión foral, en la forma que determine el órgano competente en cada caso, conforme a lo previsto para este supuesto concreto",
+  "Autonómica",
+  "Municipal de Bilbao"
+ ],
+ "getxo-administrativo/gett17q18": [
+  "Remitirá directamente las actuaciones al órgano que considere competente, si este pertenece a la misma Administración",
+  "Archivará el expediente",
+  "Devolverá la solicitud al interesado, con arreglo a la normativa vigente en este ámbito concreto, en los supuestos y condiciones previstos para esta actuación",
+  "Resolverá igualmente"
+ ],
+ "getxo-administrativo/gett37q20": [
+  "Por la alteración de las condiciones tenidas en cuenta y la obtención concurrente de otras ayudas",
+  "Libremente por el beneficiario, en los supuestos y condiciones previstos para esta actuación, según el régimen aplicable a esta materia concreta",
+  "Nunca",
+  "Solo por el Pleno"
+ ],
+ "biblioteca-dfb/ay28q05": [
+  "Secundaria o de segundo grado",
+  "Primaria",
+  "Analítica, conforme a los criterios generales establecidos para este servicio",
+  "Nacional"
+ ],
+ "biblioteca-dfb/spq08": [
+  "Tres meses desde la notificación del número, y siempre antes de distribuirlo o venderlo",
+  "Un mes desde la impresión",
+  "Un año desde la publicación, atendiendo a las reglas generales aplicables a esta institución",
+  "No hay plazo"
+ ],
+ "getxo-administrativo/gett07q19": [
+  "Seis meses, salvo causa legítima",
+  "Un año",
+  "Tres meses, en el ámbito competencial que corresponda en cada caso",
+  "Un mes"
+ ],
+ "getxo-administrativo/gett14q04": [
+  "Acuerdos, pactos, convenios o contratos con personas de derecho público o privado, siempre que no sean contrarios al ordenamiento ni versen sobre materias no susceptibles de transacción",
+  "Solo contratos administrativos",
+  "Acuerdos que sustituyan a cualquier resolución, sin límite, en el ámbito competencial que corresponda en cada caso, en la forma que determine el órgano competente en cada caso, conforme a lo previsto para este supuesto concreto",
+  "Convenios con otras Administraciones únicamente"
+ ],
+ "biblioteca-dfb/t15q05": [
+  "Un programa que reúne en una única base de datos todos los procesos de la biblioteca, organizados en módulos que comparten la información",
+  "Un catálogo colectivo de varias bibliotecas, según el régimen aplicable a esta materia concreta, atendiendo a las reglas generales aplicables a esta institución",
+  "Un protocolo de intercambio de registros",
+  "Un formato de catalogación"
+ ],
+ "biblioteca-dfb/ay07q10": [
+  "Dos informes previos, necesarios y vinculantes: el de la Administración competente por la materia y el de la que ejerce la tutela financiera",
+  "Una autorización del Gobierno central",
+  "El acuerdo unánime del pleno",
+  "Un informe facultativo del Consejo de Estado, en la forma que determine el órgano competente en cada caso, conforme a lo previsto para este supuesto concreto"
+ ],
+ "biblioteca-dfb/ay09q29": [
+  "Diez días desde que se les notificó",
+  "Quince días, según el régimen aplicable a esta materia concreta",
+  "Un mes",
+  "Cinco días"
+ ],
+ "getxo-administrativo/gett37q15": [
+  "Incrementado en un 25 %, salvo que la Ley de Presupuestos establezca otro",
+  "Sin incremento",
+  "Duplicado",
+  "Incrementado en un 10 %, en la forma que determine el órgano competente en cada caso"
+ ],
+ "getxo-administrativo/gett14q05": [
+  "La puesta de manifiesto del procedimiento y el plazo para formular alegaciones y presentar documentos",
+  "Solo la sanción propuesta",
+  "La resolución definitiva",
+  "El plazo para recurrir en alzada, en el ámbito competencial que corresponda en cada caso, en la forma que determine el órgano competente en cada caso"
+ ],
+ "getxo-kirolak-auxiliar/gett12q21": [
+  "Gratuito, aunque la expedición de copias o la transposición a otros formatos puede dar lugar a tasas o precios",
+  "De pago en todo caso",
+  "Gratuito solo para personas físicas, según el régimen aplicable a esta materia concreta, atendiendo a las reglas generales aplicables a esta institución",
+  "Gratuito solo en papel"
+ ],
+ "getxo-kirolak-auxiliar/gett05q44": [
+  "Se adoptarán medidas para facilitar la participación de las personas con discapacidad en las políticas de igualdad.",
+  "Se garantizará que los servicios públicos no impidan el acceso de las personas con necesidades especiales.",
+  "Adoptaran las medidas oportunas para garantizar el ejercicio efectivo por parte de mujeres y hombres, en condiciones de igualdad, de los derechos políticos, civiles, económicos, laborales, sociales, culturales, medioambientales y del resto de derechos fundamentales que puedan ser reconocidos en las normas, incluido el control y acceso al poder y a los recursos y beneficios económicos y sociales.",
+  "Velarán por que los derechos de las personas con discapacidad sean respetados en los procedimientos administrativos ordinarios, en el ámbito competencial que corresponda en cada caso, en la forma que determine el órgano competente en cada caso, conforme a lo previsto para este supuesto concreto, de acuerdo con el procedimiento previsto al efecto, con arreglo a la normativa vigente en este ámbito concreto."
+ ],
+ "getxo-administrativo/gett25q12": [
+  "Dirigir el gobierno y la administración municipal y ejercer la jefatura superior de todo el personal",
+  "Aprobar el presupuesto",
+  "Aprobar las ordenanzas",
+  "Aprobar la plantilla de personal, en el ámbito competencial que corresponda en cada caso, en la forma que determine el órgano competente en cada caso"
+ ],
+ "getxo-administrativo/gett09q08": [
+  "Cinco años desde la inscripción",
+  "Un año",
+  "Diez años",
+  "Indefinido, conforme a lo previsto para este supuesto concreto"
+ ],
+ "getxo-administrativo/gett07q04": [
+  "Las personas vinculadas por razones familiares o de hecho y sus herederos, salvo que el fallecido lo hubiese prohibido expresamente o lo establezca una ley",
+  "Solo los herederos testamentarios",
+  "Cualquier persona que acredite un interés legítimo, de acuerdo con el procedimiento previsto al efecto, con arreglo a la normativa vigente en este ámbito concreto",
+  "Nadie; los datos se suprimen al fallecer"
+ ],
+ "getxo-administrativo/gett26q10": [
+  "Públicas, aunque pueden ser secretos el debate y votación de asuntos que afecten al derecho fundamental del art. 18.1 de la Constitución, cuando así se acuerde por mayoría absoluta",
+  "Siempre secretas",
+  "Públicas solo si lo decide el Alcalde",
+  "Públicas solo en los municipios de más de 50.000 habitantes, conforme a los criterios generales establecidos para este servicio, en los términos establecidos para este caso específico"
+ ],
+ "getxo-administrativo/gett36q07": [
+  "Las personas que hayan de realizar la actividad que fundamentó su otorgamiento o que se encuentren en la situación que legitima su concesión",
+  "Solo las personas jurídicas sin ánimo de lucro, según el régimen aplicable a esta materia concreta, atendiendo a las reglas generales aplicables a esta institución",
+  "Solo las Administraciones públicas",
+  "Cualquier persona empadronada"
+ ],
+ "getxo-administrativo/gett26q09": [
+  "Las resoluciones del Pleno, de los Alcaldes y de la Junta de Gobierno, salvo los casos excepcionales de autorización o aprobación de otra Administración",
+  "Solo las resoluciones del Pleno",
+  "Ningún acto local pone fin a la vía administrativa, atendiendo a las reglas generales aplicables a esta institución, conforme a los criterios generales establecidos para este servicio",
+  "Solo los actos de la Junta de Gobierno"
+ ],
+ "getxo-administrativo/gett36q04": [
+  "Un plan estratégico de subvenciones, con objetivos, plazo, costes previsibles y fuentes de financiación",
+  "Un convenio con los beneficiarios",
+  "Un informe del Tribunal de Cuentas, según el régimen aplicable a esta materia concreta, atendiendo a las reglas generales aplicables a esta institución",
+  "Un estudio de mercado"
+ ],
+ "biblioteca-dfb/t11q09": [
+  "Uso restringido, salvo que su titular no limite el acceso",
+  "Uso público general, conforme a los criterios generales establecidos para este servicio",
+  "Titularidad pública",
+  "Titularidad privada"
+ ],
+ "biblioteca-dfb/ay31q19": [
+  "Los usuarios autorizados, el acceso remoto y el préstamo interbibliotecario",
+  "El tejuelo y la signatura, en la forma que determine el órgano competente en cada caso",
+  "El número de registro",
+  "El ISBN"
+ ],
+ "getxo-administrativo/gett09q06": [
+  "No impide que se tenga por realizado el acto, siempre que se subsane en diez días o en el plazo mayor que se fije",
+  "El acto es nulo de pleno derecho",
+  "Se archiva el procedimiento sin más",
+  "Se impone una sanción al representante, conforme a lo previsto para este supuesto concreto, de acuerdo con el procedimiento previsto al efecto"
+ ],
+ "getxo-administrativo/gett17q19": [
+  "Tanto de forma presencial como a distancia, salvo que su reglamento interno recoja expresamente lo contrario",
+  "Solo de forma presencial",
+  "Solo a distancia",
+  "A distancia solo en casos de urgencia, en los términos establecidos para este caso específico, en el ámbito competencial que corresponda en cada caso"
+ ],
+ "getxo-kirolak-auxiliar/gett12q15": [
+  "Acceso parcial, omitiendo la información afectada por el límite",
+  "Acceso total",
+  "La denegación completa, en los supuestos y condiciones previstos para esta actuación",
+  "Acceso solo presencial"
+ ],
+ "biblioteca-dfb/ay07q11": [
+  "Cuando sus servicios trascienden el interés propio de la entidad, inciden en los de otras Administraciones o son concurrentes o complementarios",
+  "Siempre que lo decida la comunidad autónoma",
+  "Solo en caso de déficit",
+  "Nunca, por ser incompatible con la autonomía local, en el ámbito competencial que corresponda en cada caso, en la forma que determine el órgano competente en cada caso"
+ ],
+ "getxo-administrativo/gett17q10": [
+  "Irrenunciable, y se ejerce por los órganos que la tengan atribuida como propia, salvo delegación o avocación",
+  "Renunciable si lo autoriza el superior, según el régimen aplicable a esta materia concreta, atendiendo a las reglas generales aplicables a esta institución",
+  "Transferible por acuerdo entre órganos",
+  "Delegable en todo caso"
+ ],
+ "biblioteca-dfb/t12q01": [
+  "El conjunto de actividades para formar, mantener y renovar la colección según las necesidades de los usuarios y los objetivos de la biblioteca",
+  "La compra de libros nuevos",
+  "El proceso técnico de catalogación y clasificación, en los términos establecidos para este caso específico, en el ámbito competencial que corresponda en cada caso",
+  "La retirada de los documentos obsoletos"
+ ],
+ "getxo-administrativo/gett36q08": [
+  "Las que, actuando en nombre y por cuenta del órgano concedente, entregan y distribuyen los fondos o colaboran en la gestión sin que se consideren beneficiarias",
+  "Las que cofinancian la actividad subvencionada",
+  "Las que reciben la subvención y la reparten a sus socios, conforme a lo previsto para este supuesto concreto, de acuerdo con el procedimiento previsto al efecto",
+  "Las que auditan la justificación"
+ ],
+ "getxo-administrativo/gett07q20": [
+  "Un sistema de acceso remoto, directo y seguro que garantice de modo permanente el acceso a la totalidad de los datos",
+  "Una copia en papel por correo certificado, con arreglo a la normativa vigente en este ámbito concreto, en los supuestos y condiciones previstos para esta actuación",
+  "Una cita presencial en sus oficinas",
+  "Un resumen de los datos"
+ ],
+ "biblioteca-dfb/ay25q13": [
+  "Una sola caja de búsqueda sobre un índice centralizado que reúne catálogo, artículos y repositorios",
+  "Solo la búsqueda por autor y título, en los términos establecidos para este caso específico, en el ámbito competencial que corresponda en cada caso",
+  "El préstamo automático",
+  "La catalogación por copia"
+ ],
+ "biblioteca-dfb/ay40q21": [
+  "La consulta de las principales obras de referencia y el préstamo individual de libros y otros materiales",
+  "Todos los servicios sin excepción",
+  "La reprografía y el acceso a internet, según el régimen aplicable a esta materia concreta, atendiendo a las reglas generales aplicables a esta institución",
+  "El préstamo interbibliotecario"
+ ],
+ "biblioteca-dfb/ay19q13": [
+  "La comprobación en el catálogo o verificación bibliográfica",
+  "La recepción",
+  "El sellado",
+  "El pago de la factura, conforme a lo previsto para este supuesto concreto"
+ ],
+ "gobierno-vasco-administrativo/gobt14q03": [
+  "Un mes desde la notificación",
+  "Diez días",
+  "Tres meses, de acuerdo con el procedimiento previsto al efecto",
+  "Dos meses"
+ ],
+ "biblioteca-dfb/t15q24": [
+  "Una sola caja de búsqueda sobre un índice que reúne catálogo, recursos electrónicos y repositorios, con resultados por relevancia y facetas",
+  "Buscar solo en el catálogo impreso",
+  "Necesitar un formulario distinto para cada recurso, atendiendo a las reglas generales aplicables a esta institución, conforme a los criterios generales establecidos para este servicio",
+  "Ordenar siempre los resultados por fecha"
+ ],
+ "getxo-kirolak-auxiliar/gett05q43": [
+  "Cuando un acto jurídico neutro cause efectos negativos a más mujeres que hombres, de acuerdo con el procedimiento previsto al efecto, con arreglo a la normativa vigente en este ámbito concreto, en los supuestos y condiciones previstos para esta actuación.",
+  "Cuando se trate de forma menos favorable a una persona por razón de edad.",
+  "Cuando una persona sea, haya sido o pudiera ser tratada de manera menos favorable que otra en situación análoga por razón de su sexo o de circunstancias directamente relacionadas con el sexo, como el embarazo o la maternidad.",
+  "Cuando se establezca una política laboral con medidas de acción positiva."
+ ],
+ "biblioteca-dfb/ay19q19": [
+  "De forma periódica y planificada, con criterios escritos y conforme a las normas de bienes de la Administración",
+  "Cuando falte espacio, sin más trámite",
+  "Solo por orden del Diputado General",
+  "Una sola vez, al inaugurar la biblioteca, en la forma que determine el órgano competente en cada caso, conforme a lo previsto para este supuesto concreto"
+ ],
+ "getxo-administrativo/gett26q08": [
+  "Salvo en los supuestos en que una disposición legal establezca lo contrario o cuando se suspenda su eficacia",
+  "Solo tras su publicación en el boletín",
+  "Solo si los aprueba el Pleno",
+  "Nunca, necesitan visto bueno autonómico, atendiendo a las reglas generales aplicables a esta institución, conforme a los criterios generales establecidos para este servicio"
+ ],
+ "biblioteca-dfb/ay09q09": [
+  "Cuando contenga un pronunciamiento preciso acerca de la responsabilidad imputada",
+  "Siempre",
+  "Nunca",
+  "Solo si la infracción es leve, de acuerdo con el procedimiento previsto al efecto"
+ ],
+ "biblioteca-dfb/ay07q04": [
+  "Descentralización, proximidad, eficacia y eficiencia, con estricta sujeción a la estabilidad presupuestaria",
+  "Jerarquía y competencia",
+  "Subsidiariedad y suficiencia financiera, en los términos establecidos para este caso específico, en el ámbito competencial que corresponda en cada caso",
+  "Colaboración y solidaridad"
+ ],
+ "getxo-administrativo/gett36q05": [
+  "Publicidad, transparencia, concurrencia, objetividad, igualdad y no discriminación",
+  "Discrecionalidad y oportunidad, en los supuestos y condiciones previstos para esta actuación",
+  "Jerarquía y competencia",
+  "Subsidiariedad y suficiencia"
+ ],
+ "getxo-administrativo/gett26q02": [
+  "La cuarta parte, al menos, del número legal de miembros de la Corporación",
+  "La mitad de los concejales",
+  "Un tercio de los concejales, con arreglo a la normativa vigente en este ámbito concreto",
+  "Cualquier concejal"
+ ],
+ "biblioteca-dfb/ay40q10": [
+  "Si se incorporan voluntariamente al Sistema o a la red de lectura pública",
+  "Siempre",
+  "Nunca",
+  "Solo en materia de préstamo, según el régimen aplicable a esta materia concreta"
+ ],
+ "getxo-administrativo/gett17q15": [
+  "La realización de actividades de carácter material o técnico, por razones de eficacia o cuando no se posean los medios técnicos idóneos",
+  "La resolución de los expedientes",
+  "La competencia para dictar disposiciones generales, conforme a los criterios generales establecidos para este servicio, en los términos establecidos para este caso específico",
+  "El ejercicio de potestades sancionadoras"
+ ],
+ "biblioteca-dfb/ay23q03": [
+  "Desde el 1 de enero de 2007",
+  "Desde 1970, en la forma que determine el órgano competente en cada caso",
+  "Desde 2011",
+  "Desde 1999"
+ ],
+ "biblioteca-dfb/ay40q17": [
+  "Dar al departamento de cultura datos sobre personal, fondos, presupuestos, instalaciones, servicios y uso",
+  "Abrir todos los días del año",
+  "Integrarse en la red de lectura pública, conforme a lo previsto para este supuesto concreto, de acuerdo con el procedimiento previsto al efecto",
+  "Usar AbsysNet"
+ ],
+ "getxo-administrativo/gett37q13": [
+  "Obtener la subvención falseando las condiciones requeridas u ocultando las que lo hubieran impedido",
+  "Terminar la actividad antes del plazo, en los términos establecidos para este caso específico, en el ámbito competencial que corresponda en cada caso",
+  "Cambiar de representante legal",
+  "Pedir otra subvención"
+ ],
+ "getxo-administrativo/gett36q09": [
+  "No hallarse al corriente de las obligaciones tributarias o frente a la Seguridad Social",
+  "Tener deudas con particulares",
+  "Haber recibido otras subvenciones, atendiendo a las reglas generales aplicables a esta institución",
+  "Ser una entidad de nueva creación"
+ ],
+ "getxo-administrativo/gett26q06": [
+  "Aprobación inicial, información pública y audiencia por 30 días, resolución de reclamaciones y aprobación definitiva por el Pleno",
+  "Una sola aprobación por el Alcalde",
+  "Aprobación por la Junta de Gobierno y publicación, atendiendo a las reglas generales aplicables a esta institución, conforme a los criterios generales establecidos para este servicio",
+  "Propuesta vecinal y referéndum"
+ ],
+ "getxo-kirolak-auxiliar/gett12q08": [
+  "Las directrices, instrucciones y circulares que supongan una interpretación del Derecho, y los anteproyectos y proyectos normativos",
+  "Las sentencias de todos los tribunales",
+  "Los informes internos de cualquier tipo",
+  "Los borradores no aprobados de cualquier documento, conforme a lo previsto para este supuesto concreto, de acuerdo con el procedimiento previsto al efecto"
+ ],
+ "getxo-administrativo/gett25q20": [
+  "Urbanismo: planeamiento, gestión, ejecución y disciplina urbanística",
+  "Legislación laboral",
+  "Defensa nacional",
+  "Relaciones internacionales, en los supuestos y condiciones previstos para esta actuación"
+ ],
+ "getxo-administrativo/gett17q09": [
+  "Que los órganos administrativos dirijan las actividades de sus órganos jerárquicamente dependientes",
+  "Regular los derechos de los ciudadanos, según el régimen aplicable a esta materia concreta, atendiendo a las reglas generales aplicables a esta institución",
+  "Resolver recursos administrativos",
+  "Modificar reglamentos"
+ ],
+ "biblioteca-dfb/ay09q02": [
+  "A la presunción de no existencia de responsabilidad administrativa mientras no se demuestre lo contrario",
+  "A no ser sancionados nunca con multa",
+  "A elegir el instructor",
+  "A resolver el procedimiento por convenio, con arreglo a la normativa vigente en este ámbito concreto, en los supuestos y condiciones previstos para esta actuación"
+ ],
+ "getxo-kirolak-auxiliar/gett05q47": [
+  "Los poderes públicos adoptarán medidas que protejan la diversidad biológica, cultural y económica en la sociedad vasca.",
+  "Los poderes públicos promoverán la igualdad sin atender a las diferencias internas entre mujeres y hombres.",
+  "Los poderes públicos pondrán los medios necesarios para que el proceso hacia la igualdad de sexos se realice respetando tanto la diversidad y las diferencias existentes entre mujeres y hombres en cuanto a su biología, condiciones de vida, aspiraciones y necesidades, como la diversidad y diferencias existentes dentro de los propios grupos de mujeres y de hombres.",
+  "Los poderes públicos garantizarán que la igualdad se aplique por igual, sin tener en cuenta diferencias individuales entre mujeres y hombres, conforme a los criterios generales establecidos para este servicio, en los términos establecidos para este caso específico, en el ámbito competencial que corresponda en cada caso, en la forma que determine el órgano competente en cada caso."
+ ],
+ "getxo-administrativo/gett17q16": [
+  "No altera la competencia del órgano delegante; en las resoluciones se hace constar la autoridad de procedencia",
+  "Transfiere la competencia al delegado",
+  "Debe publicarse en el boletín oficial",
+  "Solo cabe en las resoluciones sancionadoras, de acuerdo con el procedimiento previsto al efecto, con arreglo a la normativa vigente en este ámbito concreto"
+ ],
+ "biblioteca-dfb/ay07q01": [
+  "Entidades básicas de la organización territorial del Estado y cauces inmediatos de participación ciudadana en los asuntos públicos",
+  "Entidades locales de segundo grado",
+  "Órganos periféricos de la Administración autonómica, en la forma que determine el órgano competente en cada caso, conforme a lo previsto para este supuesto concreto",
+  "Las únicas entidades locales con autonomía"
+ ],
+ "getxo-administrativo/gett37q03": [
+  "De oficio, mediante convocatoria aprobada por el órgano competente",
+  "A solicitud del interesado, atendiendo a las reglas generales aplicables a esta institución",
+  "Por convenio",
+  "Por resolución judicial"
+ ],
+ "biblioteca-dfb/ay16q01": [
+  "El papel de la biblioteca en la sostenibilidad, la inclusión digital y la participación comunitaria",
+  "La obligación de cobrar por el préstamo, conforme a los criterios generales establecidos para este servicio",
+  "La exclusión de los recursos digitales",
+  "La gestión privada obligatoria"
+ ],
+ "biblioteca-dfb/t11q12": [
+  "Parte de la iniciativa de la biblioteca, como la difusión selectiva de la información o los boletines de novedades",
+  "El usuario pide un documento en el mostrador",
+  "El usuario consulta el catálogo por su cuenta, en los supuestos y condiciones previstos para esta actuación, según el régimen aplicable a esta materia concreta",
+  "La biblioteca presta libros a domicilio"
+ ],
+ "getxo-administrativo/gett08q12": [
+  "Es una violación de los derechos humanos y un problema social y de salud pública de primer orden",
+  "Solo incluye la violencia en la pareja, conforme a los criterios generales establecidos para este servicio",
+  "Se limita al ámbito privado",
+  "Solo incluye la violencia física"
+ ],
+ "biblioteca-dfb/spq15": [
+  "Retirar las obras obsoletas, deterioradas o sin uso, según la política de colección",
+  "Retirar las obras más prestadas",
+  "Retirar todo lo anterior a un año, conforme a lo previsto para este supuesto concreto",
+  "Retirar las obras en euskera"
+ ],
+ "getxo-administrativo/gett36q10": [
+  "Justificar ante el órgano concedente el cumplimiento de los requisitos y la realización de la actividad",
+  "Devolver siempre el 10 % de la subvención, con arreglo a la normativa vigente en este ámbito concreto, en los supuestos y condiciones previstos para esta actuación",
+  "Contratar personal de la Administración",
+  "Publicar la subvención en el BOE"
+ ],
+ "biblioteca-dfb/ay19q10": [
+  "La licencia: se paga por el acceso, no por la propiedad",
+  "La compra en propiedad, según el régimen aplicable a esta materia concreta",
+  "El depósito legal",
+  "El canje"
+ ],
+ "getxo-administrativo/gett37q04": [
+  "El órgano instructor, a la vista del expediente y del informe del órgano colegiado",
+  "El órgano colegiado de valoración, conforme a los criterios generales establecidos para este servicio",
+  "La Intervención",
+  "El órgano concedente"
+ ],
+ "biblioteca-dfb/ay24q19": [
+  "El fichero de referencia (Master Reference File) que publica el Consorcio CDU",
+  "El manual de reglas de la FID",
+  "La edición media en francés",
+  "La tabla de auxiliares de forma, de acuerdo con el procedimiento previsto al efecto"
+ ],
+ "biblioteca-dfb/ay31q03": [
+  "La herramienta de descubrimiento busca en un índice centralizado; el metabuscador lanza la consulta a la vez a varias fuentes sin índice central",
+  "No hay diferencia",
+  "El metabuscador tiene índice centralizado",
+  "La herramienta de descubrimiento solo busca en el catálogo, en el ámbito competencial que corresponda en cada caso, en la forma que determine el órgano competente en cada caso"
+ ],
+ "biblioteca-dfb/t12q09": [
+  "En la parte inferior del lomo, a la misma altura en todos los documentos",
+  "En la parte superior del lomo, atendiendo a las reglas generales aplicables a esta institución",
+  "En el centro de la cubierta",
+  "En el reverso de la portada"
+ ],
+ "getxo-administrativo/gett09q09": [
+  "El representante o el interesado que expresamente hayan señalado o, en su defecto, el que figure en primer término",
+  "Todos los interesados por separado",
+  "El de mayor edad",
+  "El que tenga su domicilio más cerca del órgano, según el régimen aplicable a esta materia concreta, atendiendo a las reglas generales aplicables a esta institución"
+ ],
+ "biblioteca-dfb/t11q18": [
+  "La información que busca o recibe y los recursos que consulta, toma en préstamo, adquiere o transmite",
+  "Solo sus datos de inscripción",
+  "Solo el historial de préstamos",
+  "Solo los datos que él mismo pida proteger, en la forma que determine el órgano competente en cada caso"
+ ],
+ "biblioteca-dfb/ay16q09": [
+  "Mediante organismos propios",
+  "Directa",
+  "Indirecta",
+  "Cooperativa, en los supuestos y condiciones previstos para esta actuación"
+ ],
+ "biblioteca-dfb/t12q22": [
+  "Lectura de estanterías",
+  "Recuento",
+  "Expurgo",
+  "Tejuelado, según el régimen aplicable a esta materia concreta"
+ ],
+ "biblioteca-dfb/ay40q14": [
+  "Garantizar el mejor aprovechamiento de los recursos bibliotecarios mediante la coordinación y cooperación",
+  "Gestionar la red de bibliotecas municipales, en los términos establecidos para este caso específico, en el ámbito competencial que corresponda en cada caso",
+  "Conservar el patrimonio bibliográfico vasco",
+  "Recaudar fondos para las bibliotecas"
+ ],
+ "getxo-administrativo/gett15q01": [
+  "Cuando razones de interés público o la falta de complejidad del procedimiento así lo aconsejen, de oficio o a solicitud del interesado",
+  "Solo a solicitud del interesado",
+  "Solo en los procedimientos sancionadores",
+  "Cuando lo decida el interesado sin necesidad de acuerdo, de acuerdo con el procedimiento previsto al efecto, con arreglo a la normativa vigente en este ámbito concreto"
+ ],
+ "biblioteca-dfb/t15q26": [
+  "El uso de inteligencia artificial para ayudar en la catalogación y en sistemas de recomendación",
+  "La vuelta al catálogo en fichas",
+  "El abandono de los catálogos colectivos, de acuerdo con el procedimiento previsto al efecto, con arreglo a la normativa vigente en este ámbito concreto",
+  "La eliminación del préstamo digital"
+ ],
+ "biblioteca-dfb/t14q06": [
+  "Mixta: enumerativa y analítico-sintética o facetada",
+  "Puramente enumerativa, en el ámbito competencial que corresponda en cada caso",
+  "Alfabética",
+  "Jerárquica pura"
+ ],
+ "getxo-administrativo/gett25q03": [
+  "La legislación de las Comunidades Autónomas sobre régimen local",
+  "Ley orgánica de las Cortes, atendiendo a las reglas generales aplicables a esta institución",
+  "Ordenanza municipal",
+  "Real Decreto del Gobierno"
+ ],
+ "biblioteca-dfb/ay07q03": [
+  "La mancomunidad de municipios",
+  "El Municipio, conforme a los criterios generales establecidos para este servicio",
+  "La Provincia",
+  "La Isla"
+ ],
+ "getxo-kirolak-auxiliar/gett05q35": [
+  "Garantizar la igualdad salarial entre mujeres y hombres en el ámbito laboral exclusivamente.",
+  "Regular únicamente las políticas públicas sobre violencia de género en el entorno familiar.",
+  "Establecer los principios generales que han de presidir la actuación de los poderes públicos en materia de igualdad de mujeres y hombres, así como regular un conjunto de medidas dirigidas a promover y garantizar la igualdad de oportunidades y trato de mujeres y hombres en todos los ámbitos de la vida",
+  "Crear un sistema judicial especializado para los delitos cometidos exclusivamente contra las mujeres en el entorno doméstico, en el ámbito competencial que corresponda en cada caso, en la forma que determine el órgano competente en cada caso, conforme a lo previsto para este supuesto concreto, de acuerdo con el procedimiento previsto al efecto."
+ ],
+ "getxo-administrativo/gett07q08": [
+  "Debe constar de manera específica e inequívoca que se otorga para todas ellas",
+  "Basta con consentir una de ellas, atendiendo a las reglas generales aplicables a esta institución",
+  "Se presume otorgado para todas",
+  "Debe renovarse cada año"
+ ],
+ "getxo-administrativo/gett26q19": [
+  "El control y la fiscalización interna de la gestión económico-financiera y presupuestaria",
+  "La dirección de la policía local",
+  "La jefatura de los servicios sociales, con arreglo a la normativa vigente en este ámbito concreto",
+  "La gestión del padrón"
+ ],
+ "biblioteca-dfb/t12q26": [
+  "Retirar de la colección activa los documentos obsoletos, deteriorados, duplicados en exceso o sin uso",
+  "Limpiar los documentos de polvo y hongos",
+  "Comprobar que los fondos están en su sitio, de acuerdo con el procedimiento previsto al efecto, con arreglo a la normativa vigente en este ámbito concreto",
+  "Restaurar los documentos deteriorados"
+ ],
+ "gobierno-vasco-administrativo/gobt14q06": [
+  "Que la información sea de carácter auxiliar o de apoyo, como notas o borradores",
+  "Que el solicitante no sea español, conforme a lo previsto para este supuesto concreto",
+  "Que no esté motivada",
+  "Que se pida en euskera"
+ ],
+ "biblioteca-dfb/t12q10": [
+  "En la cubierta, en la esquina inferior izquierda, sin tapar el título ni el autor",
+  "En la contracubierta, en el centro, según el régimen aplicable a esta materia concreta",
+  "En la portada interior",
+  "No se pone tejuelo"
+ ],
+ "biblioteca-dfb/t15q14": [
+  "Un formato para codificar registros bibliográficos, de autoridades y de fondos de forma legible por máquina",
+  "Un protocolo de búsqueda en catálogos remotos, conforme a lo previsto para este supuesto concreto, de acuerdo con el procedimiento previsto al efecto",
+  "Un sistema integrado de gestión",
+  "Una norma de etiquetas RFID"
+ ],
+ "getxo-administrativo/gett09q03": [
+  "El derechohabiente sucede en tal condición, cualquiera que sea el estado del procedimiento",
+  "El procedimiento se archiva",
+  "Hay que iniciar un nuevo procedimiento, de acuerdo con el procedimiento previsto al efecto, con arreglo a la normativa vigente en este ámbito concreto",
+  "El derechohabiente no puede intervenir"
+ ],
+ "biblioteca-dfb/ay23q10": [
+  "Publicaciones seriadas y recursos integrables",
+  "Monografías",
+  "Partituras",
+  "Grabaciones sonoras, atendiendo a las reglas generales aplicables a esta institución"
+ ],
+ "getxo-kirolak-auxiliar/gett12q12": [
+  "Los contenidos o documentos, cualquiera que sea su formato o soporte, que obren en poder de los sujetos del Título I y que hayan sido elaborados o adquiridos en el ejercicio de sus funciones",
+  "Solo los documentos publicados en el BOE",
+  "Solo la información de expedientes terminados",
+  "Cualquier información de interés general, esté o no en poder de la Administración, con arreglo a la normativa vigente en este ámbito concreto, en los supuestos y condiciones previstos para esta actuación"
+ ],
+ "biblioteca-dfb/ay28q09": [
+  "ISO 690 (UNE-ISO 690)",
+  "ISO 2709",
+  "ISO 2108",
+  "ISO 11620, con arreglo a la normativa vigente en este ámbito concreto"
+ ],
+ "biblioteca-dfb/t13q13": [
+  "De consulta en sala y quedar excluidas del préstamo",
+  "De préstamo preferente, en los supuestos y condiciones previstos para esta actuación",
+  "De préstamo colectivo",
+  "De depósito cerrado"
+ ],
+ "biblioteca-dfb/ay25q07": [
+  "Porque los SIGB estaban pensados para el impreso y las bibliotecas gastan cada vez más en recursos electrónicos",
+  "Porque desapareció el formato MARC",
+  "Porque las bibliotecas dejaron de prestar libros, en el ámbito competencial que corresponda en cada caso, en la forma que determine el órgano competente en cada caso",
+  "Porque Z39.50 dejó de funcionar"
+ ],
+ "getxo-kirolak-auxiliar/gett12q22": [
+  "Reclamación ante el Consejo de Transparencia y Buen Gobierno, en el plazo de un mes",
+  "Recurso de alzada en tres meses",
+  "Recurso extraordinario de revisión",
+  "Reclamación económico-administrativa, atendiendo a las reglas generales aplicables a esta institución"
+ ],
+ "biblioteca-dfb/t13q20": [
+  "La ayuda personal que el bibliotecario presta al usuario para localizar la información que necesita",
+  "El catálogo de obras de referencia",
+  "El préstamo de enciclopedias y diccionarios, de acuerdo con el procedimiento previsto al efecto, con arreglo a la normativa vigente en este ámbito concreto",
+  "El registro de los usuarios"
+ ],
+ "getxo-administrativo/gett13q06": [
+  "Salvo que el titular de la unidad dé orden motivada en contrario, de la que quede constancia",
+  "Sin excepción",
+  "Salvo petición del interesado",
+  "Salvo en los procedimientos electrónicos, conforme a lo previsto para este supuesto concreto, de acuerdo con el procedimiento previsto al efecto"
+ ]
+}

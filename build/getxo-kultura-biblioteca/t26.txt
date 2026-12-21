@@ -1,0 +1,159 @@
+Q: ¿Qué es eLiburutegia dentro de la Red de Lectura Pública de Euskadi?
+= La plataforma de préstamo y acceso a contenidos digitales
+- El catálogo impreso de novedades de las bibliotecas vascas
+- El servicio de mensajería entre bibliotecas de la red vasca
+- La sala de estudio virtual para opositores de bibliotecas
+E: eLiburutegia es el servicio digital de la RLPE para leer y ver contenidos en línea.
+R: eLiburutegia / RLPE
+
+Q: ¿Qué credencial permite usar eLiburutegia?
+= El carné de una biblioteca de la Red de Lectura Pública
+- Un abono específico de pago para contenidos digitales
+- La tarjeta sanitaria individual del sistema vasco de salud
+- Un registro independiente creado solo para cine en línea
+E: El acceso se vincula al carné de usuaria o usuario de la red pública vasca.
+R: eLiburutegia / RLPE
+
+Q: ¿Cuánto dura, con carácter general, el préstamo de un libro digital en eLiburutegia?
+= 21 días desde que se formaliza el préstamo en la plataforma
+- 7 días desde que se formaliza el préstamo en la plataforma
+- 14 días desde que se formaliza el préstamo en la plataforma
+- 30 días desde que se formaliza el préstamo en la plataforma
+E: El plazo habitual del préstamo digital de libros es de veintiún días.
+R: eLiburutegia, condiciones de préstamo
+
+Q: ¿Cuántos libros digitales pueden tenerse prestados a la vez en eLiburutegia?
+= Hasta 6 libros digitales simultáneamente por persona usuaria
+- Hasta 2 libros digitales simultáneamente por persona usuaria
+- Hasta 4 libros digitales simultáneamente por persona usuaria
+- Hasta 10 libros digitales simultáneamente por persona usuaria
+E: El límite simultáneo establecido es de seis libros digitales.
+R: eLiburutegia, condiciones de préstamo
+
+Q: ¿Qué ocurre cuando vence el préstamo de un libro digital?
+= El acceso se cierra automáticamente sin necesidad de devolverlo
+- Hay que acudir a la biblioteca para cancelar el préstamo digital
+- Se genera siempre una multa diaria hasta borrar el archivo
+- El libro pasa a ser propiedad de la persona que lo prestó
+E: Al cumplirse el plazo, la licencia caduca y el contenido deja de estar disponible.
+R: eLiburutegia, préstamo digital
+
+Q: ¿Qué dos formas de acceso puede ofrecer un contenido de eLiburutegia?
+= Lectura en streaming y descarga para leer sin conexión
+- Solo lectura en sala y préstamo del soporte físico original
+- Envío postal del archivo y recogida en el mostrador local
+- Impresión completa en biblioteca y encuadernación posterior
+E: Según el título y el dispositivo, cabe leer en línea o descargar el contenido.
+R: eLiburutegia, modos de acceso
+
+Q: Además de libros, ¿qué contenidos reúne eLiburutegia?
+= Cine, revistas y prensa, entre otros contenidos digitales
+- Solo novelas y cómics en formato de libro electrónico
+- Únicamente audiolibros grabados en euskera y castellano
+- Exclusivamente documentos administrativos del Gobierno
+E: La plataforma integra varios tipos de contenido cultural digital.
+R: eLiburutegia, catálogo de contenidos
+
+Q: Una usuaria quiere ver una película desde casa con su carné de la RLPE. ¿Dónde debe buscarla?
+= En el apartado de cine de la plataforma eLiburutegia
+- En el catálogo de préstamo interbibliotecario en papel
+- En la hemeroteca física de la biblioteca de su barrio
+- En el tablón de actividades culturales del ayuntamiento
+E: El cine en línea forma parte de los contenidos de eLiburutegia.
+R: eLiburutegia, cine
+
+Q: ¿Para qué sirve la reserva de un título digital prestado en eLiburutegia?
+= Para entrar en lista de espera y recibir aviso al liberarse
+- Para prorrogar automáticamente todos los préstamos activos
+- Para convertir el préstamo digital en préstamo en papel
+- Para bloquear el título e impedir que otros lo consulten
+E: La reserva ordena la espera cuando las licencias están ocupadas.
+R: eLiburutegia, reservas
+
+Q: ¿Qué ventaja tiene la descarga frente al streaming en un libro digital?
+= Permite leer sin conexión durante el plazo del préstamo
+- Amplía el plazo de préstamo hasta completar la lectura
+- Elimina el límite de libros simultáneos de la cuenta
+- Autoriza a copiar y redistribuir el archivo descargado
+E: La descarga facilita la lectura offline, sin cambiar las condiciones del préstamo.
+R: eLiburutegia, descarga
+
+Q: ¿Qué es Euskariana?
+= La Biblioteca Digital de Euskadi, de patrimonio cultural vasco
+- La red de bibliotecas escolares de la Comunidad Autónoma
+- El catálogo comercial de editoriales vascas en activo
+- La plataforma de préstamo de cine de las bibliotecas vascas
+E: Euskariana reúne y difunde el patrimonio cultural vasco digitalizado.
+R: Euskariana, Biblioteca Digital de Euskadi
+
+Q: ¿Cuál es la finalidad principal de Euskariana?
+= Dar acceso en línea al patrimonio cultural vasco digitalizado
+- Prestar novedades editoriales durante veintiún días seguidos
+- Gestionar las reservas de salas de las bibliotecas públicas
+- Vender reproducciones de fondos antiguos a coleccionistas
+E: Su misión es preservar y difundir digitalmente el patrimonio vasco.
+R: Euskariana
+
+Q: ¿Qué tipo de materiales puede encontrarse en Euskariana?
+= Libros, prensa, imágenes y otros fondos patrimoniales vascos
+- Solo películas de estreno disponibles en streaming gratuito
+- Únicamente manuales escolares vigentes de educación primaria
+- Exclusivamente expedientes administrativos recientes en papel
+E: Agrega fondos patrimoniales de distinta naturaleza procedentes de instituciones vascas.
+R: Euskariana, fondos
+
+Q: ¿Qué papel cumple Euskariana respecto a Europeana?
+= Actúa como agregador vasco que aporta contenidos a Europeana
+- Sustituye a Europeana en todos los países de la Unión Europea
+- Financia en exclusiva el funcionamiento anual de Europeana
+- Impide que los fondos vascos aparezcan en Europeana
+E: Euskariana canaliza hacia Europeana los contenidos de instituciones vascas.
+R: Euskariana / Europeana
+
+Q: ¿Qué es un agregador en el contexto de Europeana?
+= Una entidad que reúne contenidos de instituciones y los aporta
+- Un programa que borra los duplicados del catálogo europeo
+- Una sala física donde se guardan los originales digitalizados en la práctica habitual
+- Un sistema de préstamo de libros entre países europeos
+E: El agregador recopila metadatos de proveedores y los transfiere a Europeana.
+R: Europeana, agregadores
+
+Q: ¿Qué es Europeana?
+= La plataforma europea de patrimonio cultural digitalizado
+- La red vasca de lectura pública en bibliotecas municipales
+- El servicio de préstamo digital de libros de Euskadi
+- La agencia europea de ISBN para publicaciones digitales
+E: Europeana da acceso a millones de objetos culturales digitalizados de Europa.
+R: Europeana
+
+Q: ¿Qué instituciones aportan contenidos a Europeana?
+= Bibliotecas, museos, archivos y otras instituciones culturales
+- Solo editoriales comerciales con venta en línea en Europa
+- Únicamente universidades con campus en varios países europeos según el caso concreto
+- Exclusivamente ministerios de cultura de los Estados miembros
+E: Proveen contenidos instituciones culturales de todo tipo de los países europeos.
+R: Europeana, proveedores de datos
+
+Q: ¿Qué diferencia básica hay entre eLiburutegia y Euskariana?
+= Una presta contenidos digitales y la otra difunde patrimonio
+- Una es solo en euskera y la otra solo en castellano siempre en términos generales
+- Una exige carné de pago y la otra exige carné gratuito
+- Una es municipal de Getxo y la otra es estatal española
+E: eLiburutegia es préstamo digital; Euskariana, biblioteca patrimonial digital.
+R: eLiburutegia / Euskariana
+
+Q: Una investigadora busca una fotografía antigua de Getxo digitalizada. ¿Qué recurso es más adecuado de inicio?
+= Euskariana, por su fondo patrimonial vasco digitalizado
+- eLiburutegia, por su préstamo de libros de veintiún días
+- El apartado de cine en streaming de la red de lectura
+- La prensa diaria digital disponible para personas usuarias
+E: El patrimonio fotográfico vasco digitalizado se localiza vía Euskariana.
+R: Euskariana, patrimonio fotográfico
+
+Q: ¿Qué aportan los metadatos en Europeana y Euskariana?
+= Describen cada objeto y permiten buscarlo y recuperarlo
+- Sustituyen al objeto digital y hacen innecesaria su copia
+- Fijan el precio de venta de cada reproducción patrimonial
+- Limitan el acceso a personal investigador acreditado
+E: Título, autor, fecha o materia facilitan la búsqueda y la interoperabilidad.
+R: Europeana, metadatos

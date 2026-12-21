@@ -1,0 +1,119 @@
+Q ¿Qué norma estatal regula la lectura, el libro y las bibliotecas?
+= La Ley 10/2007, de 22 de junio, vigente
+- La Ley 11/2007, de 26 de octubre, vasca
+- La Ley 16/1985, del Patrimonio Histórico
+- La Ley 23/2011, de depósito legal estatal
+E La Ley 10/2007 es la norma estatal básica sobre lectura, libro y bibliotecas.
+R Ley 10/2007, de 22 de junio
+
+Q ¿Qué es el Sistema Español de Bibliotecas?
+= El conjunto coordinado de bibliotecas y servicios
+- Una única biblioteca nacional con muchas sedes provinciales
+- La red exclusiva de bibliotecas universitarias
+- El catálogo comercial de editoriales españolas
+E Integra bibliotecas y servicios de las distintas administraciones mediante coordinación y cooperación.
+R Ley 10/2007, arts. 13 y 14
+
+Q ¿Qué órgano canaliza la cooperación entre administraciones bibliotecarias?
+= El Consejo de Cooperación Bibliotecaria estatal
+- El Consejo Asesor de Bibliotecas de Euskadi
+- La Junta de Coordinación de Publicaciones Oficiales
+- La Agencia Española del ISBN y del ISSN
+E El Consejo de Cooperación Bibliotecaria reúne a Estado, comunidades autónomas y otras administraciones.
+R Ley 10/2007, art. 15
+
+Q ¿Qué son las Bibliotecas Públicas del Estado (BPE)?
+= Bibliotecas de titularidad estatal gestionadas por CC. AA.
+- Bibliotecas municipales gestionadas por los ayuntamientos locales
+- Bibliotecas universitarias gestionadas por rectorados
+- Bibliotecas escolares gestionadas por centros docentes
+E Son de titularidad estatal y su gestión corresponde, en general, a las comunidades autónomas.
+R Ley 10/2007; RD 582/1989
+
+Q ¿Qué permite consultar el Catálogo Colectivo de Bibliotecas Públicas (CCBIP)?
+= Fondos de BPE y redes autonómicas participantes
+- Fondos privados de librerías y editoriales varias
+- Solo fondos de la Biblioteca Nacional de España
+- Solo fondos digitales de préstamo por internet
+E El CCBIP reúne catálogos de las BPE y de redes de bibliotecas públicas autonómicas.
+R Ministerio de Cultura: CCBIP
+
+Q ¿Qué es REBECA en el ámbito bibliotecario español?
+= Registros bibliográficos para bibliotecas públicas
+- Red estatal de bibliotecas escolares y centros docentes
+- Registro de editoriales y librerías del Estado
+- Repositorio de tesis doctorales universitarias
+E REBECA es un proyecto de catalogación cooperativa entre el Ministerio y las comunidades autónomas.
+R Ministerio de Cultura: REBECA
+
+Q ¿Qué servicio cooperativo responde consultas de referencia en línea?
+= Pregunte, las bibliotecas responden, en línea
+- eBiblio, préstamo digital de libros y prensa
+- REBECA, registros bibliográficos cooperativos
+- El CCBIP, catálogo colectivo de fondos públicos
+E Es un servicio gratuito de referencia atendido cooperativamente por bibliotecas públicas españolas.
+R Ministerio de Cultura: servicios cooperativos
+
+Q ¿Qué es eBiblio en el conjunto de servicios estatales?
+= Préstamo en línea de contenidos digitales públicos
+- Catálogo colectivo de bibliotecas públicas de todo el Estado
+- Servicio de referencia cooperativa por internet
+- Directorio de bibliotecas españolas actualizado
+E eBiblio ofrece préstamo digital gratuito coordinado con las comunidades autónomas.
+R Ministerio de Cultura: eBiblio
+
+Q ¿Cuál es la biblioteca cabecera del Sistema Bibliotecario de Euskadi?
+= La Biblioteca de Euskadi, según la ley vasca
+- La Biblioteca Foral de Bizkaia, en Bilbao
+- La Biblioteca Municipal de Getxo, en Romo
+- La Biblioteca Nacional de España, en Madrid
+E La Ley 11/2007 configura la Biblioteca de Euskadi como cabecera del sistema vasco.
+R Ley 11/2007, de 26 de octubre
+
+Q ¿Quién gestiona el servicio de bibliotecas municipales de Getxo?
+= Getxo Kultura, organismo autónomo municipal
+- Getxo Kirolak, organismo autónomo deportivo
+- La Diputación Foral de Bizkaia, directamente
+- El Gobierno Vasco, mediante su red departamental
+E Getxo Kultura se encarga de la gestión del servicio de bibliotecas, entre otros servicios culturales.
+R Ayuntamiento de Getxo: organismos autónomos
+
+Q ¿Qué carácter tiene Getxo Kultura dentro del Ayuntamiento de Getxo?
+= Organismo autónomo de programación cultural local
+- Sociedad mercantil privada de capital extranjero
+- Departamento del Gobierno Vasco en Bizkaia
+- Fundación estatal dependiente del Ministerio
+E Es el organismo autónomo municipal dedicado a la cultura y el ocio en Getxo.
+R Ayuntamiento de Getxo: Getxo Kultura
+
+Q Además de bibliotecas, ¿qué otro servicio gestiona Getxo Kultura?
+= El euskaltegi municipal y locales culturales
+- El polideportivo municipal y sus piscinas
+- La residencia municipal de personas mayores
+- La escuela municipal de música Andrés Isasi
+E Getxo Kultura gestiona también el euskaltegi municipal y diversos locales de uso público.
+R Ayuntamiento de Getxo: organismos autónomos
+
+Q ¿Cómo se describen las Bibliotecas de Getxo en su presentación oficial?
+= Centros vivos de encuentro, lectura y actividades
+- Depósitos cerrados de consulta solo investigadora
+- Salas de estudio sin préstamo ni actividades
+- Archivos históricos de documentación municipal
+E Se presentan como centros dinámicos de encuentro y conocimiento, más allá del préstamo.
+R Getxo Kultura: Bibliotecas de Getxo
+
+Q ¿Qué actividades de animación a la lectura citan las Bibliotecas de Getxo?
+= Feria del Libro, cuentacuentos y presentaciones
+- Torneos deportivos, regatas y carreras populares
+- Cursos de cocina, jardinería y bricolaje casero
+- Exámenes oficiales de idiomas y de conducir
+E Su programa incluye Feria del Libro, cuentacuentos, charlas y presentaciones literarias.
+R Getxo Kultura: Bibliotecas de Getxo
+
+Q ¿Por qué cooperan las redes bibliotecarias entre sí?
+= Para compartir catálogos, fondos y servicios comunes
+- Para cobrar por servicios básicos antes gratuitos
+- Para cerrar las bibliotecas pequeñas de cada municipio vasco
+- Para unificar horarios sin atender cada localidad
+E La cooperación permite catálogos colectivos, préstamo interbibliotecario y servicios compartidos.
+R Ley 10/2007, art. 14; Ley 11/2007, art. 6

@@ -1,0 +1,47 @@
+Q ¿Qué identifica el NIPO en el ámbito de la Administración General del Estado?
+= Las publicaciones oficiales de esa Administración
+- Las publicaciones seriadas de cualquier editorial
+- Las partituras musicales editadas en todo el país
+- Los objetos digitales accesibles mediante internet
+E El Número de Identificación de las Publicaciones Oficiales controla las publicaciones de la AGE y sus organismos.
+R RD 118/2001 y Orden PRE/2418/2015
+
+Q ¿Cuál es la estructura habitual del NIPO?
+= Nueve dígitos en cuatro bloques con guiones
+- Trece dígitos con prefijo 978 o 979 inicial
+- Ocho dígitos en dos grupos de cuatro cifras
+- Prefijo y sufijo separados por una barra oblicua
+E El NIPO se compone de organismo, año, número currens y dígito de control: 3-2-3-1 dígitos.
+R Orden PRE/2418/2015, de 6 de noviembre
+
+Q ¿Qué identificador corresponde a una monografía o libro?
+= El ISBN, de trece dígitos desde 2007
+- El ISSN, de ocho dígitos con control
+- El ISMN, para música impresa o partituras
+- El ISRC, para grabaciones sonoras musicales
+E El ISBN identifica cada edición y formato de una publicación monográfica.
+R Ley 10/2007, art. 8; RD 2063/2008
+
+Q ¿Qué identificador corresponde a una publicación seriada?
+= El ISSN, de ocho dígitos en dos grupos
+- El ISBN, de trece dígitos desde 2007
+- El DOI, con prefijo y sufijo separados
+- El NIPO, propio de publicaciones oficiales
+E El ISSN identifica revistas, periódicos y demás recursos continuados; su control puede ser X.
+R Ley 10/2007, art. 8; ISO 3297
+
+Q ¿Qué identificador se usa para la música impresa o partituras?
+= El ISMN, con prefijo 979-0 desde 2008
+- El ISAN, para obras audiovisuales diversas
+- El ISRC, para grabaciones sonoras musicales
+- El ISSN, para publicaciones seriadas varias
+E El ISMN es el número internacional normalizado para la música impresa.
+R ISO 10957: ISMN
+
+Q ¿Qué caracteriza al DOI frente a una URL ordinaria?
+= Identifica el objeto digital de forma persistente
+- Indica solo la ubicación temporal del recurso
+- Sustituye al ISBN en todos los libros impresos
+- Se asigna solo a publicaciones oficiales estatales
+E El DOI identifica el objeto mismo y se resuelve aunque cambie su ubicación en la red.
+R ISO 26324: DOI

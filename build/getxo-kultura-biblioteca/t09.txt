@@ -1,0 +1,63 @@
+Q El OPAC es, en una biblioteca pública:
+= El catálogo de acceso público en línea
+- El registro interno de adquisiciones
+- El sistema de gestión de sanciones
+- El inventario anual completo de la colección
+E Permite al público consultar los fondos y, según el sistema, gestionar reservas y renovaciones.
+R Directrices IFLA/UNESCO de biblioteca pública, cap. 3; práctica OPAC.
+
+Q En un registro del OPAC, la signatura topográfica indica:
+- El precio de adquisición del ejemplar
+= La ubicación física en la estantería
+- La fecha de devolución del préstamo
+- El número de reservas pendientes
+E La signatura ordena el ejemplar en el libre acceso y permite localizarlo.
+R Catalogación y ordenación en libre acceso, CDU/signatura.
+
+Q Buscar en el OPAC por materia suele apoyarse en:
+- El código de barras del ejemplar
+= Encabezamientos o descriptores temáticos
+- El número de registro de entrada
+- La fecha de alta de la persona socia en la red
+E Los puntos de acceso temáticos agrupan obras sobre un mismo asunto.
+R Encabezamientos de materia y recuperación en OPAC.
+
+Q Un catálogo colectivo permite, frente a uno local:
+- Consultar solo fondos de una sucursal
+= Localizar fondos de varias bibliotecas
+- Renovar préstamos sin identificación personal alguna
+- Acceder sin carné a libros digitales
+E Reúne registros de distintas bibliotecas y facilita préstamo interbibliotecario.
+R Ley 11/2007 de Bibliotecas de Euskadi, art. 9.
+
+Q En el OPAC, el estado «en préstamo» de un ejemplar significa que:
+- Está reservado para uso en sala
+- Está retirado temporalmente por mal estado físico
+= Está prestado y no está en estantería
+- Está en proceso de catalogación
+E El ejemplar está fuera y puede reservarse si el reglamento lo permite.
+R Gestión de circulación en sistemas integrados de biblioteca.
+
+Q La búsqueda avanzada en el OPAC se distingue de la simple porque:
+- No requiere conexión a internet
+= Combina campos con operadores booleanos
+- Muestra solo novedades del mes
+- Ordena siempre los resultados por fecha de edición
+E Permite cruzar autor, título, materia o fecha con AND, OR y NOT.
+R Recuperación de información en OPAC, búsqueda avanzada.
+
+Q Si el OPAC no localiza un título por su título exacto, conviene:
+- Dar por inexistente el documento
+= Probar autor, materia o palabras clave
+- Buscar solo en la sala de referencia y consulta
+- Pedir directamente su adquisición
+E Variantes de título, subtítulo o transliteración pueden impedir el acierto exacto.
+R Estrategias de búsqueda en catálogos en línea.
+
+Q El ISBN en el registro bibliográfico identifica:
+= Una edición concreta de una obra
+- Un ejemplar concreto de la biblioteca
+- Una colección completa de volúmenes
+- Una persona autora de forma única
+E Cada edición y formato recibe su propio ISBN; el ejemplar lleva código propio.
+R Norma ISBN, identificación de ediciones.

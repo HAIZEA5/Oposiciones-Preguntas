@@ -1,0 +1,143 @@
+Q Según el Real Decreto Legislativo 1/2013, la accesibilidad universal es:
+- Una mejora opcional de los edificios de nueva construcción
+= La condición que deben cumplir entornos, bienes y servicios
+- Un servicio especial prestado solo a petición individual
+- Una norma aplicable únicamente al transporte público urbano
+E Debe permitir que todas las personas accedan, comprendan y utilicen entornos y servicios con autonomía.
+R Real Decreto Legislativo 1/2013, Ley General de derechos de las personas con discapacidad, art. 2
+
+Q ¿Qué son los ajustes razonables en un servicio bibliotecario?
+= Adaptaciones necesarias y adecuadas en un caso concreto
+- Descuentos en actividades para personas con discapacidad
+- Cambios de horario aplicables a toda la población
+- Obras generales de reforma del edificio completo
+E Son modificaciones concretas que no imponen una carga desproporcionada y garantizan igualdad de uso.
+R Real Decreto Legislativo 1/2013, art. 2; Convención ONU sobre discapacidad
+
+Q El diseño universal o diseño para todas las personas busca:
+- Reducir el número de personas que usan la biblioteca
+- Aplicarse solo a páginas web y aplicaciones móviles
+- Crear espacios separados para cada tipo de discapacidad existente
+= Que productos y entornos sean utilizables sin adaptación especial
+E Diseñar desde el inicio para la diversidad evita adaptaciones posteriores y segregación.
+R Real Decreto Legislativo 1/2013, art. 2
+
+Q Una barrera de comunicación en la biblioteca sería:
+- Un bucle magnético en la sala de actividades
+- Un mostrador con una zona baja de atención al público
+= Información solo en letra pequeña y sin alternativas
+- Señalización con pictogramas y contraste suficiente
+E La información inaccesible impide comprender servicios y orientarse en el espacio.
+R Accesibilidad en la comunicación; Real Decreto Legislativo 1/2013
+
+Q La lectura fácil se caracteriza por:
+- Reducir los textos a una sola página ilustrada para público infantil
+= Usar lenguaje claro, frases cortas y diseño legible
+- Emplear letra pequeña para ahorrar papel impreso
+- Eliminar las imágenes de todos los documentos
+E Facilita la comprensión a personas con dificultades lectoras o discapacidad intelectual, entre otras.
+R Norma UNE 153101:2018 EX, Lectura Fácil
+
+Q ¿Qué formato permite leer a muchas personas ciegas de forma autónoma?
+= El braille y los textos digitales accesibles
+- El cartel con pictogramas de colores
+- La revista impresa en papel satinado
+- El libro impreso en letra grande y buen contraste
+E El braille y el texto digital compatible con lector de pantalla permiten lectura autónoma.
+R ONCE; accesibilidad a la lectura para personas ciegas
+
+Q Los audiolibros en la biblioteca benefician especialmente a:
+- Únicamente a estudiantes de música y sonido
+- Solo a quienes no disponen de carné bibliotecario
+- Solo a personas que ya leen con gran velocidad en sala de lectura
+= Personas ciegas, con baja visión o dificultades lectoras
+E El audio es una vía de acceso a la lectura para perfiles diversos, también en movilidad.
+R Servicios bibliotecarios accesibles; formatos alternativos de lectura
+
+Q Para una actividad con personas sordas signantes, el recurso adecuado es:
+- Colocar a las personas al fondo de la sala
+- Subir el volumen de la megafonía de la sala de actos municipal
+= Intérprete de lengua de signos y buena visibilidad
+- Entregar solo un resumen escrito al finalizar
+E La lengua de signos es la lengua natural de muchas personas sordas y requiere interpretación visible.
+R Ley 27/2007, de reconocimiento de las lenguas de signos españolas
+
+Q El bucle magnético en una sala de actos sirve para:
+- Amplificar el sonido para todo el vecindario cercano a la biblioteca
+= Transmitir el audio directamente a audífonos compatibles
+- Grabar las actividades para subirlas a internet
+- Reducir el ruido de la calle en la sala
+E Mejora la audición de personas con audífono o implante en posición T, sin ruido ambiente.
+R Accesibilidad auditiva en espacios culturales
+
+Q Una web bibliotecaria accesible debe cumplir, como referencia técnica:
+= Las pautas WCAG de accesibilidad de contenidos web
+- Únicamente la normativa de protección de datos
+- Solo requisitos de velocidad de carga de páginas
+- Solo criterios de diseño visual y color corporativo
+E Las WCAG establecen criterios perceptibles, operables, comprensibles y robustos para contenidos web.
+R Real Decreto 1112/2018, accesibilidad de sitios web del sector público; WCAG
+
+Q La señalización accesible de una biblioteca debe ser:
+- Colocada únicamente en la entrada principal del edificio
+- Cambiante cada semana para llamar la atención
+- Solo visual, con textos largos y letra pequeña
+= Clara, con contraste, pictogramas y ubicación coherente
+E La señalética comprensible ayuda a orientarse a personas con discapacidad cognitiva, visual o sensorial.
+R Accesibilidad cognitiva y señalización en edificios públicos
+
+Q En el mostrador de atención, una medida de accesibilidad física es:
+- Colocar el timbre fuera del alcance del público
+- Elevar el mostrador para atender de pie siempre
+= Disponer de una zona baja para silla de ruedas
+- Retirar las sillas de la zona de espera general
+E La zona rebajada permite atender a personas en silla de ruedas o de baja estatura en igualdad.
+R Decreto 68/2000, normas técnicas de accesibilidad en Euskadi
+
+Q Los pasillos entre estanterías deben permitir:
+- Solo el paso de una persona de pie sin libros
+= El giro y paso de una silla de ruedas
+- Almacenar cajas de documentos en el suelo
+- Colocar expositores que estrechen el recorrido
+E La anchura libre suficiente garantiza circulación autónoma y seguridad en la sala.
+R Decreto 68/2000; Ley 20/1997, de promoción de la accesibilidad en Euskadi
+
+Q Respecto a los perros de asistencia en la biblioteca:
+= Pueden acompañar a la persona a la que asisten
+- Solo pueden entrar si no hay otras personas
+- Deben llevarse en brazos dentro de las salas
+- Deben permanecer fuera del edificio en todo caso
+E Los perros de asistencia tienen derecho de acceso a espacios públicos acompañando a su persona usuaria.
+R Real Decreto Legislativo 1/2013; normativa de perros de asistencia
+
+Q Al atender a una persona con discapacidad intelectual, conviene:
+- Usar tecnicismos para que aprenda vocabulario nuevo
+- Dar todas las instrucciones de una sola vez y rápido
+- Hablar solo con la persona que la acompaña durante toda la visita
+= Dirigirse a ella con lenguaje claro y tiempo suficiente
+E La comunicación clara y el trato directo respetan su autonomía y facilitan la comprensión.
+R Accesibilidad cognitiva; trato adecuado a personas con discapacidad
+
+Q ¿Qué ley vasca regula la promoción de la accesibilidad?
+- La Ley 10/2007, de la lectura, del libro y las bibliotecas
+- La Ley 11/2007, de Bibliotecas de Euskadi
+= La Ley 20/1997, de promoción de la accesibilidad
+- La Ley 4/2005, para la igualdad de mujeres y hombres
+E La Ley 20/1997 y su desarrollo técnico regulan la accesibilidad en el ámbito vasco.
+R Ley 20/1997, de 4 de diciembre, de promoción de la accesibilidad
+
+Q La Convención de la ONU sobre derechos de las personas con discapacidad fue aprobada en:
+- El año 1997, en la ciudad de Madrid, España
+= El año 2006, en la ciudad de Nueva York
+- El año 2013, en la ciudad de Bruselas
+- El año 1982, en la ciudad de Ginebra
+E Se aprobó en 2006 y España la ratificó en 2007, incorporándola a su ordenamiento.
+R Convención sobre los derechos de las personas con discapacidad (ONU, 2006)
+
+Q Si una persona usuaria solicita un formato accesible no disponible, procede:
+= Buscarlo en la red o valorar su adquisición
+- Pedirle que se conforme con el formato impreso
+- Derivarla a una librería comercial de la zona
+- Negarse sin ofrecer ninguna alternativa posible
+E La cooperación bibliotecaria y la compra de formatos accesibles forman parte del servicio inclusivo.
+R Real Decreto Legislativo 1/2013; cooperación bibliotecaria
