@@ -1,0 +1,63 @@
+Q En la CDU, ¿qué materia recoge la clase principal 3?
+= Ciencias sociales, derecho, economía y educación
+- Filosofía, psicología, lógica y ética aplicada
+- Matemáticas, física, química y ciencias naturales
+- Bellas artes, juegos, espectáculos y deportes
+E La clase 3 agrupa las ciencias sociales, incluidas política, economía, derecho y educación.
+R CDU (UNE 50001): tablas principales
+
+Q En la CDU, ¿qué ocurre actualmente con la clase principal 4?
+= Está vacante y disponible para usos futuros
+- Recoge lengua, lingüística y literatura general
+- Recoge geografía, biografías e historia general
+- Está reservada a religión, teología y mitología
+E La clase 4 quedó vacante tras reorganizar sus contenidos en otras clases, sobre todo la 8.
+R CDU (UNE 50001): tablas principales
+
+Q En una notación CDU, ¿qué indica el signo de dos puntos (:)?
+= Relación entre dos materias o conceptos dados
+- Adición de dos materias no consecutivas entre sí
+- Extensión entre números consecutivos de una serie
+- Lengua en la que está redactado el documento
+E Los dos puntos expresan relación entre temas y restringen el alcance de ambos conceptos.
+R CDU: signos auxiliares comunes
+
+Q En la CDU, ¿qué auxiliar se expresa con el signo igual (=)?
+= La lengua del documento que se clasifica
+- El lugar al que se refiere el documento
+- La forma física o género del documento
+- El tiempo o época tratada en el documento
+E El auxiliar común de lengua se introduce con = seguido de la notación de la lengua.
+R CDU: auxiliares comunes independientes
+
+Q ¿Cuál es la finalidad principal de un encabezamiento de materia?
+= Agrupar por tema los documentos de un asunto
+- Indicar el precio de venta de cada documento
+- Señalar la estantería exacta de cada ejemplar
+- Resumir el argumento completo de cada obra
+E El encabezamiento permite recuperar conjuntamente los documentos que tratan un mismo tema.
+R Encabezamientos de materia: función
+
+Q ¿Qué rasgo debe tener un buen encabezamiento de materia?
+= Ser específico, uniforme y de uso controlado
+- Ser libre, variable y distinto en cada ficha
+- Ser muy largo y repetir el título completo
+- Ser ambiguo para abarcar temas muy dispares
+E La uniformidad y el control evitan dispersar un mismo tema bajo formas diferentes.
+R Lenguajes documentales: encabezamientos de materia
+
+Q ¿Para qué sirve el control de autoridades en un catálogo?
+= Unificar la forma autorizada de cada acceso
+- Cobrar las sanciones de préstamo a lectores
+- Ordenar físicamente los libros por tamaño
+- Decidir el presupuesto anual de adquisiciones
+E Las autoridades fijan la forma preferida de nombres, entidades y materias y sus variantes.
+R Control de autoridades bibliográficas
+
+Q En un registro de autoridad, ¿qué son las referencias de véase?
+= Remisiones desde formas no autorizadas a la válida
+- Notas sobre el estado físico de cada ejemplar
+- Enlaces al texto completo del documento citado
+- Datos de préstamo y devolución de cada copia
+E Las referencias de véase conducen desde variantes o sinónimos a la forma autorizada.
+R Registros de autoridad: referencias

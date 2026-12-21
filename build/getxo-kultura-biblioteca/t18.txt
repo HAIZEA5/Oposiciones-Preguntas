@@ -1,0 +1,119 @@
+Q ¿En qué año y con qué ley se crea la Red de Lectura Pública de Euskadi?
+= En 2007, con la Ley 11/2007 de Bibliotecas
+- En 2007, con la Ley 10/2007 de la Lectura
+- En 1985, con la Ley del Patrimonio Histórico
+- En 2011, con la Ley de depósito legal vigente
+E La RLPE se crea en 2007 por la Ley 11/2007, de 26 de octubre, de Bibliotecas de Euskadi.
+R Ley 11/2007; Euskadi.eus: RLPE
+
+Q ¿Cuáles son servicios básicos de las bibliotecas de la RLPE según la ley?
+= Lectura en sala, préstamo, internet y formación
+- Venta de libros, reprografía y alquiler de salas
+- Custodia de archivos, notaría y registro civil
+- Transporte escolar, comedor y actividades deportivas
+E El art. 17 incluye lectura y consulta, información, préstamo individual e interbibliotecario, internet y formación.
+R Ley 11/2007, art. 17
+
+Q ¿Qué servicios de la RLPE son gratuitos según la Ley 11/2007?
+= Consulta de referencia y préstamo individual
+- Reprografía, bases de datos y préstamo interbibliotecario
+- Fotocopias, impresiones y acceso a bases de datos
+- Alquiler de salas, cursos y venta de publicaciones
+E La consulta de obras de referencia y el préstamo individual son gratuitos.
+R Ley 11/2007, art. 12
+
+Q ¿Qué servicios pueden implicar un coste singularizado en la RLPE?
+= Reprografía, préstamo interbibliotecario y bases de datos
+- Lectura en sala, consulta y préstamo individual
+- Información general, orientación y formación básica
+- Acceso a la sala, consulta del catálogo y Wi-Fi
+E El art. 14.2 exceptúa de la gratuidad los servicios con coste singularizado citados.
+R Ley 11/2007, art. 14.2
+
+Q ¿Qué es el catálogo colectivo de la RLPE?
+= Base común con fondos de bibliotecas participantes
+- Listado impreso de novedades recientes de una biblioteca
+- Inventario interno de mobiliario y equipamiento
+- Registro de personas usuarias sancionadas antes
+E Recoge los fondos de las bibliotecas municipales participantes en la red en línea.
+R Euskadi.eus: catálogo de la RLPE
+
+Q ¿Qué sistema de gestión sostiene el catálogo colectivo de la RLPE?
+= Absysnet, aplicación de gestión bibliotecaria en red
+- Koha, aplicación libre de gestión bibliotecaria integral
+- Symphony, aplicación de gestión de grandes redes
+- Millennium, aplicación de gestión universitaria
+E La RLPE funciona en línea sobre Absysnet, con catalogación cooperativa y políticas comunes.
+R RLPE: Absysnet y catalogación cooperativa
+
+Q ¿Qué permite saber el OPAC de la RLPE sobre un ejemplar concreto?
+= Dónde está, si es prestable y cuándo vuelve
+- Quién lo tiene prestado ahora y dónde vive actualmente
+- Cuánto costó y qué proveedor lo suministró
+- Qué nota le han dado las personas lectoras
+E El OPAC muestra biblioteca, disponibilidad para préstamo y fecha de devolución si está prestado.
+R Euskadi.eus: guía de servicios RLPE
+
+Q ¿Qué ventaja principal aporta el carné único de la RLPE?
+= Usar el préstamo en todas las bibliotecas de la red
+- Entrar gratis en museos y teatros de Euskadi
+- Viajar gratis en transporte público de Bizkaia
+- Acceder a bibliotecas universitarias de todo el Estado
+E Un mismo carné da acceso a fondos y servicios de las bibliotecas integradas en el catálogo.
+R Euskadi.eus: carné único RLPE
+
+Q ¿Dónde se solicita el carné único de la RLPE?
+= En cualquiera de las bibliotecas participantes
+- Solo en la Biblioteca de Euskadi, en Vitoria
+- Solo en el Ayuntamiento del municipio propio
+- Solo por correo postal al Gobierno Vasco
+E Basta acudir a una biblioteca participante; también puede llevarse el impreso cumplimentado.
+R Euskadi.eus: carné único RLPE
+
+Q ¿Qué se asigna a la persona usuaria al entregarle el carné de la RLPE?
+= Una contraseña para operar desde el OPAC
+- Una cuenta bancaria para pagar las sanciones
+- Un número de socio distinto por biblioteca
+- Una clave para entrar en eBiblio estatal
+E Con carné y contraseña puede consultar préstamos y hacer reservas y renovaciones en línea.
+R Euskadi.eus: guía de servicios RLPE
+
+Q ¿Qué transacciones permite el OPAC de la RLPE a la persona usuaria?
+= Consultar préstamos, renovarlos y reservar documentos
+- Pagar impuestos municipales, multas de tráfico y tasas varias
+- Inscribirse en oposiciones y cursos municipales
+- Comprar libros, discos y películas de la red
+E El catálogo en línea permite ver el estado de los préstamos, renovarlos y reservar.
+R Euskadi.eus: OPAC de la RLPE
+
+Q ¿Cuándo no puede renovarse un préstamo desde el OPAC?
+= Cuando el documento está reservado por otra persona
+- Cuando el documento es un libro de narrativa contemporánea
+- Cuando el préstamo se hizo en otra biblioteca
+- Cuando quedan varios días para su devolución
+E Si hay reserva de otra persona, la renovación queda bloqueada para atender la espera.
+R Normas de préstamo RLPE y de Getxo
+
+Q ¿Qué es eLiburutegia dentro de la RLPE?
+= Plataforma digital de lectura de la red vasca
+- Catálogo colectivo impreso de la red vasca
+- Servicio de préstamo entre bibliotecas vascas
+- Directorio de bibliotecas municipales vascas
+E eLiburutegia es la plataforma de contenidos digitales de las bibliotecas de la RLPE.
+R Euskadi.eus: eLiburutegia
+
+Q ¿Qué requisito básico exige eLiburutegia para usar el servicio?
+= Ser socio o socia de una biblioteca de la red
+- Tener carné de una biblioteca universitaria
+- Estar empadronado en Vitoria-Gasteiz capital
+- Pagar una suscripción mensual a la plataforma
+E Se accede con el carné de la RLPE, conexión a internet y un dispositivo compatible.
+R Euskadi.eus: eLiburutegia
+
+Q ¿Cuál es la duración y límite del préstamo de libros en eLiburutegia?
+= Veintiún días y hasta seis libros a la vez
+- Catorce días y hasta tres libros a la vez
+- Treinta días y hasta diez libros a la vez
+- Siete días y hasta dos libros a la vez
+E Los libros digitales se prestan 21 días, con un máximo de seis simultáneos.
+R Euskadi.eus: normas de eLiburutegia

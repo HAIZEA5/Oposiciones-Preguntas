@@ -1,0 +1,79 @@
+Q En la Red de Lectura Pública de Euskadi, AbsysNet sirve principalmente para:
+- Sustituir por completo al personal de atención al público
+= Gestionar catálogo, préstamos, usuarios y adquisiciones
+- Controlar únicamente el acceso físico a las salas
+- Diseñar el mobiliario y la señalización del edificio
+E AbsysNet es el sistema integrado de gestión bibliotecaria usado en la red vasca.
+R AbsysNet; Red de Lectura Pública de Euskadi
+
+Q ¿Qué tecnología se usa en muchas bibliotecas para autopréstamo e inventario rápido?
+= La identificación por radiofrecuencia, RFID
+- La firma electrónica de la persona usuaria
+- El reconocimiento facial de las personas lectoras
+- El código de barras impreso en el carné
+E Las etiquetas RFID permiten leer varios documentos a la vez y agilizar préstamo e inventario.
+R Tecnología RFID en bibliotecas públicas
+
+Q El catálogo en línea de acceso público se conoce por las siglas:
+- MARC, formato de intercambio de registros
+- ISBN, número internacional normalizado del libro
+- SIGB, sistema integrado de gestión bibliotecaria
+= OPAC, catálogo en línea de acceso público
+E El OPAC es la interfaz pública de consulta del catálogo para las personas usuarias.
+R Catálogos en línea; OPAC
+
+Q ¿Qué ventaja aporta el wifi gratuito en una biblioteca municipal?
+- Permite prescindir de normas de uso de la sala
+- Sustituye la necesidad de disponer de colección impresa en sala
+= Facilita acceso a internet y a recursos digitales propios
+- Elimina la necesidad de personal de apoyo informático
+E El acceso a la red es hoy un servicio básico de inclusión digital en la biblioteca pública.
+R Manifiesto IFLA/UNESCO de la biblioteca pública; acceso a internet
+
+Q Ante un ordenador público bloqueado con datos de otra persona, el personal debe:
+- Revisar los documentos personales antes de cerrarlos
+= Cerrar la sesión sin acceder a contenidos ajenos
+- Dejarlo abierto por si la persona regresa luego
+- Copiar los archivos para localizar a su titular
+E Debe protegerse la privacidad y restablecer el equipo para la siguiente persona usuaria.
+R Protección de datos; Reglamento (UE) 2016/679
+
+Q Una contraseña segura para cuentas del personal bibliotecario debe ser:
+= Larga, única y no reutilizada en otros servicios
+- El nombre de la biblioteca seguido del año
+- La misma para todo el equipo de la sala
+- La fecha de nacimiento de la persona trabajadora
+E Las contraseñas únicas y robustas, con doble factor si es posible, reducen accesos no autorizados.
+R INCIBE, recomendaciones de contraseñas seguras
+
+Q El préstamo de libros electrónicos en una red pública vasca se apoya en plataformas como:
+- El tablón de anuncios de la entrada principal
+- La hemeroteca de prensa diaria en papel
+- El catálogo impreso de novedades de la biblioteca
+= eLiburutegia, la biblioteca digital de Euskadi
+E eLiburutegia ofrece préstamo digital de libros, audiolibros y revistas en la red vasca.
+R eLiburutegia, Servicio de Bibliotecas del Gobierno Vasco
+
+Q ¿Qué uso adecuado tienen el blog y las redes sociales de la biblioteca?
+- Publicar datos de préstamo de personas usuarias identificadas
+- Sustituir el catálogo en línea y el servicio de préstamo
+= Difundir actividades, novedades y servicios a la comunidad
+- Vender fondos expurgados sin control administrativo alguno
+E Son canales de comunicación y difusión, siempre respetando la privacidad de las personas usuarias.
+R TIC en la biblioteca municipal; comunicación digital
+
+Q Al ayudar a una persona mayor con un trámite en línea, el personal debe:
+- Pedirle sus claves y realizar el trámite en su nombre
+= Guiarla paso a paso sin quedarse con sus credenciales
+- Guardar una copia de su contraseña en un papel
+- Acceder después a su cuenta para comprobar el resultado
+E El apoyo digital debe fomentar autonomía y nunca retener credenciales personales.
+R Inclusión digital; protección de datos personales
+
+Q ¿Qué aplicación de Microsoft Office sirve para hojas de cálculo?
+= Excel, para trabajar con tablas, datos y fórmulas
+- Word, para elaborar documentos de texto extensos
+- PowerPoint, para preparar presentaciones con diapositivas
+- Outlook, para gestionar correo y calendarios personales
+E Excel es la aplicación de hoja de cálculo del paquete Microsoft Office.
+R Microsoft Office; aplicaciones ofimáticas

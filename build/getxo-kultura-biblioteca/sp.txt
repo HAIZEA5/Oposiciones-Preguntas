@@ -1,0 +1,159 @@
+Q: Una usuaria de Getxo quiere llevarse un libro que está prestado. ¿Qué le ofreces primero?
+= Reservarlo y avisarle cuando se devuelva el ejemplar
+- Darle los datos de quien lo tiene para que lo pida
+- Retirar el préstamo a la otra persona de inmediato
+- Decirle que vuelva cada día a comprobar la estantería
+E: La reserva ordena la espera sin vulnerar datos de terceros.
+R: Supuesto: préstamo y reservas RLPE
+
+Q: Un usuario devuelve un libro con la cubierta rota y afirma que ya estaba así. ¿Qué haces?
+= Revisar el ejemplar, anotar el daño y aplicar la normativa
+- Cobrarle el libro sin comprobar su estado anterior
+- Dejarlo en la estantería sin registrar incidencia alguna
+- Acusarle en voz alta delante del resto de público
+E: Se comprueba, se documenta y se actúa según el reglamento.
+R: Supuesto: devoluciones e incidencias
+
+Q: Una persona sin carné quiere usar un ordenador de la biblioteca. ¿Qué procede?
+= Informarle de cómo obtener el carné y de las condiciones
+- Permitirle usarlo con el carné de otra persona usuaria
+- Negarle también consultar libros en la sala de lectura
+- Pedirle una fianza en metálico por cada sesión diaria
+E: El acceso a servicios se vincula al carné según la normativa.
+R: Supuesto: carné RLPE
+
+Q: Una usuaria pide un libro que no está en Getxo pero sí en otra biblioteca de la red. ¿Qué servicio le propones?
+= El préstamo interbibliotecario dentro de la red de lectura
+- Que compre el libro y luego lo done a la biblioteca
+- Que viaje por su cuenta sin ninguna gestión previa
+- El expurgo del ejemplar de la otra biblioteca vasca
+E: La RLPE permite pedir fondos de otras bibliotecas de la red.
+R: Supuesto: préstamo interbibliotecario
+
+Q: Al catalogar en Absysnet detectas que ya existe un registro del mismo título y edición. ¿Qué haces?
+= Añadir el ejemplar al registro existente tras comprobarlo
+- Crear un registro nuevo idéntico para tu biblioteca
+- Borrar el registro existente y empezar de cero
+- Catalogarlo con otro título para diferenciarlo
+E: Evitar duplicados mantiene limpio el catálogo colectivo.
+R: Supuesto: catalogación Absysnet
+
+Q: En Absysnet, un ejemplar recién llegado aún no está procesado. ¿Qué estado debe reflejar?
+= En proceso o no disponible hasta completar su tratamiento
+- Disponible para préstamo aunque no tenga tejuelo
+- Expurgado, para que no aparezca en el catálogo
+- Reservado a nombre de la primera persona usuaria
+E: El estado debe reflejar la disponibilidad real del ejemplar.
+R: Supuesto: Absysnet, estados
+
+Q: Una persona mayor no sabe renovar su préstamo en línea. ¿Cuál es la mejor atención?
+= Renovárselo si procede y enseñarle el proceso paso a paso
+- Decirle que solo puede hacerlo por internet desde casa en la práctica habitual
+- Pedirle que traiga a un familiar en su próxima visita
+- Anularle el préstamo por no saber usar la plataforma
+E: Atención inclusiva: resolver y capacitar sin excluir.
+R: Supuesto: atención y brecha digital
+
+Q: Un usuario pide el historial de préstamos de su pareja. ¿Qué respondes?
+= Que son datos personales y solo puede verlos su titular
+- Que se lo imprimes si trae el carné de su pareja
+- Que se lo cuentas de palabra sin dejar constancia
+- Que puede consultarlo si viven en el mismo domicilio según el caso concreto
+E: El historial de lectura es dato personal protegido.
+R: Supuesto: protección de datos
+
+Q: Una usuaria quiere fotocopiar un libro entero de la biblioteca. ¿Qué le explicas?
+= Que la copia íntegra vulnera los derechos de autor
+- Que puede hacerlo si paga las fotocopias al contado
+- Que basta con citar a la autora en la primera página
+- Que la biblioteca puede escanearlo y enviárselo
+E: La reproducción completa no está amparada por los límites legales.
+R: Supuesto: propiedad intelectual
+
+Q: En una revisión detectas ejemplares muy deteriorados y sin uso. ¿Qué proceso corresponde?
+= Valorar su expurgo según criterios y procedimiento fijados
+- Tirarlos directamente sin registrar baja alguna
+- Regalarlos al público sin ningún control previo
+- Mantenerlos siempre aunque impidan usar la colección en términos generales
+E: El expurgo es una decisión técnica documentada.
+R: Supuesto: expurgo
+
+Q: Una persona con discapacidad visual pide leer una novela actual. ¿Qué le ofreces?
+= Formatos accesibles disponibles y ayuda para localizarlos
+- Que un familiar le lea el libro en la sala de lectura
+- Solo libros en papel con letra pequeña de la colección
+- Que espere a que la editorial done una edición especial dentro del servicio público
+E: Audiolibro, letra grande o digital accesible según disponibilidad.
+R: Supuesto: accesibilidad
+
+Q: Un niño de ocho años quiere llevarse una película no recomendada para su edad. ¿Qué haces?
+= Aplicar la normativa de préstamo infantil e informar a su familia
+- Prestársela si promete verla con una persona adulta de forma ordinaria
+- Cambiar la recomendación de edad en el registro
+- Negarle también el préstamo de libros infantiles
+E: Se aplica la norma del servicio protegiendo al menor.
+R: Supuesto: préstamo infantil
+
+Q: Una actividad infantil tiene más demanda que plazas. ¿Qué gestión es correcta?
+= Inscripción ordenada y lista de espera transparente
+- Admitir solo a familias conocidas del personal en el ámbito bibliotecario
+- Cobrar la plaza a quien más pague por ella
+- Ampliar el aforo por encima del límite seguro
+E: Criterios claros y equitativos de acceso a actividades.
+R: Supuesto: actividades
+
+Q: Un usuario se queja del ruido en la sala de estudio. ¿Primera actuación?
+= Comprobar la situación y recordar las normas con amabilidad
+- Expulsar a toda la sala sin comprobar lo ocurrido
+- Ignorar la queja para evitar conflictos con el público para este supuesto concreto
+- Cerrar la sala de estudio el resto de la jornada
+E: Verificar y mediar antes de sancionar.
+R: Supuesto: convivencia en sala
+
+Q: Una usuaria encuentra un error en el catálogo: el autor está mal escrito. ¿Qué haces?
+= Verificarlo y corregirlo o trasladarlo a quien cataloga
+- Decirle que el catálogo no puede modificarse nunca según la práctica del centro
+- Borrar el registro completo del título afectado
+- Cambiar también el título por uno más conocido
+E: La calidad del catálogo se mantiene corrigiendo errores.
+R: Supuesto: catálogo Absysnet
+
+Q: Alguien dona una caja de libros muy deteriorados y desactualizados. ¿Qué procede?
+= Agradecer y seleccionar según la política de donaciones
+- Aceptar todo e incorporarlo sin revisión alguna en condiciones normales
+- Venderlos en el mostrador al resto de usuarias
+- Guardarlos años sin decidir sobre su destino
+E: La donación no obliga a incorporar todo el material.
+R: Supuesto: donaciones
+
+Q: Una persona pide información sobre un tema delicado de salud. ¿Cómo la atiendes?
+= Con discreción, ofreciendo fuentes fiables y sin diagnosticar
+- Preguntándole en voz alta los síntomas que presenta dentro de la red pública
+- Recomendándole un tratamiento concreto para su caso
+- Negándote a buscar información sobre ese tema
+E: Información fiable y confidencialidad, sin sustituir a profesionales.
+R: Supuesto: información y privacidad
+
+Q: Se cae el sistema de préstamo en plena hora punta. ¿Qué haces?
+= Aplicar el procedimiento manual previsto e informar al público
+- Cerrar la biblioteca hasta el día siguiente sin avisar en la práctica habitual
+- Dejar llevar libros sin registrar ningún préstamo
+- Pedir al público que vuelva otro día sin explicación
+E: Continuidad del servicio con registro posterior en el sistema.
+R: Supuesto: incidencias técnicas
+
+Q: Una usuaria quiere que le guardes un libro de la estantería sin reservarlo. ¿Qué le dices?
+= Que debe formalizar la reserva para garantizar el orden
+- Que se lo guardas en un cajón con su nombre escrito según el caso concreto
+- Que lo escondes tras otros libros hasta que vuelva
+- Que se lo prestas a tu nombre para asegurárselo
+E: La reserva formal garantiza equidad entre usuarias.
+R: Supuesto: reservas
+
+Q: Un autor local ofrece presentar su libro en la biblioteca. ¿Qué valoras primero?
+= Encaje con la programación, público y condiciones del acto
+- Que compre ejemplares para toda la red de lectura
+- Que pague por usar la sala de actividades municipal en términos generales
+- Que ceda sus derechos de autor a la biblioteca
+E: La programación cultural sigue criterios públicos y transparentes.
+R: Supuesto: actividades y autores locales

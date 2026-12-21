@@ -1,0 +1,79 @@
+Q ¿Qué operación inicial pone un ejemplar recién adquirido bajo control de la biblioteca?
+= Registrarlo e identificarlo como ejemplar propio
+- Colocarlo directamente en la estantería de libre acceso
+- Anunciarlo en el boletín mensual de novedades
+- Prestarlo antes de completar su proceso técnico
+E El registro e identificación del ejemplar permiten controlar su propiedad, ubicación y circulación desde el ingreso.
+R Gestión de la colección: registro y proceso técnico
+
+Q ¿Para qué sirve principalmente el expurgo en una biblioteca pública?
+= Retirar fondos obsoletos, deteriorados o sin uso
+- Aumentar el número total de ejemplares guardados
+- Sustituir el catálogo por listados impresos breves
+- Evitar la compra de novedades durante un ejercicio
+E El expurgo mantiene la colección útil y manejable retirando lo que ya no responde a las necesidades del servicio.
+R Gestión de la colección: evaluación y expurgo
+
+Q En Absysnet, ¿qué módulo gestiona préstamos, devoluciones y reservas?
+= El módulo de circulación de la aplicación
+- El módulo de adquisiciones de la aplicación
+- El módulo de publicaciones seriadas vigente
+- El módulo de parametrización general previa
+E Circulación vincula lector y ejemplar y controla préstamo, devolución, renovación, reserva y sanción.
+R Absysnet (Baratz): módulos de gestión bibliotecaria
+
+Q En Absysnet, ¿dónde se crean y modifican los registros bibliográficos?
+= En el módulo de catálogo o catalogación
+- En el módulo de circulación y préstamos
+- En el módulo de presupuestos y pedidos
+- En el OPAC público de consulta externa
+E El módulo de catálogo permite describir fondos, gestionar ejemplares y autoridades e intercambiar registros.
+R Absysnet (Baratz): módulo de catálogo
+
+Q ¿Qué distingue un registro bibliográfico de un registro de ejemplar?
+= El primero describe la obra; el segundo, la copia
+- El primero describe la copia; el segundo, la obra
+- El primero solo vale en papel; el segundo, en red
+- El primero es del lector; el segundo, del autor
+E Varios ejemplares de una misma edición comparten descripción bibliográfica pero tienen datos propios de copia.
+R Catalogación: registro bibliográfico y de ejemplar
+
+Q Según la Ley 11/2007, ¿qué bibliotecas forman la Red de Lectura Pública de Euskadi?
+= Las municipales y las integradas por convenio
+- Solo las bibliotecas universitarias y las especializadas
+- Solo las departamentales del Gobierno Vasco
+- Las escolares privadas sin convenio alguno
+E La RLPE reúne bibliotecas de uso público general: municipales y otras integradas mediante convenio.
+R Ley 11/2007, de 26 de octubre, art. 13
+
+Q ¿Qué exige la Ley 11/2007 sobre las lenguas en las bibliotecas de la red?
+= Fondos y atención en euskera y castellano
+- Fondos solo en castellano con resumen vasco
+- Atención solo en euskera en municipios vascos
+- Catálogo en inglés además de las dos lenguas
+E Las bibliotecas del Sistema deben usar las dos lenguas oficiales y disponer fondos en euskera y castellano.
+R Ley 11/2007, arts. 8 y 14
+
+Q ¿Qué criterio debe guiar la selección de fondos en una biblioteca pública?
+= Necesidades de la comunidad y política de colección
+- Gustos personales exclusivos del personal técnico
+- Ofertas comerciales recibidas sin valoración previa
+- Número de páginas y encuadernación de cada obra
+E La selección responde a la comunidad atendida, al equilibrio de la colección y a criterios profesionales escritos.
+R Gestión de la colección: selección y adquisición
+
+Q ¿Qué es una desiderata en el contexto de adquisiciones bibliotecarias?
+= Una propuesta de compra formulada por una persona
+- Una sanción por devolver tarde un documento ya prestado
+- Una reserva sobre un ejemplar ya prestado antes
+- Una baja definitiva de un ejemplar deteriorado
+E La desiderata recoge la sugerencia de adquisición de usuarios o personal para valorar su compra.
+R Gestión de la colección: desideratas
+
+Q ¿Qué función cumple el inventario periódico del fondo?
+= Comprobar existencias y detectar pérdidas o errores
+- Renovar automáticamente todos los préstamos vivos
+- Cambiar la signatura de toda la colección activa
+- Sustituir la catalogación por recuentos manuales
+E El inventario contrasta lo registrado en el sistema con lo presente y localiza extravíos y desajustes.
+R Gestión del fondo: inventario y control
