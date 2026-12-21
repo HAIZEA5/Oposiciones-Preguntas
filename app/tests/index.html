@@ -287,7 +287,7 @@ const corto=o=>CORTO[o.id]||o.nombre;
    de preguntas y la duración: el simulacro usa 50 por defecto (10 + 40) solo como
    práctica, no como dato de las bases. */
 const REAL={
-  /* Güeñes: el simulacro es el 2.º ejercicio (práctico), que es el pendiente. 2 supuestos tipo test,
+  /* Güeñes (no presentada, banco en Escondidas): el simulacro es el 2.º ejercicio (práctico). 2 supuestos tipo test,
      máximo 30 puntos por supuesto y mínimo 15 en CADA uno (el mínimo por supuesto no lo comprueba
      la nota total: mira el desglose por temas al acabar). Aquí cada supuesto son 15 preguntas a 2 puntos. */
   "guenes-administrativo":{preguntas:30,acierto:2,fallo:0.6666667,max:60,aprobado:30,bases:"2.º ejercicio de Güeñes: 2 supuestos tipo test, máximo 30 puntos por supuesto y mínimo 15 en cada uno, error −1/3. Ojo: necesitas 15 en cada supuesto, no solo 30 en total; compruébalo en el desglose por temas. El tiempo lo fija el tribunal."},
@@ -352,10 +352,10 @@ const EXAMENES=[{id:"getxo-kultura-biblioteca",fecha:"2027-01-11",txt:"lunes 11/
 /* Oposiciones futuras reales: salen en «Mis oposiciones» aunque aún no tengan fecha de
    examen (antes Getxo Kirolak, Trápaga y Estado C1 caían en «Sin examen a la vista» junto
    al radar Estado C2/TAI). El orden es el de prioridad de estudio. */
-const FUTURAS=["getxo-kultura-biblioteca","gobierno-vasco-administrativo","getxo-kirolak-auxiliar","trapaga-auxiliar","age-administrativo","guenes-administrativo","portugalete-administrativo","santurtzi-biblioteca"];
-/* Haizea no se presenta a Tolosa (14/12/2026): fuera de «Mis oposiciones», del foco y de la tanda del día, aunque su selección guardada la incluyera. Su banco no se toca y sigue accesible en «Escondidas». */
-const NO_SE_PRESENTA=["tolosa-administrativo"];
-const ESTADO_SIN_FECHA={"getxo-kirolak-auxiliar":"Admitida (lista definitiva), sin fecha de examen","trapaga-auxiliar":"Solicitud enviada, esperando lista de admitidos","age-administrativo":"Inscripción pendiente hasta el 29/12/2026","guenes-administrativo":"Teoría hecha, práctico pendiente sin fecha","portugalete-administrativo":"Apuntada, esperando lista provisional","santurtzi-biblioteca":"Bases publicadas, plazo sin abrir · banco provisional"};
+const FUTURAS=["getxo-kultura-biblioteca","gobierno-vasco-administrativo","getxo-kirolak-auxiliar","trapaga-auxiliar","age-administrativo","portugalete-administrativo","santurtzi-biblioteca"];
+/* Haizea no se presenta a Tolosa (14/12/2026) ni hizo el examen de Güeñes (21/12/2026): fuera de «Mis oposiciones», del foco y de la tanda del día, aunque su selección guardada las incluyera. Sus bancos no se tocan y siguen accesibles en «Escondidas». */
+const NO_SE_PRESENTA=["tolosa-administrativo","guenes-administrativo"];
+const ESTADO_SIN_FECHA={"getxo-kirolak-auxiliar":"Admitida (lista definitiva), sin fecha de examen","trapaga-auxiliar":"Solicitud enviada, esperando lista de admitidos","age-administrativo":"Inscripción pendiente hasta el 29/12/2026","portugalete-administrativo":"Apuntada, esperando lista provisional","santurtzi-biblioteca":"Bases publicadas, plazo sin abrir · banco provisional"};
 function proximoExamen(){const h=hoyISO();return EXAMENES.filter(e=>e.fecha>=h&&OPOSICIONES.some(o=>o.id===e.id)).sort((a,b)=>a.fecha.localeCompare(b.fecha))[0]||null}
 const diasHasta=f=>{const [y,m,d]=f.split("-").map(Number);const a=new Date(y,m-1,d),n=new Date();n.setHours(0,0,0,0);return Math.round((a-n)/86400000)};
 /* Selección del día: primero lo que toca repasar, luego lo no visto de los temas más flojos, luego el resto no visto */
